@@ -1,21 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796326098|1796331498|1796313907|1796326098|BULLISH|MEDIUM|CHANGE|ELEVATED",
-  "summary": "19:28 GMT: fresh Reuters spot observation at 18:57 GMT shows gold up 2.6% at $3756, a two-week high; Dow Jones independently corroborates a 2.52% front-month futures settlement gain. Existing crypto security shock now has a verified substantial late-session gold reaction, with lower oil and softer jobs expectations cited as additional support. Bullish medium-confidence override of unknown baseline, not a new Fed decision. Elevated caution retained. Current DXY and nominal/real yield reactions not independently verified; official and ETF coverage incomplete. Fed balance sheet scheduled 21:30 GMT; no verified CPI change.",
+  "wire": "TMI2H|XAUUSD|1796328760|1796334160|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
+  "summary": "20:12 GMT: Reuters update at 19:03 GMT confirms the previously reported 18:57 spot rally, but predates the 19:28 override. Barron's corroborates the exceptional gold/crypto divergence but exact observation time is unverified and may predate the override. No sufficiently fresh post-assessment market evidence to reverify continuing bullish direction; UNAVAILABLE, not a bearish reversal. Elevated caution retained for verified exceptional session volatility. Current spot, DXY and nominal/real yields unverified; official, geopolitical and ETF coverage incomplete. Fed balance sheet scheduled 21:30 GMT; no verified CPI change.",
   "sources": [
     {
-      "title": "Reuters gold rallies to over two-week high",
-      "url": "https://ca.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-4992717",
-      "published_utc": "2026-12-03; spot observation 18:57 UTC; update displayed 14:12, timezone not independently confirmed"
+      "title": "Reuters via AOL: Gold rallies to over 2-week high",
+      "url": "https://www.aol.com/articles/gold-extends-gains-markets-brace-023331000.html",
+      "published_utc": "2026-12-03T19:03:00Z (update)"
     },
     {
-      "title": "Dow Jones Comex gold settlement",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c",
+      "title": "Barron's: Gold Rallies Amid Bitcoin Pain",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/gold-rallies-amid-bitcoin-pain-55BYx1eqZgxxxKAJY6ke",
       "published_utc": "2026-12-03; exact time unverified"
     },
     {
       "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": "Exact publication time unverified"
+      "published_utc": "Exact time unverified"
     }
   ],
   "events": [
