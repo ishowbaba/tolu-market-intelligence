@@ -1,26 +1,26 @@
 {
-  "wire": "TMI2H|BTCUSD|1796318027|1796323427|1796313699|1796318027|BEARISH|MEDIUM|CHANGE|ELEVATED",
-  "summary": "17:13 GMT: newly verified relative to the UNKNOWN full baseline: AP US-session report with 16:30 GMT equity snapshot describes BTC recovering above $54,000 after falling near $51,000; Reuters independently reports $50,861 low and $1.86bn aggregate 24h crypto liquidations, mostly longs. Exact article update and BTC tick times unverified. Earlier quantum-security warning is not a new breach; no practical attack publicly demonstrated. Bearish risk bias, medium confidence, elevated reversal risk; no live indicator claims. DXY, real yields, funding, OI, exchange volumes, ETF flows and on-chain transfers unverified. Official exchange pages checked, no new BTC-wide disruption established. Regulatory and macro coverage incomplete. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796322342|1796327742|1796313699|1796318027|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "18:25 GMT check: Reuters global markets wrap corroborates continuing severe BTC weakness, reporting $54,113, down 8% after a deeper decline, and a strong dollar. Exact quote and article update times unverified; not a live price or a new security breach. Reuters gold report updated 17:03 UTC also corroborates risk aversion associated with crypto selloff. Carry original 17:13 assessment without resetting its age; elevated reversal risk persists. No new high-impact escalation established. Exchange status pages retrieved; full incident, regulatory, on-chain, ETF and live derivatives coverage incomplete. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "AP US-session market report",
-      "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
-      "published_utc": "2026-12-03; exact publication time unverified; equity snapshot 16:30 UTC"
+      "title": "Reuters global markets wrap",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "published_utc": "2026-12-03; exact update time unverified"
     },
     {
-      "title": "Reuters crypto market selloff",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": "2026-12-03; exact update time unverified"
+      "title": "Reuters gold market report via AOL",
+      "url": "https://www.aol.com/articles/gold-extends-gains-markets-brace-023331000.html",
+      "published_utc": "2026-12-03T17:03:00Z (updated)"
     },
     {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
-      "published_utc": "Live status page; exact publication time not applicable"
+      "published_utc": "Live page; exact update time unverified"
     },
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": "Live status page; exact publication time not applicable"
+      "published_utc": "Live page; exact update time unverified"
     }
   ],
   "events": []
