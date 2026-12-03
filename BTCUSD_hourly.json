@@ -1,16 +1,16 @@
 {
-  "wire": "TMI2H|BTCUSD|1796322342|1796327742|1796313699|1796318027|BEARISH|MEDIUM|CARRY|ELEVATED",
-  "summary": "18:25 GMT check: Reuters global markets wrap corroborates continuing severe BTC weakness, reporting $54,113, down 8% after a deeper decline, and a strong dollar. Exact quote and article update times unverified; not a live price or a new security breach. Reuters gold report updated 17:03 UTC also corroborates risk aversion associated with crypto selloff. Carry original 17:13 assessment without resetting its age; elevated reversal risk persists. No new high-impact escalation established. Exchange status pages retrieved; full incident, regulatory, on-chain, ETF and live derivatives coverage incomplete. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796326576|1796328827|1796313699|1796318027|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "19:36 GMT check: AP market update includes 18:42 GMT equity snapshot and reports BTC recovering only above $52,000 after earlier near-$51,000 low; exact BTC quote time unverified. Coinbase and Strategy shares sharply lower. Corroborates continuing crypto stress, not a new confirmed breach or fresh directional shock. Carry original assessment only until its three-hour limit; heartbeat expires at that limit. Exchange status pages retrieved; fresh ETF, on-chain, funding, OI, DXY, real yields and comprehensive official coverage incomplete. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Reuters global markets wrap",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
-      "published_utc": "2026-12-03; exact update time unverified"
+      "title": "Associated Press market update",
+      "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
+      "published_utc": "2026-12-03; equity snapshot 18:42 UTC; publication time unverified"
     },
     {
-      "title": "Reuters gold market report via AOL",
-      "url": "https://www.aol.com/articles/gold-extends-gains-markets-brace-023331000.html",
-      "published_utc": "2026-12-03T17:03:00Z (updated)"
+      "title": "Reuters cryptography warning",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "2026-12-03; exact time unverified"
     },
     {
       "title": "Coinbase status",
