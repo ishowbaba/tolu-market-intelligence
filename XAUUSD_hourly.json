@@ -1,20 +1,30 @@
 {
-  "wire": "TMI2H|XAUUSD|1796328760|1796334160|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
-  "summary": "20:12 GMT: Reuters update at 19:03 GMT confirms the previously reported 18:57 spot rally, but predates the 19:28 override. Barron's corroborates the exceptional gold/crypto divergence but exact observation time is unverified and may predate the override. No sufficiently fresh post-assessment market evidence to reverify continuing bullish direction; UNAVAILABLE, not a bearish reversal. Elevated caution retained for verified exceptional session volatility. Current spot, DXY and nominal/real yields unverified; official, geopolitical and ETF coverage incomplete. Fed balance sheet scheduled 21:30 GMT; no verified CPI change.",
+  "wire": "TMI2H|XAUUSD|1796332042|1796337442|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
+  "summary": "21:07 GMT: No fresh timestamped evidence sufficient to reverify the prior bullish override; retain UNAVAILABLE for this baseline. Reuters syndication now displays a morning update rather than the previously reported late-session observation, so no reversal or current price is inferred. Elevated caution retained provisionally for the previously corroborated exceptional session volatility; current magnitude unverified. Fed balance sheet scheduled 21:30 GMT; BLS calendar still lists NFP Dec 4 and CPI Dec 10 at 13:30 GMT. Current spot, DXY, nominal and real yields unverified; CME, geopolitical and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters via AOL: Gold rallies to over 2-week high",
+      "title": "Reuters via AOL: Gold extends gains",
       "url": "https://www.aol.com/articles/gold-extends-gains-markets-brace-023331000.html",
-      "published_utc": "2026-12-03T19:03:00Z (update)"
-    },
-    {
-      "title": "Barron's: Gold Rallies Amid Bitcoin Pain",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/gold-rallies-amid-bitcoin-pain-55BYx1eqZgxxxKAJY6ke",
-      "published_utc": "2026-12-03; exact time unverified"
+      "published_utc": "2026-12-03T10:01:00Z (displayed update)"
     },
     {
       "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": "Exact time unverified"
+    },
+    {
+      "title": "BLS release schedule",
+      "url": "https://www.bls.gov/schedule/2026/",
+      "published_utc": "Last modified 2026-11-09; exact time unverified"
+    },
+    {
+      "title": "Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
+      "published_utc": "Exact time unverified"
+    },
+    {
+      "title": "BEA current releases",
+      "url": "https://www.bea.gov/news/current-releases",
       "published_utc": "Exact time unverified"
     }
   ],
