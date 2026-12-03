@@ -1,33 +1,30 @@
 {
-  "wire": "TMI2D|BTCUSD|1796313699|1796331600|UNKNOWN|LOW|CPI_VERIFIED|1796418000|1796333400,WATCH,Federal Reserve balance sheet;1796391000,WATCH,US Employment Situation (NFP)|ELEVATED",
-  "summary": "16:00 GMT full Bitcoin briefing: earlier bearish assessment is unconfirmed; fresh retrieval was unavailable. Liquidation/reversal risk and security-news uncertainty were flagged, not independently verified in the full report. Avoid chasing either direction. Calendar verified separately at 16:41 GMT against official BLS and Federal Reserve schedules: no CPI in the covered interval. NFP 4 Dec 13:30 GMT; next US CPI 10 Dec 13:30 GMT (outside current horizon). Fed balance sheet 3 Dec 21:30 GMT. Other event coverage may be incomplete. Original briefing timestamp retained, not a fresh market research claim.",
+  "wire": "TMI2D|BTCUSD|1796328242|1796371200|BEARISH|MEDIUM|CPI_VERIFIED|1796418000|1796391000,WATCH,HIGH: US Nonfarm Payrolls|ELEVATED",
+  "summary": "Reuters December 3 updates report BTC low $50,861, crypto-wide liquidations $1.86bn, and a separate BTC snapshot $52,953.91 down 10.43%. Security preparation warnings are not proof of a successful quantum attack. US claims 181k versus revised 191k and ISM services 55.8 versus 54.5 consensus reinforce tightening risk; Reuters reports DXY 105.05 and fully priced at least 25bp Fed hike. Bearish medium confidence, elevated volatility and relief-rally risk; no live quote or entry signal. Official BLS calendar freshly verified: NFP Dec 4 13:30 UTC, next CPI Dec 10 13:30 UTC outside horizon. Routine balance sheet removed under high-impact-only rule.",
   "sources": [
     {
-      "title": "BLS December 2026 release schedule",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "Last modified 2026-11-09; exact time unverified"
+      "title": "Reuters crypto market update",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+      "published_utc": "2026-12-03; exact timezone unverified"
     },
     {
-      "title": "BLS CPI release schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "published_utc": "Exact time unverified"
+      "title": "Reuters dollar and macro update",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "published_utc": "2026-12-03; exact time unverified"
     },
     {
-      "title": "Federal Reserve December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": "Exact time unverified"
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "published_utc": "2026-11-09; exact time unverified"
     }
   ],
   "events": [
     {
-      "title": "Federal Reserve balance sheet",
-      "time_utc": "2026-12-03T21:30:00Z",
-      "kind": "WATCH"
-    },
-    {
-      "title": "US Employment Situation (NFP)",
-      "time_utc": "2026-12-04T13:30:00Z",
-      "kind": "WATCH"
+      "title": "HIGH: US Nonfarm Payrolls",
+      "time_utc": 1796391000,
+      "kind": "WATCH",
+      "impact": "high",
+      "source": "https://www.bls.gov/schedule/2026/12_sched.htm"
     }
   ]
 }
