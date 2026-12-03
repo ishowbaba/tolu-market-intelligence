@@ -1,6 +1,27 @@
 {
-  "wire": "TMI1|BTCUSD|0|0|UNKNOWN|LOW|BLOCK|0|0",
-  "summary": "Awaiting first verified research publication. No entry permission.",
-  "sources": [],
-  "events": []
+  "wire": "TMI1|BTCUSD|1796313561|1796318961|BEARISH|MEDIUM|BLOCK|1796313561|1796318961",
+  "summary": "Reuters reports a sharp crypto sell-off linked to warnings about future encryption vulnerabilities. Bearish interpretation, but the shock creates exceptional volatility and reversal risk; BLOCK rather than chase the decline. Exact article publication time and full upcoming event coverage remain unverified. Pause is precautionary, not a confirmed scheduled event.",
+  "sources": [
+    {
+      "title": "Reuters crypto encryption warning report",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "unverified"
+    },
+    {
+      "title": "New York Fed December economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "published_utc": "unverified"
+    },
+    {
+      "title": "BLS December release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "unverified"
+    }
+  ],
+  "events": [
+    {
+      "title": "US employment situation (November)",
+      "time_utc": "2026-12-04T13:30:00Z"
+    }
+  ]
 }
