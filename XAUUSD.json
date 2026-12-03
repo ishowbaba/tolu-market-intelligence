@@ -1,31 +1,36 @@
 {
-  "wire": "TMI1|XAUUSD|1796313561|1796318961|UNKNOWN|LOW|BLOCK|1796313561|1796318961",
-  "summary": "Reuters reported spot gold at $3,755.86 at 14:36 UTC, up 2.6%, citing crypto-related defensive demand and reduced expectations of further tightening. Conflicting macro signals and incomplete verification of post-ISM market reaction and upcoming event coverage prevent directional permission. BLOCK pending reassessment. Pause is precautionary, not a confirmed scheduled event.",
+  "wire": "TMI1|XAUUSD|1796314459|1796319859|UNKNOWN|LOW|BLOCK|1796313561|1796319859",
+  "summary": "Research checked 16:14 GMT, 3 Dec. Reuters observed gold up 2.6% at $3,755.86 at 14:36 GMT, attributing the rally to defensive demand, lower oil and easing expectations of additional tightening. AP reports initial jobless claims of 181,000; WSJ reports November ISM services at 55.8 versus 54.5 previously, while services employment contracted. Stronger activity and low layoffs complicate the gold-positive narrative. Post-ISM USD and real-yield moves and complete near-term event coverage are unverified. Direction unclear; BLOCK for precaution, not a scheduled release window. US payrolls due 4 Dec 13:30 GMT. No live quote or order instruction.",
   "sources": [
     {
-      "title": "Reuters gold market report",
+      "title": "Reuters: gold rallies on softer Fed outlook and crypto sell-off",
       "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
-      "published_utc": "unverified"
+      "published_utc": "2026-12-03; exact time unverified"
     },
     {
-      "title": "Reuters crypto encryption warning report",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": "unverified"
+      "title": "AP: US unemployment claims fall to 181,000",
+      "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb",
+      "published_utc": "2026-12-03T13:31:34Z"
     },
     {
-      "title": "New York Fed December economic calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "published_utc": "unverified"
+      "title": "WSJ: US services activity expands again in November",
+      "url": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02",
+      "published_utc": "2026-12-03; exact time unverified"
     },
     {
       "title": "BLS December release schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "unverified"
+      "published_utc": "Publication time unverified"
+    },
+    {
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": "Publication time unverified"
     }
   ],
   "events": [
     {
-      "title": "US employment situation (November)",
+      "title": "US November employment situation (BLS; 08:30 ET)",
       "time_utc": "2026-12-04T13:30:00Z"
     }
   ]
