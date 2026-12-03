@@ -1,16 +1,11 @@
 {
-  "wire": "TMI2H|BTCUSD|1796326576|1796328827|1796313699|1796318027|BEARISH|MEDIUM|CARRY|ELEVATED",
-  "summary": "19:36 GMT check: AP market update includes 18:42 GMT equity snapshot and reports BTC recovering only above $52,000 after earlier near-$51,000 low; exact BTC quote time unverified. Coinbase and Strategy shares sharply lower. Corroborates continuing crypto stress, not a new confirmed breach or fresh directional shock. Carry original assessment only until its three-hour limit; heartbeat expires at that limit. Exchange status pages retrieved; fresh ETF, on-chain, funding, OI, DXY, real yields and comprehensive official coverage incomplete. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796327231|1796332631|1796313699|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
+  "summary": "19:47 GMT check: Reuters syndicated report reconfirms earlier severe selloff and liquidation risk, but exact update timezone and current BTC observation time are unverified. No sufficiently fresh independent directional observation to renew CARRY; prior override unavailable, not a reversal. Retain elevated caution for verified exceptional session volatility. Coinbase and Kraken status pages checked; visible incidents concern other assets/services. AP retrieval failed; fresh ETF, derivatives, on-chain, macro and regulatory coverage incomplete. No new high-impact alert established. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Associated Press market update",
-      "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
-      "published_utc": "2026-12-03; equity snapshot 18:42 UTC; publication time unverified"
-    },
-    {
-      "title": "Reuters cryptography warning",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "Reuters syndicated crypto selloff report",
+      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+      "published_utc": "2026-12-03; exact UTC update unverified"
     },
     {
       "title": "Coinbase status",
