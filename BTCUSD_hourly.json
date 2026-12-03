@@ -1,6 +1,27 @@
 {
-  "wire": "TMI2H|BTCUSD|0|0|0|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "New v2.03 feed initialized. Awaiting the first verified scheduled report; this is not a market assessment.",
-  "sources": [],
+  "wire": "TMI2H|BTCUSD|1796318027|1796323427|1796313699|1796318027|BEARISH|MEDIUM|CHANGE|ELEVATED",
+  "summary": "17:13 GMT: newly verified relative to the UNKNOWN full baseline: AP US-session report with 16:30 GMT equity snapshot describes BTC recovering above $54,000 after falling near $51,000; Reuters independently reports $50,861 low and $1.86bn aggregate 24h crypto liquidations, mostly longs. Exact article update and BTC tick times unverified. Earlier quantum-security warning is not a new breach; no practical attack publicly demonstrated. Bearish risk bias, medium confidence, elevated reversal risk; no live indicator claims. DXY, real yields, funding, OI, exchange volumes, ETF flows and on-chain transfers unverified. Official exchange pages checked, no new BTC-wide disruption established. Regulatory and macro coverage incomplete. Hourly checking is not continuous.",
+  "sources": [
+    {
+      "title": "AP US-session market report",
+      "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
+      "published_utc": "2026-12-03; exact publication time unverified; equity snapshot 16:30 UTC"
+    },
+    {
+      "title": "Reuters crypto market selloff",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "2026-12-03; exact update time unverified"
+    },
+    {
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
+      "published_utc": "Live status page; exact publication time not applicable"
+    },
+    {
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": "Live status page; exact publication time not applicable"
+    }
+  ],
   "events": []
 }
