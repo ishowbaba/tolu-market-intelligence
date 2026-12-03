@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796337136|1796342536|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "22:32 GMT: Scheduled Fed H.4.1 release verified for Dec 3; weekly average reserve balances fell $58.245bn and repo assets rose $21.101bn, but no independently corroborated exceptional liquidity stress or policy surprise established. Reuters gold and dollar coverage lacks verified fresh observation times; no current cross-market reaction verified. Prior override remains UNAVAILABLE for this baseline. Earlier elevated volatility caution cannot be freshly substantiated; NORMAL is not a claim of calm markets. Official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796340843|1796346243|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "23:34 GMT: Reuters syndicated gold observations at 06:15 and 09:50 GMT are stale; WSJ dollar and Treasury coverage lacks verified observation times in the last 90 minutes. No fresh corroboration of prior override or exceptional caution; UNAVAILABLE retained, not a directional reversal. Current XAU/USD, DXY and nominal/real yield reactions unverified. Official, geopolitical, CME and ETF coverage incomplete. Full baseline expired at 21:00 GMT; hourly heartbeat does not extend it.",
   "sources": [
     {
-      "title": "Federal Reserve H.4.1 December 3",
-      "url": "https://www.federalreserve.gov/releases/h41/current/",
-      "published_utc": "2026-12-03; exact publication time unverified"
+      "title": "Reuters gold via MarketScreener",
+      "url": "https://uk.marketscreener.com/news/gold-holds-steady-focus-shifts-to-us-payrolls-report-ce7851ddd98cf72c",
+      "published_utc": "2026-12-03T06:22:00Z (update)"
     },
     {
-      "title": "Reuters gold coverage",
-      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
+      "title": "Reuters gold via Investing.com",
+      "url": "https://ca.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-4992717",
+      "published_utc": "2026-12-03; exact timezone unverified"
+    },
+    {
+      "title": "WSJ Treasury yields",
+      "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0",
       "published_utc": "2026-12-03; exact time unverified"
     },
     {
-      "title": "Reuters dollar coverage",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "title": "WSJ dollar",
+      "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03",
       "published_utc": "2026-12-03; exact time unverified"
     }
   ]
