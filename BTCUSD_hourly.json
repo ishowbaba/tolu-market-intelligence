@@ -1,21 +1,21 @@
 {
-  "wire": "TMI2H|BTCUSD|1796334694|1796340094|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "21:51 GMT check: fresh search returned previously covered quantum-security selloff reporting, without a newly timestamped material directional development. No new override; retain full baseline and elevated caution for corroborated exceptional session volatility. Coinbase and Kraken status pages retrieved; visible incidents concern other assets or older payment issues, not evidence of a new BTC-wide disruption. Exact current price, ETF flows, funding, open interest, yields, DXY, on-chain activity and comprehensive official regulatory coverage unverified. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796340017|1796345417|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "23:20 GMT check: fresh search retrieved previously covered December 3 exceptional selloff and security concerns, without sufficiently fresh timestamped evidence of a material directional change. Reuters corroborates session risk, not a demonstrated attack. Coinbase and Kraken status pages show unrelated asset migrations or older issues. Retain elevated caution for documented exceptional session volatility; no new override. Current BTC quote, ETF flows, funding, open interest, yields, DXY, on-chain and comprehensive official coverage unverified. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Reuters crypto selloff update",
-      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-      "published_utc": "2026-12-03; displayed update 15:13, timezone unverified"
+      "title": "Reuters crypto selloff",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "2026-12-03; exact time unverified"
     },
     {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
-      "published_utc": "Page checked 2026-12-03T21:51:34Z; publication time unverified"
+      "published_utc": null
     },
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": "Page checked 2026-12-03T21:51:34Z; publication time unverified"
+      "published_utc": null
     }
   ],
   "events": []
