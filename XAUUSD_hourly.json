@@ -1,26 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796316452|1796321852|1796313907|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "16:47 GMT check: Reuters and MarketWatch corroborate an earlier gold rally alongside a sharp crypto selloff linked to encryption concerns. Reuters spot observation at 14:36 GMT predates baseline; exact article update times and fresh continuation not verified. Strong US claims and services data and dollar strength counter the safe-haven impulse. No verified post-baseline directional change; elevated caution for exceptional cross-asset volatility. Current spot, DXY and nominal/real yield reactions not independently verified. Official and ETF coverage incomplete. NFP remains a scheduled risk; no CPI change established.",
+  "wire": "TMI2H|XAUUSD|1796318863|1796324263|1796313907|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "17:27 GMT check: fresh searches returned same-day reporting on the already known encryption-related crypto and equity selloff, defensive Treasury demand and payrolls anticipation. Guardian corroborates exceptional cross-asset risk; retain elevated caution, not a new warning. No reliably timestamped new evidence within the requested window to establish a directional override; NO_DATA rather than a researched absence of all developments. Spot gold, DXY and nominal/real yield reactions in the current window unverified. Official, geopolitical and ETF coverage incomplete; no verified CPI schedule change. Baseline unchanged.",
   "sources": [
     {
-      "title": "Reuters gold rally",
+      "title": "Reuters gold holds steady ahead of payrolls",
       "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
-      "published_utc": "2026-12-03; exact publication time unverified; quote 14:36 UTC"
+      "published_utc": "2026-12-03; exact update time unverified"
     },
     {
-      "title": "MarketWatch bullion and bitcoin",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/bullion-bounds-higher-as-bitcoin-battered-yDK4bNNSwFGV5Yx1dHca",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "Guardian encryption warning and cross-asset selloff",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "published_utc": "2026-12-03; exact relevant update time unverified"
     },
     {
-      "title": "Reuters dollar and US data",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "published_utc": "2026-12-03; exact time unverified"
-    },
-    {
-      "title": "AP jobless claims",
-      "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "MarketWatch Treasury yields dip as stocks slide",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/treasury-yields-dip-as-stocks-slide-gtARx5eB8Wa0wGFJr93q",
+      "published_utc": "2026-12-03; early session, exact time unverified"
     }
   ],
   "events": []
