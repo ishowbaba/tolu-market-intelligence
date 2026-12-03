@@ -1,21 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796318863|1796324263|1796313907|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "17:27 GMT check: fresh searches returned same-day reporting on the already known encryption-related crypto and equity selloff, defensive Treasury demand and payrolls anticipation. Guardian corroborates exceptional cross-asset risk; retain elevated caution, not a new warning. No reliably timestamped new evidence within the requested window to establish a directional override; NO_DATA rather than a researched absence of all developments. Spot gold, DXY and nominal/real yield reactions in the current window unverified. Official, geopolitical and ETF coverage incomplete; no verified CPI schedule change. Baseline unchanged.",
+  "wire": "TMI2H|XAUUSD|1796321907|1796327307|1796313907|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "18:18 GMT check: Reuters and WSJ reiterate known encryption-related crypto selloff, safe-haven demand and opposing dollar/rate pressures ahead of payrolls. No reliably timed new high-impact directional evidence; retain existing exceptional cross-asset caution, corroborated by same-day reporting, not a new warning. Current spot gold, DXY and nominal/real yield reactions unverified; official, ETF and geopolitical coverage incomplete. No verified CPI reschedule. Baseline unchanged.",
   "sources": [
+    {
+      "title": "Reuters global markets: Bitcoin tumbles on security fears",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "published_utc": "2026-12-03; exact update time unverified"
+    },
+    {
+      "title": "WSJ Gold Climbs Amid Crypto Selloff",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c",
+      "published_utc": "2026-12-03; exact update time unverified"
+    },
     {
       "title": "Reuters gold holds steady ahead of payrolls",
       "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
       "published_utc": "2026-12-03; exact update time unverified"
-    },
-    {
-      "title": "Guardian encryption warning and cross-asset selloff",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "published_utc": "2026-12-03; exact relevant update time unverified"
-    },
-    {
-      "title": "MarketWatch Treasury yields dip as stocks slide",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/treasury-yields-dip-as-stocks-slide-gtARx5eB8Wa0wGFJr93q",
-      "published_utc": "2026-12-03; early session, exact time unverified"
     }
   ],
   "events": []
