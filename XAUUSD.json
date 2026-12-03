@@ -1,6 +1,32 @@
 {
-  "wire": "TMI1|XAUUSD|0|0|UNKNOWN|LOW|BLOCK|0|0",
-  "summary": "Awaiting verified research. No entry permission.",
-  "sources": [],
-  "events": []
+  "wire": "TMI1|XAUUSD|1796313561|1796318961|UNKNOWN|LOW|BLOCK|1796313561|1796318961",
+  "summary": "Reuters reported spot gold at $3,755.86 at 14:36 UTC, up 2.6%, citing crypto-related defensive demand and reduced expectations of further tightening. Conflicting macro signals and incomplete verification of post-ISM market reaction and upcoming event coverage prevent directional permission. BLOCK pending reassessment. Pause is precautionary, not a confirmed scheduled event.",
+  "sources": [
+    {
+      "title": "Reuters gold market report",
+      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
+      "published_utc": "unverified"
+    },
+    {
+      "title": "Reuters crypto encryption warning report",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "unverified"
+    },
+    {
+      "title": "New York Fed December economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "published_utc": "unverified"
+    },
+    {
+      "title": "BLS December release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "unverified"
+    }
+  ],
+  "events": [
+    {
+      "title": "US employment situation (November)",
+      "time_utc": "2026-12-04T13:30:00Z"
+    }
+  ]
 }
