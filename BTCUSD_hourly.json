@@ -1,11 +1,21 @@
 {
-  "wire": "TMI2H|BTCUSD|1796327231|1796332631|1796313699|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
-  "summary": "19:47 GMT check: Reuters syndicated report reconfirms earlier severe selloff and liquidation risk, but exact update timezone and current BTC observation time are unverified. No sufficiently fresh independent directional observation to renew CARRY; prior override unavailable, not a reversal. Retain elevated caution for verified exceptional session volatility. Coinbase and Kraken status pages checked; visible incidents concern other assets/services. AP retrieval failed; fresh ETF, derivatives, on-chain, macro and regulatory coverage incomplete. No new high-impact alert established. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796332800|1796338200|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "21:20 GMT check: new full baseline is bearish/medium with elevated caution; old hourly override belongs to superseded baseline. Reuters and derivatives reporting corroborate earlier exceptional selloff, but no independently timestamped fresh directional shock established. CoinGlass table displays BTC $52,525 and 24h -12.03%, with observation time unverified; not a live quote. The Defiant reports differing provider liquidation totals from 17:33–17:43 GMT snapshots, not comparable sequential escalation. Retain elevated caution for documented session stress. Coinbase/Kraken status pages checked; no new BTC-wide disruption established. Fresh ETF, macro, regulatory, funding, on-chain and volume coverage incomplete. No new high-impact alert. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Reuters syndicated crypto selloff report",
-      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-      "published_utc": "2026-12-03; exact UTC update unverified"
+      "title": "Reuters crypto selloff",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": "2026-12-03; exact update time unverified"
+    },
+    {
+      "title": "CoinGlass liquidation dashboard",
+      "url": "https://www.coinglass.com/liquidations",
+      "published_utc": "Observation time unverified"
+    },
+    {
+      "title": "The Defiant liquidation comparison",
+      "url": "https://thedefiant.io/news/markets/coinmarketcap-reports-3-6-billion-in-crypto-liquidations",
+      "published_utc": "2026-12-03; exact publication time unverified"
     },
     {
       "title": "Coinbase status",
