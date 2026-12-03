@@ -1,6 +1,33 @@
 {
-  "wire": "TMI2D|BTCUSD|0|0|UNKNOWN|LOW|INCOMPLETE|0|-|NORMAL",
-  "summary": "New v2.03 feed initialized. Awaiting the first verified scheduled report; this is not a market assessment.",
-  "sources": [],
-  "events": []
+  "wire": "TMI2D|BTCUSD|1796313699|1796331600|UNKNOWN|LOW|CPI_VERIFIED|1796418000|1796333400,WATCH,Federal Reserve balance sheet;1796391000,WATCH,US Employment Situation (NFP)|ELEVATED",
+  "summary": "16:00 GMT full Bitcoin briefing: earlier bearish assessment is unconfirmed; fresh retrieval was unavailable. Liquidation/reversal risk and security-news uncertainty were flagged, not independently verified in the full report. Avoid chasing either direction. Calendar verified separately at 16:41 GMT against official BLS and Federal Reserve schedules: no CPI in the covered interval. NFP 4 Dec 13:30 GMT; next US CPI 10 Dec 13:30 GMT (outside current horizon). Fed balance sheet 3 Dec 21:30 GMT. Other event coverage may be incomplete. Original briefing timestamp retained, not a fresh market research claim.",
+  "sources": [
+    {
+      "title": "BLS December 2026 release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "Last modified 2026-11-09; exact time unverified"
+    },
+    {
+      "title": "BLS CPI release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": "Exact time unverified"
+    },
+    {
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": "Exact time unverified"
+    }
+  ],
+  "events": [
+    {
+      "title": "Federal Reserve balance sheet",
+      "time_utc": "2026-12-03T21:30:00Z",
+      "kind": "WATCH"
+    },
+    {
+      "title": "US Employment Situation (NFP)",
+      "time_utc": "2026-12-04T13:30:00Z",
+      "kind": "WATCH"
+    }
+  ]
 }
