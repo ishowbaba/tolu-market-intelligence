@@ -1,25 +1,50 @@
 {
-  "wire": "TMI2H|BTCUSD|1796398071|1796403471|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "New full baseline incorporates payroll surprise and neutral bias; old override not carried. Reuters post-payroll gold reporting corroborates already covered rate relief, not a new BTC catalyst. AP reiterates crypto selloff and no current evidence of compromised Bitcoin security. Kraken 15:00 UTC CTC migration is unrelated to BTC; Coinbase visible notices are unrelated or older. CoinGlass quote excluded because displayed time is later than check with unclear timezone. Fresh BTC reaction, derivatives, flows, macro and regulatory/on-chain coverage incomplete. Elevated caution retained from documented selloff and post-release risk in current baseline; no new volatility measurement. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796400741|1796406141|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters reports post-payroll dollar weakness, consistent with the existing neutral baseline; no fresh material directional catalyst verified. Schwab 14:30 UTC opening commentary notes technology pressure and lower Treasury yields, with a Fed hike still expected. Farside confirms Dec 3 net outflows of $715.6m; Dec 4 issuer entries remain blank, not confirmed zero flows. NewsBTC derivatives figures describe earlier selloff and Friday morning, not a new liquidation wave. Visible Coinbase and Kraken notices concern other assets. SEC releases concern microcap listings and fraud, not a new BTC rule. Fresh timestamped BTC reaction, derivatives, on-chain, macro and comprehensive regulatory coverage incomplete. Elevated caution retained from documented exceptional selloff and post-payroll risk; no new volatility measurement. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Reuters post-payroll gold report",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "title": "Reuters dollar after jobs report",
+      "url": "https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "AP crypto selloff",
-      "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
-      "published_utc": null
+      "title": "Schwab market open",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open",
+      "published_utc": 1796394600
     },
     {
-      "title": "Kraken status CTC migration update",
-      "url": "https://status.kraken.com/",
-      "published_utc": 1796396400
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "SEC releases",
+      "url": "https://www.sec.gov/newsroom/press-releases",
+      "published_utc": null
+    },
+    {
+      "title": "CFTC releases",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases",
+      "published_utc": null
+    },
+    {
+      "title": "Fed news",
+      "url": "https://www.federalreserve.gov/newsevents.htm",
+      "published_utc": null
+    },
+    {
+      "title": "NewsBTC earlier derivatives data",
+      "url": "https://www.tradingview.com/news/newsbtc:c0c3feaac094b:0-bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures/",
       "published_utc": null
     }
   ],
