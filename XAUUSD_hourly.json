@@ -1,21 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796351731|1796357131|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "02:35 GMT check: recent reporting on the prior gold rally does not establish a fresh continuation or reversal. IDN report at 02:20 GMT repeats prior session move. BLS calendar confirms NFP today 13:30 GMT and CPI Dec 10 13:30 GMT. Same baseline remains expired; prior override remains UNAVAILABLE. Current spot, DXY, nominal and real yields unverified; official, geopolitical, CME and ETF coverage incomplete. NORMAL means no newly verified exceptional warning, not calm markets.",
+  "wire": "TMI2H|XAUUSD|1796355045|1796360445|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "03:30 GMT check: Dow Jones reports uneven Asian gold trading, with a small decline followed by a small gain; exact observation/publication times and independent price confirmation unavailable. Goldsignals Asia-open commentary also suggests modest movement, not a verified high-impact reversal. Reuters coverage retrieved relates to prior sessions. No fresh high-impact directional evidence; same expired baseline and prior UNAVAILABLE state retained. DXY, nominal and real yields unverified; official, geopolitical, CME and ETF coverage incomplete. NORMAL is not confirmation of calm markets.",
   "sources": [
     {
-      "title": "IDN Financials — gold prices rise 2.6% as markets await US NFP",
-      "url": "https://www.idnfinancials.com/news/72721/gold-prices-rise-2-6-as-markets-await-us-nfp-data",
-      "published_utc": "2026-12-04T02:20:00Z"
-    },
-    {
-      "title": "Reuters — gold holds steady as focus shifts to US payrolls",
-      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
+      "title": "Dow Jones — Gold Drops Amid Interest-Rate Headwinds",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
       "published_utc": "Exact time unverified"
     },
     {
-      "title": "BLS December release schedule",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "Exact time unverified"
+      "title": "Goldsignals — Asia open 4 December",
+      "url": "https://www.goldsignals.co/gold-asia-open-4-december-2026/",
+      "published_utc": "2026-12-04; exact time unverified"
+    },
+    {
+      "title": "Reuters via Kitco — Gold jumps to two-week high",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report",
+      "published_utc": "2026-12-03; exact time unverified"
     }
   ]
 }
