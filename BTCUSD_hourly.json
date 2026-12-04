@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|BTCUSD|1796375391|1796380791|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters and WSJ reporting reiterates encryption-related selloff already in baseline; no new high-impact development with verified publication time in the target window. Coinbase and Kraken visible migration notices concern other assets. Retain elevated caution for documented selloff and baseline payroll risk; no new volatility measurement. Live prices, derivatives, ETF flows, macro and on-chain coverage incomplete. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796380929|1796386329|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Fresh searches returned previously covered encryption fears, selloff and risk aversion; secondary liquidation reporting lacks verified fresh observation time and does not establish a new cascade. Coinbase and Kraken visible notices concern other assets. Retain elevated caution for documented selloff and existing payroll risk. Fresh live market, derivatives, ETF, on-chain and official regulatory coverage incomplete. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Reuters encryption concerns",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "WSJ Bitcoin falls",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
+      "title": "Secondary liquidation report",
+      "url": "https://incrypted.com/en/liquidations-in-crypto-market-exceeded-2-4-billion-in-24-hours-amid-bitcoins-plunge-to-nearly-50000/",
       "published_utc": null
     },
     {
