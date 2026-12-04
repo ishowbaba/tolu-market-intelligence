@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796345379|1796350779|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "00:49 GMT check: Reuters syndicated gold observations and Dow Jones settlement relate to the previous session and do not revalidate the prior override. No fresh high-impact evidence verified. UNAVAILABLE retained for same baseline; baseline expired at 21:00 GMT Dec 3. Current spot, DXY and nominal/real yields unverified. Official, geopolitical, CME and ETF coverage incomplete. NORMAL indicates no newly verified exceptional warning, not calm markets.",
+  "wire": "TMI2H|XAUUSD|1796351731|1796357131|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "02:35 GMT check: recent reporting on the prior gold rally does not establish a fresh continuation or reversal. IDN report at 02:20 GMT repeats prior session move. BLS calendar confirms NFP today 13:30 GMT and CPI Dec 10 13:30 GMT. Same baseline remains expired; prior override remains UNAVAILABLE. Current spot, DXY, nominal and real yields unverified; official, geopolitical, CME and ETF coverage incomplete. NORMAL means no newly verified exceptional warning, not calm markets.",
   "sources": [
     {
-      "title": "Reuters via Fidelity — gold rally",
-      "url": "https://www.fidelity.com/news/article/international/202612030751RTRSNEWSCOMBINED_L1N47E0DI_1",
-      "published_utc": "2026-12-03T12:51:00Z"
+      "title": "IDN Financials — gold prices rise 2.6% as markets await US NFP",
+      "url": "https://www.idnfinancials.com/news/72721/gold-prices-rise-2-6-as-markets-await-us-nfp-data",
+      "published_utc": "2026-12-04T02:20:00Z"
     },
     {
-      "title": "Dow Jones — gold settlement",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c",
+      "title": "Reuters — gold holds steady as focus shifts to US payrolls",
+      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
+      "published_utc": "Exact time unverified"
+    },
+    {
+      "title": "BLS December release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": "Exact time unverified"
     }
   ]
