@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|BTCUSD|1796384055|1796389455|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh searches reiterate baseline selloff and encryption concerns; AP reports near $51,500 without verified observation time. Kraken 11:00 UTC scheduled dual-currency investment maintenance does not establish BTC trading disruption. Coinbase visible migration unrelated. Retain elevated caution for baseline selloff and payroll risk. Fresh timestamped prices, derivatives, ETF flows, macro and on-chain coverage incomplete; no directional override. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796386249|1796391649|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Fresh search found Reuters 06:00 UTC reporting already reflected in baseline; CryptoDOM reports 06:40–08:30 UTC selloff and 08:41 rebound, outside current window and not independently corroborated. No new high-impact catalyst verified. Coinbase migration and Kraken dual-currency maintenance do not establish BTC disruption. Retain elevated caution for documented selloff and scheduled 13:30 UTC US payroll risk. Fresh timestamped price, funding, ETF, macro, regulatory and on-chain coverage incomplete. No directional override. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "AP markets",
-      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "title": "Reuters via Fidelity",
+      "url": "https://www.fidelity.com/news/article/international/202612040100RTRSNEWSCOMBINED_L1N47F03A_1",
+      "published_utc": 1796364000
+    },
+    {
+      "title": "CryptoDOM intraday data",
+      "url": "https://cryptodom.app/today",
+      "published_utc": null
+    },
+    {
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": 1796382000
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
