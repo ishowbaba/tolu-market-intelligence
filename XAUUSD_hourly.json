@@ -1,21 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796355045|1796360445|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "03:30 GMT check: Dow Jones reports uneven Asian gold trading, with a small decline followed by a small gain; exact observation/publication times and independent price confirmation unavailable. Goldsignals Asia-open commentary also suggests modest movement, not a verified high-impact reversal. Reuters coverage retrieved relates to prior sessions. No fresh high-impact directional evidence; same expired baseline and prior UNAVAILABLE state retained. DXY, nominal and real yields unverified; official, geopolitical, CME and ETF coverage incomplete. NORMAL is not confirmation of calm markets.",
+  "wire": "TMI2H|XAUUSD|1796357868|1796363268|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "04:17 GMT check: Markets.com coverage discusses previous rally and payroll expectations; exact publication and observation times unverified. Reuters search returned older coverage. No independently verified fresh high-impact directional evidence; prior UNAVAILABLE retained for same expired baseline. Fed and BLS calendars consulted; official announcement, geopolitical, Treasury, BEA, CME and ETF coverage incomplete. Current gold, DXY and yields unverified. NORMAL does not confirm calm markets.",
   "sources": [
     {
-      "title": "Dow Jones — Gold Drops Amid Interest-Rate Headwinds",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
+      "title": "Markets.com — Gold holds near $3,737 ahead of US payrolls",
+      "url": "https://www.markets.com/news/gold-price-today-december-4-2026",
       "published_utc": "Exact time unverified"
     },
     {
-      "title": "Goldsignals — Asia open 4 December",
-      "url": "https://www.goldsignals.co/gold-asia-open-4-december-2026/",
-      "published_utc": "2026-12-04; exact time unverified"
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": "Exact time unverified"
     },
     {
-      "title": "Reuters via Kitco — Gold jumps to two-week high",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "Exact time unverified"
     }
   ]
 }
