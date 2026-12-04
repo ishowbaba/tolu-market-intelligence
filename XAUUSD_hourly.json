@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796408244|1796413644|1796399969|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dow Jones 17:31 GMT market observation shows most-active gold futures turned positive (+0.6%), corroborating the post-payroll recovery in the bullish full baseline; not a new directional catalyst. Reuters 15:52 GMT publication confirms earlier 15:34 GMT spot recovery. No material override established in reviewed sources. Retain elevated caution for documented large intraday swings. Spot, DXY and nominal/real yield live reactions unverified; official and geopolitical coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796413171|1796418571|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Retrieved Reuters coverage reiterates the already incorporated payroll-driven recovery and two 2027 hikes priced; no sufficiently fresh timestamped market evidence to establish a new high-impact assessment. NO_DATA preserves the unexpired baseline. Elevated caution retained for documented exceptional intraday swings and late Friday liquidity; current spot, DXY and nominal/real yield reactions unverified. Fed and BLS calendars reviewed; CPI remains December 10 13:30 GMT. Broader official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Dow Jones gold futures turn positive (17:31 GMT market observation; publication time unverified)",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
+      "title": "Reuters gold recovery",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Reuters via MarketScreener gold recovery",
-      "url": "https://www.marketscreener.com/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dc89f122",
-      "published_utc": 1796399520
+      "title": "Reuters Fed rate outlook",
+      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
+      "published_utc": null
     },
     {
-      "title": "US Treasury press releases",
-      "url": "https://home.treasury.gov/news/press-releases",
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
