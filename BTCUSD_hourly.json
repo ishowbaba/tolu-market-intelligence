@@ -1,26 +1,36 @@
 {
-  "wire": "TMI2H|BTCUSD|1796416859|1796422259|1796393127|1796412224|BEARISH|MEDIUM|CARRY|ELEVATED",
-  "summary": "Fresh Binance spot data corroborates continuing bearish override: BTCUSDT low 47500 and BTCUSDC low 47424.86 in 20:30–20:35 GMT bars; BTCUSDT recovered to 48572.45 at 20:40 close. BTCUSDT 20:30 bar volume 1541.24 BTC versus 278.90 at 19:20. Stablecoin pairs, not direct USD or independent venues. Binance futures OI in BTC rose modestly from 123740.154 at 19:15 to 124076.481 at 20:30; no proof of broad deleveraging. Funding +0.006964% at 16:00 GMT. Prior bearish assessment retained, original change time unchanged. Full baseline expired 17:00 GMT; EA acceptance uncertain. Fresh macro, cross-exchange, liquidation and on-chain coverage incomplete. Hourly checks not continuous.",
+  "wire": "TMI2H|BTCUSD|1796419728|1796423024|1796393127|1796412224|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "Fresh Binance closed five-minute bars through 21:25 GMT corroborate persistent weakness without a new low: BTCUSDT low 47900 at 20:45–20:50, close 48242.27 at 21:25 versus 48572.45 at 20:40; BTCUSDC low 47808.47 at 20:45–20:50, close 48161.31 at 21:25. BTCUSDT volume 292.09 BTC in 21:20–21:25 versus prior 1541.24 BTC spike. Excludes unfinished 21:25 bar. No new high-impact escalation verified; retain original bearish change and elevated caution, expiry capped at three hours from change. Farside Friday entries blank; Coinbase/Kraken visible maintenance unrelated. AP reports 48260 but observation time unverified. Full baseline expired 17:00 GMT; EA acceptance uncertain. Direct USD, macro, derivatives, regulatory and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT spot market data",
+      "title": "Binance BTCUSDT spot candles",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
     {
-      "title": "Binance BTCUSDC spot market data",
+      "title": "Binance BTCUSDC spot candles",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
       "published_utc": null
     },
     {
-      "title": "Binance BTCUSDT futures market data",
-      "url": "https://www.binance.com/en/futures/BTCUSDT",
+      "title": "AP cybersecurity selloff",
+      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d",
       "published_utc": null
     },
     {
-      "title": "The Block earlier selloff",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-      "published_utc": 1796411700
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": null
     }
   ],
   "events": []
