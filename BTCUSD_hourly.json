@@ -1,25 +1,20 @@
 {
-  "wire": "TMI2H|BTCUSD|1796380929|1796386329|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh searches returned previously covered encryption fears, selloff and risk aversion; secondary liquidation reporting lacks verified fresh observation time and does not establish a new cascade. Coinbase and Kraken visible notices concern other assets. Retain elevated caution for documented selloff and existing payroll risk. Fresh live market, derivatives, ETF, on-chain and official regulatory coverage incomplete. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796384055|1796389455|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Fresh searches reiterate baseline selloff and encryption concerns; AP reports near $51,500 without verified observation time. Kraken 11:00 UTC scheduled dual-currency investment maintenance does not establish BTC trading disruption. Coinbase visible migration unrelated. Retain elevated caution for baseline selloff and payroll risk. Fresh timestamped prices, derivatives, ETF flows, macro and on-chain coverage incomplete; no directional override. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Secondary liquidation report",
-      "url": "https://incrypted.com/en/liquidations-in-crypto-market-exceeded-2-4-billion-in-24-hours-amid-bitcoins-plunge-to-nearly-50000/",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
+      "title": "AP markets",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
       "published_utc": null
     },
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": 1796382000
+    },
+    {
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
