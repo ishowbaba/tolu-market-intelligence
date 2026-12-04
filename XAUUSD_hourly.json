@@ -1,16 +1,35 @@
 {
-  "wire": "TMI2H|XAUUSD|1796383981|1796389381|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Reuters fresh 11:00 GMT observation reports continuing gold weakness and dollar strength, consistent with existing bearish baseline; no material new directional change established. Independent spot, DXY and nominal/real yield reactions unverified. Elevated caution retained for sharp session moves and BLS-confirmed 13:30 GMT payrolls; Reuters gives conflicting 13:00 time, official BLS takes precedence. CPI remains Dec 10. Wider official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796387741|1796393141|1796385535|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "New midday baseline compared. Reuters weakness already covered; Barron's and MarketWatch report elevated nominal yields ahead of payrolls, without verified fresh abrupt shift. Exact observation/publication times and independent spot, DXY and real yield reactions unavailable. No fresh high-impact directional override verified; NO_DATA reflects incomplete fresh evidence. BLS confirms scheduled NFP 13:30 GMT today; elevated caution retained. CPI Dec 10 13:30 GMT. Wider official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters gold update",
+      "title": "Reuters gold report",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": "2026-12-04; exact publication time unverified; observation 11:00 GMT"
+      "published_utc": null
+    },
+    {
+      "title": "Barron's Treasury yields",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/treasury-yields-steady-at-higher-levels-with-u-s-jobs-report-on-deck-cbnP1zSlwJEGzp5yjvvg",
+      "published_utc": null
+    },
+    {
+      "title": "MarketWatch Treasury yields",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/treasury-yields-nudge-lower-ahead-of-jobs-data-hVUXra47lj7R4HD3Era9",
+      "published_utc": null
     },
     {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "2026-11-09; last modified, exact time unverified"
+      "published_utc": null
+    }
+  ],
+  "events": [
+    {
+      "title": "US Employment Situation (NFP)",
+      "time_utc": 1796391000,
+      "kind": "WATCH",
+      "impact": "HIGH",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     }
   ]
 }
