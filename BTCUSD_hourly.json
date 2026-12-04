@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796419728|1796423024|1796393127|1796412224|BEARISH|MEDIUM|CARRY|ELEVATED",
-  "summary": "Fresh Binance closed five-minute bars through 21:25 GMT corroborate persistent weakness without a new low: BTCUSDT low 47900 at 20:45–20:50, close 48242.27 at 21:25 versus 48572.45 at 20:40; BTCUSDC low 47808.47 at 20:45–20:50, close 48161.31 at 21:25. BTCUSDT volume 292.09 BTC in 21:20–21:25 versus prior 1541.24 BTC spike. Excludes unfinished 21:25 bar. No new high-impact escalation verified; retain original bearish change and elevated caution, expiry capped at three hours from change. Farside Friday entries blank; Coinbase/Kraken visible maintenance unrelated. AP reports 48260 but observation time unverified. Full baseline expired 17:00 GMT; EA acceptance uncertain. Direct USD, macro, derivatives, regulatory and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796422004|1796423024|1796393127|1796412224|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "Fresh Binance closed M5 bars 21:25–22:05 GMT show persistent weakness near 48000, no new session low: BTCUSDT low 47812.67, close 48446 at 22:05 (+0.42% versus 21:25); BTCUSDC low 47728.18, close 48361.44. Latest BTCUSDT five-minute volume 665.764 BTC, below earlier exceptional spike. Modest rebound does not establish material reversal; carry original bearish assessment only until 22:23:44 GMT. Elevated caution retained given recent exceptional volatility and weekend liquidity risk. Farside Friday entries still blank. Reuters and The Block reports repeat earlier selloff; visible Coinbase/Kraken notices unrelated to BTC. No new high-impact escalation verified. Full baseline expired 17:00 GMT; EA acceptance uncertain. Direct USD, macro, derivatives, regulatory and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT spot candles",
@@ -10,11 +10,6 @@
     {
       "title": "Binance BTCUSDC spot candles",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
-      "published_utc": null
-    },
-    {
-      "title": "AP cybersecurity selloff",
-      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d",
       "published_utc": null
     },
     {
@@ -30,6 +25,11 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "The Block earlier selloff",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
       "published_utc": null
     }
   ],
