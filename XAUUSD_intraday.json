@@ -1,40 +1,55 @@
 {
-  "wire": "TMI2D|XAUUSD|1796393093|1796403600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796479500|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
-  "summary": "Fresh post-NFP research: November payrolls -6000 versus +86000 to +90000 consensus, prior revised +144000, combined revisions -78000, wages +0.2% monthly and +3.0% annual, unemployment down to 4.0%. WSJ reports dollar weakening and gold futures recovering toward 3735 but still down on day. Neutral medium confidence: bullish employment surprise conflicts with lower unemployment and prior tightening/dollar headwinds. Elevated caution for post-release volatility and Friday liquidity. Fresh official BLS CPI schedule confirms no CPI through coverage horizon; NFP retained as elapsed advisory WATCH, not hard lock. No live spot, real yields or indicator readings verified.",
+  "wire": "TMI2D|XAUUSD|1796399969|1796418000|BULLISH|MEDIUM|CPI_VERIFIED|1796486400|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
+  "summary": "Fresh Reuters 15:34 GMT spot observation $3728.51, down 0.1% on day after earlier loss exceeding 2%; dollar fell 0.3% after payrolls. Reuters reports two further 2027 quarter-point hikes priced versus three before NFP, December hike still priced. WSJ reports 2-year 4.802% (-5.4bp), 10-year 5.025% (-4.8bp). BLS payrolls -6000 vs +90000 consensus, revisions -78000, wages +0.2% monthly, unemployment 4.0%. Michigan sentiment 55.7 vs 52.5, one-year inflation expectations 3.5% vs 3.7%. Bullish intraday recovery bias medium confidence, not a confirmed chart reversal; elevated caution for large post-NFP swing and Friday liquidity. Real yields and live chart unverified. Fresh BLS calendar confirms CPI outside horizon; elapsed NFP retained for continuity. No other upcoming high-impact event identified in checked official schedules.",
   "sources": [
     {
-      "title": "BLS November employment report",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "published_utc": 1796391000
-    },
-    {
-      "title": "WSJ post-payroll gold recovery",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters pre-payroll gold weakness",
+      "title": "Reuters gold update",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "AP employment report",
-      "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+      "title": "Reuters earlier post-NFP update",
+      "url": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226",
+      "published_utc": 1796393160
+    },
+    {
+      "title": "WSJ Treasury yields",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
       "published_utc": null
     },
     {
-      "title": "BLS December schedule",
+      "title": "BLS employment",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "published_utc": 1796391000
+    },
+    {
+      "title": "Michigan sentiment reporting",
+      "url": "https://www.tradingview.com/news/seekingalpha%3A99eb07b79094b%3A0-consumer-sentiment-jumps-past-consensus-in-december-s-initial-print/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "Fed December calendar",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "WGC central bank buying",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "published_utc": null
+    },
+    {
+      "title": "WGC October ETF flows",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
       "published_utc": null
     }
   ],
