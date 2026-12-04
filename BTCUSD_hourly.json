@@ -1,16 +1,11 @@
 {
-  "wire": "TMI2H|BTCUSD|1796364500|1796369900|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh searches found previously covered December 3 selloff and security concerns; no timestamped high-impact directional change verified in the latest window. Straits Times December 4 00:00 UTC report describes earlier selloff, not a new cascade. Coinbase and Kraken visible incidents concern other assets or older restrictions. Elevated caution retained for documented exceptional selloff; current volatility not measured. Fresh quotes, ETF flows, derivatives, macro, on-chain and comprehensive regulator coverage incomplete. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796373564|1796378964|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "New full baseline comparison. Reuters Asian risk-off and BTC decline already covered in baseline; no fresh timestamped high-impact directional change verified. Exchange status pages show unrelated migrations. Elevated caution retained for baseline exceptional selloff and payroll risk; no new volatility measurement. Fresh prices, funding, liquidations, ETF flows, yields, on-chain and comprehensive official coverage incomplete. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Reuters crypto selloff",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "title": "Reuters Asian markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
-    },
-    {
-      "title": "Straits Times retrospective selloff report",
-      "url": "https://www.straitstimes.com/business/bitcoin-hits-two-year-low-as-ai-quantum-concerns-rattle-crypto",
-      "published_utc": "2026-12-04T00:00:00Z"
     },
     {
       "title": "Coinbase status",
