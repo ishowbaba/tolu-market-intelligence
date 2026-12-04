@@ -1,21 +1,16 @@
 {
-  "wire": "TMI2H|XAUUSD|1796365456|1796370856|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "06:24 GMT check: Reuters published 03:56 GMT with 03:48 observation, already covered in preceding check. Saxo and Dow Jones Asian summaries have no verified fresh observation time and do not establish continuation or reversal. Prior UNAVAILABLE retained for same expired baseline. No independently verified fresh high-impact warning; NORMAL is not confirmation of calm. Current gold, DXY and nominal/real yields unverified; official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796368291|1796373691|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "07:11 GMT check: Reuters updated gold observation at 06:31 GMT to 3645.16, down 2.3%, consistent with the newly published bearish baseline which already included a 06:10 quote near 3644. No material directional delta established. Retain elevated caution for sharp session moves and scheduled payrolls at 13:30 GMT, confirmed by BLS. Reuters exact update time and independent live gold, DXY and nominal/real yield reactions unverified. Official, geopolitical, CME and ETF coverage incomplete. New baseline resets old UNAVAILABLE.",
   "sources": [
     {
-      "title": "Reuters via MarketScreener — Gold eases as dollar firms",
-      "url": "https://uk.marketscreener.com/news/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data-ce7851d2d988ff20",
-      "published_utc": "2026-12-04T03:56:00Z"
+      "title": "Reuters gold update",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "published_utc": "2026-12-04; exact update time unverified; observation 06:31 UTC"
     },
     {
-      "title": "Saxo Asia Market Quick Take",
-      "url": "https://campaigns.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026",
-      "published_utc": "2026-12-04; exact time unverified"
-    },
-    {
-      "title": "Dow Jones — Gold Drops Amid Interest-Rate Headwinds",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
-      "published_utc": "Exact time unverified"
+      "title": "BLS December release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "Last modified 2026-11-09; exact time unverified"
     }
   ]
 }
