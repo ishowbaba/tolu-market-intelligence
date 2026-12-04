@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796404063|1796409463|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Coinpaper reports alleged BlackRock-associated transfers of 8,057 BTC and 63,320 ETH to Coinbase Prime, attributed to Lookonchain; transaction IDs and ownership not independently verified. Amounts broadly correspond to already reported prior-day ETF redemptions, not confirmed incremental sales. Farside confirms Dec 3 BTC ETF net outflows $715.6m; Dec 4 issuer entries blank. Visible exchange notices concern other assets. Fed, SEC and CFTC listings do not establish a fresh BTC catalyst. Fresh timestamped market and derivatives coverage incomplete. Elevated caution retained for documented exceptional selloff; no new volatility measurement. Baseline expires at 17:00 UTC and is now expired; EA acceptance cannot be assumed. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796408447|1796413847|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters coverage reiterates previously documented encryption-related selloff; no fresh high-impact directional change verified. Visible Coinbase and Kraken notices concern other assets. Fresh timestamped BTC price, derivatives, ETF issuer flows, macro and regulatory coverage incomplete. Elevated caution retained for documented exceptional selloff, not a new volatility measurement. Full baseline expired at 17:00 GMT; EA acceptance cannot be assumed. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Coinpaper transfer report",
-      "url": "https://coinpaper.com/39876/black-rock-sends-518-m-in-btc-and-eth-to-coinbase-more-selling-ahead",
-      "published_utc": null
-    },
-    {
-      "title": "Farside ETF flows",
-      "url": "https://farside.co.uk/btc/",
+      "title": "Reuters encryption warning coverage",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
       "published_utc": null
     },
     {
@@ -23,18 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "Fed news",
-      "url": "https://www.federalreserve.gov/newsevents.htm",
-      "published_utc": null
-    },
-    {
-      "title": "SEC releases",
-      "url": "https://www.sec.gov/newsroom/press-releases",
-      "published_utc": null
-    },
-    {
-      "title": "CFTC releases",
-      "url": "https://www.cftc.gov/PressRoom/PressReleases",
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     }
   ],
