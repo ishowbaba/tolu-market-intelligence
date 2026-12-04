@@ -1,25 +1,25 @@
 {
-  "wire": "TMI2H|BTCUSD|1796408447|1796413847|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters coverage reiterates previously documented encryption-related selloff; no fresh high-impact directional change verified. Visible Coinbase and Kraken notices concern other assets. Fresh timestamped BTC price, derivatives, ETF issuer flows, macro and regulatory coverage incomplete. Elevated caution retained for documented exceptional selloff, not a new volatility measurement. Full baseline expired at 17:00 GMT; EA acceptance cannot be assumed. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796412224|1796417624|1796393127|1796412224|BEARISH|MEDIUM|CHANGE|ELEVATED",
+  "summary": "Fresh material downside escalation: Yahoo Finance at 18:12 GMT reported BTC below $50,000; Bitcoin Magazine reported about $49,300 at 18:05 GMT; The Block at 19:15 GMT (updated 19:16) reported below $49,000 and aggregate crypto liquidations above $1bn. WSJ corroborates sub-$50k and tech weakness. Bearish medium assessment versus neutral baseline, elevated caution; not proof of cryptographic compromise or confirmed institutional selling. Exact live quotes, derivatives breakdown, DXY, yields, funding, volumes and current ETF flows unverified. Full baseline expired 17:00 GMT; EA acceptance uncertain. Hourly checks not continuous.",
   "sources": [
     {
-      "title": "Reuters encryption warning coverage",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "title": "Yahoo Finance BTC below $50k",
+      "url": "https://ca.finance.yahoo.com/news/bitcoin-breaks-below-50000-as-quantum-computing-fears-test-investor-confidence-181247104.html",
+      "published_utc": 1796407920
+    },
+    {
+      "title": "Bitcoin Magazine price breakdown",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
       "published_utc": null
     },
     {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
-      "published_utc": null
+      "title": "The Block BTC below $49k",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "published_utc": 1796411700
     },
     {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
-      "published_utc": null
-    },
-    {
-      "title": "Farside ETF flows",
-      "url": "https://farside.co.uk/btc/",
+      "title": "WSJ market selloff",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
       "published_utc": null
     }
   ],
