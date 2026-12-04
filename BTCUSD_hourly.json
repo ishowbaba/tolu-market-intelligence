@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2H|BTCUSD|1796386249|1796391649|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh search found Reuters 06:00 UTC reporting already reflected in baseline; CryptoDOM reports 06:40–08:30 UTC selloff and 08:41 rebound, outside current window and not independently corroborated. No new high-impact catalyst verified. Coinbase migration and Kraken dual-currency maintenance do not establish BTC disruption. Retain elevated caution for documented selloff and scheduled 13:30 UTC US payroll risk. Fresh timestamped price, funding, ETF, macro, regulatory and on-chain coverage incomplete. No directional override. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796390733|1796396133|1796367345|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "CoinDesk 11:55 UTC and The Block 11:30 UTC reports corroborate earlier selloff and $715.6m Dec 3 ETF outflows already in baseline. No fresh high-impact directional change verified. Potential collateral selling is not confirmed selling. Retain elevated caution for documented selloff and scheduled 13:30 UTC payroll risk. Fresh timestamped market, derivatives, regulatory and on-chain coverage incomplete. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Reuters via Fidelity",
-      "url": "https://www.fidelity.com/news/article/international/202612040100RTRSNEWSCOMBINED_L1N47F03A_1",
-      "published_utc": 1796364000
+      "title": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "published_utc": 1796385300
     },
     {
-      "title": "CryptoDOM intraday data",
-      "url": "https://cryptodom.app/today",
+      "title": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "published_utc": 1796383800
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
@@ -20,11 +25,6 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
