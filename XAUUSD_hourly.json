@@ -1,26 +1,26 @@
 {
-  "wire": "TMI2H|XAUUSD|1796340843|1796346243|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "23:34 GMT: Reuters syndicated gold observations at 06:15 and 09:50 GMT are stale; WSJ dollar and Treasury coverage lacks verified observation times in the last 90 minutes. No fresh corroboration of prior override or exceptional caution; UNAVAILABLE retained, not a directional reversal. Current XAU/USD, DXY and nominal/real yield reactions unverified. Official, geopolitical, CME and ETF coverage incomplete. Full baseline expired at 21:00 GMT; hourly heartbeat does not extend it.",
+  "wire": "TMI2H|XAUUSD|1796343494|1796348894|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "00:18 GMT: Reuters gold observation at 18:57 GMT on Dec 3 is stale and previously covered. Reuters US-Japan FX coordination report reaffirms existing policy, not confirmed new intervention; exact publication time unverified. No fresh evidence sufficient to revalidate prior override. UNAVAILABLE retained; NORMAL means no newly verified exceptional warning, not calm markets. Full baseline expired at 21:00 GMT Dec 3; heartbeat does not extend it. Current spot, DXY and nominal/real yields unverified; official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters gold via MarketScreener",
-      "url": "https://uk.marketscreener.com/news/gold-holds-steady-focus-shifts-to-us-payrolls-report-ce7851ddd98cf72c",
-      "published_utc": "2026-12-03T06:22:00Z (update)"
+      "title": "Reuters gold rally",
+      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
+      "published_utc": "2026-12-03; exact publication time unverified"
     },
     {
-      "title": "Reuters gold via Investing.com",
-      "url": "https://ca.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-4992717",
-      "published_utc": "2026-12-03; exact timezone unverified"
+      "title": "Reuters US-Japan FX coordination",
+      "url": "https://www.reuters.com/business/japans-katayama-us-treasurys-bessent-hold-online-meeting-thursday-source-says-2026-12-03/",
+      "published_utc": "2026-12-03; exact publication time unverified"
     },
     {
-      "title": "WSJ Treasury yields",
-      "url": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": "Exact time unverified"
     },
     {
-      "title": "WSJ dollar",
-      "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "BLS December schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": "Exact time unverified"
     }
   ]
 }
