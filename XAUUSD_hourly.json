@@ -1,14 +1,24 @@
 {
-  "wire": "TMI2H|XAUUSD|1796414001|1796419401|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Search retrieved Reuters and Dow Jones coverage of the already incorporated payroll reaction, but no independently verified fresh high-impact evidence since the preceding check. Coverage incomplete, including official announcements, geopolitics, ETF flows and current spot, DXY and nominal/real yields. Elevated caution retained for documented exceptional intraday swings and late Friday liquidity risk; no new directional override. Full baseline expiry unchanged.",
+  "wire": "TMI2H|XAUUSD|1796419784|1796425184|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "No fresh timestamped high-impact evidence obtained. Reuters 15:52 GMT publication repeats baseline payroll recovery; Dow Jones yield coverage also repeats earlier reaction. Fed and BLS calendars checked; no CPI reschedule identified. Spot, DXY and real/nominal yield reactions in latest window unverified; geopolitical, BEA, CME, central-bank and ETF coverage incomplete. Elevated caution retained for documented exceptional intraday swings and Friday close liquidity risk. Full baseline expired at 21:00 GMT; heartbeat does not extend it.",
   "sources": [
     {
-      "title": "Reuters gold recovery",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "title": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dc89f122",
+      "published_utc": 1796399520
+    },
+    {
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
       "published_utc": null
     },
     {
-      "title": "Dow Jones Treasury yields after payrolls",
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Dow Jones Treasury yields",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
       "published_utc": null
     }
