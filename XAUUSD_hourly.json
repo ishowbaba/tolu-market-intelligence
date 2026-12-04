@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796370517|1796375917|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "07:48 GMT check: Reuters gold decline over 2% already reflected in baseline and previous hourly check. Fresh search did not establish a material directional delta. Retain elevated caution for documented sharp session move and BLS-confirmed payrolls at 13:30 GMT. Independent current gold, DXY and nominal/real yields unverified; exact Reuters update time unverified. Official and geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796376833|1796382233|1796367472|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "09:33 GMT check: Reuters and Dow Jones reporting reiterates existing dollar strength and gold weakness; no sufficiently timestamped fresh directional evidence obtained. No established hourly override on this baseline. Retain elevated caution for BLS-confirmed high-impact payrolls at 13:30 GMT and previously documented sharp session movement; current gold, DXY, nominal and real yields unverified. Official, geopolitical, CME and ETF coverage incomplete. No CPI reschedule found on BLS calendar.",
   "sources": [
     {
       "title": "Reuters gold report",
@@ -8,7 +8,12 @@
       "published_utc": "2026-12-04; exact update time unverified"
     },
     {
-      "title": "BLS December schedule",
+      "title": "Dow Jones dollar report",
+      "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b",
+      "published_utc": "2026-12-04; exact time unverified"
+    },
+    {
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": "2026-11-09; exact time unverified"
     }
