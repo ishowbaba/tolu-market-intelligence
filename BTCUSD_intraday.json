@@ -1,21 +1,36 @@
 {
-  "wire": "TMI2D|BTCUSD|1796328242|1796371200|BEARISH|MEDIUM|CPI_VERIFIED|1796418000|1796391000,WATCH,HIGH: US Nonfarm Payrolls|ELEVATED",
-  "summary": "Reuters December 3 updates report BTC low $50,861, crypto-wide liquidations $1.86bn, and a separate BTC snapshot $52,953.91 down 10.43%. Security preparation warnings are not proof of a successful quantum attack. US claims 181k versus revised 191k and ISM services 55.8 versus 54.5 consensus reinforce tightening risk; Reuters reports DXY 105.05 and fully priced at least 25bp Fed hike. Bearish medium confidence, elevated volatility and relief-rally risk; no live quote or entry signal. Official BLS calendar freshly verified: NFP Dec 4 13:30 UTC, next CPI Dec 10 13:30 UTC outside horizon. Routine balance sheet removed under high-impact-only rule.",
+  "wire": "TMI2D|BTCUSD|1796367345|1796389200|BEARISH|MEDIUM|CPI_VERIFIED|1796457600|1796391000,WATCH,HIGH: US Nonfarm Payrolls|ELEVATED",
+  "summary": "Fresh Dec 4 Reuters and AP reporting indicates continued BTC weakness near $51,600 and Asian risk aversion. Farside complete Dec 3 row reports $715.6m net ETF outflows, reversing Dec 2 inflows; earlier partial snapshots differ. NewsBTC reports roughly $40.21bn BTC futures open interest Friday morning and $1.43bn long liquidations in prior selloff; secondary data, not live. Quantum warnings are not proof of a successful attack. Dollar strength and payroll risk support bearish medium confidence; elevated caution due to liquidation volatility and NFP. Official BLS calendar verified through Dec 5 08:00 UTC; next CPI Dec 10 outside horizon. No live entry signal.",
   "sources": [
     {
-      "title": "Reuters crypto market update",
-      "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-us-tech-companies-sound-quantumsecurity-alarm-5063609",
-      "published_utc": "2026-12-03; exact timezone unverified"
+      "title": "Reuters Asian markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "published_utc": null
     },
     {
-      "title": "Reuters dollar and macro update",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "published_utc": "2026-12-03; exact time unverified"
+      "title": "AP Asian markets",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "published_utc": null
+    },
+    {
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "NewsBTC futures report",
+      "url": "https://www.tradingview.com/news/newsbtc:c0c3feaac094b:0-bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar update",
+      "url": "https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/",
+      "published_utc": null
     },
     {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "published_utc": "2026-11-09; exact time unverified"
+      "published_utc": null
     }
   ],
   "events": [
