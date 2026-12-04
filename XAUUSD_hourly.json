@@ -1,30 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796405949|1796411349|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters gold observation remains 15:34 GMT, already incorporated in bullish baseline. Dow Jones payroll yield coverage corroborates earlier reaction but no fresh timestamped reversal. Reuters oil coverage observation 13:32 GMT is stale for this check. Fresh high-impact directional evidence insufficient; retain baseline and existing caution for documented post-payroll swings. Fed and BLS calendars checked; CPI remains Dec 10 13:30 GMT. Current spot, DXY and nominal/real yields unverified; broader official, geopolitical and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796408244|1796413644|1796399969|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dow Jones 17:31 GMT market observation shows most-active gold futures turned positive (+0.6%), corroborating the post-payroll recovery in the bullish full baseline; not a new directional catalyst. Reuters 15:52 GMT publication confirms earlier 15:34 GMT spot recovery. No material override established in reviewed sources. Retain elevated caution for documented large intraday swings. Spot, DXY and nominal/real yield live reactions unverified; official and geopolitical coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters gold update",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "title": "Dow Jones gold futures turn positive (17:31 GMT market observation; publication time unverified)",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
       "published_utc": null
     },
     {
-      "title": "Dow Jones Treasury yields",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae",
-      "published_utc": null
+      "title": "Reuters via MarketScreener gold recovery",
+      "url": "https://www.marketscreener.com/news/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dc89f122",
+      "published_utc": 1796399520
     },
     {
-      "title": "Reuters oil update",
-      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "US Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
