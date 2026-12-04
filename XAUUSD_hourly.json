@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796376833|1796382233|1796367472|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "09:33 GMT check: Reuters and Dow Jones reporting reiterates existing dollar strength and gold weakness; no sufficiently timestamped fresh directional evidence obtained. No established hourly override on this baseline. Retain elevated caution for BLS-confirmed high-impact payrolls at 13:30 GMT and previously documented sharp session movement; current gold, DXY, nominal and real yields unverified. Official, geopolitical, CME and ETF coverage incomplete. No CPI reschedule found on BLS calendar.",
+  "wire": "TMI2H|XAUUSD|1796380604|1796386004|1796367472|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "10:36 GMT check: Reuters and Dow Jones European-session coverage corroborates existing gold weakness and dollar strength, but exact fresh publication/observation times and independent spot, DXY and nominal/real yield reactions remain unverified. No sufficiently fresh evidence of a material directional change. Elevated caution retained for BLS-confirmed 13:30 GMT payrolls within three hours and documented session volatility. CPI remains December 10. Broader official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
       "title": "Reuters gold report",
@@ -8,14 +8,14 @@
       "published_utc": "2026-12-04; exact update time unverified"
     },
     {
-      "title": "Dow Jones dollar report",
-      "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b",
+      "title": "Dow Jones European gold futures report",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
       "published_utc": "2026-12-04; exact time unverified"
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS December release calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "2026-11-09; exact time unverified"
+      "published_utc": "Exact publication time unverified"
     }
   ]
 }
