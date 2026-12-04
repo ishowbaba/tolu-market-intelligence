@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796340017|1796345417|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "23:20 GMT check: fresh search retrieved previously covered December 3 exceptional selloff and security concerns, without sufficiently fresh timestamped evidence of a material directional change. Reuters corroborates session risk, not a demonstrated attack. Coinbase and Kraken status pages show unrelated asset migrations or older issues. Retain elevated caution for documented exceptional session volatility; no new override. Current BTC quote, ETF flows, funding, open interest, yields, DXY, on-chain and comprehensive official coverage unverified. Hourly checks are not continuous.",
+  "wire": "TMI2H|BTCUSD|1796343947|1796349347|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "00:25 GMT check: fresh search returned previously covered December 3 security warnings and exceptional crypto selloff, not a newly timestamped high-impact directional development. No demonstrated Bitcoin cryptographic attack established. Coinbase and Kraken visible incidents concern other assets or older restrictions. Retain elevated caution for documented exceptional session volatility; current volatility not independently measured. Current BTC price, ETF flows, derivatives, macro, on-chain and comprehensive official coverage unverified. Hourly checking is not continuous.",
   "sources": [
     {
       "title": "Reuters crypto selloff",
