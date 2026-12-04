@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2D|XAUUSD|1796385535|1796396400|BEARISH|MEDIUM|CPI_VERIFIED|1796472000|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
-  "summary": "Fresh midday research: Reuters spot gold 3645.16 at 11:00 GMT down 2.3%, dollar at a 21-month high and roughly 10% reported odds of a 50bp Fed hike. European futures weakness corroborates selling. Central-bank October net purchases 40 tonnes are structural support, not an intraday floor. Elevated caution for NFP and sharp precious-metals declines. Official BLS confirms 13:30 GMT NFP (advisory only), overriding inconsistent Reuters time; next CPI Dec 10, outside verified horizon. Current real yields and fresh geopolitical/positioning updates unavailable. No live indicator or order signal.",
+  "wire": "TMI2D|XAUUSD|1796393093|1796403600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796479500|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
+  "summary": "Fresh post-NFP research: November payrolls -6000 versus +86000 to +90000 consensus, prior revised +144000, combined revisions -78000, wages +0.2% monthly and +3.0% annual, unemployment down to 4.0%. WSJ reports dollar weakening and gold futures recovering toward 3735 but still down on day. Neutral medium confidence: bullish employment surprise conflicts with lower unemployment and prior tightening/dollar headwinds. Elevated caution for post-release volatility and Friday liquidity. Fresh official BLS CPI schedule confirms no CPI through coverage horizon; NFP retained as elapsed advisory WATCH, not hard lock. No live spot, real yields or indicator readings verified.",
   "sources": [
     {
-      "title": "Reuters gold midday report",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
+      "title": "BLS November employment report",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "published_utc": 1796391000
     },
     {
-      "title": "WSJ gold futures report",
+      "title": "WSJ post-payroll gold recovery",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
       "published_utc": null
     },
     {
-      "title": "World Gold Council October central bank purchases",
-      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "title": "Reuters pre-payroll gold weakness",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "AP employment report",
+      "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
       "published_utc": null
     },
     {
@@ -23,12 +28,12 @@
       "published_utc": null
     },
     {
-      "title": "Federal Reserve December calendar",
+      "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BEA release schedule",
+      "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
