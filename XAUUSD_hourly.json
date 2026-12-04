@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796413171|1796418571|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Retrieved Reuters coverage reiterates the already incorporated payroll-driven recovery and two 2027 hikes priced; no sufficiently fresh timestamped market evidence to establish a new high-impact assessment. NO_DATA preserves the unexpired baseline. Elevated caution retained for documented exceptional intraday swings and late Friday liquidity; current spot, DXY and nominal/real yield reactions unverified. Fed and BLS calendars reviewed; CPI remains December 10 13:30 GMT. Broader official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796414001|1796419401|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Search retrieved Reuters and Dow Jones coverage of the already incorporated payroll reaction, but no independently verified fresh high-impact evidence since the preceding check. Coverage incomplete, including official announcements, geopolitics, ETF flows and current spot, DXY and nominal/real yields. Elevated caution retained for documented exceptional intraday swings and late Friday liquidity risk; no new directional override. Full baseline expiry unchanged.",
   "sources": [
     {
       "title": "Reuters gold recovery",
@@ -8,18 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Fed rate outlook",
-      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Dow Jones Treasury yields after payrolls",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
       "published_utc": null
     }
   ],
