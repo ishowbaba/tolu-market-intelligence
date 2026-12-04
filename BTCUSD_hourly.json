@@ -1,26 +1,26 @@
 {
-  "wire": "TMI2H|BTCUSD|1796412224|1796417624|1796393127|1796412224|BEARISH|MEDIUM|CHANGE|ELEVATED",
-  "summary": "Fresh material downside escalation: Yahoo Finance at 18:12 GMT reported BTC below $50,000; Bitcoin Magazine reported about $49,300 at 18:05 GMT; The Block at 19:15 GMT (updated 19:16) reported below $49,000 and aggregate crypto liquidations above $1bn. WSJ corroborates sub-$50k and tech weakness. Bearish medium assessment versus neutral baseline, elevated caution; not proof of cryptographic compromise or confirmed institutional selling. Exact live quotes, derivatives breakdown, DXY, yields, funding, volumes and current ETF flows unverified. Full baseline expired 17:00 GMT; EA acceptance uncertain. Hourly checks not continuous.",
+  "wire": "TMI2H|BTCUSD|1796416859|1796422259|1796393127|1796412224|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "Fresh Binance spot data corroborates continuing bearish override: BTCUSDT low 47500 and BTCUSDC low 47424.86 in 20:30–20:35 GMT bars; BTCUSDT recovered to 48572.45 at 20:40 close. BTCUSDT 20:30 bar volume 1541.24 BTC versus 278.90 at 19:20. Stablecoin pairs, not direct USD or independent venues. Binance futures OI in BTC rose modestly from 123740.154 at 19:15 to 124076.481 at 20:30; no proof of broad deleveraging. Funding +0.006964% at 16:00 GMT. Prior bearish assessment retained, original change time unchanged. Full baseline expired 17:00 GMT; EA acceptance uncertain. Fresh macro, cross-exchange, liquidation and on-chain coverage incomplete. Hourly checks not continuous.",
   "sources": [
     {
-      "title": "Yahoo Finance BTC below $50k",
-      "url": "https://ca.finance.yahoo.com/news/bitcoin-breaks-below-50000-as-quantum-computing-fears-test-investor-confidence-181247104.html",
-      "published_utc": 1796407920
-    },
-    {
-      "title": "Bitcoin Magazine price breakdown",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+      "title": "Binance BTCUSDT spot market data",
+      "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
     {
-      "title": "The Block BTC below $49k",
+      "title": "Binance BTCUSDC spot market data",
+      "url": "https://www.binance.com/en/trade/BTC_USDC",
+      "published_utc": null
+    },
+    {
+      "title": "Binance BTCUSDT futures market data",
+      "url": "https://www.binance.com/en/futures/BTCUSDT",
+      "published_utc": null
+    },
+    {
+      "title": "The Block earlier selloff",
       "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
       "published_utc": 1796411700
-    },
-    {
-      "title": "WSJ market selloff",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3",
-      "published_utc": null
     }
   ],
   "events": []
