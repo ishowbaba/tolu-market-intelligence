@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796402137|1796407537|1796399969|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Reuters 15:34 GMT gold observation and post-payroll rate repricing are already included in the new bullish full baseline. Reuters 15:51 GMT consumer sentiment coverage also overlaps baseline. Reuters 15:43 GMT reports Iran readiness for dialogue, but no agreed talks or ceasefire established; insufficient to change gold bias. Dow Jones corroborates earlier dollar/yield direction, not a new reversal. Elevated caution retained for documented post-payroll swings and Friday liquidity risk. Independent current spot, DXY and nominal/real yield quotes unverified; official and geopolitical coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796405949|1796411349|1796399969|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters gold observation remains 15:34 GMT, already incorporated in bullish baseline. Dow Jones payroll yield coverage corroborates earlier reaction but no fresh timestamped reversal. Reuters oil coverage observation 13:32 GMT is stale for this check. Fresh high-impact directional evidence insufficient; retain baseline and existing caution for documented post-payroll swings. Fed and BLS calendars checked; CPI remains Dec 10 13:30 GMT. Current spot, DXY and nominal/real yields unverified; broader official, geopolitical and ETF coverage incomplete.",
   "sources": [
     {
       "title": "Reuters gold update",
@@ -8,18 +8,23 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Iran dialogue",
-      "url": "https://www.reuters.com/world/asia-pacific/iranian-president-says-iran-is-ready-dialogue-with-us-2026-12-04/",
-      "published_utc": 1796398980
+      "title": "Dow Jones Treasury yields",
+      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae",
+      "published_utc": null
     },
     {
-      "title": "Reuters consumer sentiment",
-      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/",
-      "published_utc": 1796399460
+      "title": "Reuters oil update",
+      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
+      "published_utc": null
     },
     {
-      "title": "Dow Jones dollar coverage",
-      "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b",
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
