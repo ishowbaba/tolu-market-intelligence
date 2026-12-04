@@ -1,20 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796357868|1796363268|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "04:17 GMT check: Markets.com coverage discusses previous rally and payroll expectations; exact publication and observation times unverified. Reuters search returned older coverage. No independently verified fresh high-impact directional evidence; prior UNAVAILABLE retained for same expired baseline. Fed and BLS calendars consulted; official announcement, geopolitical, Treasury, BEA, CME and ETF coverage incomplete. Current gold, DXY and yields unverified. NORMAL does not confirm calm markets.",
+  "wire": "TMI2H|XAUUSD|1796365456|1796370856|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "06:24 GMT check: Reuters published 03:56 GMT with 03:48 observation, already covered in preceding check. Saxo and Dow Jones Asian summaries have no verified fresh observation time and do not establish continuation or reversal. Prior UNAVAILABLE retained for same expired baseline. No independently verified fresh high-impact warning; NORMAL is not confirmation of calm. Current gold, DXY and nominal/real yields unverified; official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Markets.com — Gold holds near $3,737 ahead of US payrolls",
-      "url": "https://www.markets.com/news/gold-price-today-december-4-2026",
-      "published_utc": "Exact time unverified"
+      "title": "Reuters via MarketScreener — Gold eases as dollar firms",
+      "url": "https://uk.marketscreener.com/news/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data-ce7851d2d988ff20",
+      "published_utc": "2026-12-04T03:56:00Z"
     },
     {
-      "title": "Federal Reserve December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": "Exact time unverified"
+      "title": "Saxo Asia Market Quick Take",
+      "url": "https://campaigns.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026",
+      "published_utc": "2026-12-04; exact time unverified"
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Dow Jones — Gold Drops Amid Interest-Rate Headwinds",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
       "published_utc": "Exact time unverified"
     }
   ]
