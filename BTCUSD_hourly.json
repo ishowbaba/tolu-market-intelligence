@@ -1,11 +1,11 @@
 {
-  "wire": "TMI2H|BTCUSD|1796352790|1796358190|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh search returned previously covered December 3 selloff and cryptographic security warnings; no sufficiently recent timestamped high-impact directional evidence. Coinbase and Kraken visible incidents concern other assets or older restrictions. Elevated caution retained for documented exceptional session volatility, not a new measurement. Live BTC, derivatives, ETF flows, macro, on-chain and comprehensive official regulatory coverage incomplete. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796361895|1796367295|1796328242|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Search returned previously covered December 3 quantum-security selloff, not a fresh timestamped high-impact change. Coinbase and Kraken visible incidents relate to other assets or older restrictions. Elevated caution retained from documented exceptional selloff; current volatility not measured. Fresh BTC quotes, derivatives, ETF flows, macro, on-chain and comprehensive regulator coverage unverified. Hourly checks are not continuous.",
   "sources": [
     {
       "title": "Reuters crypto selloff",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": "2026-12-03; exact time unverified"
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
