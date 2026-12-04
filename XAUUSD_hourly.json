@@ -1,21 +1,16 @@
 {
-  "wire": "TMI2H|XAUUSD|1796380604|1796386004|1796367472|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "10:36 GMT check: Reuters and Dow Jones European-session coverage corroborates existing gold weakness and dollar strength, but exact fresh publication/observation times and independent spot, DXY and nominal/real yield reactions remain unverified. No sufficiently fresh evidence of a material directional change. Elevated caution retained for BLS-confirmed 13:30 GMT payrolls within three hours and documented session volatility. CPI remains December 10. Broader official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796383981|1796389381|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Reuters fresh 11:00 GMT observation reports continuing gold weakness and dollar strength, consistent with existing bearish baseline; no material new directional change established. Independent spot, DXY and nominal/real yield reactions unverified. Elevated caution retained for sharp session moves and BLS-confirmed 13:30 GMT payrolls; Reuters gives conflicting 13:00 time, official BLS takes precedence. CPI remains Dec 10. Wider official, geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters gold report",
+      "title": "Reuters gold update",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": "2026-12-04; exact update time unverified"
+      "published_utc": "2026-12-04; exact publication time unverified; observation 11:00 GMT"
     },
     {
-      "title": "Dow Jones European gold futures report",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
-      "published_utc": "2026-12-04; exact time unverified"
-    },
-    {
-      "title": "BLS December release calendar",
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "Exact publication time unverified"
+      "published_utc": "2026-11-09; last modified, exact time unverified"
     }
   ]
 }
