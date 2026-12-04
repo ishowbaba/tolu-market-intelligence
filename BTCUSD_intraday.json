@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2D|BTCUSD|1796367345|1796389200|BEARISH|MEDIUM|CPI_VERIFIED|1796457600|1796391000,WATCH,HIGH: US Nonfarm Payrolls|ELEVATED",
-  "summary": "Fresh Dec 4 Reuters and AP reporting indicates continued BTC weakness near $51,600 and Asian risk aversion. Farside complete Dec 3 row reports $715.6m net ETF outflows, reversing Dec 2 inflows; earlier partial snapshots differ. NewsBTC reports roughly $40.21bn BTC futures open interest Friday morning and $1.43bn long liquidations in prior selloff; secondary data, not live. Quantum warnings are not proof of a successful attack. Dollar strength and payroll risk support bearish medium confidence; elevated caution due to liquidation volatility and NFP. Official BLS calendar verified through Dec 5 08:00 UTC; next CPI Dec 10 outside horizon. No live entry signal.",
+  "wire": "TMI2D|BTCUSD|1796393127|1796403600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796479527|-|ELEVATED",
+  "summary": "Fresh BLS November payrolls -6,000 versus +90,000 consensus; unemployment 4.0% versus 4.1%, wages +0.2% monthly, prior two months revised down 78,000. FT reports two-year yield fell to 4.81%; rate hike still expected. Conflicting macro relief and crypto-specific selling: Farside Dec 3 net ETF outflows $715.6m, Dec 4 not reported; Reuters pre-NFP BTC near $51,000 and tech futures weak. Post-NFP BTC spot reaction not verified. Neutral medium confidence in conflicting drivers, elevated caution due to release volatility and recent crypto selloff. BLS calendar freshly verified through Dec 5 14:05 UTC, next CPI Dec 10 outside horizon. NFP already released; no additional confirmed upcoming high-impact event in checked calendars. Advisory only.",
   "sources": [
     {
-      "title": "Reuters Asian markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "title": "BLS November employment situation",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "published_utc": 1796391000
+    },
+    {
+      "title": "Financial Times payrolls and yields",
+      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
       "published_utc": null
     },
     {
-      "title": "AP Asian markets",
-      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "title": "Reuters global markets pre-payrolls",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     },
     {
@@ -18,28 +23,20 @@
       "published_utc": null
     },
     {
-      "title": "NewsBTC futures report",
-      "url": "https://www.tradingview.com/news/newsbtc:c0c3feaac094b:0-bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar update",
-      "url": "https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/",
-      "published_utc": null
-    },
-    {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
+    },
+    {
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: US Nonfarm Payrolls",
-      "time_utc": 1796391000,
-      "kind": "WATCH",
-      "impact": "high",
-      "source": "https://www.bls.gov/schedule/2026/12_sched.htm"
-    }
-  ]
+  "events": []
 }
