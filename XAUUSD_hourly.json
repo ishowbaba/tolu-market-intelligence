@@ -1,25 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796395375|1796400775|1796393093|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Official BLS confirms November payrolls -6000 and unemployment 4.0%. Reuters reports gold pares losses after weak jobs data; Reuters and Dow Jones report falling nominal Treasury yields. Dow Jones reports reduced odds of a half-point hike but continued expectation of a quarter-point hike. This corroborates the current post-NFP neutral baseline rather than establishing a new directional override. Elevated caution retained for post-release volatility. Exact wire publication times, live spot/DXY and real yields unverified; broader official/geopolitical/ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796398191|1796403591|1796393093|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters 14:06 GMT publication reports the 13:49 GMT post-payroll recovery already incorporated into the neutral baseline. No sufficiently fresh subsequent high-impact evidence verified; official and geopolitical coverage incomplete. Elevated caution retained for documented sharp intraday swings and post-payroll volatility; live spot, DXY and nominal/real yield reactions not independently verified.",
   "sources": [
     {
-      "title": "BLS November employment report",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "published_utc": 1796391000
+      "title": "Reuters via MarketScreener: Gold pares losses after weak US jobs data",
+      "url": "https://ca.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226",
+      "published_utc": 1796393160
     },
     {
-      "title": "Reuters gold pares losses",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Dow Jones Treasury yields fall after payrolls miss",
+      "title": "Dow Jones Treasury yields after payrolls miss",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Treasury yields fall",
-      "url": "https://www.tradingview.com/news/reuters.com%2C2026%3Anewsml_L6N47F0S1%3A0-us-treasury-yields-fall-after-payrolls-show-unexpected-decline/",
       "published_utc": null
     }
   ],
