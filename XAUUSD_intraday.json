@@ -1,41 +1,36 @@
 {
-  "wire": "TMI2D|XAUUSD|1796367472|1796389200|BEARISH|MEDIUM|CPI_VERIFIED|1796457600|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
-  "summary": "Fresh Friday morning research: gold retreats as USD reaches a 21-month high ahead of payrolls; Reuters reported spot 3689.02 at 03:48 GMT, down 1.1%; FXEmpire quoted 3644.27 at 06:10 GMT. Hawkish Fed pricing outweighs defensive demand for now; crypto and equity stress and falling oil remain counterweights. NFP at 13:30 GMT is high impact advisory only; elevated caution due to payrolls and sharp cross-market moves. BLS calendar freshly verified through Dec 5 08:00 GMT; next CPI Dec 10 outside horizon. No live indicator or order signal. Current real yield and exhaustive global calendar not verified.",
+  "wire": "TMI2D|XAUUSD|1796385535|1796396400|BEARISH|MEDIUM|CPI_VERIFIED|1796472000|1796391000,WATCH,HIGH: US Employment Situation (NFP)|ELEVATED",
+  "summary": "Fresh midday research: Reuters spot gold 3645.16 at 11:00 GMT down 2.3%, dollar at a 21-month high and roughly 10% reported odds of a 50bp Fed hike. European futures weakness corroborates selling. Central-bank October net purchases 40 tonnes are structural support, not an intraday floor. Elevated caution for NFP and sharp precious-metals declines. Official BLS confirms 13:30 GMT NFP (advisory only), overriding inconsistent Reuters time; next CPI Dec 10, outside verified horizon. Current real yields and fresh geopolitical/positioning updates unavailable. No live indicator or order signal.",
   "sources": [
     {
-      "title": "Reuters gold morning report",
+      "title": "Reuters gold midday report",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": "2026-12-04; exact publication time unverified"
+      "published_utc": null
     },
     {
-      "title": "FXEmpire gold morning report",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-hold-3653-1649716",
-      "published_utc": "2026-12-04T06:04:00Z"
+      "title": "WSJ gold futures report",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
+      "published_utc": null
     },
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
-      "published_utc": "2026-12-04; exact time unverified"
-    },
-    {
-      "title": "World Gold Council central bank buying",
+      "title": "World Gold Council October central bank purchases",
       "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
-      "published_utc": "2026-12-03; exact time unverified"
+      "published_utc": null
     },
     {
       "title": "BLS December schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "Last modified 2026-11-09; exact time unverified"
+      "published_utc": null
     },
     {
       "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": "Exact time unverified"
+      "published_utc": null
     },
     {
       "title": "BEA release schedule",
       "url": "https://www.bea.gov/news/schedule",
-      "published_utc": "Exact time unverified"
+      "published_utc": null
     }
   ],
   "events": [
