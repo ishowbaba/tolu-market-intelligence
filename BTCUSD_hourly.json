@@ -1,16 +1,11 @@
 {
-  "wire": "TMI2H|BTCUSD|1796400741|1796406141|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters reports post-payroll dollar weakness, consistent with the existing neutral baseline; no fresh material directional catalyst verified. Schwab 14:30 UTC opening commentary notes technology pressure and lower Treasury yields, with a Fed hike still expected. Farside confirms Dec 3 net outflows of $715.6m; Dec 4 issuer entries remain blank, not confirmed zero flows. NewsBTC derivatives figures describe earlier selloff and Friday morning, not a new liquidation wave. Visible Coinbase and Kraken notices concern other assets. SEC releases concern microcap listings and fraud, not a new BTC rule. Fresh timestamped BTC reaction, derivatives, on-chain, macro and comprehensive regulatory coverage incomplete. Elevated caution retained from documented exceptional selloff and post-payroll risk; no new volatility measurement. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796404063|1796409463|1796393127|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Coinpaper reports alleged BlackRock-associated transfers of 8,057 BTC and 63,320 ETH to Coinbase Prime, attributed to Lookonchain; transaction IDs and ownership not independently verified. Amounts broadly correspond to already reported prior-day ETF redemptions, not confirmed incremental sales. Farside confirms Dec 3 BTC ETF net outflows $715.6m; Dec 4 issuer entries blank. Visible exchange notices concern other assets. Fed, SEC and CFTC listings do not establish a fresh BTC catalyst. Fresh timestamped market and derivatives coverage incomplete. Elevated caution retained for documented exceptional selloff; no new volatility measurement. Baseline expires at 17:00 UTC and is now expired; EA acceptance cannot be assumed. Hourly checking is not continuous.",
   "sources": [
     {
-      "title": "Reuters dollar after jobs report",
-      "url": "https://www.reuters.com/world/africa/dollar-heads-sixth-weekly-gain-bets-fed-tightening-grow-2026-12-04/",
+      "title": "Coinpaper transfer report",
+      "url": "https://coinpaper.com/39876/black-rock-sends-518-m-in-btc-and-eth-to-coinbase-more-selling-ahead",
       "published_utc": null
-    },
-    {
-      "title": "Schwab market open",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-      "published_utc": 1796394600
     },
     {
       "title": "Farside ETF flows",
@@ -28,6 +23,11 @@
       "published_utc": null
     },
     {
+      "title": "Fed news",
+      "url": "https://www.federalreserve.gov/newsevents.htm",
+      "published_utc": null
+    },
+    {
       "title": "SEC releases",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "published_utc": null
@@ -35,16 +35,6 @@
     {
       "title": "CFTC releases",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "published_utc": null
-    },
-    {
-      "title": "Fed news",
-      "url": "https://www.federalreserve.gov/newsevents.htm",
-      "published_utc": null
-    },
-    {
-      "title": "NewsBTC earlier derivatives data",
-      "url": "https://www.tradingview.com/news/newsbtc:c0c3feaac094b:0-bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures/",
       "published_utc": null
     }
   ],
