@@ -1,25 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796343494|1796348894|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
-  "summary": "00:18 GMT: Reuters gold observation at 18:57 GMT on Dec 3 is stale and previously covered. Reuters US-Japan FX coordination report reaffirms existing policy, not confirmed new intervention; exact publication time unverified. No fresh evidence sufficient to revalidate prior override. UNAVAILABLE retained; NORMAL means no newly verified exceptional warning, not calm markets. Full baseline expired at 21:00 GMT Dec 3; heartbeat does not extend it. Current spot, DXY and nominal/real yields unverified; official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796345379|1796350779|1796313907|0|UNKNOWN|LOW|UNAVAILABLE|NORMAL",
+  "summary": "00:49 GMT check: Reuters syndicated gold observations and Dow Jones settlement relate to the previous session and do not revalidate the prior override. No fresh high-impact evidence verified. UNAVAILABLE retained for same baseline; baseline expired at 21:00 GMT Dec 3. Current spot, DXY and nominal/real yields unverified. Official, geopolitical, CME and ETF coverage incomplete. NORMAL indicates no newly verified exceptional warning, not calm markets.",
   "sources": [
     {
-      "title": "Reuters gold rally",
-      "url": "https://www.reuters.com/world/india/gold-eases-after-rally-focus-shifts-us-payrolls-report-2026-12-03/",
-      "published_utc": "2026-12-03; exact publication time unverified"
+      "title": "Reuters via Fidelity — gold rally",
+      "url": "https://www.fidelity.com/news/article/international/202612030751RTRSNEWSCOMBINED_L1N47E0DI_1",
+      "published_utc": "2026-12-03T12:51:00Z"
     },
     {
-      "title": "Reuters US-Japan FX coordination",
-      "url": "https://www.reuters.com/business/japans-katayama-us-treasurys-bessent-hold-online-meeting-thursday-source-says-2026-12-03/",
-      "published_utc": "2026-12-03; exact publication time unverified"
-    },
-    {
-      "title": "Federal Reserve December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": "Exact time unverified"
-    },
-    {
-      "title": "BLS December schedule",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Dow Jones — gold settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-stays-under-pressure-from-firm-dollar-higher-oil-f236f27c",
       "published_utc": "Exact time unverified"
     }
   ]
