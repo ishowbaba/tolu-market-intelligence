@@ -1,16 +1,16 @@
 {
-  "wire": "TMI2H|XAUUSD|1796368291|1796373691|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "07:11 GMT check: Reuters updated gold observation at 06:31 GMT to 3645.16, down 2.3%, consistent with the newly published bearish baseline which already included a 06:10 quote near 3644. No material directional delta established. Retain elevated caution for sharp session moves and scheduled payrolls at 13:30 GMT, confirmed by BLS. Reuters exact update time and independent live gold, DXY and nominal/real yield reactions unverified. Official, geopolitical, CME and ETF coverage incomplete. New baseline resets old UNAVAILABLE.",
+  "wire": "TMI2H|XAUUSD|1796370517|1796375917|1796367472|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "07:48 GMT check: Reuters gold decline over 2% already reflected in baseline and previous hourly check. Fresh search did not establish a material directional delta. Retain elevated caution for documented sharp session move and BLS-confirmed payrolls at 13:30 GMT. Independent current gold, DXY and nominal/real yields unverified; exact Reuters update time unverified. Official and geopolitical, CME and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters gold update",
+      "title": "Reuters gold report",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": "2026-12-04; exact update time unverified; observation 06:31 UTC"
+      "published_utc": "2026-12-04; exact update time unverified"
     },
     {
-      "title": "BLS December release schedule",
+      "title": "BLS December schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": "Last modified 2026-11-09; exact time unverified"
+      "published_utc": "2026-11-09; exact time unverified"
     }
   ]
 }
