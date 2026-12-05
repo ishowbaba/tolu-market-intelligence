@@ -1,20 +1,15 @@
 {
-  "wire": "TMI2D|BTCUSD|1796393127|1796403600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796479527|-|ELEVATED",
-  "summary": "Fresh BLS November payrolls -6,000 versus +90,000 consensus; unemployment 4.0% versus 4.1%, wages +0.2% monthly, prior two months revised down 78,000. FT reports two-year yield fell to 4.81%; rate hike still expected. Conflicting macro relief and crypto-specific selling: Farside Dec 3 net ETF outflows $715.6m, Dec 4 not reported; Reuters pre-NFP BTC near $51,000 and tech futures weak. Post-NFP BTC spot reaction not verified. Neutral medium confidence in conflicting drivers, elevated caution due to release volatility and recent crypto selloff. BLS calendar freshly verified through Dec 5 14:05 UTC, next CPI Dec 10 outside horizon. NFP already released; no additional confirmed upcoming high-impact event in checked calendars. Advisory only.",
+  "wire": "TMI2D|BTCUSD|1796454237|1796475600|BEARISH|MEDIUM|CPI_VERIFIED|1796544000|-|ELEVATED",
+  "summary": "Fresh Dec 5 reporting indicates BTC fell into the $43,000 range after breaking $50,000; exact live spot quote not verified. Crypto Times reports $3.79bn aggregate crypto liquidations, not independently verified. Farside Dec 4 ETF net outflow $535.7m conflicts with Decrypt dashboard +$3.5m; Farside issuer-level table preferred provisionally. Reuters Dec 4 reports Nasdaq down 2.37% and two-year yield down to 4.802% after payrolls -6,000 vs +90,000. Bearish medium confidence, elevated caution due to severe selloff and liquidation risk; no proven Bitcoin cryptographic compromise. BLS December calendar freshly verified through Dec 6 08:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. Fed and BEA calendars show no high-impact weekend releases; other calendars not exhaustive. Advisory only.",
   "sources": [
     {
-      "title": "BLS November employment situation",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "published_utc": 1796391000
+      "title": "Bitcoin price drop",
+      "url": "https://aktualita.co/en/economy/bitcoin-price-drops-sharply-today",
+      "published_utc": 1796445300
     },
     {
-      "title": "Financial Times payrolls and yields",
-      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets pre-payrolls",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "title": "Crypto Times liquidation report",
+      "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/",
       "published_utc": null
     },
     {
@@ -23,17 +18,27 @@
       "published_utc": null
     },
     {
+      "title": "Decrypt ETF dashboard",
+      "url": "https://decrypt.co/?pub1lrnd=186",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "published_utc": null
+    },
+    {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve December calendar",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BEA release schedule",
+      "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
