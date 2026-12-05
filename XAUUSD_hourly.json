@@ -1,16 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796482034|1796487434|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters search returned older reports; AP regional coverage and Iran International liveblog repeat previously assessed developments without independently verified fresh high-impact change. Fed recent postings last updated December 4; BLS calendar consulted. Insufficient fresh timestamped evidence; Treasury, BEA, CME, central-bank, ETF and broader government coverage incomplete. Market reactions unverified. Baseline NEUTRAL/MEDIUM and ELEVATED reopening caution unchanged; hourly NORMAL does not cancel baseline caution.",
+  "wire": "TMI2H|XAUUSD|1796488101|1796493501|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters Ukraine coverage updates the already assessed attacks; no independently verified exceptional new market-moving escalation. Reuters Kremlin comments on European position in Ukraine talks updated 13:39 GMT, outside target window; Iran International Hormuz report updated 12:31 GMT. Fed postings dated December 4. Fresh timestamped evidence insufficient; market reactions unverified. Treasury, BEA, CME, central-bank, ETF and broader government coverage incomplete. Baseline ELEVATED reopening caution not cancelled.",
   "sources": [
     {
-      "title": "AP regional coverage",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "title": "Reuters Ukraine coverage",
+      "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
       "published_utc": null
     },
     {
-      "title": "Iran International liveblog",
-      "url": "https://www.iranintl.com/en/liveblog/202612032147",
+      "title": "Reuters Kremlin comments",
+      "url": "https://economictimes.indiatimes.com/news/defence/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/articleshow/136482333.cms",
       "published_utc": null
+    },
+    {
+      "title": "Iran International Hormuz",
+      "url": "https://www.iranintl.com/en/202612055987",
+      "published_utc": 1796469120
     },
     {
       "title": "Federal Reserve recent postings",
@@ -18,7 +23,7 @@
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
