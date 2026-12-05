@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796453860|1796459260|1796393127|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
-  "summary": "Prior override remains UNAVAILABLE; full baseline expired. Binance closed M5 through 06:55 GMT BTCUSDT 45105.89, BTCUSDC 45039.53; BTCUSDT up 0.66% from 06:30, latest completed volume 273.33528 BTC. No fresh crash low or material reversal. Elevated caution retained given recent exceptional selloff independently reported by Bloomberg and continuing weekend volatility. Reuters/AP coverage reiterates earlier selloff; Kraken XRP delays previously known. No new high-impact catalyst verified in limited coverage. Direct USD, independent live venues, derivatives, final ETF flows, official macro/regulatory and on-chain verification incomplete. US regular equity/ETF venues closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796458211|1796463611|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "New full baseline bearish medium elevated; old hourly override belongs to previous baseline and is not carried. Fresh Binance closed M5 through 08:10 GMT BTCUSDT 44774.92, BTCUSDC 44718.74; interval lows 44647.60 and 44581.85, no new crash low. BTCUSDT down 0.73% versus prior 06:55 close; latest volume 260.02785 BTC. No material directional change verified in limited research. Elevated caution retained from current baseline and recent exceptional selloff. Kraken DOT withdrawal update 07:04 GMT is asset-specific; Crypto Times updated earlier crash report does not establish fresh liquidation wave. Direct USD, independent venues, derivatives, issuer confirmation, official macro/regulatory and on-chain coverage incomplete. US regular ETF/equity sessions closed; hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -13,19 +13,9 @@
       "published_utc": null
     },
     {
-      "title": "Bloomberg earlier crash",
-      "url": "https://news.bloomberglaw.com/ip-law/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
-      "published_utc": 1796428980
-    },
-    {
-      "title": "Reuters earlier selloff",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": null
-    },
-    {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": null
+      "published_utc": 1796454240
     },
     {
       "title": "Coinbase status",
@@ -35,6 +25,11 @@
     {
       "title": "Farside ETF flows",
       "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Crypto Times earlier crash",
+      "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/",
       "published_utc": null
     }
   ],
