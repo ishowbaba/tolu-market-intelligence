@@ -1,20 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796465311|1796470711|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters search returned older material; AP Hormuz incident repeats previously assessed news with cause unresolved. Fed postings dated Dec 4 and BLS calendar retrieved. No independently verified exceptional fresh catalyst in requested window; Treasury, BEA, CME, central-bank, government and ETF coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed. NORMAL is not a guarantee of safe reopening.",
+  "wire": "TMI2H|XAUUSD|1796469332|1796474732|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters and Bloomberg recaps describe Friday payroll reaction, not a fresh catalyst. AP repeats unresolved Hormuz incident; Iran International liveblog headline lacks independently corroborated fresh timing. No verified exceptional development within requested window. Official agency, CME, central-bank and ETF coverage incomplete; current spot, DXY and yields unverified. Expired baseline not renewed.",
   "sources": [
     {
-      "title": "Associated Press Hormuz incident",
+      "title": "Reuters Friday gold recap",
+      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+      "published_utc": 1796412240
+    },
+    {
+      "title": "AP Hormuz incident",
       "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Iran International liveblog",
+      "url": "https://www.iranintl.com/en/liveblog/202612032147",
       "published_utc": null
     }
   ],
