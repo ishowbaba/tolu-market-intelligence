@@ -1,20 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796451173|1796456573|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Axios and WSJ corroborate previously reported Hormuz aircraft loss; cause remains under investigation, no fresh confirmed escalation after preceding check. Iran International latest timestamped entries 04:52 and 04:28 GMT do not establish new high-impact escalation. Reuters and Bloomberg gold coverage reflects Friday payroll reaction already assessed. Fed postings and BLS calendar checked; CPI remains Dec 10 13:30 GMT. Fresh evidence insufficient; Treasury detailed releases, BEA, CME, central bank and ETF coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796453248|1796458648|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. AP corroborates previously reported Hormuz aircraft incident; cause remains undetermined, no verified fresh escalation. Reuters gold recap reflects Friday payroll reaction already assessed. Fed recent postings show no new monetary policy surprise; BEA schedule reviewed. Insufficient timestamped fresh evidence in requested window; Treasury, CME, ETF and central-bank coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
   "sources": [
     {
-      "title": "Axios Hormuz report",
-      "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ Hormuz report",
-      "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
-      "published_utc": null
-    },
-    {
-      "title": "Iran International live updates",
-      "url": "https://www.iranintl.com/en/liveblog/202612032147",
+      "title": "AP Hormuz incident",
+      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
       "published_utc": null
     },
     {
@@ -28,8 +18,13 @@
       "published_utc": null
     },
     {
+      "title": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
       "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm?view=full",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
