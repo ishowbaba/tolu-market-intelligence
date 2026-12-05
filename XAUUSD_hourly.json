@@ -1,21 +1,16 @@
 {
-  "wire": "TMI2H|XAUUSD|1796488101|1796493501|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters Ukraine coverage updates the already assessed attacks; no independently verified exceptional new market-moving escalation. Reuters Kremlin comments on European position in Ukraine talks updated 13:39 GMT, outside target window; Iran International Hormuz report updated 12:31 GMT. Fed postings dated December 4. Fresh timestamped evidence insufficient; market reactions unverified. Treasury, BEA, CME, central-bank, ETF and broader government coverage incomplete. Baseline ELEVATED reopening caution not cancelled.",
+  "wire": "TMI2H|XAUUSD|1796492251|1796497651|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters shipping coverage dated December 4; AP Middle East coverage repeats previously assessed developments. Fed postings last updated December 4. No sufficiently fresh independently corroborated high-impact evidence obtained. Market reactions unverified; Treasury, BEA, CME, central-bank and ETF coverage incomplete. Baseline reopening caution not cancelled; baseline expiry unchanged.",
   "sources": [
     {
-      "title": "Reuters Ukraine coverage",
-      "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+      "title": "Reuters shipping coverage",
+      "url": "https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Reuters Kremlin comments",
-      "url": "https://economictimes.indiatimes.com/news/defence/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/articleshow/136482333.cms",
+      "title": "AP Middle East coverage",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
-    },
-    {
-      "title": "Iran International Hormuz",
-      "url": "https://www.iranintl.com/en/202612055987",
-      "published_utc": 1796469120
     },
     {
       "title": "Federal Reserve recent postings",
