@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796437758|1796443158|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Searches returned earlier Reuters payroll coverage and December 4 Fed routine regulatory announcements, not a verified exceptional catalyst in the last 60–90 minutes. BLS calendar still lists CPI December 10. Coverage incomplete for geopolitics, Treasury, BEA, CME, central banks and ETF flows; spot, DXY and yield reactions unverified. No new high-impact caution verified; baseline expired and not renewed.",
+  "wire": "TMI2H|XAUUSD|1796439935|1796445335|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters searches returned earlier payroll coverage and no verified exceptional new reopening catalyst in the requested window. Fed recent postings show December 4 regulatory items; no fresh policy surprise verified. Coverage incomplete for geopolitical, Treasury, BLS, BEA, CME, central-bank and ETF developments. Spot, DXY and yield reactions unverified. Expired baseline not renewed.",
   "sources": [
     {
       "title": "Reuters gold coverage",
@@ -13,8 +13,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Federal Reserve news and calendar",
+      "url": "https://www.federalreserve.gov/newsevents.htm",
       "published_utc": null
     }
   ],
