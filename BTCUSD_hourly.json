@@ -1,14 +1,14 @@
 {
-  "wire": "TMI2H|BTCUSD|1796448359|1796453759|1796393127|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
-  "summary": "Prior override remains UNAVAILABLE. Binance closed M5 through 05:25 GMT BTCUSDT 45092.57 and BTCUSDC 45035.92; BTCUSDT recovered 1.36% from prior check, not a material directional reversal. Latest closed BTCUSDT volume 377.547 BTC. Earlier crash reporting reiterates known events; no new high-impact catalyst verified. Elevated caution retained given recent exceptional selloff and continuing weekend price swings. Direct USD, independent venues, fresh derivatives, ETF totals, official macro/regulatory and on-chain coverage incomplete. Baseline expired. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796452455|1796457855|1796393127|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
+  "summary": "Prior override remains UNAVAILABLE; baseline expired. Binance closed M5 through 06:30 GMT BTCUSDT 44809.79, BTCUSDC 44746.39; interval lows 44201.08 and 44137.48. BTCUSDT down 0.63% from prior check; no fresh crash low or material reversal. Elevated caution retained given recent exceptional selloff and continued price swings. Reuters coverage repeats earlier event; reported Friday exchange inflows are not confirmed sales or fresh timed evidence. Kraken XRP incident previously known. No new high-impact catalyst verified in limited coverage. Direct USD, independent venues, derivatives, final ETF totals, official macro/regulatory and on-chain verification incomplete. Weekend US regular equity/ETF venues closed. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT M5",
+      "title": "Binance BTCUSDT",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
     {
-      "title": "Binance BTCUSDC M5",
+      "title": "Binance BTCUSDC",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
       "published_utc": null
     },
@@ -18,9 +18,19 @@
       "published_utc": null
     },
     {
-      "title": "Bloomberg earlier crash",
-      "url": "https://news.bloomberglaw.com/business-and-practice/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
-      "published_utc": 1796428980
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Farside",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
     }
   ],
   "events": []
