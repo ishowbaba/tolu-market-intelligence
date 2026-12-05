@@ -1,20 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796425140|1796430540|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Friday weekly close has passed for standard COMEX gold trading; broker-specific spot hours unverified. Reuters gold and FX coverage and Dow Jones/MarketWatch yield reporting repeat earlier payroll and equity selloff developments. No fresh timestamped high-impact evidence obtained in the requested window. No verified new exceptional warning for reopening; earlier Friday closing liquidity warning no longer applicable. Full baseline expired; heartbeat does not renew it. Latest spot, DXY, nominal and real yields unverified; official, geopolitical, CME and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796428834|1796434234|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters late Friday gold and dollar reporting corroborates earlier payroll-driven recovery, not a new exceptional reopening catalyst. No sufficiently fresh evidence in the requested window; official and geopolitical coverage incomplete. No verified new exceptional caution. Full baseline expired; heartbeat does not renew it. Live spot, DXY and yields unverified.",
   "sources": [
     {
-      "title": "Reuters gold update",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "title": "Reuters gold recovery via Mint",
+      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
       "published_utc": null
     },
     {
-      "title": "MarketWatch Treasury yields and equity selloff",
-      "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11",
-      "published_utc": null
-    },
-    {
-      "title": "US Treasury fiscal release calendar",
-      "url": "https://fiscaldata.treasury.gov/release-calendar/",
+      "title": "Reuters dollar reaction",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week",
       "published_utc": null
     }
   ],
