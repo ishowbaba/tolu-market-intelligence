@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796428834|1796434234|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters late Friday gold and dollar reporting corroborates earlier payroll-driven recovery, not a new exceptional reopening catalyst. No sufficiently fresh evidence in the requested window; official and geopolitical coverage incomplete. No verified new exceptional caution. Full baseline expired; heartbeat does not renew it. Live spot, DXY and yields unverified.",
+  "wire": "TMI2H|XAUUSD|1796433110|1796438510|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure; no exceptional reopening catalyst verified in requested fresh window. Reuters gold coverage and official BLS payroll release repeat baseline evidence. Fed recent postings include routine bank merger approval, not a material gold catalyst. Official and geopolitical coverage incomplete; live spot, DXY and yields unverified. Baseline expired; heartbeat does not renew it.",
   "sources": [
     {
-      "title": "Reuters gold recovery via Mint",
-      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+      "title": "Reuters gold update",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Reuters dollar reaction",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week",
+      "title": "BLS employment release",
+      "url": "https://www.bls.gov/news.release/empsit.htm",
+      "published_utc": 1796391000
+    },
+    {
+      "title": "Fed recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     }
   ],
