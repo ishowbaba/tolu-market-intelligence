@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796469332|1796474732|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters and Bloomberg recaps describe Friday payroll reaction, not a fresh catalyst. AP repeats unresolved Hormuz incident; Iran International liveblog headline lacks independently corroborated fresh timing. No verified exceptional development within requested window. Official agency, CME, central-bank and ETF coverage incomplete; current spot, DXY and yields unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796474028|1796479428|1796399969|0|UNKNOWN|LOW|NONE|NORMAL",
+  "summary": "Weekend closure. Fresh Guardian 11:39 GMT report (updated 11:58) describes UN chief's proposed Hormuz compromise, not an agreed reopening. AP and Reuters corroborate Saudi port strike with limited damage; Reuters report 08:46 GMT predates previous check. No confirmed exceptional new supply disruption or policy change sufficient for override. Fed postings unchanged. Treasury, BEA, CME, ETF and central-bank coverage incomplete; market reactions unverified. Expired baseline not renewed.",
   "sources": [
     {
-      "title": "Reuters Friday gold recap",
-      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
-      "published_utc": 1796412240
+      "title": "Guardian Doha diplomacy",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published_utc": 1796470740
     },
     {
-      "title": "AP Hormuz incident",
-      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+      "title": "AP regional developments",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
-      "title": "Iran International liveblog",
-      "url": "https://www.iranintl.com/en/liveblog/202612032147",
+      "title": "Reuters Saudi port report",
+      "url": "https://www.devdiscourse.com/article/international/4017052-saudi-led-coalition-says-houthis-attacked-farasan-port-pier-with-ballistic-missile",
+      "published_utc": 1796460360
+    },
+    {
+      "title": "Federal Reserve postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     }
   ],
