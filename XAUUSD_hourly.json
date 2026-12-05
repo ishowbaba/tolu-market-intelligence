@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796506134|1796511534|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters shipping coverage is older; AP reports previously assessed tensions, with tanker claims unverified. Fed recent postings dated December 4. No sufficiently fresh independently corroborated high-impact evidence. Baseline expired; reopening risk not cancelled. Market reactions unverified; official and ETF coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796509896|1796515296|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. AP repeats unverified tanker claims; Reuters syndicated shipping report has inconsistent chronology (Monday data in Saturday-dated article), excluded. Fed postings last updated December 4. No sufficiently fresh corroborated high-impact evidence; baseline expired, no override. Market reactions unverified; Treasury, BLS, BEA, CME, central-bank and ETF coverage incomplete. NORMAL does not cancel reopening risk.",
   "sources": [
-    {
-      "title": "Reuters shipping coverage",
-      "url": "https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/",
-      "published_utc": null
-    },
     {
       "title": "Associated Press Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters syndicated shipping report (chronology inconsistent)",
+      "url": "https://www.gulf-times.com/article/731298/business/shipping-slows-through-strait-of-hormuz-after-tanker-attacks/amp",
       "published_utc": null
     },
     {
