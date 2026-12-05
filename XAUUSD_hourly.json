@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796453248|1796458648|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. AP corroborates previously reported Hormuz aircraft incident; cause remains undetermined, no verified fresh escalation. Reuters gold recap reflects Friday payroll reaction already assessed. Fed recent postings show no new monetary policy surprise; BEA schedule reviewed. Insufficient timestamped fresh evidence in requested window; Treasury, CME, ETF and central-bank coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796458380|1796463780|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. AP and Guardian coverage of previously reported Hormuz aircraft incident does not establish fresh confirmed escalation. Fed recent postings and Treasury release calendar show no identified new high-impact surprise. Reuters search did not return sufficiently fresh relevant evidence. Coverage incomplete, including BLS, BEA, CME, central banks and ETF flows. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
   "sources": [
     {
       "title": "AP Hormuz incident",
@@ -8,9 +8,9 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Friday gold recap",
-      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
-      "published_utc": 1796412240
+      "title": "Guardian Hormuz incident",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f16-fighter-jet-crash-strait-of-hormuz",
+      "published_utc": null
     },
     {
       "title": "Fed recent postings",
@@ -18,13 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BEA release schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Treasury release calendar",
+      "url": "https://fiscaldata.treasury.gov/release-calendar/",
       "published_utc": null
     }
   ],
