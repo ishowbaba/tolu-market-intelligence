@@ -1,20 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796433110|1796438510|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure; no exceptional reopening catalyst verified in requested fresh window. Reuters gold coverage and official BLS payroll release repeat baseline evidence. Fed recent postings include routine bank merger approval, not a material gold catalyst. Official and geopolitical coverage incomplete; live spot, DXY and yields unverified. Baseline expired; heartbeat does not renew it.",
+  "wire": "TMI2H|XAUUSD|1796437758|1796443158|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Searches returned earlier Reuters payroll coverage and December 4 Fed routine regulatory announcements, not a verified exceptional catalyst in the last 60–90 minutes. BLS calendar still lists CPI December 10. Coverage incomplete for geopolitics, Treasury, BEA, CME, central banks and ETF flows; spot, DXY and yield reactions unverified. No new high-impact caution verified; baseline expired and not renewed.",
   "sources": [
     {
-      "title": "Reuters gold update",
+      "title": "Reuters gold coverage",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "BLS employment release",
-      "url": "https://www.bls.gov/news.release/empsit.htm",
-      "published_utc": 1796391000
+      "title": "Federal Reserve recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
     },
     {
-      "title": "Fed recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
