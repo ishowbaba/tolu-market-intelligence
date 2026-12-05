@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796477123|1796482523|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance completed M5 data through 13:25 GMT: BTCUSDT low 40832.87, close 41678.01; BTCUSDC low 40787.43, close 41635.98. New lower lows reinforce bearish baseline, no directional change. Elevated caution. Full baseline expired at 13:00 GMT; heartbeat does not extend it. Reuters source-based Trump Media margin call reporting corroborates earlier secondary reports, not fresh event or confirmed BTC sale. Coinbase Bitcoin operational. Direct USD, independent exchange, derivatives, official macro/regulatory, ETF and on-chain coverage incomplete. Weekend regular US equity/ETF sessions closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796478851|1796484251|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Completed Binance M5 through 13:50 GMT: BTCUSDT 42080.52, BTCUSDC 42042.78; post-13:25 lows 41478.26 and 41453.76. Modest recovery, no new low or material reversal. Earlier exceptional selloff warrants continued elevated caution. Reuters/Bloomberg and secondary reports reiterate prior events; fresh liquidation totals unverified. Coinbase Bitcoin operational. Baseline expired 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange, derivatives, ETF, official macro/regulatory and on-chain coverage incomplete. Weekend US regular equity/ETF sessions closed; hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -13,11 +13,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Trump Media margin call",
-      "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
-      "published_utc": null
-    },
-    {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
       "published_utc": null
@@ -26,6 +21,11 @@
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
       "published_utc": null
+    },
+    {
+      "title": "Bloomberg earlier selloff",
+      "url": "https://news.bloomberglaw.com/ip-law/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
+      "published_utc": 1796428980
     }
   ],
   "events": []
