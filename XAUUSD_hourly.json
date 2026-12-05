@@ -1,7 +1,12 @@
 {
-  "wire": "TMI2H|XAUUSD|1796462570|1796467970|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters searches returned older coverage, no verified fresh exceptional catalyst in requested window. Fed postings latest dated Dec 4, no new monetary policy surprise identified. BLS calendar retrieved. Coverage incomplete including Treasury, BEA, CME, government, central banks and ETF flows; spot, DXY and nominal/real yields unverified. Expired baseline not renewed. NORMAL does not guarantee safe reopening.",
+  "wire": "TMI2H|XAUUSD|1796465311|1796470711|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters search returned older material; AP Hormuz incident repeats previously assessed news with cause unresolved. Fed postings dated Dec 4 and BLS calendar retrieved. No independently verified exceptional fresh catalyst in requested window; Treasury, BEA, CME, central-bank, government and ETF coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed. NORMAL is not a guarantee of safe reopening.",
   "sources": [
+    {
+      "title": "Associated Press Hormuz incident",
+      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+      "published_utc": null
+    },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
@@ -10,11 +15,6 @@
     {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters older Gulf shipping coverage",
-      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
       "published_utc": null
     }
   ],
