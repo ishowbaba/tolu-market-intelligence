@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796433414|1796438453|1796393127|1796427653|BEARISH|MEDIUM|CARRY|ELEVATED",
-  "summary": "Binance closed M5 through 01:15 GMT BTCUSDT 44545.38, BTCUSDC 44476.42; interval lows 43741.88 and 43663.06 above prior crash lows. Persistent weakness corroborates prior bearish change, no new high-impact escalation. Kraken Ethereum withdrawal delays returned to identified at 01:05 after monitoring at 00:58; no verified systemic BTC disruption. Earlier crash reporting is not new. Elevated caution retained given continued volatile trading and weekend liquidity. Full baseline expired; EA acceptance uncertain. Direct USD, independent exchange, fresh derivatives, macro, regulatory, ETF and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796435664|1796438453|1796393127|1796427653|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "Closed Binance M5 through 01:50 GMT: BTCUSDT 43888.40, BTCUSDC 43820.34; lows 43389 and 43321.01, above prior crash lows. Continued weakness corroborates bearish override, no fresh exceptional escalation. Farside partial Dec 4 flows -7.3m USD, three funds outstanding. Kraken ETH-network incident unchanged at 01:05. Secondary crash coverage repeats prior event. Elevated caution retained due to recent exceptional volatility. Baseline expired; carry capped at original change plus three hours. Direct USD, independent venues, fresh derivatives, regulatory, macro and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -10,6 +10,11 @@
     {
       "title": "Binance BTCUSDC M5",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
+      "published_utc": null
+    },
+    {
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
