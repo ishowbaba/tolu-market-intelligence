@@ -1,30 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796502817|1796508217|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. AP and shipping coverage repeat previously assessed incidents; no independently corroborated exceptional development in the last 60–90 minutes. Fed postings dated December 4; BEA schedule checked. Baseline expired; reopening risk not cancelled. Market reactions unverified; CME, ETF, central-bank and broader official coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796506134|1796511534|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters shipping coverage is older; AP reports previously assessed tensions, with tanker claims unverified. Fed recent postings dated December 4. No sufficiently fresh independently corroborated high-impact evidence. Baseline expired; reopening risk not cancelled. Market reactions unverified; official and ETF coverage incomplete.",
   "sources": [
     {
-      "title": "Associated Press Middle East developments",
+      "title": "Reuters shipping coverage",
+      "url": "https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "Associated Press Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury press releases",
-      "url": "https://home.treasury.gov/news/press-releases",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
