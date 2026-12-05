@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796482076|1796487476|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance completed M5 through 14:45 GMT: BTCUSDT 43004.79, BTCUSDC 42960.83. Intraperiod USDT high 43916.22, low 41968.62 after preceding check; rebound then retracement, no confirmed durable reversal or new crash low. Elevated caution retained given severe prior selloff and continuing volatility. CryptoSlate 11:00 GMT reports historical liquidation totals, not a fresh cascade. Kraken 14:06 GMT AUD funding maintenance is not systemic BTC disruption. Baseline expired 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange, current derivatives, ETF, official macro/regulatory and on-chain coverage incomplete. Weekend US regular equity/ETF sessions closed; hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796487116|1796492516|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance completed M5 through 16:10 GMT: BTCUSDT 42211.87, BTCUSDC 42164.83; interval lows 41987.84 and 41889.89, above earlier crash lows. USDT down 1.84% from preceding check; latest completed volume 285.47714 BTC. Binance perpetual funding at 16:00 GMT +0.006574%, not extreme. No verified new high-impact directional change; elevated caution retained given severe earlier selloff and ongoing volatility. Farside Dec 4 outflow 535.7m USD unchanged. News search predominantly repeats earlier events; official exchange status checks reveal no new systemic BTC incident. Baseline expired 13:00 GMT; heartbeat does not extend it. Direct USD, independent exchange, liquidation, open interest, issuer-level, on-chain and comprehensive official coverage incomplete. Weekend US regular equity/ETF sessions closed; hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -13,9 +13,14 @@
       "published_utc": null
     },
     {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
-      "published_utc": 1796479560
+      "title": "Binance perpetual funding history",
+      "url": "https://www.binance.com/en/futures/funding-history",
+      "published_utc": 1796486400
+    },
+    {
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
@@ -23,9 +28,14 @@
       "published_utc": null
     },
     {
-      "title": "CryptoSlate historical liquidation report",
-      "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-      "published_utc": 1796468400
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Federal Reserve recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
     }
   ],
   "events": []
