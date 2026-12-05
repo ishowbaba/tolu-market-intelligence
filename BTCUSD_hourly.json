@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796507004|1796512404|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 21:43:24 GMT. Binance completed M5 through 21:40 GMT: BTCUSDT 43736.33, BTCUSDC 43676.21; USDT +0.99% versus prior check, interval range 43075.98–43952.00, latest completed volume 171.13917 BTC. No new high-impact catalyst or directional change identified in reviewed evidence. Coinbase EFT incident unchanged; BTC and trading operational. Reuters coverage reiterates earlier selloff. Elevated caution retained given severe earlier volatility and weekend liquidity. Baseline expired at 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange prices, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796509441|1796514841|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 22:24:01 GMT. Binance completed M5 through 22:20 GMT: BTCUSDT 43566.31, BTCUSDC 43518.57; USDT -0.39% versus previous check, interval high 44031, latest completed volume 79.72078 BTC. No new high-impact change in reviewed evidence; Coinbase EFT incident unchanged, Reuters price report relates to 13:05 GMT. Elevated caution retained given earlier severe selloff and weekend liquidity. Baseline expired 13:00 GMT; heartbeat does not extend it. Independent USD quotes, derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -25,7 +25,7 @@
     {
       "title": "Reuters earlier price reaction",
       "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
-      "published_utc": null
+      "published_utc": 1796476500
     }
   ],
   "events": []
