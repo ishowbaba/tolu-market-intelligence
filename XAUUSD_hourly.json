@@ -1,25 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796513202|1796518602|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. AP tanker claims remain unverified; Axios reports Friday US aircraft loss, cause under investigation, update outside 90-minute window. Fed postings dated December 4. No fresh corroborated high-impact change established. Baseline expired; no override. Market reactions unverified; Treasury, BEA, CME, central-bank, ETF and broader government coverage incomplete. NORMAL does not cancel reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796514526|1796519926|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Fresh search found no independently corroborated exceptional development within 90 minutes. ABC reports competing Iranian claims about previously reported aircraft loss; cause unverified. AP tanker claims and Guardian diplomatic proposal previously assessed. Fed postings dated December 4. CFR chronology inconsistent; excluded. Baseline expired; no override. Market reactions unverified; official Treasury, BLS, BEA, CME, central-bank and ETF coverage incomplete. NORMAL does not cancel reopening risk.",
   "sources": [
+    {
+      "title": "ABC Gulf developments",
+      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+      "published_utc": null
+    },
     {
       "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
-      "title": "Axios world coverage",
-      "url": "https://www.axios.com/world/2026/12/05",
-      "published_utc": null
-    },
-    {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
