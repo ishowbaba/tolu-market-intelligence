@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796444912|1796450312|1796393127|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
-  "summary": "Prior override remains UNAVAILABLE; no new material directional evidence. Binance closed M5 through 04:25 GMT BTCUSDT 44486.76, BTCUSDC 44413.84; interval lows 43874.66 and 43811.28, highs 44850 and 44772.37. No fresh crash low or material reversal. Elevated caution retained after exceptional selloff and weekend volatility. Kraken XRP withdrawal delays at 03:22 GMT, other funding reported normal. Reuters/AP coverage reiterates prior selloff. Direct USD, independent venues, fresh derivatives, ETF totals, official macro/regulatory and on-chain coverage incomplete. Baseline expired. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796448359|1796453759|1796393127|0|UNKNOWN|LOW|UNAVAILABLE|ELEVATED",
+  "summary": "Prior override remains UNAVAILABLE. Binance closed M5 through 05:25 GMT BTCUSDT 45092.57 and BTCUSDC 45035.92; BTCUSDT recovered 1.36% from prior check, not a material directional reversal. Latest closed BTCUSDT volume 377.547 BTC. Earlier crash reporting reiterates known events; no new high-impact catalyst verified. Elevated caution retained given recent exceptional selloff and continuing weekend price swings. Direct USD, independent venues, fresh derivatives, ETF totals, official macro/regulatory and on-chain coverage incomplete. Baseline expired. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -13,14 +13,14 @@
       "published_utc": null
     },
     {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
-      "published_utc": 1796440920
-    },
-    {
       "title": "Reuters earlier selloff",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
       "published_utc": null
+    },
+    {
+      "title": "Bloomberg earlier crash",
+      "url": "https://news.bloomberglaw.com/business-and-practice/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
+      "published_utc": 1796428980
     }
   ],
   "events": []
