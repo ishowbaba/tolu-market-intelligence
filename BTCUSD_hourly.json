@@ -1,35 +1,25 @@
 {
-  "wire": "TMI2H|BTCUSD|1796427653|1796433053|1796393127|1796427653|BEARISH|MEDIUM|CHANGE|ELEVATED",
-  "summary": "New material escalation after prior override expired: Binance BTCUSDT and BTCUSDC closed M5 candles 23:05–23:10 GMT recorded lows 42000 and 41742.19; BTCUSDT volume 5125.14569 BTC. 23:40 closes 46097.11 and 46054.07 respectively. BTCUSDT futures OI fell from 122223.461 BTC at 22:05 to 114016.511 BTC at 23:20, recovering to 118081.723 at 23:40. Evidence of position contraction, not verified forced liquidation totals. New bearish assessment versus neutral baseline based on exceptional new selloff, not renewal of expired evidence; sharp rebound raises false-break risk. Farside partial Friday +3.5m MSBT only, not final. No fresh causal headline verified; direct USD and independent exchange, macro and on-chain coverage incomplete. Full baseline expired 17:00 GMT; EA acceptance uncertain. Weekend liquidity risk. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796429999|1796435399|1796393127|1796427653|BEARISH|MEDIUM|CARRY|ELEVATED",
+  "summary": "Fresh Binance closed M5 through 00:15 GMT: BTCUSDT 44764.53, BTCUSDC 44706.70; interval lows 44500 and 44430.01, above previous crash lows. Persistent weakness corroborates existing bearish override, no new directional change. Kraken identified Ethereum ETH/USDC/USDT withdrawal delays at 00:19 GMT, first reported 00:03; other funding methods normal, no confirmed BTC disruption or depeg. Farside partial Friday net -3.5m, incomplete. Secondary liquidation reports not independently verified. Elevated caution retained after exceptional crash and weekend liquidity risk. Full baseline expired; EA acceptance uncertain. Direct USD, independent exchange, macro, on-chain and fresh derivatives coverage incomplete. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT spot M5",
+      "title": "Binance BTCUSDT M5",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
     {
-      "title": "Binance BTCUSDC spot M5",
+      "title": "Binance BTCUSDC M5",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
-      "published_utc": null
-    },
-    {
-      "title": "Binance futures open interest",
-      "url": "https://www.binance.com/en/futures/BTCUSDT",
-      "published_utc": null
-    },
-    {
-      "title": "Farside partial ETF flows",
-      "url": "https://farside.co.uk/btc/",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": 1796429940
+    },
+    {
+      "title": "Farside partial ETF flows",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     }
   ],
