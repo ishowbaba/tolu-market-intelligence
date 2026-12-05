@@ -1,20 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796439935|1796445335|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters searches returned earlier payroll coverage and no verified exceptional new reopening catalyst in the requested window. Fed recent postings show December 4 regulatory items; no fresh policy surprise verified. Coverage incomplete for geopolitical, Treasury, BLS, BEA, CME, central-bank and ETF developments. Spot, DXY and yield reactions unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796445748|1796451148|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Search returned Bloomberg recap published 01:13 GMT of Friday payroll reaction, and secondary geopolitical summaries without fresh independently corroborated exceptional developments. No sufficient fresh evidence in 60–90 minute window. Official agency, CME, central bank and ETF coverage incomplete. Spot, DXY and yields unverified; expired baseline not renewed. No new verified high-impact caution.",
   "sources": [
     {
-      "title": "Reuters gold coverage",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
+      "title": "Bloomberg via NDTV Profit: Gold gains as traders mull Fed rate path",
+      "url": "https://www.ndtvprofit.com/markets/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-12420021",
+      "published_utc": 1796433180
     },
     {
-      "title": "Federal Reserve recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Federal Reserve news and calendar",
-      "url": "https://www.federalreserve.gov/newsevents.htm",
+      "title": "Dow Jones Treasury yields recap",
+      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae",
       "published_utc": null
     }
   ],
