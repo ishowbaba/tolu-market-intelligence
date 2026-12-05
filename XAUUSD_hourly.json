@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796509896|1796515296|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. AP repeats unverified tanker claims; Reuters syndicated shipping report has inconsistent chronology (Monday data in Saturday-dated article), excluded. Fed postings last updated December 4. No sufficiently fresh corroborated high-impact evidence; baseline expired, no override. Market reactions unverified; Treasury, BLS, BEA, CME, central-bank and ETF coverage incomplete. NORMAL does not cancel reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796513202|1796518602|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. AP tanker claims remain unverified; Axios reports Friday US aircraft loss, cause under investigation, update outside 90-minute window. Fed postings dated December 4. No fresh corroborated high-impact change established. Baseline expired; no override. Market reactions unverified; Treasury, BEA, CME, central-bank, ETF and broader government coverage incomplete. NORMAL does not cancel reopening risk.",
   "sources": [
     {
-      "title": "Associated Press Middle East",
+      "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
-      "title": "Reuters syndicated shipping report (chronology inconsistent)",
-      "url": "https://www.gulf-times.com/article/731298/business/shipping-slows-through-strait-of-hormuz-after-tanker-attacks/amp",
+      "title": "Axios world coverage",
+      "url": "https://www.axios.com/world/2026/12/05",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
