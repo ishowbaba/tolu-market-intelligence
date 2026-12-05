@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796494440|1796499840|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters shipping coverage and Guardian Hormuz diplomatic proposal repeat previously assessed developments; no sufficiently fresh independently corroborated high-impact evidence. Fed postings last updated December 4. Market reactions unverified; Treasury, BEA, CME, government, central-bank and ETF coverage incomplete. Baseline expired; reopening caution not cancelled.",
+  "wire": "TMI2H|XAUUSD|1796502817|1796508217|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. AP and shipping coverage repeat previously assessed incidents; no independently corroborated exceptional development in the last 60–90 minutes. Fed postings dated December 4; BEA schedule checked. Baseline expired; reopening risk not cancelled. Market reactions unverified; CME, ETF, central-bank and broader official coverage incomplete.",
   "sources": [
     {
-      "title": "Reuters shipping coverage",
-      "url": "https://www.reuters.com/world/middle-east/how-an-omani-smugglers-cove-became-front-line-irans-war-shipping-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Guardian Hormuz proposal",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "title": "Associated Press Middle East developments",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     },
     {
