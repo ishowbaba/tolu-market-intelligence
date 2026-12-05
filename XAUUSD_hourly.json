@@ -1,25 +1,30 @@
 {
-  "wire": "TMI2H|XAUUSD|1796474028|1796479428|1796399969|0|UNKNOWN|LOW|NONE|NORMAL",
-  "summary": "Weekend closure. Fresh Guardian 11:39 GMT report (updated 11:58) describes UN chief's proposed Hormuz compromise, not an agreed reopening. AP and Reuters corroborate Saudi port strike with limited damage; Reuters report 08:46 GMT predates previous check. No confirmed exceptional new supply disruption or policy change sufficient for override. Fed postings unchanged. Treasury, BEA, CME, ETF and central-bank coverage incomplete; market reactions unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796477069|1796482469|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters search returned older coverage; AP Doha reporting describes continuing mediation obstacles, without a verified fresh exceptional change. Conflicting aircraft-cause reports predate this check. Fed postings show no new policy surprise; BEA schedule checked. Insufficient timestamped evidence within requested window; CME, central-bank, ETF and broader government coverage incomplete. Market reactions unverified; expired baseline not renewed.",
   "sources": [
     {
-      "title": "Guardian Doha diplomacy",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "published_utc": 1796470740
-    },
-    {
-      "title": "AP regional developments",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "title": "AP Doha Forum",
+      "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
       "published_utc": null
     },
     {
-      "title": "Reuters Saudi port report",
-      "url": "https://www.devdiscourse.com/article/international/4017052-saudi-led-coalition-says-houthis-attacked-farasan-port-pier-with-ballistic-missile",
-      "published_utc": 1796460360
+      "title": "Iran International conflicting aircraft reports",
+      "url": "https://www.iranintl.com/en/202612051432",
+      "published_utc": 1796465340
     },
     {
-      "title": "Federal Reserve postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
