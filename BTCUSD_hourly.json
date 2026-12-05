@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796464330|1796469730|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 09:52 GMT. Binance closed M5 through 09:50 BTCUSDT 44541.98, BTCUSDC 44486.51; BTCUSDT down 1.52% versus prior check, interval low 44354.03, peak M5 volume 651.75317 BTC. No new crash low or material change to bearish baseline verified. Bloomberg 00:03 GMT and secondary liquidation reports describe earlier selloff, not confirmed fresh liquidation wave. Coinbase status lists Bitcoin operational. Elevated caution retained due to recent exceptional selloff and renewed weakness. Direct USD, independent venues, derivatives, ETF updates, official macro/regulatory and on-chain coverage incomplete. Weekend US regular equity/ETF venues closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796468888|1796474288|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh exceptional Binance spot volatility since prior check: BTCUSDT low 42021.81 and BTCUSDC low 41982.80 in same M5 interval; BTCUSDT volume 4276.27 BTC, followed by sharp rebound. Existing bearish baseline unchanged; elevated caution retained. No independently verified fresh catalyst or liquidation total. Coinbase Bitcoin operational. Direct USD, independent venue, derivatives, regulatory and on-chain coverage incomplete. Weekend regular US equity/ETF venues closed. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -11,11 +11,6 @@
       "title": "Binance BTCUSDC M5",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
       "published_utc": null
-    },
-    {
-      "title": "Bloomberg earlier crash",
-      "url": "https://news.bloomberglaw.com/ip-law/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
-      "published_utc": 1796428980
     },
     {
       "title": "Coinbase status",
