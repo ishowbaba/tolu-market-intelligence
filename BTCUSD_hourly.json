@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796501933|1796507333|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 20:18:53 GMT. Binance completed M5 through 20:15: BTCUSDT 43308.30, BTCUSDC 43249.36; USDT +0.34% since previous check, interval low 42737.97, latest completed volume 152.39181 BTC. Unfinished candle excluded. No new high-impact development identified in reviewed coverage; prior exceptional volatility and weekend liquidity warrant continuing caution. Coinbase EFT deposit incident unchanged, BTC and trading operational; Kraken AUD maintenance unrelated. Reuters/Bloomberg coverage retrospective. Baseline expired 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange prices, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796507004|1796512404|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 21:43:24 GMT. Binance completed M5 through 21:40 GMT: BTCUSDT 43736.33, BTCUSDC 43676.21; USDT +0.99% versus prior check, interval range 43075.98–43952.00, latest completed volume 171.13917 BTC. No new high-impact catalyst or directional change identified in reviewed evidence. Coinbase EFT incident unchanged; BTC and trading operational. Reuters coverage reiterates earlier selloff. Elevated caution retained given severe earlier volatility and weekend liquidity. Baseline expired at 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange prices, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -23,9 +23,9 @@
       "published_utc": null
     },
     {
-      "title": "Bloomberg earlier selloff",
-      "url": "https://news.bloomberglaw.com/financial-accounting/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears",
-      "published_utc": 1796428980
+      "title": "Reuters earlier price reaction",
+      "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+      "published_utc": null
     }
   ],
   "events": []
