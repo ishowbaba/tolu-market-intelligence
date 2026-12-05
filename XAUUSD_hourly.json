@@ -1,25 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796458380|1796463780|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. AP and Guardian coverage of previously reported Hormuz aircraft incident does not establish fresh confirmed escalation. Fed recent postings and Treasury release calendar show no identified new high-impact surprise. Reuters search did not return sufficiently fresh relevant evidence. Coverage incomplete, including BLS, BEA, CME, central banks and ETF flows. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796462570|1796467970|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters searches returned older coverage, no verified fresh exceptional catalyst in requested window. Fed postings latest dated Dec 4, no new monetary policy surprise identified. BLS calendar retrieved. Coverage incomplete including Treasury, BEA, CME, government, central banks and ETF flows; spot, DXY and nominal/real yields unverified. Expired baseline not renewed. NORMAL does not guarantee safe reopening.",
   "sources": [
     {
-      "title": "AP Hormuz incident",
-      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
-      "published_utc": null
-    },
-    {
-      "title": "Guardian Hormuz incident",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f16-fighter-jet-crash-strait-of-hormuz",
-      "published_utc": null
-    },
-    {
-      "title": "Fed recent postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "Treasury release calendar",
-      "url": "https://fiscaldata.treasury.gov/release-calendar/",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters older Gulf shipping coverage",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
       "published_utc": null
     }
   ],
