@@ -1,30 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796477069|1796482469|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters search returned older coverage; AP Doha reporting describes continuing mediation obstacles, without a verified fresh exceptional change. Conflicting aircraft-cause reports predate this check. Fed postings show no new policy surprise; BEA schedule checked. Insufficient timestamped evidence within requested window; CME, central-bank, ETF and broader government coverage incomplete. Market reactions unverified; expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796481854|1796487254|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. New full baseline NEUTRAL/MEDIUM with ELEVATED reopening caution; no old override carried. Reuters searches returned stale material; a CFR brief contains chronology inconsistencies and lacks independent fresh corroboration. Fed postings last updated December 4. BLS calendar reviewed. No verified high-impact delta within requested window; Treasury, BEA, CME, government, central-bank and ETF coverage incomplete. Market reactions unverified. Hourly NORMAL does not cancel baseline ELEVATED caution.",
   "sources": [
-    {
-      "title": "AP Doha Forum",
-      "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
-      "published_utc": null
-    },
-    {
-      "title": "Iran International conflicting aircraft reports",
-      "url": "https://www.iranintl.com/en/202612051432",
-      "published_utc": 1796465340
-    },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "BEA release schedule",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "CFR daily brief (unverified chronology; excluded from directional assessment)",
+      "url": "https://link.cfr.org/public/44846958",
       "published_utc": null
     }
   ],
