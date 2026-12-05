@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796468888|1796474288|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh exceptional Binance spot volatility since prior check: BTCUSDT low 42021.81 and BTCUSDC low 41982.80 in same M5 interval; BTCUSDT volume 4276.27 BTC, followed by sharp rebound. Existing bearish baseline unchanged; elevated caution retained. No independently verified fresh catalyst or liquidation total. Coinbase Bitcoin operational. Direct USD, independent venue, derivatives, regulatory and on-chain coverage incomplete. Weekend regular US equity/ETF venues closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796474244|1796479644|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh Binance M5 lows 41777 USDT and 41708.99 USDC, latest completed closes 42182.06 and 42131.89; 1981.11382 BTC volume in low candle. New lower lows reinforce bearish baseline, no directional override. Elevated caution. Coinbase Bitcoin operational; secondary margin-call and liquidation reports not independently verified. Direct USD, independent venue, derivatives, macro/regulatory and on-chain coverage incomplete. Weekend US regular ETF/equity sessions closed. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
