@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796489380|1796494780|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 16:49 GMT. Completed Binance M5 through 16:45 GMT BTCUSDT 42814.43, BTCUSDC 42763.20; USDT +1.43% since previous check, interval low 42000 and high 43274.17, latest completed volume 641.7039 BTC. Recovery remains within earlier volatility range; no verified high-impact directional change. Coinbase Bitcoin operational; Kraken AUD maintenance previously known. News search repeats prior selloff and margin call; Fed-week commentary not a new surprise. Elevated caution retained given severe earlier selloff and ongoing volatility. Baseline expired 13:00 GMT; heartbeat does not extend validity. Direct USD, independent exchange, fresh derivatives, ETF issuer, on-chain and comprehensive official coverage incomplete. Weekend US regular equity/ETF sessions closed; hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796494301|1796499701|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 18:11 GMT. Binance completed M5 through 18:10 BTCUSDT 44367.96, BTCUSDC 44311.05; USDT +3.63% since prior check, high 44997.69. 17:20–17:25 GMT USDT candle rose 2.95% with 1568.55442 BTC volume and 69.32m USDT turnover. Significant rebound but no independently verified catalyst or durable directional reversal; elevated caution retained. Coinbase 17:34 GMT EFT deposit degradation affects some users, withdrawals unaffected; Bitcoin and advanced trading operational. Kraken AUD maintenance previously known. News mostly retrospective. Baseline expired 13:00 GMT; heartbeat does not extend it. Direct USD, independent exchange, derivatives, ETF issuer, on-chain and comprehensive official coverage incomplete. Weekend regular US equity/ETF sessions closed; hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -15,7 +15,7 @@
     {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
-      "published_utc": null
+      "published_utc": 1796492040
     },
     {
       "title": "Kraken status",
@@ -23,9 +23,9 @@
       "published_utc": null
     },
     {
-      "title": "CryptoSlate Fed week commentary",
-      "url": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
-      "published_utc": 1796482800
+      "title": "Reuters earlier selloff",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": null
     }
   ],
   "events": []
