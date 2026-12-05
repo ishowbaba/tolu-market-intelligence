@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796492251|1796497651|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters shipping coverage dated December 4; AP Middle East coverage repeats previously assessed developments. Fed postings last updated December 4. No sufficiently fresh independently corroborated high-impact evidence obtained. Market reactions unverified; Treasury, BEA, CME, central-bank and ETF coverage incomplete. Baseline reopening caution not cancelled; baseline expiry unchanged.",
+  "wire": "TMI2H|XAUUSD|1796494440|1796499840|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters shipping coverage and Guardian Hormuz diplomatic proposal repeat previously assessed developments; no sufficiently fresh independently corroborated high-impact evidence. Fed postings last updated December 4. Market reactions unverified; Treasury, BEA, CME, government, central-bank and ETF coverage incomplete. Baseline expired; reopening caution not cancelled.",
   "sources": [
     {
       "title": "Reuters shipping coverage",
@@ -8,8 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "AP Middle East coverage",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "title": "Guardian Hormuz proposal",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
       "published_utc": null
     },
     {
