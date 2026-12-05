@@ -1,15 +1,30 @@
 {
-  "wire": "TMI2H|XAUUSD|1796445748|1796451148|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Search returned Bloomberg recap published 01:13 GMT of Friday payroll reaction, and secondary geopolitical summaries without fresh independently corroborated exceptional developments. No sufficient fresh evidence in 60–90 minute window. Official agency, CME, central bank and ETF coverage incomplete. Spot, DXY and yields unverified; expired baseline not renewed. No new verified high-impact caution.",
+  "wire": "TMI2H|XAUUSD|1796448948|1796454348|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters and AP corroborate Friday aircraft loss near Hormuz; cause remains under investigation, no verified new escalation in requested window. Earlier report predates previous check; no confirmed fresh high-impact change. Dow Jones gold recap repeats payroll reaction. Fed calendar checked; broader official and ETF coverage incomplete. Spot, DXY and yields unverified. Expired baseline not renewed.",
   "sources": [
     {
-      "title": "Bloomberg via NDTV Profit: Gold gains as traders mull Fed rate path",
-      "url": "https://www.ndtvprofit.com/markets/gold-gains-as-traders-mull-fed-rate-path-after-weak-jobs-data-12420021",
-      "published_utc": 1796433180
+      "title": "Reuters: US aircraft loss near Iran",
+      "url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+      "published_utc": null
     },
     {
-      "title": "Dow Jones Treasury yields recap",
-      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae",
+      "title": "AP: Hormuz incident",
+      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+      "published_utc": null
+    },
+    {
+      "title": "Sky News: Friday report",
+      "url": "https://news.sky.com/story/us-fighter-jet-does-down-over-strait-of-hormuz-13618876",
+      "published_utc": 1796427420
+    },
+    {
+      "title": "Dow Jones gold recap",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
+      "published_utc": null
+    },
+    {
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents.htm",
       "published_utc": null
     }
   ],
