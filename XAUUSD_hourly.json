@@ -1,30 +1,35 @@
 {
-  "wire": "TMI2H|XAUUSD|1796448948|1796454348|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters and AP corroborate Friday aircraft loss near Hormuz; cause remains under investigation, no verified new escalation in requested window. Earlier report predates previous check; no confirmed fresh high-impact change. Dow Jones gold recap repeats payroll reaction. Fed calendar checked; broader official and ETF coverage incomplete. Spot, DXY and yields unverified. Expired baseline not renewed.",
+  "wire": "TMI2H|XAUUSD|1796451173|1796456573|1796399969|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Axios and WSJ corroborate previously reported Hormuz aircraft loss; cause remains under investigation, no fresh confirmed escalation after preceding check. Iran International latest timestamped entries 04:52 and 04:28 GMT do not establish new high-impact escalation. Reuters and Bloomberg gold coverage reflects Friday payroll reaction already assessed. Fed postings and BLS calendar checked; CPI remains Dec 10 13:30 GMT. Fresh evidence insufficient; Treasury detailed releases, BEA, CME, central bank and ETF coverage incomplete. Spot, DXY and nominal/real yield reactions unverified. Expired baseline not renewed.",
   "sources": [
     {
-      "title": "Reuters: US aircraft loss near Iran",
-      "url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+      "title": "Axios Hormuz report",
+      "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
       "published_utc": null
     },
     {
-      "title": "AP: Hormuz incident",
-      "url": "https://apnews.com/article/96ed1f4b390d5e3e8be845d7e1181b46",
+      "title": "WSJ Hormuz report",
+      "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
       "published_utc": null
     },
     {
-      "title": "Sky News: Friday report",
-      "url": "https://news.sky.com/story/us-fighter-jet-does-down-over-strait-of-hormuz-13618876",
-      "published_utc": 1796427420
-    },
-    {
-      "title": "Dow Jones gold recap",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468",
+      "title": "Iran International live updates",
+      "url": "https://www.iranintl.com/en/liveblog/202612032147",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents.htm",
+      "title": "Reuters Friday gold recap",
+      "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+      "published_utc": 1796412240
+    },
+    {
+      "title": "Fed recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm?view=full",
       "published_utc": null
     }
   ],
