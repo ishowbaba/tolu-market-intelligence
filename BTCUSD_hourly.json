@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796564623|1796570023|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance BTCUSDT rolling ticker at 2026-12-06T13:43:43.000Z: 45895.50, 24h high 47314.31 low 41968.62, volume 62132.53 BTC. New reported short squeeze to 47000 and $115m short liquidations in 15 minutes (Crypto Briefing via TradingView), exact event time and liquidation amount not independently verified. Exchange ticker corroborates price range, not cause or timing of high. No verified material fundamental bias change; elevated caution remains. Coinbase and Kraken status reviewed, no new systemic disruption identified. Baseline expired. Direct USD, funding, OI, official macro/regulatory, ETF and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796567491|1796572891|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "New full baseline neutral/medium, elevated; previous hourly assessment belongs to older baseline. Binance BTCUSDT ticker close 46066.22 at 14:31:31 UTC, rolling high 47314.31 low 41987.84 volume 57852.47801 BTC; +0.37% versus prior hourly quote. No new high-impact directional change identified in reviewed reporting; earlier liquidation and encryption concerns already covered. Elevated caution supported by wide rolling range. Coinbase existing EFT issue, Kraken scheduled migrations; no new systemic issue identified. Direct USD, current liquidation/funding/OI, on-chain, official macro/regulatory and ETF coverage incomplete. Weekend US cash/ETF sessions closed. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance rolling ticker",
+      "title": "Binance BTCUSDT rolling ticker",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
-      "published_utc": 1796564623
-    },
-    {
-      "title": "Crypto Briefing via TradingView",
-      "url": "https://www.tradingview.com/news/cryptobriefing:b7fe14bdd094b:0-bitcoin-climbs-to-47-000-as-115-million-in-shorts-get-wiped-out/",
       "published_utc": null
     },
     {
@@ -20,6 +15,11 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "AP cybersecurity scare",
+      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d",
       "published_utc": null
     }
   ],
