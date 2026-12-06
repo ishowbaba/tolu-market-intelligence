@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796584798|1796590198|1796572743|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Weekend closure. FT independently corroborates previously assessed Riyadh tower attack; AP reports diplomatic consultations but no verified breakthrough. Gulf News reports earlier Sunday tanker incident and aviation warning, not verified as fresh within 90 minutes. Fed recent postings unchanged since Dec 4. No verified fresh high-impact directional override; preserve geopolitical reopening caution. Treasury, BLS, BEA, CME, ETF and central-bank coverage incomplete; live reactions unverified. PUB uses supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796586768|1796592168|1796572743|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. Fresh search returned previously assessed Riyadh attack and older unverified tanker claims; no independently corroborated material new development within 90 minutes. FT corroborates ongoing regional escalation; preserve reopening caution. Fed recent postings last updated Dec 4. BLS calendar accessed but detailed release verification incomplete; Treasury, BEA, CME, ETF and central-bank coverage incomplete. Live reactions unverified. PUB supplied check-start time.",
   "sources": [
     {
       "title": "Financial Times Riyadh attack Dec 6",
@@ -8,18 +8,18 @@
       "published_utc": null
     },
     {
-      "title": "AP Riyadh and diplomacy Dec 6",
-      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
-      "published_utc": null
-    },
-    {
-      "title": "Gulf News regional updates Dec 6",
-      "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+      "title": "AP regional developments Dec 5",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
