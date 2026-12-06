@@ -1,25 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796536234|1796541634|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters syndicated gold report describes Friday payroll reaction already in baseline. AP Doha and CIA reporting does not establish a verified fresh exceptional change within 90 minutes; tanker claims remain unverified. Fed recent postings dated December 4. Baseline expired; no directional override. Treasury, BLS, BEA, CME, ETF and other official coverage incomplete; market reactions unverified. NORMAL is not an all-clear for reopening.",
+  "wire": "TMI2H|XAUUSD|1796542868|1796548268|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure; Reuters results predate freshness window; AP tanker claims remain unverified and previously covered. Secondary weekend briefing describes earlier Gulf incidents, not a verified fresh exceptional change. Fed postings dated Dec 4. No fresh corroborated high-impact evidence; baseline expired, no directional override. BLS, BEA, CME, ETF and broader official coverage incomplete; market reactions unverified. NORMAL does not clear baseline reopening risk.",
   "sources": [
     {
-      "title": "Reuters syndicated Friday gold reaction",
-      "url": "https://www.brecorder.com/news/amp/40452279",
+      "title": "Reuters oil report",
+      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "AP Doha Forum",
-      "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
-      "published_utc": null
-    },
-    {
-      "title": "AP CIA comments",
-      "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
+      "title": "AP Middle East developments",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "US Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
