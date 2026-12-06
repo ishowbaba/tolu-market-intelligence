@@ -1,16 +1,16 @@
 {
-  "wire": "TMI2H|BTCUSD|1796550818|1796556218|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance ticker timestamp 2026-12-06T09:53:38.000Z: BTCUSDT 44460.37, 24h range 40832.87–44997.69, volume 92549.54324 BTC. Up 1.27% from prior reported quote, within prior volatility range. Reuters coverage repeats earlier security scare. Coinbase new Canadian Interac payment incident at 09:24 GMT is localized, not systemic; no material directional change established. Elevated caution retained given verified 24h range and prior selloff. Baseline expired. Direct USD, fresh derivatives, ETF, on-chain and comprehensive official coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796554239|1796559639|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT rolling ticker at 10:50:39 GMT: 44830.29, 24h range 40832.87–45212, volume 83127.12606 BTC. Up 0.83% from prior quote; no verified material directional catalyst. Coinbase Interac restored at 10:41 GMT, localized incident. Reuters repeats earlier security scare; reported 10000 BTC wallet movement not independently verified as sale or fresh high-impact event. Elevated caution retained given wide verified range. Baseline expired. Direct USD, derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT rolling ticker",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
-      "published_utc": 1796550818
+      "published_utc": 1796554239
     },
     {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
-      "published_utc": 1796549040
+      "published_utc": 1796553660
     },
     {
       "title": "Kraken status",
@@ -20,6 +20,11 @@
     {
       "title": "Reuters earlier security scare",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": null
+    },
+    {
+      "title": "Reported wallet movement",
+      "url": "https://www.tradingview.com/news/cryptobriefing%3A0782c0693094b%3A0-galaxy-research-links-og-miner-moving-10-000-btc-to-craig-wright-criticism/",
       "published_utc": null
     }
   ],
