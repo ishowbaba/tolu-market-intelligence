@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796531161|1796536561|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Fresh searches returned older Reuters Gulf shipping reports and Kitco gold coverage; no independently corroborated exceptional development in the requested 90-minute window. Fed recent postings dated December 4; BLS calendar consulted. Treasury, BEA, CME, other official and ETF coverage incomplete. Market reactions unverified. Baseline expired; no new override. NORMAL does not establish reduced reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796533966|1796539366|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters energy coverage and Kitco analysis predate the freshness window; AP repeats tanker claims it cannot verify. Fed postings dated December 4; OFAC latest listed release December 2. No independently corroborated exceptional new development with verified publication time. Baseline expired; no override. BLS, BEA, CME, ETF and broader official coverage incomplete; market reactions unverified. NORMAL is not an all-clear for reopening.",
   "sources": [
     {
-      "title": "Reuters Gulf shipping December 3",
-      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+      "title": "Reuters energy",
+      "url": "https://www.reuters.com/business/energy/",
       "published_utc": null
     },
     {
-      "title": "Kitco gold outlook December 4",
-      "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
+      "title": "AP Middle East",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
@@ -18,8 +18,13 @@
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "OFAC releases",
+      "url": "https://ofac.treasury.gov/press-releases",
+      "published_utc": null
+    },
+    {
+      "title": "Kitco gold analysis December 4",
+      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
       "published_utc": null
     }
   ],
