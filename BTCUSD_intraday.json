@@ -1,30 +1,15 @@
 {
-  "wire": "TMI2D|BTCUSD|1796454237|1796475600|BEARISH|MEDIUM|CPI_VERIFIED|1796544000|-|ELEVATED",
-  "summary": "Fresh Dec 5 reporting indicates BTC fell into the $43,000 range after breaking $50,000; exact live spot quote not verified. Crypto Times reports $3.79bn aggregate crypto liquidations, not independently verified. Farside Dec 4 ETF net outflow $535.7m conflicts with Decrypt dashboard +$3.5m; Farside issuer-level table preferred provisionally. Reuters Dec 4 reports Nasdaq down 2.37% and two-year yield down to 4.802% after payrolls -6,000 vs +90,000. Bearish medium confidence, elevated caution due to severe selloff and liquidation risk; no proven Bitcoin cryptographic compromise. BLS December calendar freshly verified through Dec 6 08:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. Fed and BEA calendars show no high-impact weekend releases; other calendars not exhaustive. Advisory only.",
+  "wire": "TMI2D|BTCUSD|1796565805|1796576400|BEARISH|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
+  "summary": "Dec 6 morning CoinGecko snapshot via MarketAlleys BTC $43989 at 05:45 UTC down 1.22% in 24h; LC Insight reports weekly ETF outflows $1.81bn and Friday $538.7m via CoinMarketCap, secondary data not independently issuer reconciled. Weekend selloff and liquidity risk elevated. Friday weak payrolls and lower yields did not prevent risk asset weakness. No live quote or derivatives metrics verified. Bearish medium confidence; spot-led recovery would challenge bias. Official BLS CPI calendar checked through Dec 7 15:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. No high-impact events identified in checked BLS/Fed/BEA calendars within horizon; other calendars not exhaustive. Manual refresh; expiry provisional because automation schedule lookup failed. Advisory only.",
   "sources": [
     {
-      "title": "Bitcoin price drop",
-      "url": "https://aktualita.co/en/economy/bitcoin-price-drops-sharply-today",
-      "published_utc": 1796445300
+      "title": "MarketAlleys Sunday brief",
+      "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06",
+      "published_utc": 1796536860
     },
     {
-      "title": "Crypto Times liquidation report",
-      "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/",
-      "published_utc": null
-    },
-    {
-      "title": "Farside ETF flows",
-      "url": "https://farside.co.uk/btc/",
-      "published_utc": null
-    },
-    {
-      "title": "Decrypt ETF dashboard",
-      "url": "https://decrypt.co/?pub1lrnd=186",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
+      "title": "LC Insight ETF flows Dec 6",
+      "url": "https://lcinsight.net/news/etf-and-whale-flows-december-6-bitcoin-etfs-lose-1-81b-a-fourth-weekly.html",
       "published_utc": null
     },
     {
@@ -33,13 +18,18 @@
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
+      "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets Dec 4",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     }
   ],
