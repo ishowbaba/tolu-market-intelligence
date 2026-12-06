@@ -1,14 +1,14 @@
 {
-  "wire": "TMI2H|XAUUSD|1796542868|1796548268|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure; Reuters results predate freshness window; AP tanker claims remain unverified and previously covered. Secondary weekend briefing describes earlier Gulf incidents, not a verified fresh exceptional change. Fed postings dated Dec 4. No fresh corroborated high-impact evidence; baseline expired, no directional override. BLS, BEA, CME, ETF and broader official coverage incomplete; market reactions unverified. NORMAL does not clear baseline reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796546084|1796551484|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters syndicated report repeats Friday payroll reaction; AP Iran and CIA reporting previously assessed, tanker claims unverified. Fed postings dated Dec 4; BLS calendar reviewed. No fresh corroborated high-impact evidence in requested window; baseline expired, no override. Treasury, BEA, CME, ETF, central bank and broader official coverage incomplete; market reactions unverified. NORMAL does not clear baseline reopening risk.",
   "sources": [
     {
-      "title": "Reuters oil report",
-      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
+      "title": "Reuters syndicated gold report",
+      "url": "https://www.brecorder.com/news/amp/40452279",
       "published_utc": null
     },
     {
-      "title": "AP Middle East developments",
+      "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
@@ -18,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "US Treasury press releases",
-      "url": "https://home.treasury.gov/news/press-releases",
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
