@@ -1,14 +1,14 @@
 {
-  "wire": "TMI2D|XAUUSD|1796479119|1796490000|NEUTRAL|MEDIUM|CPI_VERIFIED|1796565600|-|ELEVATED",
-  "summary": "Weekend closure; mixed next-session evidence. Friday payrolls -6000, revisions -78000, wages +0.2% monthly. DXY closed down 0.13% per Barchart; December hike still expected. Nominal yields fell according to market closing reports; real-yield close not reconciled. Fresh Reuters reports Ukraine attacks and Saudi interception, adding two-sided geopolitical and oil risk. Elevated reopening gap risk; no live price or chart. Official BLS, Fed and BEA schedules freshly checked; no high-impact event identified through Sunday 14:00 GMT, next CPI December 10 13:30 GMT outside horizon.",
+  "wire": "TMI2D|XAUUSD|1796565686|1796576400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
+  "summary": "Weekend closure; mixed evidence. Friday payrolls fell 6000, unemployment 4.0%; Reuters reports gold headed for weekly gain and dollar fell after jobs but December quarter-point hike still priced. Saudi coalition announced military response Saturday, raising safe-haven and oil inflation risks. WGC reports October central bank net buying 40 tonnes. Elevated reopening gap and geopolitical risk. Official BLS/Fed/BEA calendars freshly checked; no high-impact event identified through Monday 15:00 GMT; next CPI Dec 10 13:30 GMT outside horizon. Real yields, current ETF flows and futures positioning not verified. No live chart or order signal.",
   "sources": [
     {
-      "title": "BLS calendar",
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
+      "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
@@ -23,27 +23,22 @@
       "published_utc": 1796391000
     },
     {
-      "title": "Barchart dollar close",
-      "url": "https://www.tradingview.com/news/barchart:7c998d19d094b:0-dollar-drops-as-us-nov-payrolls-unexpectedly-fall/",
+      "title": "Reuters gold weekly gain",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Reuters Ukraine",
-      "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+      "title": "Reuters Fed hike outlook",
+      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Reuters Saudi Arabia",
+      "title": "Reuters Saudi coalition response",
       "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Treasury yields snapshot",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/treasury-yields-snapshot-december-4-2026",
-      "published_utc": null
-    },
-    {
-      "title": "WGC central banks",
+      "title": "WGC October central bank demand",
       "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
       "published_utc": null
     }
