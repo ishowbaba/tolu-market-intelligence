@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796519093|1796524493|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Fresh search did not establish a new independently corroborated exceptional development within 90 minutes. AP tanker claims and Guardian diplomatic proposal previously assessed; CBS and ABC reporting concerns earlier incidents, and exact fresh update timing is not established. Fed postings dated December 4. Baseline expired; no directional override. Market reactions unverified; Treasury, BEA, CME, central-bank, ETF and broader official coverage incomplete. NORMAL does not establish reduced reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796523365|1796528765|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters searches returned older reports; AP tanker claims and Guardian diplomatic proposal previously assessed. No fresh independently corroborated exceptional development established. Fed latest postings December 4; BEA schedule checked. Baseline expired, no override. Market reactions unverified; CME, ETF, central-bank and broader official coverage incomplete. NORMAL does not establish reduced reopening risk.",
   "sources": [
     {
       "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
-      "published_utc": null
-    },
-    {
-      "title": "CBS Iran updates",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
       "published_utc": null
     },
     {
@@ -18,8 +13,18 @@
       "published_utc": null
     },
     {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
       "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
