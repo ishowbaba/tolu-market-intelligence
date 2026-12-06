@@ -1,20 +1,35 @@
 {
-  "wire": "TMI2D|XAUUSD|1796565805|1796576400|BULLISH|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
-  "summary": "Friday Reuters reports gold at over two-week high and weekly gain above 3% after payrolls fell 6000 versus expected gain 90000; falling Treasury yields support bullion, but expected Fed hike limits conviction. Weekend market closed; reopening gap risk elevated. Bias conditional on yields and dollar not reversing; no live spot quote verified. Official BLS CPI calendar checked through Dec 7 15:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. No high-impact events identified in checked BLS/Fed/BEA calendars within horizon; other calendars not exhaustive. Manual refresh; expiry provisional because automation schedule lookup failed. Advisory only.",
+  "wire": "TMI2D|XAUUSD|1796572743|1796590800|NEUTRAL|MEDIUM|CPI_VERIFIED|1796659200|-|ELEVATED",
+  "summary": "Fresh Sunday Reuters reports Saudi-Houthi hostilities weighing on Gulf equities; no live gold reaction during weekend closure. Friday gold rose after weak jobs but Reuters reports a quarter-point Fed hike remains priced. Fed H15 Dec 4 table shows 2y 4.86%, 10y 5.08%, 10y real 2.95%, real yield higher than preceding column; daily data conflict with simple falling-yield narrative. WGC October net purchases 40t. Mixed bias, elevated reopening gap and geopolitical risk. Official BLS/Fed/BEA calendars checked; no qualifying events through Dec 7 16:00 UTC in these calendars. CPI Dec 10 13:30 UTC outside horizon. Other calendars not exhaustive. Advisory only.",
   "sources": [
     {
-      "title": "Reuters gold weekly gain Dec 4",
+      "title": "Reuters Gulf markets Dec 6",
+      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters gold Dec 4",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "WSJ yields after payrolls",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "title": "Reuters Fed Dec 4",
+      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed H15 Dec 4",
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "published_utc": 1796418900
+    },
+    {
+      "title": "WGC October buying Dec 3",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
       "published_utc": null
     },
     {
       "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
@@ -25,11 +40,6 @@
     {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets Dec 4",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     }
   ],
