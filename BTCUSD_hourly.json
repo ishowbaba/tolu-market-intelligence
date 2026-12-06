@@ -1,10 +1,15 @@
 {
-  "wire": "TMI2H|BTCUSD|1796584568|1796589968|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 19:16:08 GMT Dec 6. Binance BTCUSDT ticker at 2026-12-06T19:15:53.011Z: 46119.63, rolling high 47314.31, low 42540.02, volume 46433.67358 BTC; +0.12% versus prior snapshot. Wide range supports existing caution. Reuters and secondary coverage repeats prior security and margin-call stories. Coinbase EFT issue unchanged; Kraken migrations previously announced. No fresh high-impact directional change established. Full baseline expired; heartbeat does not renew it. Direct USD, fresh derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Weekend cash and ETF sessions closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796587730|1796593130|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 20:08:50 GMT Dec 6. Binance BTCUSDT at 2026-12-06T20:08:47.013Z: 46808.31, rolling high 47314.31 low 42540.02 volume 46005.27212 BTC; about 1.49% above previous snapshot. Wide range corroborates existing caution. Barron's Sunday rebound coverage describes previously covered security scare and short covering; no newly verified high-impact directional change. Coinbase EFT incident unchanged; Kraken reviewed migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Weekend US cash equity and ETF sessions closed. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
+      "published_utc": null
+    },
+    {
+      "title": "Barron's rebound coverage",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
       "published_utc": null
     },
     {
