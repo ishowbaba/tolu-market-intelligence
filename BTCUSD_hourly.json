@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796576081|1796581481|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance BTCUSDT ticker at 2026-12-06T16:54:27.008Z: 46647.17, rolling high 47314.31, low 42540.02, volume 52418.65546 BTC. Down about 0.49% from preceding snapshot; wide range supports existing elevated caution. Reuters/AP reports concern earlier encryption fears; Coinbase existing EFT disruption, Bitcoin operational; Kraken scheduled migrations. No new high-impact directional catalyst identified in reviewed evidence. Direct USD, derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. US cash and ETF sessions closed Sunday. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796582224|1796587624|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh Binance BTCUSDT ticker at 2026-12-06T18:37:04.011Z: 46066.22, rolling high 47314.31, low 42540.02, volume 46773.01118 BTC; down 1.25% from previous snapshot. Wide range supports existing elevated caution. Coinbase EFT incident unchanged; Kraken scheduled migrations. Reuters encryption concerns previously covered; secondary reporting of Trump Media margin call is not verified as fresh within this interval or as forced BTC selling. No new high-impact directional catalyst established in reviewed evidence. Baseline expired; heartbeat does not renew it. Direct USD, fresh derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Weekend US cash and ETF sessions closed. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -20,6 +20,11 @@
     {
       "title": "Reuters encryption concerns",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": null
+    },
+    {
+      "title": "The Defiant margin call reporting",
+      "url": "https://thedefiant.io/news/tradfi-and-fintech/trump-media-got-margin-call-on-bitcoin-backed-loan-reuters",
       "published_utc": null
     }
   ],
