@@ -1,30 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796533966|1796539366|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters energy coverage and Kitco analysis predate the freshness window; AP repeats tanker claims it cannot verify. Fed postings dated December 4; OFAC latest listed release December 2. No independently corroborated exceptional new development with verified publication time. Baseline expired; no override. BLS, BEA, CME, ETF and broader official coverage incomplete; market reactions unverified. NORMAL is not an all-clear for reopening.",
+  "wire": "TMI2H|XAUUSD|1796536234|1796541634|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters syndicated gold report describes Friday payroll reaction already in baseline. AP Doha and CIA reporting does not establish a verified fresh exceptional change within 90 minutes; tanker claims remain unverified. Fed recent postings dated December 4. Baseline expired; no directional override. Treasury, BLS, BEA, CME, ETF and other official coverage incomplete; market reactions unverified. NORMAL is not an all-clear for reopening.",
   "sources": [
     {
-      "title": "Reuters energy",
-      "url": "https://www.reuters.com/business/energy/",
+      "title": "Reuters syndicated Friday gold reaction",
+      "url": "https://www.brecorder.com/news/amp/40452279",
       "published_utc": null
     },
     {
-      "title": "AP Middle East",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "title": "AP Doha Forum",
+      "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
+      "published_utc": null
+    },
+    {
+      "title": "AP CIA comments",
+      "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "OFAC releases",
-      "url": "https://ofac.treasury.gov/press-releases",
-      "published_utc": null
-    },
-    {
-      "title": "Kitco gold analysis December 4",
-      "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
       "published_utc": null
     }
   ],
