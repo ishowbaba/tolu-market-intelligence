@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796545785|1796551185|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 08:29 GMT Dec 6. Binance completed M5 through 08:25 GMT BTCUSDT 43927.50, BTCUSDC 43887.15; BTCUSDT +0.58% versus prior check, latest volume 113.36293 BTC. No new high-impact catalyst established in reviewed news and exchange status. Earlier severe selloff and weekend volatility retain elevated caution. Coinbase EFT incident unchanged. Baseline expired; no extension. Direct USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796548245|1796553645|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 09:10:45 GMT Dec 6. Completed Binance M5 through 09:10 GMT BTCUSDT 43903.69, BTCUSDC 43865.57; BTCUSDT down 0.05% versus prior check, interval low 43660.78, last completed volume 92.82181 BTC. No new high-impact catalyst established in reviewed reporting and exchange status. Earlier severe selloff and continuing intraday swings retain elevated caution. Coinbase EFT incident unchanged. Baseline expired; no extension. Direct USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -23,8 +23,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters earlier selloff",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "title": "CoinDesk earlier margin call",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
       "published_utc": null
     }
   ],
