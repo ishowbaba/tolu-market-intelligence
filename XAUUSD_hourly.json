@@ -1,25 +1,30 @@
 {
-  "wire": "TMI2H|XAUUSD|1796548672|1796554072|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters energy coverage dated Dec 4; AP Iran, Doha and CIA reports previously assessed, no independently corroborated new high-impact change in requested window. Fed recent postings dated Dec 4. Treasury page reviewed but latest releases not fully established; BLS, BEA, CME, ETF and broader official coverage incomplete. No verified live market reactions. Baseline expired; NORMAL does not clear baseline reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796552680|1796558080|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Fresh searches found previously assessed AP Hormuz claims, older Reuters sanctions reporting and retrospective Gulf shipping coverage. Fed postings dated Dec 4; BEA schedule next release Dec 8. No independently corroborated exceptional new development in the requested window. BLS and Treasury pages accessed but detailed coverage incomplete; CME, ETF and broader official coverage incomplete. No verified live market reactions. Baseline expired; NORMAL does not clear baseline reopening risk.",
   "sources": [
-    {
-      "title": "Reuters energy",
-      "url": "https://www.reuters.com/business/energy/",
-      "published_utc": null
-    },
     {
       "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve recent postings",
+      "title": "Reuters sanctions",
+      "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "Treasury press releases",
-      "url": "https://home.treasury.gov/news/press-releases",
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
