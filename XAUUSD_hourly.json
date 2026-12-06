@@ -1,24 +1,24 @@
 {
-  "wire": "TMI2H|XAUUSD|1796567238|1796572638|1796565805|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "New full baseline BULLISH/MEDIUM; no hourly directional override. Weekend closure. Reuters and AP coverage of Reko Diq project attack does not establish immediate global gold supply disruption; project not yet producing. Gulf shipping risk remains corroborated by December 6 Gulf Times reporting of earlier incidents; preserve elevated reopening caution. No verified high-impact surprise within 90 minutes. Fed latest postings December 4; BLS CPI December 10 13:30 UTC unchanged; BEA next release December 8. UKMTO PDF inaccessible this run; CME, ETF, central-bank and broader official coverage incomplete. Live reactions unverified.",
+  "wire": "TMI2H|XAUUSD|1796568336|1796573736|1796565805|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. No fresh independently corroborated high-impact surprise found within 90 minutes; Reuters Fed outlook dated Dec 4, AP tanker claims unverified, Dec 6 Gulf Times corroborates earlier UKMTO shipping incidents, preserving elevated reopening caution. Fed postings Dec 4; BLS CPI Dec 10 13:30 UTC unchanged; BEA next release Dec 8. No directional override; full baseline unchanged. Treasury review partial; CME, ETF, central-bank and wider government coverage incomplete. Live reactions unverified.",
   "sources": [
     {
-      "title": "Reuters Reko Diq update",
-      "url": "https://malaysia.news.yahoo.com/huge-car-bomb-used-pakistan-111143560.html",
-      "published_utc": 1796555460
-    },
-    {
-      "title": "Guardian Reko Diq not yet producing",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "title": "Reuters Fed outlook Dec 4",
+      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Gulf Times December 6 shipping coverage",
+      "title": "AP Gulf developments",
+      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "published_utc": null
+    },
+    {
+      "title": "Gulf Times Dec 6",
       "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf?ts=1796506874#page=11",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve postings",
+      "title": "Fed postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
