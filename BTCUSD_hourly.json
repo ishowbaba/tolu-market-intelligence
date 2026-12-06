@@ -1,11 +1,11 @@
 {
-  "wire": "TMI2H|BTCUSD|1796554239|1796559639|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance BTCUSDT rolling ticker at 10:50:39 GMT: 44830.29, 24h range 40832.87–45212, volume 83127.12606 BTC. Up 0.83% from prior quote; no verified material directional catalyst. Coinbase Interac restored at 10:41 GMT, localized incident. Reuters repeats earlier security scare; reported 10000 BTC wallet movement not independently verified as sale or fresh high-impact event. Elevated caution retained given wide verified range. Baseline expired. Direct USD, derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796558936|1796564336|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT rolling ticker at 12:08:56 GMT: 45103.99, 24h range 40832.87–45400, volume 74501.52164 BTC. Up 0.61% from previous checked quote; no verified new high-impact directional catalyst. Wide range supports continuing elevated caution. Coinbase Interac restoration unchanged; Kraken reviewed incidents concern scheduled migrations. Reuters and AP coverage concerns earlier cryptographic scare. Baseline expired. Direct USD, derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT rolling ticker",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
-      "published_utc": 1796554239
+      "published_utc": 1796558936
     },
     {
       "title": "Coinbase status",
@@ -23,8 +23,8 @@
       "published_utc": null
     },
     {
-      "title": "Reported wallet movement",
-      "url": "https://www.tradingview.com/news/cryptobriefing%3A0782c0693094b%3A0-galaxy-research-links-og-miner-moving-10-000-btc-to-craig-wright-criticism/",
+      "title": "AP earlier security scare",
+      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d",
       "published_utc": null
     }
   ],
