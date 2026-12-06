@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796580106|1796585506|1796572743|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Weekend closure. Reuters Gulf equities and AP Riyadh coverage already assessed. Washington Post reports Sunday presidential criticism of Fed rates, but exact freshness and independent corroboration of a material policy shift not established. PTI weekly outlook is routine commentary. No verified fresh high-impact override; existing Gulf reopening caution retained. Official agency, CME, ETF and central-bank coverage incomplete; live reactions unverified. PUB uses supplied check-start UTC.",
+  "wire": "TMI2H|XAUUSD|1796584798|1796590198|1796572743|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. FT independently corroborates previously assessed Riyadh tower attack; AP reports diplomatic consultations but no verified breakthrough. Gulf News reports earlier Sunday tanker incident and aviation warning, not verified as fresh within 90 minutes. Fed recent postings unchanged since Dec 4. No verified fresh high-impact directional override; preserve geopolitical reopening caution. Treasury, BLS, BEA, CME, ETF and central-bank coverage incomplete; live reactions unverified. PUB uses supplied check-start time.",
   "sources": [
     {
-      "title": "Reuters Gulf markets Dec 6",
-      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "title": "Financial Times Riyadh attack Dec 6",
+      "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73",
       "published_utc": null
     },
     {
-      "title": "Washington Post Fed criticism Dec 6",
-      "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/",
-      "published_utc": null
-    },
-    {
-      "title": "AP Riyadh report",
+      "title": "AP Riyadh and diplomacy Dec 6",
       "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
+      "published_utc": null
+    },
+    {
+      "title": "Gulf News regional updates Dec 6",
+      "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+      "published_utc": null
+    },
+    {
+      "title": "Federal Reserve recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     }
   ],
