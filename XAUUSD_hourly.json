@@ -1,10 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796546084|1796551484|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters syndicated report repeats Friday payroll reaction; AP Iran and CIA reporting previously assessed, tanker claims unverified. Fed postings dated Dec 4; BLS calendar reviewed. No fresh corroborated high-impact evidence in requested window; baseline expired, no override. Treasury, BEA, CME, ETF, central bank and broader official coverage incomplete; market reactions unverified. NORMAL does not clear baseline reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796548672|1796554072|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Reuters energy coverage dated Dec 4; AP Iran, Doha and CIA reports previously assessed, no independently corroborated new high-impact change in requested window. Fed recent postings dated Dec 4. Treasury page reviewed but latest releases not fully established; BLS, BEA, CME, ETF and broader official coverage incomplete. No verified live market reactions. Baseline expired; NORMAL does not clear baseline reopening risk.",
   "sources": [
     {
-      "title": "Reuters syndicated gold report",
-      "url": "https://www.brecorder.com/news/amp/40452279",
+      "title": "Reuters energy",
+      "url": "https://www.reuters.com/business/energy/",
       "published_utc": null
     },
     {
@@ -18,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Treasury press releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
