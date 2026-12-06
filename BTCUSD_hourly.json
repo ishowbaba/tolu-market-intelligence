@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796521932|1796527332|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 01:52 GMT. Completed Binance M5 through 01:50 GMT: BTCUSDT 43368.78, BTCUSDC 43330.24, latest USDT volume 93.97785 BTC; within earlier volatility range. No new high-impact catalyst verified in reviewed news and exchange status; earlier Reuters selloff and margin call reporting not fresh. Elevated caution retained after exceptional selloff. Baseline expired; heartbeat does not extend it. Independent USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796527631|1796533031|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 03:27 GMT. Binance completed M5 through 03:25 GMT: BTCUSDT 44391.99, BTCUSDC 44346.33; USDT up 2.36% from previous check, within previously alerted range. Latest completed USDT volume 215.71877 BTC. No new high-impact directional catalyst verified in reviewed news and exchange status. Elevated caution retained after severe selloff and renewed volatility. Baseline expired; heartbeat does not extend it. Independent USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
