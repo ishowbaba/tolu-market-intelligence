@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796582224|1796587624|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance BTCUSDT ticker at 2026-12-06T18:37:04.011Z: 46066.22, rolling high 47314.31, low 42540.02, volume 46773.01118 BTC; down 1.25% from previous snapshot. Wide range supports existing elevated caution. Coinbase EFT incident unchanged; Kraken scheduled migrations. Reuters encryption concerns previously covered; secondary reporting of Trump Media margin call is not verified as fresh within this interval or as forced BTC selling. No new high-impact directional catalyst established in reviewed evidence. Baseline expired; heartbeat does not renew it. Direct USD, fresh derivatives, on-chain, ETF and official macro/regulatory coverage incomplete. Weekend US cash and ETF sessions closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796584568|1796589968|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 19:16:08 GMT Dec 6. Binance BTCUSDT ticker at 2026-12-06T19:15:53.011Z: 46119.63, rolling high 47314.31, low 42540.02, volume 46433.67358 BTC; +0.12% versus prior snapshot. Wide range supports existing caution. Reuters and secondary coverage repeats prior security and margin-call stories. Coinbase EFT issue unchanged; Kraken migrations previously announced. No fresh high-impact directional change established. Full baseline expired; heartbeat does not renew it. Direct USD, fresh derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Weekend cash and ETF sessions closed. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -18,13 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters encryption concerns",
+      "title": "Reuters security concerns",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": null
-    },
-    {
-      "title": "The Defiant margin call reporting",
-      "url": "https://thedefiant.io/news/tradfi-and-fintech/trump-media-got-margin-call-on-bitcoin-backed-loan-reuters",
       "published_utc": null
     }
   ],
