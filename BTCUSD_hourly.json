@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796587730|1796593130|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 20:08:50 GMT Dec 6. Binance BTCUSDT at 2026-12-06T20:08:47.013Z: 46808.31, rolling high 47314.31 low 42540.02 volume 46005.27212 BTC; about 1.49% above previous snapshot. Wide range corroborates existing caution. Barron's Sunday rebound coverage describes previously covered security scare and short covering; no newly verified high-impact directional change. Coinbase EFT incident unchanged; Kraken reviewed migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Weekend US cash equity and ETF sessions closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796591132|1796596532|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked Dec 6 21:05:32 GMT. Binance BTCUSDT ticker 46608.98 at 21:05:26 GMT, rolling high 47314.31 low 42540.02 volume 46246.09533 BTC; down about 0.43% from previous snapshot. Wide range supports existing elevated caution. Reviewed Reuters and other reporting concerns previously covered security fears, rebound and margin call; no newly verified high-impact change. Coinbase EFT issue unchanged; Bitcoin and advanced trade operational. Kraken reviewed migrations previously announced. Full baseline expired; heartbeat does not renew it. Direct USD, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. US cash equities and ETFs closed for weekend. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -8,8 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "Barron's rebound coverage",
-      "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
+      "title": "Reuters security concerns",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
       "published_utc": null
     },
     {
@@ -20,11 +20,6 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters security concerns",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
       "published_utc": null
     }
   ],
