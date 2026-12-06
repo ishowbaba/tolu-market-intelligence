@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|XAUUSD|1796572743|1796590800|NEUTRAL|MEDIUM|CPI_VERIFIED|1796659200|-|ELEVATED",
-  "summary": "Fresh Sunday Reuters reports Saudi-Houthi hostilities weighing on Gulf equities; no live gold reaction during weekend closure. Friday gold rose after weak jobs but Reuters reports a quarter-point Fed hike remains priced. Fed H15 Dec 4 table shows 2y 4.86%, 10y 5.08%, 10y real 2.95%, real yield higher than preceding column; daily data conflict with simple falling-yield narrative. WGC October net purchases 40t. Mixed bias, elevated reopening gap and geopolitical risk. Official BLS/Fed/BEA calendars checked; no qualifying events through Dec 7 16:00 UTC in these calendars. CPI Dec 10 13:30 UTC outside horizon. Other calendars not exhaustive. Advisory only.",
+  "wire": "TMI2D|XAUUSD|1796587408|1796630400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796675400|-|ELEVATED",
+  "summary": "Fresh Reuters checks confirm Gulf equity weakness amid Saudi-Houthi conflict and Friday gold support from weak employment; oil fell Friday on weak jobs and inventory growth. Prior Fed tightening and real-yield headwinds remain relevant but not live readings. Secondary ETF and futures trackers suggest modest early December ETF recovery and reduced speculative net longs; not independently verified against primary files. Mixed bias; weekend reopening gap risk elevated. BLS CPI schedule freshly verified, next CPI Dec 10 13:30 UTC outside horizon. Fed and BEA calendars show no qualifying high-impact releases through Dec 7 20:30 UTC; global coverage not exhaustive. Advisory only.",
   "sources": [
     {
       "title": "Reuters Gulf markets Dec 6",
@@ -40,6 +40,26 @@
     {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters oil Dec 4",
+      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "ETF tracker Dec 6",
+      "url": "https://www.xauusdglobal.com/tools/gold-etf-flows-tracker/",
+      "published_utc": null
+    },
+    {
+      "title": "Legacy COT tracker Dec 4",
+      "url": "https://cot-reports.com/cot-report-smart-money/gold/",
       "published_utc": null
     }
   ],
