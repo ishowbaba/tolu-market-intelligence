@@ -1,30 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796568336|1796573736|1796565805|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Weekend closure. No fresh independently corroborated high-impact surprise found within 90 minutes; Reuters Fed outlook dated Dec 4, AP tanker claims unverified, Dec 6 Gulf Times corroborates earlier UKMTO shipping incidents, preserving elevated reopening caution. Fed postings Dec 4; BLS CPI Dec 10 13:30 UTC unchanged; BEA next release Dec 8. No directional override; full baseline unchanged. Treasury review partial; CME, ETF, central-bank and wider government coverage incomplete. Live reactions unverified.",
+  "wire": "TMI2H|XAUUSD|1796572455|1796577855|1796565805|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. No independently corroborated high-impact surprise with verified publication within 90 minutes. AP Dec 6 reports UN envoy warning of escalation in Yemen; exact freshness and independent corroboration not established. AFP in Gulf Times corroborates earlier Fujairah attacks, preserving elevated reopening caution. Kitco Dec 4 payroll/Fed analysis already reflected in baseline. Fed postings Dec 4; BEA next release Dec 8. BLS and Treasury pages retrieved but detailed review incomplete; CME, ETF, central-bank and wider official coverage incomplete. Live reactions unverified. No directional override.",
   "sources": [
     {
-      "title": "Reuters Fed outlook Dec 4",
-      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
+      "title": "AP Middle East developments Dec 6",
+      "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50",
       "published_utc": null
     },
     {
-      "title": "AP Gulf developments",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
-      "published_utc": null
-    },
-    {
-      "title": "Gulf Times Dec 6",
+      "title": "AFP Gulf Times Dec 6",
       "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf?ts=1796506874#page=11",
+      "published_utc": null
+    },
+    {
+      "title": "Kitco Dec 4 gold outlook",
+      "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
       "published_utc": null
     },
     {
       "title": "Fed postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
