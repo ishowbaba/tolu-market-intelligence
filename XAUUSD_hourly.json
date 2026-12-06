@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796552680|1796558080|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Fresh searches found previously assessed AP Hormuz claims, older Reuters sanctions reporting and retrospective Gulf shipping coverage. Fed postings dated Dec 4; BEA schedule next release Dec 8. No independently corroborated exceptional new development in the requested window. BLS and Treasury pages accessed but detailed coverage incomplete; CME, ETF and broader official coverage incomplete. No verified live market reactions. Baseline expired; NORMAL does not clear baseline reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796555708|1796561108|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Fresh searches returned previously assessed AP tanker claims and CIA assessment, older Kitco analysis and retrospective Gulf shipping commentary. Fed postings last updated Dec 4. No independently corroborated exceptional new evidence within the requested window. BLS calendar accessed; detailed calendar and Treasury, BEA, CME, ETF and broader official coverage incomplete. No verified live reactions. Baseline expired; hourly NORMAL does not clear reopening risk.",
   "sources": [
     {
       "title": "AP Middle East",
@@ -8,18 +8,13 @@
       "published_utc": null
     },
     {
-      "title": "Reuters sanctions",
-      "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+      "title": "AP CIA assessment",
+      "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247",
       "published_utc": null
     },
     {
-      "title": "Fed recent postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     },
     {
