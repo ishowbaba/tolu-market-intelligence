@@ -1,30 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796572455|1796577855|1796565805|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Weekend closure. No independently corroborated high-impact surprise with verified publication within 90 minutes. AP Dec 6 reports UN envoy warning of escalation in Yemen; exact freshness and independent corroboration not established. AFP in Gulf Times corroborates earlier Fujairah attacks, preserving elevated reopening caution. Kitco Dec 4 payroll/Fed analysis already reflected in baseline. Fed postings Dec 4; BEA next release Dec 8. BLS and Treasury pages retrieved but detailed review incomplete; CME, ETF, central-bank and wider official coverage incomplete. Live reactions unverified. No directional override.",
+  "wire": "TMI2H|XAUUSD|1796577521|1796582921|1796572743|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. New full baseline NEUTRAL/MEDIUM/ELEVATED; no old override carried. AP reports Riyadh tower strike, but exact freshness and incremental market significance not established. Reuters syndicated shipping slowdown article has inconsistent Monday chronology relative to Sunday publication; excluded as fresh evidence. Existing Gulf conflict and reopening risk remain elevated. Fed postings last updated Dec 4. BLS page retrieved but detailed calendar review incomplete. Treasury, BEA, CME, ETF and central-bank coverage incomplete; live reactions unverified. No verified high-impact directional change.",
   "sources": [
     {
-      "title": "AP Middle East developments Dec 6",
-      "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50",
+      "title": "AP Riyadh tower report Dec 6",
+      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
       "published_utc": null
     },
     {
-      "title": "AFP Gulf Times Dec 6",
-      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/06/main-20261206-1-1796506874.pdf?ts=1796506874#page=11",
+      "title": "Reuters syndicated shipping report (chronology uncertain)",
+      "url": "https://www.gulf-times.com/article/731298/business/shipping-slows-through-strait-of-hormuz-after-tanker-attacks/amp",
       "published_utc": null
     },
     {
-      "title": "Kitco Dec 4 gold outlook",
-      "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
-      "published_utc": null
-    },
-    {
-      "title": "Fed postings",
+      "title": "Fed recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
