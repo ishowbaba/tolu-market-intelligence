@@ -1,30 +1,35 @@
 {
-  "wire": "TMI2H|XAUUSD|1796596337|1796601737|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Sunday pre-reopening window; actual broker trading status and live XAUUSD/DXY/nominal and real yields unverified. Reuters gold and Fed reports dated Dec 4 already reflected in baseline. AP regional reporting corroborates existing Saudi-Houthi and tanker risks, but no independently corroborated incremental high-impact development with verified publication in last 90 minutes. Fed recent postings dated Dec 4. BLS calendar accessed but CPI entry not independently rechecked in returned excerpt. Treasury, BEA, CME, ETF and central-bank coverage incomplete. Preserve elevated reopening caution; no new directional override. PUB supplied actual check-start time.",
+  "wire": "TMI2H|XAUUSD|1796600280|1796605680|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "No independently verified high-impact new evidence within 90 minutes. Reuters Gulf conflict and Friday gold reports already in baseline. Fed postings latest Dec 4; BLS confirms CPI Dec 10 13:30 UTC; BEA next release Dec 8. CME page did not expose live quotes; spot broker status, XAUUSD, DXY and nominal/real yields unverified. Preserve existing geopolitical and weekly reopening caution; no directional override. Treasury, ETF, central-bank and wider official coverage incomplete. PUB supplied check time.",
   "sources": [
     {
-      "title": "Reuters gold Dec 4",
+      "title": "Reuters Gulf markets",
+      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "AP regional developments",
-      "url": "https://apnews.com/article/a6899749279cb2e7559f0537c5798c50",
-      "published_utc": null
-    },
-    {
-      "title": "AP Riyadh attack",
-      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
-      "published_utc": null
-    },
-    {
-      "title": "Fed recent postings",
+      "title": "Fed postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "CME gold",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold.html",
       "published_utc": null
     }
   ],
