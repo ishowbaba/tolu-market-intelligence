@@ -1,10 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796523365|1796528765|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Reuters searches returned older reports; AP tanker claims and Guardian diplomatic proposal previously assessed. No fresh independently corroborated exceptional development established. Fed latest postings December 4; BEA schedule checked. Baseline expired, no override. Market reactions unverified; CME, ETF, central-bank and broader official coverage incomplete. NORMAL does not establish reduced reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796526731|1796532131|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Fresh searches returned older Reuters reports; no independently corroborated exceptional development within 90 minutes. Fed postings dated December 4; BLS and BEA schedules and Treasury releases consulted. Coverage incomplete for CME, central banks, ETF flows and broader government announcements. Market reactions unverified. Baseline expired; no override. NORMAL does not establish reduced reopening risk.",
   "sources": [
     {
-      "title": "AP Middle East",
-      "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
+      "title": "Reuters oil report December 4",
+      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
       "published_utc": null
     },
     {
@@ -13,17 +13,17 @@
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
       "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "Treasury press releases",
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury releases",
       "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
