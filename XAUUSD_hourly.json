@@ -1,25 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796559042|1796564442|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. No independently corroborated fresh high-impact directional change. CFR brief dated Dec 6 reports a five-day Iran strike postponement, but matching CBS/AP accounts date to March and fresh Reuters corroboration was not found; excluded pending verification. AP CIA assessment previously reviewed. Fed postings Dec 4; BLS CPI remains Dec 10 13:30 GMT; BEA next release Dec 8. Treasury coverage partial; CME, ETF and central-bank coverage incomplete. Baseline expired; NORMAL does not clear existing reopening risk. Live reactions unverified.",
+  "wire": "TMI2H|XAUUSD|1796563913|1796569313|1796479119|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Weekend closure. Reuters and AFP December 5 tanker reporting and official UKMTO warnings corroborate continuing Gulf shipping risk, not a fresh directional surprise within 90 minutes. Preserve elevated reopening caution given verified attacks and official transit warning; no new directional override. FT dollar commentary is retrospective; Fed latest postings December 4; BEA next release December 8. Fresh evidence insufficient; CME, ETF, central-bank and broader official coverage incomplete. Baseline expired; live reactions unverified.",
   "sources": [
     {
-      "title": "CFR brief (unconfirmed dating)",
-      "url": "https://link.cfr.org/public/44846958",
+      "title": "UKMTO verified attack update",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_233-26-update_001.pdf",
       "published_utc": null
     },
     {
-      "title": "CBS older matching account",
-      "url": "https://www.cbsnews.com/news/trump-says-postpone-strikes-iran-nuclear-power-plants/",
+      "title": "Reuters syndicated tanker report December 5",
+      "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/",
       "published_utc": null
     },
     {
       "title": "Federal Reserve postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
