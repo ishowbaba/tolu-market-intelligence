@@ -1,20 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796514526|1796519926|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Weekend closure. Fresh search found no independently corroborated exceptional development within 90 minutes. ABC reports competing Iranian claims about previously reported aircraft loss; cause unverified. AP tanker claims and Guardian diplomatic proposal previously assessed. Fed postings dated December 4. CFR chronology inconsistent; excluded. Baseline expired; no override. Market reactions unverified; official Treasury, BLS, BEA, CME, central-bank and ETF coverage incomplete. NORMAL does not cancel reopening risk.",
+  "wire": "TMI2H|XAUUSD|1796519093|1796524493|1796479119|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Weekend closure. Fresh search did not establish a new independently corroborated exceptional development within 90 minutes. AP tanker claims and Guardian diplomatic proposal previously assessed; CBS and ABC reporting concerns earlier incidents, and exact fresh update timing is not established. Fed postings dated December 4. Baseline expired; no directional override. Market reactions unverified; Treasury, BEA, CME, central-bank, ETF and broader official coverage incomplete. NORMAL does not establish reduced reopening risk.",
   "sources": [
-    {
-      "title": "ABC Gulf developments",
-      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
-      "published_utc": null
-    },
     {
       "title": "AP Middle East",
       "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c",
       "published_utc": null
     },
     {
+      "title": "CBS Iran updates",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "published_utc": null
+    },
+    {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
