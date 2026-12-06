@@ -1,10 +1,20 @@
 {
-  "wire": "TMI2D|XAUUSD|1796565686|1796576400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
-  "summary": "Weekend closure; mixed evidence. Friday payrolls fell 6000, unemployment 4.0%; Reuters reports gold headed for weekly gain and dollar fell after jobs but December quarter-point hike still priced. Saudi coalition announced military response Saturday, raising safe-haven and oil inflation risks. WGC reports October central bank net buying 40 tonnes. Elevated reopening gap and geopolitical risk. Official BLS/Fed/BEA calendars freshly checked; no high-impact event identified through Monday 15:00 GMT; next CPI Dec 10 13:30 GMT outside horizon. Real yields, current ETF flows and futures positioning not verified. No live chart or order signal.",
+  "wire": "TMI2D|XAUUSD|1796565805|1796576400|BULLISH|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
+  "summary": "Friday Reuters reports gold at over two-week high and weekly gain above 3% after payrolls fell 6000 versus expected gain 90000; falling Treasury yields support bullion, but expected Fed hike limits conviction. Weekend market closed; reopening gap risk elevated. Bias conditional on yields and dollar not reversing; no live spot quote verified. Official BLS CPI calendar checked through Dec 7 15:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. No high-impact events identified in checked BLS/Fed/BEA calendars within horizon; other calendars not exhaustive. Manual refresh; expiry provisional because automation schedule lookup failed. Advisory only.",
   "sources": [
     {
+      "title": "Reuters gold weekly gain Dec 4",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ yields after payrolls",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "published_utc": null
+    },
+    {
       "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
@@ -18,28 +28,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS employment",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "published_utc": 1796391000
-    },
-    {
-      "title": "Reuters gold weekly gain",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Fed hike outlook",
-      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Saudi coalition response",
-      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "WGC October central bank demand",
-      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "title": "Reuters global markets Dec 4",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     }
   ],
