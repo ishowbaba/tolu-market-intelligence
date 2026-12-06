@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796533916|1796539316|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 05:11:56 GMT. Binance completed M5 through 05:10 GMT BTCUSDT 43951.25, BTCUSDC 43906.69; BTCUSDT down 0.69% from preceding check, latest completed volume 59.74479 BTC. No fresh high-impact catalyst verified in reviewed news and exchange status; earlier selloff and ongoing volatility warrant elevated caution. Coinbase EFT deposit incident unchanged. Baseline expired; heartbeat does not extend it. Direct USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796536006|1796541406|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 2026-12-06T05:46:46.000Z. Binance completed M5 through 05:45 GMT BTCUSDT 44006.46, BTCUSDC 43965.37; BTCUSDT +0.13% versus previous check, volume 73.43433 BTC. No new high-impact catalyst established in reviewed wire news and exchange status. Earlier severe selloff and weekend liquidity warrant continued elevated caution. Coinbase EFT deposit incident unchanged; BTC operational. Baseline expired; heartbeat does not extend it. Direct USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
