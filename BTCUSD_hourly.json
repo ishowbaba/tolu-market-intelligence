@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796516035|1796521435|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance completed M5 candles through 00:10 GMT: BTCUSDT 43188.66, BTCUSDC 43147.67; interval low 42540.02 USDT, still within earlier crash range. No newly verified high-impact catalyst or directional override. Coinbase EFT deposit incident unchanged; Bitcoin and advanced trading operational. Reuters/AP/Barrons coverage reiterates earlier cryptography scare. Elevated caution retained after exceptional selloff and weekend volatility. Baseline expired; heartbeat does not extend it. Independent USD, derivatives, ETF issuer, official macro/regulatory and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796521202|1796526602|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Completed Binance M5 through 01:35 GMT: BTCUSDT 43600.01, BTCUSDC 43562.61; USDT interval low 42938.99 and high 43746.40, latest completed volume 147.61401 BTC. Within prior alerted range. No new high-impact catalyst verified in reviewed reporting; Coinbase EFT incident unchanged. Elevated caution retained after exceptional selloff and weekend liquidity risk. Baseline expired; heartbeat does not extend it. Independent USD, derivatives, ETF issuer, official macro/regulatory and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
