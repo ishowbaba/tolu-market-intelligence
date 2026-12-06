@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2H|BTCUSD|1796567491|1796572891|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "New full baseline neutral/medium, elevated; previous hourly assessment belongs to older baseline. Binance BTCUSDT ticker close 46066.22 at 14:31:31 UTC, rolling high 47314.31 low 41987.84 volume 57852.47801 BTC; +0.37% versus prior hourly quote. No new high-impact directional change identified in reviewed reporting; earlier liquidation and encryption concerns already covered. Elevated caution supported by wide rolling range. Coinbase existing EFT issue, Kraken scheduled migrations; no new systemic issue identified. Direct USD, current liquidation/funding/OI, on-chain, official macro/regulatory and ETF coverage incomplete. Weekend US cash/ETF sessions closed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796568445|1796573845|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT rolling ticker at 14:47:25 UTC: 46102.77, high 47314.31, low 41987.84, volume 57289.24202 BTC; approximately +0.08% from prior check. Wide range supports existing elevated caution. Reuters/AP reporting repeats encryption scare; no fresh high-impact directional catalyst identified in reviewed sources. Coinbase BTC and trading operational, existing EFT issue; Kraken scheduled migrations. Direct USD, derivatives, on-chain, official macro/regulatory and ETF coverage incomplete. US cash/ETF sessions closed Sunday. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT rolling ticker",
+      "title": "Binance BTCUSDT ticker",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
@@ -18,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "AP cybersecurity scare",
-      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d",
+      "title": "Reuters encryption concerns",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
       "published_utc": null
     }
   ],
