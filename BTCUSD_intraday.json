@@ -1,35 +1,40 @@
 {
-  "wire": "TMI2D|BTCUSD|1796565805|1796576400|BEARISH|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
-  "summary": "Dec 6 morning CoinGecko snapshot via MarketAlleys BTC $43989 at 05:45 UTC down 1.22% in 24h; LC Insight reports weekly ETF outflows $1.81bn and Friday $538.7m via CoinMarketCap, secondary data not independently issuer reconciled. Weekend selloff and liquidity risk elevated. Friday weak payrolls and lower yields did not prevent risk asset weakness. No live quote or derivatives metrics verified. Bearish medium confidence; spot-led recovery would challenge bias. Official BLS CPI calendar checked through Dec 7 15:00 UTC; next CPI Dec 10 13:30 UTC outside horizon. No high-impact events identified in checked BLS/Fed/BEA calendars within horizon; other calendars not exhaustive. Manual refresh; expiry provisional because automation schedule lookup failed. Advisory only.",
+  "wire": "TMI2D|BTCUSD|1796565855|1796576400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
+  "summary": "Mixed intraday evidence: Crypto Briefing Dec 6 12:50 UTC reports BTC reaching $47000 and $115m short liquidations in 15 minutes; 13:25 UTC article reports $44967 rebound snapshot, exact observation times and liquidation totals not independently verified. Farside freshly retrieved Dec 4 net outflow $535.7m and week net outflow $1799m. Reuters Dec 5 updated encryption-risk reporting does not establish actual Bitcoin compromise. Short squeeze conflicts with persistent institutional outflows; neutral medium confidence, elevated volatility caution. BLS calendar freshly verified through Dec 7 15:00 UTC; no CPI or qualifying high-impact release identified in checked BLS Fed BEA calendars within horizon; next CPI Dec 10 13:30 UTC. Other calendars not exhaustive. No live spot quote or funding verified. Advisory only.",
   "sources": [
     {
-      "title": "MarketAlleys Sunday brief",
-      "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06",
-      "published_utc": 1796536860
+      "title": "Crypto Briefing short squeeze",
+      "url": "https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/",
+      "published_utc": 1796561400
     },
     {
-      "title": "LC Insight ETF flows Dec 6",
-      "url": "https://lcinsight.net/news/etf-and-whale-flows-december-6-bitcoin-etfs-lose-1-81b-a-fourth-weekly.html",
+      "title": "Crypto Briefing spot demand",
+      "url": "https://cryptobriefing.com/bitcoin-bounces-spot-buyers-need-to-lead/",
+      "published_utc": 1796563500
+    },
+    {
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "Reuters encryption concerns",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Fed December calendar",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets Dec 4",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
       "published_utc": null
     }
   ],
