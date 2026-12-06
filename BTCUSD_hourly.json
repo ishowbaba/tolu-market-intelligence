@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796527631|1796533031|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked 03:27 GMT. Binance completed M5 through 03:25 GMT: BTCUSDT 44391.99, BTCUSDC 44346.33; USDT up 2.36% from previous check, within previously alerted range. Latest completed USDT volume 215.71877 BTC. No new high-impact directional catalyst verified in reviewed news and exchange status. Elevated caution retained after severe selloff and renewed volatility. Baseline expired; heartbeat does not extend it. Independent USD, derivatives, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796532092|1796537492|1796454237|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 04:41 GMT. Binance completed M5 through 04:40 GMT BTCUSDT 44254.90, BTCUSDC 44210.13; USDT down 0.31% from preceding check, range 44079.95–44587.09, latest volume 55.40056 BTC. Binance BTCUSDT futures open interest 116449.524 BTC at 04:35 GMT, little changed from 04:25. No new high-impact catalyst verified in reviewed reporting and exchange status. Retain elevated caution after severe selloff and weekend liquidity risk. Baseline expired; heartbeat does not extend it. Direct USD, funding, realized liquidations, ETF, on-chain and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT M5",
@@ -10,6 +10,11 @@
     {
       "title": "Binance BTCUSDC M5",
       "url": "https://www.binance.com/en/trade/BTC_USDC",
+      "published_utc": null
+    },
+    {
+      "title": "Binance futures open interest",
+      "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Open-Interest-Statistics",
       "published_utc": null
     },
     {
