@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796590784|1796596184|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Weekend closure. Reuters Gulf market report and FT Riyadh attack corroborate existing reopening risk already reflected in new neutral baseline; AP regional report includes tanker incident but precise incremental freshness not established. Fed postings last updated Dec 4; BEA next scheduled release Dec 8. No verified new high-impact directional evidence within 90 minutes. Treasury, CME, ETF and central-bank coverage incomplete; live reactions unverified. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796596337|1796601737|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Sunday pre-reopening window; actual broker trading status and live XAUUSD/DXY/nominal and real yields unverified. Reuters gold and Fed reports dated Dec 4 already reflected in baseline. AP regional reporting corroborates existing Saudi-Houthi and tanker risks, but no independently corroborated incremental high-impact development with verified publication in last 90 minutes. Fed recent postings dated Dec 4. BLS calendar accessed but CPI entry not independently rechecked in returned excerpt. Treasury, BEA, CME, ETF and central-bank coverage incomplete. Preserve elevated reopening caution; no new directional override. PUB supplied actual check-start time.",
   "sources": [
     {
-      "title": "Reuters Gulf markets Dec 6",
-      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
-      "published_utc": null
-    },
-    {
-      "title": "FT Riyadh attack Dec 6",
-      "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73",
+      "title": "Reuters gold Dec 4",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
@@ -18,13 +13,13 @@
       "published_utc": null
     },
     {
-      "title": "Fed recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "title": "AP Riyadh attack",
+      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "Fed recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
