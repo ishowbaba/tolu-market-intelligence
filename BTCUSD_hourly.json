@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796677324|1796682724|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 evening check: Binance BTCUSDT 47699.70 at 21:02:04 GMT, +0.32% versus last verified 47547.74; rolling high 48766.96 low 45552.11 volume 47660.44521 BTC. Existing 7.06% range supports elevated caution. Reuters repeats encryption concerns; Trump Media margin call report traces to Dec 4, not new. CoinDesk weekend liquidation retrospective published 16:47 GMT, not a fresh liquidation wave. Coinbase/Kraken reviewed notices concern existing incidents. No verified material directional change. Independent BTCUSD, fresh derivatives, ETF flows, yields, official regulatory and macro coverage incomplete. PUB is exchange observation time, not independently verified completion time. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796682984|1796688384|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 22:36 GMT check: Binance BTCUSDT 47788.10, +0.19% versus preceding 47699.70; rolling high 48766.96 low 45552.11 volume 47723.02 BTC. Existing 7.06% range supports continued caution. Reuters repeats encryption concerns; CoinDesk weekend liquidation retrospective not new. Coinbase and Kraken reviewed notices concern existing incidents. No verified material new directional evidence. Full baseline expired at 21:00 GMT; hourly NONE does not extend it. Independent BTCUSD, fresh derivatives, ETF flows, yields and comprehensive official coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -10,11 +10,6 @@
     {
       "title": "Reuters Bitcoin",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters margin call",
-      "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
       "published_utc": null
     },
     {
