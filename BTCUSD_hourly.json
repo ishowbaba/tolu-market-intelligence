@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796615384|1796620784|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 03:49:44 GMT checked. Binance BTCUSDT closeTime 1796615372013: 47120.95, rolling high 47509.50 low 43420 volume 45192.32848 BTC; +0.42% versus previous quote. Wide range corroborates elevated caution. Reuters Dec 7 syndicated reporting repeats previously reviewed encryption concerns; no new high-impact directional catalyst verified. Coinbase EFT incident unchanged, Bitcoin and advanced trading operational; Kraken migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796620509|1796625909|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh Binance BTCUSDT ticker closeTime 1796620498005: 47652.35, rolling high 47725.94 low 43420 volume 46015.36129 BTC; +1.13% versus preceding quote. Wide range corroborates elevated caution. Reuters Dec 7 reporting repeats encryption concerns; Coinbase EFT incident unchanged, BTC and advanced trading operational; Kraken migrations previously announced. No new high-impact directional catalyst verified in reviewed sources. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -8,9 +8,9 @@
       "published_utc": null
     },
     {
-      "title": "Reuters via MarketScreener",
-      "url": "https://sa.marketscreener.com/news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-ce7851d2d08df325",
-      "published_utc": 1796607540
+      "title": "Reuters December 7",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
