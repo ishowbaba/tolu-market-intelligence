@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796660074|1796665474|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance BTCUSDT 47833.56 at 16:14:34 GMT, +2.89% versus prior 46488.93 observation; rolling high 48766.96 low 45552.11, volume 48445.43487 BTC. Recovery within existing volatile range, no verified new high-impact directional catalyst beyond fresh full baseline. Reuters encryption concerns already covered; Coinbase/Kraken notices existing. Elevated caution retained on 7.06% rolling range. Independent BTCUSD, fresh derivatives, macro/regulatory, ETF and on-chain coverage incomplete. PUB is exchange observation time. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796663077|1796668477|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 17:04:37 GMT Binance BTCUSDT 47290.52, down 1.14% versus prior 47833.56; rolling high 48766.96 low 45552.11 volume 48883.17415 BTC. Settled funding -0.00381% at 16:00 GMT, not extreme. Reuters Nasdaq -1.17% and S&P -0.6% consistent with baseline weak tech; exact observation/publication times unverified. Existing encryption concerns and exchange notices not new systemic events. No verified material directional change; elevated caution retained on 7.06% rolling range. Independent BTCUSD, liquidations, OI, DXY, yields, issuer flows, on-chain and official regulatory/calendar coverage incomplete. PUB uses verified exchange observation time; hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -8,8 +8,18 @@
       "published_utc": null
     },
     {
-      "title": "Reuters via Investing.com",
-      "url": "https://ca.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-4998289",
+      "title": "Binance funding history",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters US equities",
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Bitcoin",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
