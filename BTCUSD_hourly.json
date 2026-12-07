@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796670440|1796675840|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 19:07:20 GMT check: Binance BTCUSDT 47547.74 at 19:07:06 GMT (+0.32% versus previous 47393.95), rolling high 48766.96 low 45552.11 volume 49164.17779 BTC. Existing 7.06% range corroborates elevated caution. Reuters reports Nasdaq -1.74%, S&P -1.21%, DXY -0.26%, nominal 10y 5.012%; exact observation and update times unverified. AP corroborates tech weakness but conflicts on Fed expectations; no directional inference from that conflict. BTC remains resilient versus prior check; no verified material directional change from mixed baseline. Coinbase and Kraken existing incidents; Farside Monday flows unreported, not zero. Independent BTCUSD, live derivatives, real yields, on-chain, official regulatory and macro coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796677324|1796682724|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 evening check: Binance BTCUSDT 47699.70 at 21:02:04 GMT, +0.32% versus last verified 47547.74; rolling high 48766.96 low 45552.11 volume 47660.44521 BTC. Existing 7.06% range supports elevated caution. Reuters repeats encryption concerns; Trump Media margin call report traces to Dec 4, not new. CoinDesk weekend liquidation retrospective published 16:47 GMT, not a fresh liquidation wave. Coinbase/Kraken reviewed notices concern existing incidents. No verified material directional change. Independent BTCUSD, fresh derivatives, ETF flows, yields, official regulatory and macro coverage incomplete. PUB is exchange observation time, not independently verified completion time. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -8,19 +8,19 @@
       "published_utc": null
     },
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+      "title": "Reuters Bitcoin",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "AP US markets",
-      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+      "title": "Reuters margin call",
+      "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/",
       "published_utc": null
     },
     {
-      "title": "Farside ETF flows",
-      "url": "https://farside.co.uk/btc/",
-      "published_utc": null
+      "title": "CoinDesk weekend liquidations",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+      "published_utc": 1796662020
     },
     {
       "title": "Coinbase status",
