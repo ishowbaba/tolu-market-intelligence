@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796666283|1796671683|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 Binance BTCUSDT 47393.95 at exchange closeTime 1796666283, +0.22% versus preceding 47290.52; rolling high 48766.96 low 45552.11 volume 49053.04736 BTC. Existing 7.06% range supports elevated caution. Reuters encryption concerns, CoinDesk derivatives and The Block weekly ETF outflows predate check and are covered by baseline. Coinbase and Kraken reviewed notices are existing incidents. No newly verified material directional change in reviewed sources. Independent BTCUSD, current derivatives, macro, regulatory, on-chain and issuer flow coverage incomplete. PUB uses exchange observation time, not independently verified completion time. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796670440|1796675840|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 19:07:20 GMT check: Binance BTCUSDT 47547.74 at 19:07:06 GMT (+0.32% versus previous 47393.95), rolling high 48766.96 low 45552.11 volume 49164.17779 BTC. Existing 7.06% range corroborates elevated caution. Reuters reports Nasdaq -1.74%, S&P -1.21%, DXY -0.26%, nominal 10y 5.012%; exact observation and update times unverified. AP corroborates tech weakness but conflicts on Fed expectations; no directional inference from that conflict. BTC remains resilient versus prior check; no verified material directional change from mixed baseline. Coinbase and Kraken existing incidents; Farside Monday flows unreported, not zero. Independent BTCUSD, live derivatives, real yields, on-chain, official regulatory and macro coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -8,14 +8,19 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Bitcoin",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "CoinDesk derivatives",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-      "published_utc": 1796643660
+      "title": "AP US markets",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+      "published_utc": null
+    },
+    {
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
