@@ -1,16 +1,11 @@
 {
-  "wire": "TMI2D|BTCUSD|1796565855|1796576400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796655600|-|ELEVATED",
-  "summary": "Mixed intraday evidence: Crypto Briefing Dec 6 12:50 UTC reports BTC reaching $47000 and $115m short liquidations in 15 minutes; 13:25 UTC article reports $44967 rebound snapshot, exact observation times and liquidation totals not independently verified. Farside freshly retrieved Dec 4 net outflow $535.7m and week net outflow $1799m. Reuters Dec 5 updated encryption-risk reporting does not establish actual Bitcoin compromise. Short squeeze conflicts with persistent institutional outflows; neutral medium confidence, elevated volatility caution. BLS calendar freshly verified through Dec 7 15:00 UTC; no CPI or qualifying high-impact release identified in checked BLS Fed BEA calendars within horizon; next CPI Dec 10 13:30 UTC. Other calendars not exhaustive. No live spot quote or funding verified. Advisory only.",
+  "wire": "TMI2D|BTCUSD|1796627057|1796648400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796716800|-|ELEVATED",
+  "summary": "Fresh Monday evidence: Reuters reports BTC $46994 in Asian hours up 1% after weekend low $40952.89; exact quote time unavailable. AI labs' safeguards and Binance $10m preparedness initiative ease immediate fears but no verified Bitcoin compromise or resolution. Farside Friday net outflow $535.7m and weekly net outflow $1799m. Blockmetric 02:43 UTC reports $46956, $23.1m liquidations mostly shorts, OI $10.8bn across three venues; Corvan 00:10 UTC options implied daily move 6.6%, venue-specific estimates. AP reports weak Asian equities and expected Fed hike despite payrolls -6000. Mixed recovery versus institutional and macro pressure; elevated volatility. BLS calendar freshly verified through Dec 8 08:00 UTC; CPI Dec 10 13:30 UTC outside horizon. No qualifying high-impact releases identified in BLS Fed BEA calendars in horizon; other calendars not exhaustive. No live spot quote or chart claim. Advisory only.",
   "sources": [
     {
-      "title": "Crypto Briefing short squeeze",
-      "url": "https://cryptobriefing.com/bitcoin-47000-115-million-shorts-liquidated/",
-      "published_utc": 1796561400
-    },
-    {
-      "title": "Crypto Briefing spot demand",
-      "url": "https://cryptobriefing.com/bitcoin-bounces-spot-buyers-need-to-lead/",
-      "published_utc": 1796563500
+      "title": "Reuters Monday Bitcoin",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "published_utc": null
     },
     {
       "title": "Farside ETF flows",
@@ -18,8 +13,18 @@
       "published_utc": null
     },
     {
-      "title": "Reuters encryption concerns",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "title": "Blockmetric 02:43 UTC snapshot",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Corvan 00:10 UTC snapshot",
+      "url": "https://corvan.trade/daily/btc",
+      "published_utc": null
+    },
+    {
+      "title": "AP Asian markets",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
       "published_utc": null
     },
     {
