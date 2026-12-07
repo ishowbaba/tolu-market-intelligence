@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796671557|1796676957|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters gold and dollar coverage remains consistent with anticipated Fed tightening and existing oil-related inflation risks; no independently corroborated high-impact incremental development with verified recent timing. Fed postings latest Dec 4. Coverage incomplete, live reactions unverified. Full baseline expired; heartbeat does not renew it. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796679003|1796684403|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters coverage reiterates Fed tightening expectations and oil inflation concerns. Fed recent postings now list Dec 7 consumer credit, not a verified high-impact surprise. Treasury sanctions modernization bulletin at 15:32 GMT predates freshness window; no verified material gold impact. No fresh independently corroborated directional change; live reactions and CME/ETF/geopolitical coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check time.",
   "sources": [
     {
       "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar",
-      "url": "https://www.reuters.com/world/africa/dollar-stands-tall-traders-turn-fed-2026-12-07/",
       "published_utc": null
     },
     {
@@ -18,8 +13,13 @@
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "title": "Treasury sanctions modernization",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4356732?reqfrom=share",
+      "published_utc": 1796657520
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
   ],
