@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2H|BTCUSD|1796642785|1796648185|1796627057|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance BTCUSDT ticker 2026-12-07 11:26:25 UTC: 47727.22, high 48766.96, low 44849.57, volume 51126.69737 BTC. Approximately 0.50% below prior observation; rolling high-low range 8.73% supports continuing exceptional volatility caution. Reuters repeats encryption concerns; WSJ reports broadly stable Treasury yields ahead of Fed, not a new shock. Coinbase and Kraken reviewed incidents remain existing deposit issues and migrations. No material directional change verified in reviewed sources. Direct USD, live DXY, real yields, liquidation, funding, OI, ETF issuer, on-chain and comprehensive official regulatory/calendar coverage incomplete. PUB uses verified exchange observation time; hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796645132|1796650532|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT at 12:05:32 GMT 47448.01, high 48766.96 low 44849.57 volume 51105.134 BTC; down 0.59% from prior check, rolling range 8.73%, continuing exceptional volatility. New midday neutral baseline already includes corporate BTC sale, short liquidations and ETF outflows. Reuters, WSJ and MarketWatch repeat encryption concerns and recovery, no new material override in reviewed evidence. Coinbase and Kraken incidents are existing deposit issues and migrations. Exact news timestamps, independent BTCUSD, DXY, yields, fresh liquidations, funding, OI, on-chain, issuer and official macro/regulatory coverage incomplete. PUB uses exchange observation time. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT spot",
+      "title": "Binance BTCUSDT",
       "url": "https://www.binance.com/en/trade/BTC_USDT",
       "published_utc": null
     },
@@ -13,8 +13,8 @@
       "published_utc": null
     },
     {
-      "title": "WSJ Treasury yields",
-      "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+      "title": "WSJ Bitcoin",
+      "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55",
       "published_utc": null
     },
     {
