@@ -1,25 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796607912|1796613312|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh Asian-session Business Times report describes gold steady and existing Fed hike expectations; WSJ reports a modest decline but exact publication time and independent live reaction not verified. No corroborated high-impact directional delta. Fed recent postings latest Dec 4. Baseline geopolitical caution retained provisionally; not a new warning. Live DXY and nominal/real yields unverified; wider official, ETF and geopolitical coverage incomplete. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796612847|1796618247|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "No corroborated fresh high-impact delta. Reuters search returned older gold reports; Bloomberg via Business Times at 00:36 GMT and WSJ were already assessed. A report of a Saudi island power plant attack lacks independently established timing and incremental market significance. Fed postings latest Dec 4. Existing geopolitical caution retained provisionally, not a new escalation. Live gold, DXY and nominal/real yields unverified; Treasury, BEA, CME, ETF and central-bank coverage incomplete. PUB supplied check-start time.",
   "sources": [
     {
-      "title": "Business Times Asian gold report Dec 7",
+      "title": "Bloomberg via Business Times",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+      "published_utc": 1796603760
+    },
+    {
+      "title": "Jerusalem Post report on Saudi power plant",
+      "url": "https://www.jpost.com/middle-east/article-917331",
       "published_utc": null
     },
     {
-      "title": "WSJ gold market report",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
-      "published_utc": null
-    },
-    {
-      "title": "Fed recent postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
