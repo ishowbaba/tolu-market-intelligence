@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796620509|1796625909|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance BTCUSDT ticker closeTime 1796620498005: 47652.35, rolling high 47725.94 low 43420 volume 46015.36129 BTC; +1.13% versus preceding quote. Wide range corroborates elevated caution. Reuters Dec 7 reporting repeats encryption concerns; Coinbase EFT incident unchanged, BTC and advanced trading operational; Kraken migrations previously announced. No new high-impact directional catalyst verified in reviewed sources. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796622548|1796627948|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh Binance BTCUSDT ticker closeTime 1796622534004: 47647.65, rolling high 48000 low 43420 volume 46773.06736 BTC; essentially unchanged from prior 47652.35. Wide 10.55% high-to-low range corroborates elevated caution. Reuters Dec 7 repeats previously covered encryption concerns; Coinbase EFT incident unchanged, BTC and advanced trading operational; Kraken migrations previously announced. No new high-impact directional catalyst verified in reviewed sources. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
