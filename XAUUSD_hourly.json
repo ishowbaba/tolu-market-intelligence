@@ -1,35 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796646716|1796652116|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "China November gold holdings reported up 640,000 oz (19.9 tonnes), 25th consecutive increase, slower than October's 830,000 oz. Multiple Chinese-language reports published 08:41–09:55 GMT, outside current 90-minute window; no verified surprise or fresh intraday reaction sufficient to override baseline. WSJ reports broadly stable nominal yields, exact timing and independent verification unavailable. Fed postings latest Dec 4; BLS CPI Dec 10 13:30 GMT unchanged; BEA next release Dec 8. Fresh high-impact coverage incomplete, including primary China November data, live DXY/gold/real yields, CME, ETF and geopolitics. No new exceptional hourly caution verified; full-report caution separate.",
+  "wire": "TMI2H|XAUUSD|1796647935|1796653335|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters coverage continues to describe firm dollar and expected Fed tightening, offset by weak jobs and Chinese gold demand. No verified material incremental change; exact latest Reuters update time unavailable. Fed recent postings remain dated Dec 4. Independent live gold, DXY and nominal/real yields unavailable; Treasury, BLS, BEA, CME, ETF and geopolitical coverage incomplete in this check. No new exceptional hourly caution established; full-report caution remains separate. Timestamp uses supplied check time.",
   "sources": [
     {
-      "title": "Lianhe Zaobao China reserves",
-      "url": "https://www.zaobao.com.sg/news/china/story20261207-10118250",
-      "published_utc": 1796637300
-    },
-    {
-      "title": "The Paper China reserves",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34645921",
-      "published_utc": 1796634300
-    },
-    {
-      "title": "WSJ Treasury yields",
-      "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+      "title": "Reuters gold Dec 7",
+      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
   ],
