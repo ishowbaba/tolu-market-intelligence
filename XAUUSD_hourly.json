@@ -1,25 +1,35 @@
 {
-  "wire": "TMI2H|XAUUSD|1796623751|1796629151|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters Dec 7 reports spot gold weakness at 05:22 GMT and firm dollar ahead of expected Fed hike; separate Reuters markets report shows nominal yields holding after Friday decline. No independently corroborated exceptional new directional change; precise article publication times and independent live quotes unavailable. Existing baseline geopolitical caution retained provisionally, not a new escalation. Fed postings Dec 4; BLS CPI Dec 10 13:30 GMT unchanged. Coverage incomplete for Treasury, BEA, CME, ETF, central banks and geopolitics. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796626387|1796631787|1796587408|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold report repeats existing firm-dollar and expected Fed tightening narrative; no independently verified fresh high-impact change. Fed postings Dec 4; BLS CPI Dec 10 13:30 GMT unchanged; BEA next release Dec 8. CME live quotes unavailable. Prior reopening caution not independently reverified as an ongoing exceptional hourly risk; NORMAL does not cancel full-report caution. Coverage incomplete for live yields, DXY, spot, geopolitical escalation, Treasury announcements, ETF and central-bank flows. PUB supplied check-start time.",
   "sources": [
     {
-      "title": "Reuters gold Dec 7",
+      "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Reuters global markets Dec 7",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Federal Reserve recent postings",
+      "title": "Fed recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "CME gold",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold.html",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury releases",
+      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
