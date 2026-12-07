@@ -1,10 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796679003|1796684403|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters coverage reiterates Fed tightening expectations and oil inflation concerns. Fed recent postings now list Dec 7 consumer credit, not a verified high-impact surprise. Treasury sanctions modernization bulletin at 15:32 GMT predates freshness window; no verified material gold impact. No fresh independently corroborated directional change; live reactions and CME/ETF/geopolitical coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796681140|1796686540|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold and global markets coverage reiterates Fed tightening expectations, gold weakness and easing dollar/yields ahead of scheduled decision. Exact update times and independent live reactions not verified; no corroborated fresh high-impact change. Fed recent postings still list consumer credit. BLS CPI schedule consulted, specific entry not reverified. Treasury, BEA, CME, ETF and geopolitical coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check-start time.",
   "sources": [
     {
       "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
       "published_utc": null
     },
     {
@@ -13,13 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "Treasury sanctions modernization",
-      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4356732?reqfrom=share",
-      "published_utc": 1796657520
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
   ],
