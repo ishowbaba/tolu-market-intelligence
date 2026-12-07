@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796638296|1796643696|1796627057|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Fresh Binance BTCUSDT spot ticker at 2026-12-07T10:11:35.008Z: 47967.79, high 48766.96, low 44658.51, volume 51573.134 BTC; rolling range remains exceptional (~9.2%), retaining caution. Latest settled Binance perpetual funding -0.009068% at 2026-12-07T08:00:00.000Z, not evidence of extreme funding alone. Reuters and Business Times repeat encryption concerns; Coinbase and Kraken reviewed incidents are existing migrations/deposit issues. No material new directional evidence in reviewed sources. Direct USD, liquidation totals, OI, macro live quotes, official regulatory, issuer and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796642785|1796648185|1796627057|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT ticker 2026-12-07 11:26:25 UTC: 47727.22, high 48766.96, low 44849.57, volume 51126.69737 BTC. Approximately 0.50% below prior observation; rolling high-low range 8.73% supports continuing exceptional volatility caution. Reuters repeats encryption concerns; WSJ reports broadly stable Treasury yields ahead of Fed, not a new shock. Coinbase and Kraken reviewed incidents remain existing deposit issues and migrations. No material directional change verified in reviewed sources. Direct USD, live DXY, real yields, liquidation, funding, OI, ETF issuer, on-chain and comprehensive official regulatory/calendar coverage incomplete. PUB uses verified exchange observation time; hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT spot",
@@ -8,19 +8,14 @@
       "published_utc": null
     },
     {
-      "title": "Binance perpetual funding history",
-      "url": "https://www.binance.com/en/futures/funding-history/perpetual/funding-fee-history",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters December 7",
+      "title": "Reuters Bitcoin",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Business Times December 7",
-      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/why-even-bitcoin-diehards-are-bailing-crypto",
-      "published_utc": "2026-12-07T06:53:00Z"
+      "title": "WSJ Treasury yields",
+      "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
