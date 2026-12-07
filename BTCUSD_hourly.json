@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796597067|1796602467|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Checked Dec 6 22:44:27 GMT. Binance BTCUSDT 45889.36 at 22:44:23 GMT, down 1.54% from preceding snapshot; rolling high 47314.31 low 42540.02 volume 45597.379 BTC. Wide range corroborates existing elevated caution. Reuters security concerns, Barrons recovery and margin call reporting previously covered; no newly verified high-impact directional catalyst. Coinbase Bitcoin and advanced trade operational; existing EFT issue unchanged. Kraken reviewed migrations previously announced. Full baseline expired; heartbeat does not renew it. Direct USD, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. US cash equities and ETFs closed for weekend. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796601972|1796607372|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked Dec 7 00:06:12 GMT. Binance BTCUSDT 46521.76, rolling high 47314.31 low 42938.99 volume 44571.33719 BTC; wide range corroborates elevated caution. Reuters and Barrons coverage concerns previously reported encryption fears and recovery; WSJ describes proposed longer-term security upgrades, no newly verified immediate compromise or directional catalyst. Coinbase existing EFT issue unchanged, Bitcoin and advanced trade operational; Kraken reviewed migrations previously announced. Full baseline expired; heartbeat does not renew it. Direct USD, derivatives, on-chain, ETF issuer and official macro/regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -8,8 +8,13 @@
       "published_utc": null
     },
     {
-      "title": "Reuters security concerns",
+      "title": "Reuters encryption concerns",
       "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ security upgrade discussion",
+      "url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f",
       "published_utc": null
     },
     {
