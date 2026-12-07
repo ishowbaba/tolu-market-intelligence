@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796614777|1796620177|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 03:39:37 GMT checked. Binance BTCUSDT ticker closeTime 1796614776012: 46922.28, rolling high 47509.50 low 43420 volume 45087.03551 BTC; approximately -0.15% versus prior quote. Wide range corroborates existing elevated caution. Reviewed reporting repeats encryption concerns and margin-call risks; no new high-impact directional catalyst verified. Coinbase EFT incident unchanged, BTC and advanced trading operational; Kraken migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796615384|1796620784|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 03:49:44 GMT checked. Binance BTCUSDT closeTime 1796615372013: 47120.95, rolling high 47509.50 low 43420 volume 45192.32848 BTC; +0.42% versus previous quote. Wide range corroborates elevated caution. Reuters Dec 7 syndicated reporting repeats previously reviewed encryption concerns; no new high-impact directional catalyst verified. Coinbase EFT incident unchanged, Bitcoin and advanced trading operational; Kraken migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -8,9 +8,9 @@
       "published_utc": null
     },
     {
-      "title": "Reuters encryption concerns",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": null
+      "title": "Reuters via MarketScreener",
+      "url": "https://sa.marketscreener.com/news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-ce7851d2d08df325",
+      "published_utc": 1796607540
     },
     {
       "title": "Coinbase status",
