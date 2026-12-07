@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796612847|1796618247|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "No corroborated fresh high-impact delta. Reuters search returned older gold reports; Bloomberg via Business Times at 00:36 GMT and WSJ were already assessed. A report of a Saudi island power plant attack lacks independently established timing and incremental market significance. Fed postings latest Dec 4. Existing geopolitical caution retained provisionally, not a new escalation. Live gold, DXY and nominal/real yields unverified; Treasury, BEA, CME, ETF and central-bank coverage incomplete. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796615255|1796620655|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters via Jerusalem Post and Guardian corroborate previously flagged Farasan power plant strike, but it occurred Sunday and no fresh material directional change or market reaction is verified. Existing regional conflict caution remains elevated; no new escalation signal. Fed recent postings dated Dec 4; Reuters gold search returned older coverage. Live XAU/USD, DXY, nominal/real yields unverified; Treasury, BLS, BEA, CME, ETF and central-bank coverage incomplete. PUB is supplied check-start time.",
   "sources": [
     {
-      "title": "Bloomberg via Business Times",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
-      "published_utc": 1796603760
+      "title": "Reuters via Jerusalem Post: Farasan power plant",
+      "url": "https://www.jpost.com/middle-east/article-917331",
+      "published_utc": null
     },
     {
-      "title": "Jerusalem Post report on Saudi power plant",
-      "url": "https://www.jpost.com/middle-east/article-917331",
+      "title": "Guardian: Saudi tower and power plant strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "published_utc": null
     },
     {
@@ -18,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Reuters gold Dec 4",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     }
   ],
