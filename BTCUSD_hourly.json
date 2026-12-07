@@ -1,19 +1,19 @@
 {
-  "wire": "TMI2H|BTCUSD|1796653291|1796658691|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 14:21 GMT check: Binance BTCUSDT 46517.21 at 14:21:27 GMT, down 0.44% from previous 46723.91; rolling high 48766.96 low 45552.11 (7.06% range), volume 46063.84139 BTC. Existing exceptional volatility supports elevated caution. Reuters and CoinDesk revisit encryption fears, recovery and ETF outflows; CoinDesk 11:41 GMT derivatives assessment predates previous check. Coinbase and Kraken notices show existing deposit issues and token migrations. No newly verified high-impact directional change. Exact Reuters update time, independent BTCUSD, fresh derivatives, macro, regulatory, on-chain and issuer coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796656514|1796661914|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Fresh Binance BTCUSDT observation 46488.93 at 14:59:36 GMT, virtually unchanged from 46517.21; rolling high 48766.96 low 45552.11, volume 46935.08901 BTC. Existing 7.06% range supports elevated caution. Reuters repeats encryption concerns; CoinDesk 11:41 GMT predates previous check. Coinbase and Kraken reviewed notices are existing incidents. No new material directional catalyst verified; independent BTCUSD, fresh derivatives, official macro/regulatory, on-chain and ETF coverage incomplete. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance BTCUSDT",
-      "url": "https://www.binance.com/en/trade/BTC_USDT",
+      "title": "Binance ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
       "published_utc": null
     },
     {
-      "title": "Reuters Bitcoin",
+      "title": "Reuters",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "CoinDesk Bitcoin",
+      "title": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
       "published_utc": 1796643660
     },
