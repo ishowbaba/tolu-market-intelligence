@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796631694|1796637094|1796627057|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance BTCUSDT closeTime 1796631694012: 48101.39, high 48468.28, low 43660.78, volume 49734.08871 BTC. Nearly unchanged from prior 48087.17; wide rolling range about 11% supports continuing elevated caution. Reuters repeats baseline encryption concerns; Coinbase EFT issue unchanged, Bitcoin operational; Kraken migrations previously announced. No new high-impact directional catalyst verified in reviewed sources. Direct USD, macro, regulatory, ETF issuer, derivatives and on-chain coverage incomplete. PUB uses verified ticker observation time; hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796633661|1796639061|1796627057|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Binance BTCUSDT ticker at 2026-12-07T08:54:21.009Z: 48409.91000000, high 48663.24000000, low 43660.78000000, volume 50796.42270000 BTC; wide rolling range corroborates existing elevated caution. Reuters repeats baseline encryption concerns; Coinbase ZetaChain migration scheduled and EFT issue unchanged; Kraken migrations previously announced. No new material directional catalyst verified in reviewed sources. Direct USD, derivatives, macro, official regulatory, ETF issuer and on-chain coverage incomplete. PUB uses verified exchange observation time. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
