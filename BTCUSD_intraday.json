@@ -1,54 +1,69 @@
 {
-  "wire": "TMI2D|BTCUSD|1796644788|1796655600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796731200|1796700600,WATCH,HIGH: RBA rate decision;1796704200,WATCH,HIGH: RBA press conference|ELEVATED",
-  "summary": "Fresh Dec 7 midday research: Reuters reports BTC around $48300-$48450 up about 4%, exact quote times unavailable. Smarter Web RNS confirms 805 BTC sold for GBP27.5m to repay Coinbase facility, 2100 BTC remaining. Blockmetric 08:51 UTC reports $95.3m BTC liquidations across six venues, $84.7m shorts, OI $11.4bn across three venues up 6.4%; funding mixed. Farside Friday outflow $535.7m, weekly $1799m, no Monday data yet. Reuters reports Nasdaq futures -0.5%, DXY 104.80 and Fed 25bp hike fully priced; exact snapshot times unavailable. H100 reports forced closures but release contains inconsistent future measurement timestamp; loss amounts excluded. Recovery versus treasury deleveraging and weak risk appetite warrants neutral medium confidence and elevated caution. BLS freshly checked, CPI Dec 10 13:30 UTC outside extended coverage through Dec 8 noon. RBA decision and press conference added as high-impact advisory only; no other qualifying timed events confirmed within horizon. No live chart or order signal.",
+  "wire": "TMI2D|BTCUSD|1796659077|1796677200|NEUTRAL|MEDIUM|CPI_VERIFIED|1796745600|1796700600,WATCH,HIGH: RBA rate decision;1796704200,WATCH,HIGH: RBA press conference|ELEVATED",
+  "summary": "Dec 7 fresh research: Reuters BTC $47600 up 2.3% reported, exact quote time unavailable; AP US session reports BTC near $46000, Nasdaq -1.3%, S&P -0.6%, 10y 5.02%, exact observation times unavailable. Recovery losing momentum versus midday reported $48450. Strategy filing mirror and The Block report 500 BTC bought Nov 30-Dec 6 for $24.1m; not a live purchase. Reuters reports Abu Dhabi regulator reviewing Binance governance and outsourcing following October hack, not a new hack. CoinDesk 11:41 UTC reports BTC coin-denominated OI -2.9% while USD OI +2.9%, negative funding and one-week implied vol about 95%; Blockmetric 11:32 UTC six-venue liquidations $119m, shorts $89.9m, three-venue USD OI $11.1bn. Farside Friday outflow $535.7m, Monday unreported. Reuters and CoinDesk expect Fed hike, AP conflicting cut claim excluded from directional inference. Mixed medium confidence, elevated caution due to violent recovery and reversal risk, security review and weak tech. BLS freshly verified CPI Dec 10 13:30 UTC outside horizon; coverage extended through Dec 8 16:00 UTC. RBA events verified, advisory only. Other calendars not exhaustive. No live chart or order signal.",
   "sources": [
     {
-      "title": "Reuters BTC Dec 7",
+      "title": "Reuters BTC",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Smarter Web RNS 07:00 GMT",
-      "url": "https://www.lse.co.uk/rns/SWC/repayment-of-coinbase-facility-and-bitcoin-sale-0dodutuozhz750x.html",
-      "published_utc": 1796626800
+      "title": "Reuters Binance regulatory review",
+      "url": "https://www.reuters.com/legal/government/binances-chief-regulator-says-it-is-reviewing-exchanges-governance-outsourcing-2026-12-07/",
+      "published_utc": null
     },
     {
-      "title": "Blockmetric snapshot 08:51 GMT",
+      "title": "CoinDesk derivatives",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "published_utc": 1796643660
+    },
+    {
+      "title": "Blockmetric 11:32 UTC snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "Reuters global markets Dec 7",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+      "title": "Strategy filing mirror",
+      "url": "https://www.secinfo.com/d14D5a.NetFe.htm",
       "published_utc": null
     },
     {
-      "title": "Farside ETF flows",
+      "title": "The Block Strategy purchase",
+      "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+      "published_utc": 1796648940
+    },
+    {
+      "title": "Farside",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
-      "title": "H100 regulatory release timestamp inconsistent",
-      "url": "https://www.inderes.se/en/releases/h100-group-ab-reports-loss-in-actively-managed-bitcoin-following-market-dislocation",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
+      "title": "AP US equities",
+      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+      "published_utc": null
+    },
+    {
+      "title": "BLS",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
+      "title": "Fed",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BEA calendar",
+      "title": "BEA",
       "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     },
     {
-      "title": "RBA calendar",
+      "title": "RBA",
       "url": "https://www.rba.gov.au/schedules-events/calendar/",
       "published_utc": null
     }
