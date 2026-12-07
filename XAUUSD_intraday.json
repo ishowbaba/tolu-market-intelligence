@@ -1,20 +1,15 @@
 {
-  "wire": "TMI2D|XAUUSD|1796587408|1796630400|NEUTRAL|MEDIUM|CPI_VERIFIED|1796675400|-|ELEVATED",
-  "summary": "Fresh Reuters checks confirm Gulf equity weakness amid Saudi-Houthi conflict and Friday gold support from weak employment; oil fell Friday on weak jobs and inventory growth. Prior Fed tightening and real-yield headwinds remain relevant but not live readings. Secondary ETF and futures trackers suggest modest early December ETF recovery and reduced speculative net longs; not independently verified against primary files. Mixed bias; weekend reopening gap risk elevated. BLS CPI schedule freshly verified, next CPI Dec 10 13:30 UTC outside horizon. Fed and BEA calendars show no qualifying high-impact releases through Dec 7 20:30 UTC; global coverage not exhaustive. Advisory only.",
+  "wire": "TMI2D|XAUUSD|1796626856|1796648400|BEARISH|MEDIUM|CPI_VERIFIED|1796716800|1796700600,WATCH,HIGH: RBA rate decision;1796704200,WATCH,HIGH: RBA press conference|ELEVATED",
+  "summary": "Reuters reports spot gold down 0.7% at 3764.36 at 05:22 UTC and firm dollar near yearly highs; reported FedWatch 95% quarter-point hike and 5% half-point hike. Bearish near-term tilt, medium confidence; weak US jobs and defensive demand offset. Elevated caution due to material oil supply disruption and conflicting risk channels. ICIS reports Brent up 1.3% at 02:26 UTC. H15 latest observations Dec 3, not live. CPI freshly verified through Dec 8 08:00 UTC; next CPI Dec 10 13:30 outside horizon. RBA decision and press conference advisory WATCH; no US high-impact event identified today. China reserves release time not officially confirmed. Global calendar not exhaustive. No fresh primary ETF or CFTC data. Advisory only.",
   "sources": [
     {
-      "title": "Reuters Gulf markets Dec 6",
-      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
+      "title": "Reuters gold Dec 7",
+      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Reuters gold Dec 4",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Fed Dec 4",
-      "url": "https://www.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
+      "title": "ICIS oil Dec 7",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/07/11244752/oil-rises-on-mideast-supply-concerns-amid-shipping-incidents-houthi-saudi-tensions/",
       "published_utc": null
     },
     {
@@ -23,45 +18,45 @@
       "published_utc": 1796418900
     },
     {
-      "title": "WGC October buying Dec 3",
-      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Fed December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "BLS CPI schedule",
+      "title": "BLS CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "Reuters oil Dec 4",
-      "url": "https://www.reuters.com/business/energy/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-2026-12-04/",
+      "title": "BLS December",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "ETF tracker Dec 6",
-      "url": "https://www.xauusdglobal.com/tools/gold-etf-flows-tracker/",
+      "title": "Fed December",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "Legacy COT tracker Dec 4",
-      "url": "https://cot-reports.com/cot-report-smart-money/gold/",
+      "title": "BEA",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "RBA",
+      "url": "https://www.rba.gov.au/coming-up/",
       "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: RBA rate decision",
+      "time_utc": 1796700600,
+      "kind": "WATCH",
+      "impact": "high",
+      "source": "https://www.rba.gov.au/coming-up/"
+    },
+    {
+      "title": "HIGH: RBA press conference",
+      "time_utc": 1796704200,
+      "kind": "WATCH",
+      "impact": "high",
+      "source": "https://www.rba.gov.au/coming-up/"
+    }
+  ]
 }
