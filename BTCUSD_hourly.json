@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796650457|1796655857|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 13:34 GMT check: Binance BTCUSDT 46723.91 at 13:34:30 GMT (exchange timestamp), down 1.53% from previous 47448.01; rolling high 48766.96 low 45552.11, range 7.06%, volume 46909.61184 BTC. Existing exceptional volatility supports elevated caution. Reuters and Barrons revisit encryption concerns, recovery and ETF outflows already covered by baseline; Coinbase and Kraken reviewed notices show existing deposit issues and token migrations. No newly verified high-impact directional change. Exact news update times, independent BTCUSD, fresh derivatives, macro, regulatory, on-chain and issuer coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796653291|1796658691|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 14:21 GMT check: Binance BTCUSDT 46517.21 at 14:21:27 GMT, down 0.44% from previous 46723.91; rolling high 48766.96 low 45552.11 (7.06% range), volume 46063.84139 BTC. Existing exceptional volatility supports elevated caution. Reuters and CoinDesk revisit encryption fears, recovery and ETF outflows; CoinDesk 11:41 GMT derivatives assessment predates previous check. Coinbase and Kraken notices show existing deposit issues and token migrations. No newly verified high-impact directional change. Exact Reuters update time, independent BTCUSD, fresh derivatives, macro, regulatory, on-chain and issuer coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT",
@@ -13,9 +13,9 @@
       "published_utc": null
     },
     {
-      "title": "Barrons Bitcoin",
-      "url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
-      "published_utc": null
+      "title": "CoinDesk Bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "published_utc": 1796643660
     },
     {
       "title": "Coinbase status",
