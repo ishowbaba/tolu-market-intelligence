@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796645132|1796650532|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Binance BTCUSDT at 12:05:32 GMT 47448.01, high 48766.96 low 44849.57 volume 51105.134 BTC; down 0.59% from prior check, rolling range 8.73%, continuing exceptional volatility. New midday neutral baseline already includes corporate BTC sale, short liquidations and ETF outflows. Reuters, WSJ and MarketWatch repeat encryption concerns and recovery, no new material override in reviewed evidence. Coinbase and Kraken incidents are existing deposit issues and migrations. Exact news timestamps, independent BTCUSD, DXY, yields, fresh liquidations, funding, OI, on-chain, issuer and official macro/regulatory coverage incomplete. PUB uses exchange observation time. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796650457|1796655857|1796644788|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 13:34 GMT check: Binance BTCUSDT 46723.91 at 13:34:30 GMT (exchange timestamp), down 1.53% from previous 47448.01; rolling high 48766.96 low 45552.11, range 7.06%, volume 46909.61184 BTC. Existing exceptional volatility supports elevated caution. Reuters and Barrons revisit encryption concerns, recovery and ETF outflows already covered by baseline; Coinbase and Kraken reviewed notices show existing deposit issues and token migrations. No newly verified high-impact directional change. Exact news update times, independent BTCUSD, fresh derivatives, macro, regulatory, on-chain and issuer coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT",
@@ -13,8 +13,8 @@
       "published_utc": null
     },
     {
-      "title": "WSJ Bitcoin",
-      "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55",
+      "title": "Barrons Bitcoin",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1",
       "published_utc": null
     },
     {
