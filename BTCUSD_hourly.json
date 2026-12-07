@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796682984|1796688384|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 22:36 GMT check: Binance BTCUSDT 47788.10, +0.19% versus preceding 47699.70; rolling high 48766.96 low 45552.11 volume 47723.02 BTC. Existing 7.06% range supports continued caution. Reuters repeats encryption concerns; CoinDesk weekend liquidation retrospective not new. Coinbase and Kraken reviewed notices concern existing incidents. No verified material new directional evidence. Full baseline expired at 21:00 GMT; hourly NONE does not extend it. Independent BTCUSD, fresh derivatives, ETF flows, yields and comprehensive official coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796685804|1796691204|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 23:23 GMT check: Binance BTCUSDT 47975.89 at 23:23:21 GMT, +0.39% versus prior 47788.10; rolling high 48766.96 low 45867.57 volume 47366.16 BTC, range 6.32% of low supports existing elevated caution. Reuters repeats encryption concerns; exchange notices previously covered. Farside Dec 7 flows still unreported, not zero. Fed and BLS calendars checked; CPI unchanged Dec 10 13:30 GMT. No verified material new directional catalyst. Baseline expired 21:00 GMT; NONE does not extend it. Exact news update times, independent BTCUSD, derivatives, yields, on-chain and comprehensive regulator coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -13,11 +13,6 @@
       "published_utc": null
     },
     {
-      "title": "CoinDesk weekend liquidations",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "published_utc": 1796662020
-    },
-    {
       "title": "Coinbase status",
       "url": "https://status.coinbase.com/",
       "published_utc": null
@@ -25,6 +20,21 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Farside",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
