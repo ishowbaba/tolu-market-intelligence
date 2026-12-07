@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796659678|1796665078|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters reports continued gold weakness ahead of scheduled Fed decision; no material new high-impact change verified within freshness window. Fed recent postings last updated Dec 4. FXEmpire update 13:33 UTC outside window. Independent live gold, dollar and nominal/real yields not verified; broader coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796664513|1796669913|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters coverage remains consistent with existing Fed tightening and gold weakness; exact latest update time not established. Fed recent postings dated Dec 4. No fresh high-impact change independently verified; live gold, DXY and nominal/real yields unverified, wider coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check time.",
   "sources": [
     {
       "title": "Reuters gold Dec 7",
@@ -13,8 +13,8 @@
       "published_utc": null
     },
     {
-      "title": "FXEmpire gold update",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-price-forecast-can-the-rebound-survive-the-fed-and-cpi-1650235",
+      "title": "Treasury fiscal calendar",
+      "url": "https://fiscaldata.treasury.gov/release-calendar/",
       "published_utc": null
     }
   ],
