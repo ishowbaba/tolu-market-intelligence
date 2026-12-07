@@ -1,10 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796604855|1796610255|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters searches returned older reports; Dec 7 Asia preview explicitly uses Friday closes, not live reactions. Fed postings latest Dec 4. BLS calendar accessed but CPI entry not reverified. No verified fresh high-impact delta. Existing baseline reopening caution retained provisionally, not a new warning. Live gold, DXY, yields and broker status unverified; Treasury, BEA, CME, ETF, central-bank and geopolitical coverage incomplete. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796607912|1796613312|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Fresh Asian-session Business Times report describes gold steady and existing Fed hike expectations; WSJ reports a modest decline but exact publication time and independent live reaction not verified. No corroborated high-impact directional delta. Fed recent postings latest Dec 4. Baseline geopolitical caution retained provisionally; not a new warning. Live DXY and nominal/real yields unverified; wider official, ETF and geopolitical coverage incomplete. PUB supplied check time.",
   "sources": [
     {
-      "title": "Reuters gold Dec 4",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "title": "Business Times Asian gold report Dec 7",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ gold market report",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
       "published_utc": null
     },
     {
@@ -13,13 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Asia preview (Friday closes only)",
-      "url": "https://invvex.com/en/analysis/2026-12-07-asia",
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
   ],
