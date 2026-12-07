@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796606879|1796612279|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 01:27:59 GMT check. Binance BTCUSDT ticker closeTime 1796606885010: 46090, rolling high 47314.31 low 43313.88 volume 44447.76034 BTC; down 0.93% versus previous checked quote. Wide range corroborates existing elevated caution. Reuters and WSJ security coverage previously covered; no fresh material directional catalyst verified in reviewed news and exchange status. Coinbase EFT issue unchanged, BTC and advanced trading operational; Kraken migrations previously announced. Full baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796611214|1796616614|1796565855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 7 02:40:14 GMT checked. Binance BTCUSDT ticker closeTime 1796611212011: 46993.94, rolling high 47383.54 low 43420 volume 45314.08824 BTC, +1.96% versus prior quote. Wide range and ongoing security uncertainty corroborate existing elevated caution; no new material directional catalyst verified in reviewed reporting. Reuters Monday report has ambiguous local publication timezone and reported weekend low differs from Binance rolling range; not treated as a new shock. Coinbase EFT issue unchanged, BTC and advanced trading operational; Kraken migrations previously announced. Baseline expired; heartbeat does not renew it. Direct USD, derivatives, macro/regulatory, ETF issuer and on-chain coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance BTCUSDT ticker",
@@ -8,13 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters encryption concerns",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ security upgrades",
-      "url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f",
+      "title": "Reuters security concerns",
+      "url": "https://au.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-4816226",
       "published_utc": null
     },
     {
