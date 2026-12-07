@@ -1,17 +1,7 @@
 {
-  "wire": "TMI2H|XAUUSD|1796600280|1796605680|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "No independently verified high-impact new evidence within 90 minutes. Reuters Gulf conflict and Friday gold reports already in baseline. Fed postings latest Dec 4; BLS confirms CPI Dec 10 13:30 UTC; BEA next release Dec 8. CME page did not expose live quotes; spot broker status, XAUUSD, DXY and nominal/real yields unverified. Preserve existing geopolitical and weekly reopening caution; no directional override. Treasury, ETF, central-bank and wider official coverage incomplete. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796601975|1796607375|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Fresh searches returned stale results; no independently verified high-impact delta. Fed postings latest Dec 4; BLS CPI Dec 10 13:30 UTC unchanged; BEA next release Dec 8. CME quotes unavailable; broker status and XAUUSD, DXY, nominal and real yields unverified. Existing baseline reopening caution retained provisionally; no new warning or directional override. Reuters Gulf article inaccessible on direct recheck; Treasury, ETF, central-bank and wider official coverage incomplete. PUB supplied check time.",
   "sources": [
-    {
-      "title": "Reuters Gulf markets",
-      "url": "https://www.reuters.com/world/middle-east/saudi-houthi-hostilities-weigh-most-gulf-markets-2026-12-06/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters gold",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
-      "published_utc": null
-    },
     {
       "title": "Fed postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
