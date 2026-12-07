@@ -1,35 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796632542|1796637942|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "New full baseline BEARISH/MEDIUM with ELEVATED caution. Reuters gold and oil reporting corroborates existing dollar/Fed and supply-risk themes, but no independently verified material incremental development within 90 minutes. Fed postings Dec 4; BLS CPI Dec 10 13:30 GMT unchanged; BEA next release Dec 8. No fresh verified China reserve or ETF release, live spot/DXY/yields or exceptional incremental hourly caution. NORMAL hourly does not cancel baseline ELEVATED. Coverage incomplete.",
+  "wire": "TMI2H|XAUUSD|1796636676|1796642076|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters and Bloomberg coverage repeats existing dollar strength and Fed tightening expectations. No verified incremental high-impact evidence within 90 minutes; independent live spot, DXY and yields, China reserves, ETF and wider official/geopolitical coverage incomplete. Fed recent postings still Dec 4. No new exceptional hourly caution verified; baseline ELEVATED remains separate.",
   "sources": [
     {
-      "title": "Reuters gold",
+      "title": "Reuters gold Dec 7",
       "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "Reuters oil",
-      "url": "https://www.reuters.com/business/energy/oil-slips-third-session-concerns-about-rising-supplies-us-economy-2026-12-07/",
-      "published_utc": null
+      "title": "Bloomberg via Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+      "published_utc": 1796603760
     },
     {
-      "title": "Fed",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury",
-      "url": "https://home.treasury.gov/news/press-releases",
       "published_utc": null
     }
   ],
