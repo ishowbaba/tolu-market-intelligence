@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796647935|1796653335|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters coverage continues to describe firm dollar and expected Fed tightening, offset by weak jobs and Chinese gold demand. No verified material incremental change; exact latest Reuters update time unavailable. Fed recent postings remain dated Dec 4. Independent live gold, DXY and nominal/real yields unavailable; Treasury, BLS, BEA, CME, ETF and geopolitical coverage incomplete in this check. No new exceptional hourly caution established; full-report caution remains separate. Timestamp uses supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796653539|1796658939|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters continues to describe gold weakness ahead of expected Fed tightening; WSJ reports modest dollar and nominal yield declines, insufficient to establish a high-impact reversal. Exact update times and independent live reactions unverified. Fed postings dated Dec 4. Coverage incomplete. No new exceptional hourly caution verified. Full baseline expired at check time; no directional override asserted. PUB uses supplied check time.",
   "sources": [
     {
       "title": "Reuters gold Dec 7",
@@ -8,8 +8,18 @@
       "published_utc": null
     },
     {
+      "title": "WSJ Treasury yields",
+      "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21",
+      "published_utc": null
+    },
+    {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
