@@ -1,9 +1,14 @@
 {
-  "wire": "TMI2H|XAUUSD|1796601975|1796607375|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Fresh searches returned stale results; no independently verified high-impact delta. Fed postings latest Dec 4; BLS CPI Dec 10 13:30 UTC unchanged; BEA next release Dec 8. CME quotes unavailable; broker status and XAUUSD, DXY, nominal and real yields unverified. Existing baseline reopening caution retained provisionally; no new warning or directional override. Reuters Gulf article inaccessible on direct recheck; Treasury, ETF, central-bank and wider official coverage incomplete. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796604855|1796610255|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters searches returned older reports; Dec 7 Asia preview explicitly uses Friday closes, not live reactions. Fed postings latest Dec 4. BLS calendar accessed but CPI entry not reverified. No verified fresh high-impact delta. Existing baseline reopening caution retained provisionally, not a new warning. Live gold, DXY, yields and broker status unverified; Treasury, BEA, CME, ETF, central-bank and geopolitical coverage incomplete. PUB supplied check time.",
   "sources": [
     {
-      "title": "Fed postings",
+      "title": "Reuters gold Dec 4",
+      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
@@ -13,13 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "CME gold",
-      "url": "https://www.cmegroup.com/markets/metals/precious/gold.html",
+      "title": "Asia preview (Friday closes only)",
+      "url": "https://invvex.com/en/analysis/2026-12-07-asia",
       "published_utc": null
     }
   ],
