@@ -1,20 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796620681|1796626081|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters gold coverage remains dated Dec 4; AP corroborates previously assessed Saudi conflict, not a verified fresh escalation. Fed recent postings remain Dec 4. Single older Asian quote report does not establish abrupt market reaction. Fresh high-impact evidence insufficient; no directional override. Existing regional conflict caution retained. Live gold, DXY and nominal/real yields not independently verified; official and ETF coverage incomplete. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796623751|1796629151|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters Dec 7 reports spot gold weakness at 05:22 GMT and firm dollar ahead of expected Fed hike; separate Reuters markets report shows nominal yields holding after Friday decline. No independently corroborated exceptional new directional change; precise article publication times and independent live quotes unavailable. Existing baseline geopolitical caution retained provisionally, not a new escalation. Fed postings Dec 4; BLS CPI Dec 10 13:30 GMT unchanged. Coverage incomplete for Treasury, BEA, CME, ETF, central banks and geopolitics. PUB supplied check-start time.",
   "sources": [
     {
-      "title": "AP Saudi conflict",
-      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
+      "title": "Reuters gold Dec 7",
+      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets Dec 7",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters gold Dec 4",
-      "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
       "published_utc": null
     },
     {
