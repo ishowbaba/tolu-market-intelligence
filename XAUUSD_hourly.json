@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796615255|1796620655|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "Reuters via Jerusalem Post and Guardian corroborate previously flagged Farasan power plant strike, but it occurred Sunday and no fresh material directional change or market reaction is verified. Existing regional conflict caution remains elevated; no new escalation signal. Fed recent postings dated Dec 4; Reuters gold search returned older coverage. Live XAU/USD, DXY, nominal/real yields unverified; Treasury, BLS, BEA, CME, ETF and central-bank coverage incomplete. PUB is supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796620681|1796626081|1796587408|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "Reuters gold coverage remains dated Dec 4; AP corroborates previously assessed Saudi conflict, not a verified fresh escalation. Fed recent postings remain Dec 4. Single older Asian quote report does not establish abrupt market reaction. Fresh high-impact evidence insufficient; no directional override. Existing regional conflict caution retained. Live gold, DXY and nominal/real yields not independently verified; official and ETF coverage incomplete. PUB supplied check-start time.",
   "sources": [
     {
-      "title": "Reuters via Jerusalem Post: Farasan power plant",
-      "url": "https://www.jpost.com/middle-east/article-917331",
-      "published_utc": null
-    },
-    {
-      "title": "Guardian: Saudi tower and power plant strikes",
-      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "title": "AP Saudi conflict",
+      "url": "https://apnews.com/article/7aa5e55a1a1823ea39ca9d250a9d82da",
       "published_utc": null
     },
     {
@@ -20,6 +15,11 @@
     {
       "title": "Reuters gold Dec 4",
       "url": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
