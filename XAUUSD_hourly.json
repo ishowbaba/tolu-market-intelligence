@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796665664|1796671064|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters gold, FX and bond coverage reflects existing Fed hike expectations and modest dollar easing; exact fresh update times and independent live reactions not established. Fed postings last updated Dec 4. BLS confirms Dec 10 CPI 13:30 GMT; BEA next trade release Dec 8. No verified material hourly override or new exceptional caution; coverage incomplete. Full baseline expired; heartbeat does not renew it. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796671557|1796676957|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold and dollar coverage remains consistent with anticipated Fed tightening and existing oil-related inflation risks; no independently corroborated high-impact incremental development with verified recent timing. Fed postings latest Dec 4. Coverage incomplete, live reactions unverified. Full baseline expired; heartbeat does not renew it. PUB supplied check-start time.",
   "sources": [
     {
       "title": "Reuters gold",
@@ -13,23 +13,13 @@
       "published_utc": null
     },
     {
-      "title": "Reuters bonds",
-      "url": "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Fed postings",
+      "title": "Fed recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
       "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA calendar",
-      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
   ],
