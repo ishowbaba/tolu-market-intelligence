@@ -1,11 +1,11 @@
 {
-  "wire": "TMI2H|XAUUSD|1796713776|1796719176|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters gold coverage reiterates expected Fed tightening and China reserve accumulation; exact latest update time not verified. Fed and Treasury latest postings dated Dec 7. BLS confirms CPI Dec 10 13:30 GMT unchanged; BEA lists trade release Dec 8 13:30 GMT, scheduled not surprise. No verified fresh high-impact override; live gold, DXY and nominal/real yields not independently verified. CME, ETF and geopolitical coverage incomplete. Expired baseline not renewed. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796717732|1796723132|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters syndicated update 05:36 GMT predates freshness window; existing Fed tightening expectations and China gold buying reiterated. Fed postings latest Dec 7. Treasury page reviewed but latest release details not verified. No verified fresh high-impact directional change; live gold, DXY and nominal/real yields not independently verified. CME, ETF, BLS, BEA and geopolitical coverage incomplete. Expired baseline not renewed. PUB supplied check-start time.",
   "sources": [
     {
-      "title": "Reuters gold",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
-      "published_utc": null
+      "title": "Reuters via MarketScreener",
+      "url": "https://uk.marketscreener.com/news/gold-subdued-as-markets-await-fed-decision-ce7851d3d18af524",
+      "published_utc": 1796708160
     },
     {
       "title": "Federal Reserve recent postings",
@@ -15,16 +15,6 @@
     {
       "title": "Treasury releases",
       "url": "https://home.treasury.gov/news/press-releases",
-      "published_utc": null
-    },
-    {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     }
   ],
