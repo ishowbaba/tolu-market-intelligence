@@ -1,20 +1,35 @@
 {
-  "wire": "TMI2H|XAUUSD|1796719883|1796725283|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters coverage reiterates Fed tightening expectations; timestamped 05:36 GMT report outside freshness window, newer report exact time unverified. Fed latest posting Dec 7. No verified material new override; baseline expired. Live cross-market reactions and broader official/geopolitical coverage incomplete. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796726275|1796731675|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold coverage remains consistent with expected Fed tightening; newer exact publication time unverified. Reuters European equities report includes 09:24 GMT observation, but no material gold-specific surprise established. Oil surplus concerns reported, no verified exceptional new volatility. BLS and BEA scheduled releases at 13:30 GMT today; CPI Dec 10 13:30 GMT unchanged. Baseline expired; no override. Fresh high-impact coverage incomplete; live cross-market reactions unverified. PUB supplied check time.",
   "sources": [
-    {
-      "title": "Reuters via MarketScreener",
-      "url": "https://www.marketscreener.com/news/gold-subdued-as-markets-await-fed-decision-ce7851d3d18af524",
-      "published_utc": 1796708160
-    },
     {
       "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "title": "Reuters European equities",
+      "url": "https://www.reuters.com/markets/europe/european-shares-rise-lower-oil-supports-sentiment-thysenkrupp-falls-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters oil",
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA calendar",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
       "published_utc": null
     }
   ],
