@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796706623|1796712023|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters Asian markets reports expected Fed hike and RBA hold; gold broadly steady, no verified high-impact incremental surprise. Exact wire update times and independent live gold, DXY and yields unverified; RBA press conference details and wider Treasury, BEA, CME, ETF and geopolitical coverage incomplete. Fed postings unchanged. Expired baseline not renewed. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796712217|1796717617|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold and RBA coverage reiterates expected Fed tightening and expected RBA hold; no verified high-impact incremental surprise. Timestamped syndicated gold update 02:13 GMT is outside freshness window; newer Reuters exact update time unverified. Fed postings last updated Dec 7. Independent live gold, DXY and nominal/real yields unverified; Treasury, BEA, CME, ETF and geopolitical coverage incomplete. Expired baseline not renewed. PUB supplied check time.",
   "sources": [
-    {
-      "title": "Reuters Asian markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
-      "published_utc": null
-    },
     {
       "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters syndicated gold update",
+      "url": "https://au.marketscreener.com/news/gold-holds-steady-as-markets-await-fed-decision-ce7851d3de8ffe26",
+      "published_utc": 1796695740
+    },
+    {
+      "title": "Reuters RBA",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-central-bank-holds-rates-policy-stay-restrictive-2026-12-08/",
       "published_utc": null
     },
     {
