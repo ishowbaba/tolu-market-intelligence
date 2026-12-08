@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|BTCUSD|1796733450|1796738850|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 12:37:30 GMT check. Binance BTCUSDT 47845.99, 24h +1.408%, high 48266.67 low 46066.66 volume 33349.20898 BTC; exchange observation 1796733464009 ms UTC. Latest settled funding +0.002549% at 1796716800 UTC, not extreme. Farside Dec 7 partial inflow $214m unchanged, one fund outstanding. Barron's Tuesday report describes modest recovery and existing encryption concerns; exact publication time unverified. Reuters and CoinDesk historical selloff already covered. No new high-impact directional change verified. Retain elevated caution given continuing wide range and recent exceptional deleveraging. Full baseline expired, not renewed. Independent BTCUSD, live liquidations, yields, DXY, on-chain and comprehensive regulatory/security coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796738463|1796743863|1796738319|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 14:01 GMT check. New official BLS 13:30 GMT revised Q3 productivity +4.9% annualized versus +3.6% preliminary and Reuters consensus +4.5%; unit labor costs -2.0% versus -0.7% preliminary. Lower cost pressure potentially supportive but stronger output and expected Fed tightening leave mixed implications; no verified cross-asset reaction or high-impact directional override. New full baseline neutral/medium, elevated caution retained for recent liquidation stress and Fed/CPI risk. Farside Dec 7 partial +$214m unchanged, one fund pending. Kraken 12:31 UTC ETH withdrawal delays explicitly other chains unaffected; no systemic BTC escalation established. Coinbase status reviewed. Binance ticker inaccessible; current BTCUSD, DXY, yields, liquidations, funding, on-chain and comprehensive regulatory coverage unverified. No CPI reschedule established. M5 closed-candle confirmation and false-break risk; no live indicator readings. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance spot ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
-      "published_utc": null
+      "title": "BLS revised productivity and costs",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+      "published_utc": 1796736600
     },
     {
-      "title": "Binance funding history",
-      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
+      "title": "Reuters productivity revision",
+      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
       "published_utc": null
     },
     {
@@ -18,19 +18,14 @@
       "published_utc": null
     },
     {
-      "title": "Barron's Bitcoin recovery",
-      "url": "https://www.barrons.com/articles/bitcoin-price-crypto-xrp-selloff-49e4e7a5",
-      "published_utc": null
+      "title": "Kraken status",
+      "url": "https://status.kraken.com/",
+      "published_utc": 1796733060
     },
     {
-      "title": "Reuters existing encryption concerns",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "title": "Coinbase status",
+      "url": "https://status.coinbase.com/",
       "published_utc": null
-    },
-    {
-      "title": "CoinDesk historical liquidations",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "published_utc": 1796662020
     }
   ],
   "events": []
