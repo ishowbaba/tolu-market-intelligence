@@ -1,10 +1,15 @@
 {
-  "wire": "TMI2H|BTCUSD|1796716955|1796722355|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 08:02:35 GMT check. Reuters latest global markets coverage shows Asian shares and USD edging higher, BTC subdued; no verified new high-impact directional catalyst relative to baseline. Farside Dec 7 net reported +214m unchanged, one fund blank; exact update time unknown. Binance BTCUSDT 47582.99, rolling high 48766.96 low 46066.66, volume 39346.50 BTC, observation 1796716968012 ms UTC; snapshot predates check and is not a live quote. Retain elevated caution given recent exceptional volatility and unresolved encryption risk; no new directional override. Baseline expired; heartbeat does not renew it. Fresh derivatives, independent BTCUSD, yields, exchange status, on-chain and official regulatory/calendar coverage incomplete; exact news update times unverified. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796723255|1796728655|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 check: Binance BTCUSDT 47803.86 at 1796723254013 ms UTC, rolling high 48266.67 low 46066.66, volume 36827.02107 BTC; funding 0.002549% at 1796716800 UTC, not extreme. Farside Dec 7 partial net +214m unchanged. Reuters reiterates existing macro/security risks. Historical exchange transfers reported by Stocktwits are not verified sales or fresh transfers. No verified material new directional change; retain caution given continuing roughly 4.8% rolling range and recent exceptional volatility. Full baseline expired, not renewed. Independent BTCUSD, current liquidations, yields, DXY, official regulatory and exchange security coverage incomplete; precise news publication times not established. Hourly not continuous.",
   "sources": [
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "published_utc": null
+    },
+    {
+      "title": "Binance funding history",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
       "published_utc": null
     },
     {
@@ -13,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "Binance spot ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
       "published_utc": null
     }
   ],
