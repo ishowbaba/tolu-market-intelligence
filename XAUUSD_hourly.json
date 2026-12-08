@@ -1,30 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796739423|1796744823|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Check 14:17:03 GMT (supplied check time). BLS confirms scheduled 13:30 GMT revised productivity and costs; current PDF search excerpt identifies revised tables but actual figures and consensus surprise not verified. BEA schedule confirms October trade release at 13:30 GMT but retrieved data page still shows September. No verified material new high-impact directional evidence. Gold coverage from Business Times updated 13:22 Singapore time (05:22 GMT), outside freshness window. CPI remains scheduled Dec 10 13:30 GMT per BLS calendar. Live XAUUSD, DXY, nominal/real yields, Fed/Treasury/CME, ETF and geopolitical coverage incomplete. Baseline expired; heartbeat does not renew it. No live indicator readings. NORMAL means no newly verified exceptional warning, not proof of calm.",
+  "wire": "TMI2H|XAUUSD|1796742505|1796747905|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Check 15:08:25 GMT supplied check time. Reuters reports modest gold gains and unchanged broad Fed hike expectations; exact update time and independent market reactions unverified. Scheduled 13:30 GMT productivity and trade releases now indexed by Reuters/BLS/BEA, but actual figures and consensus surprises not verified from retrieved excerpts. No verified material directional change. CPI calendar updated Dec 7 still lists Dec 10 13:30 GMT. Coverage incomplete for Fed/Treasury/CME, ETF, geopolitics and live XAUUSD/DXY/nominal and real yields. Expired baseline not renewed. NORMAL is not proof of calm. No live indicator readings.",
   "sources": [
     {
-      "title": "BLS productivity PDF",
+      "title": "Reuters gold",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS productivity",
       "url": "https://www.bls.gov/news.release/pdf/prod2.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "BEA October trade",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
       "published_utc": null
     },
     {
       "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA release schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "BEA trade data",
-      "url": "https://www.bea.gov/data/intl-trade-investment/international-trade-goods-and-services",
-      "published_utc": null
-    },
-    {
-      "title": "Business Times gold coverage",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-steady-investors-await-fed-decision",
       "published_utc": null
     }
   ],
