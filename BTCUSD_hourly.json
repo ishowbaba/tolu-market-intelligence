@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796689600|1796695000|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 check: Binance BTCUSDT 47218.64, down 1.58% from previous 47975.89; rolling high 48766.96 low 45867.57 volume 47861.22 BTC. Existing 6.32% range supports elevated caution. Reuters and CoinDesk repeat prior security and weekend liquidation developments; Farside Dec 7 flows unreported, not zero. Reviewed exchange status notices do not establish new systemic disruption. No verified new high-impact directional catalyst. Full baseline expired; heartbeat does not renew it. PUB uses exchange observation time, not independently verified completion time. Independent BTCUSD, fresh derivatives, macro, on-chain and regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796693157|1796698557|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 01:25 GMT check: Binance BTCUSDT 46897.73 at exchange timestamp 1796693163012, down 0.68% versus previous 47218.64; rolling high 48766.96 low 45978.90 volume 47798.96 BTC, range 6.06% of low. Existing exceptional volatility persists. Reuters and CoinDesk repeat prior encryption and deleveraging concerns; Farside Dec 7 flows unreported; reviewed exchange notices concern token migrations. No verified new high-impact directional catalyst in reviewed sources. Baseline expired; heartbeat does not renew it. Independent BTCUSD, fresh derivatives, macro, regulatory and on-chain coverage incomplete; exact fresh news timestamps unavailable. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -8,14 +8,14 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Bitcoin",
+      "title": "Reuters",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
-      "title": "CoinDesk weekend liquidations",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "published_utc": 1796662020
+      "title": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "published_utc": 1796643660
     },
     {
       "title": "Coinbase status",
