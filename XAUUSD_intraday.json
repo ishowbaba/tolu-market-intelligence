@@ -1,15 +1,30 @@
 {
-  "wire": "TMI2D|XAUUSD|1796749312|1796763600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796914800|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "8 Dec 2026 16:57 GMT manual recovery full gold briefing. NEUTRAL / MEDIUM; elevated caution ahead of FOMC and CPI. Reuters reports spot gold little changed at $3775.95 at 16:34 GMT, versus prior-session high $3822.83; February futures up 0.4% at $3800.50. Reuters cites CME pricing of 95% for a quarter-point hike and 5% for a half-point hike, not independently live verified. Higher rates can weigh on bullion but weak November employment and uncertainty over the 2027 policy path offset; no confirmed directional consensus. Kitco separately reports early US gold weakness ahead of Fed. Latest DXY, nominal and real yields, ETF flows and live MT4 readings not independently verified. No directional trade authorisation on neutral: pause new scalps and trend entries under v2.13 rules until a valid directional update; manage existing positions normally. BLS official CPI calendar freshly checked: Dec 10 13:30 GMT, hard entry lock 13:00–14:30 GMT. Fed official calendar: Dec 9 19:00 decision and 19:30 press conference, advisory WATCH. CPI coverage through Dec 10 15:00 GMT; other global calendar coverage not exhaustive. For subsequent directional reassessment, a sustained recovery above prior high or a confirmed breakdown with corroborating dollar/yields may support a bias change; no forecast or live order signal. Older hourly baseline superseded by this new report. Republished 8 Dec 17:01:52 GMT solely to correct calendar horizon to within the EA's 48-hour validation limit; research assessment remains from 16:57 GMT, original expiry unchanged.",
+  "wire": "TMI2D|XAUUSD|1796759963|1796803200|NEUTRAL|MEDIUM|CPI_VERIFIED|1796914800|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "8 December 2026 19:59 GMT evening assessment: mixed/neutral, medium confidence, elevated caution ahead of FOMC and CPI. No material directional reversal from the previous neutral baseline. Fresh Reuters global markets reporting today describes a firmer dollar (DXY 104.69) alongside easing 10-year nominal yields (4.985%) following stronger revised productivity; US equities edged higher while European stocks slipped. These are reported session observations, not live closing quotes. Earlier Reuters dollar report at 12:45 GMT showed DXY 104.88, near a 21-month high, reflecting defensive demand. Dollar strength and expected tightening weigh on gold, but easing yields and weak November employment offset. Reuters gold report today describes modest spot weakness after Monday's three-week high; exact evening spot quote not independently verified. Reuters morning report at 05:36 GMT cited CME pricing of 95% for a quarter-point hike and 5% for a half-point hike; not independently refreshed. It also reported continued Chinese official gold purchases in November and easing near-term household inflation expectations after Middle East disruptions; structural support, not an M5 trigger. Revised productivity today was stronger according to Reuters; exact actual/consensus and trade balance not independently confirmed, so omitted. No verified fresh real yield, two-year yield, ETF flow, CFTC positioning or new geopolitical/fiscal/banking shock; absence of verification is not absence of news. FOMC decision Dec 9 19:00 GMT and press conference 19:30 GMT officially confirmed; a hawkish surprise or higher 2027 path could lift USD/real yields and pressure gold, dovish guidance could reverse that. BLS CPI Dec 10 13:30 GMT freshly verified, hard lock 13:00-14:30 GMT; retain existing coverage through Dec 10 15:00 GMT. No other high-impact event independently confirmed; broader global calendar incomplete. M5 advisory only: no live ARC readings; wait for closed candle rejection and M15/H1 alignment, avoid countertrend reversals during confirmed trends and unstable spreads near releases. Bullish reassessment requires sustained dollar/yield weakness with gold confirmation; bearish reassessment requires renewed dollar/real-yield strength and confirmed gold weakness. Non-CPI events advisory only, no blanket block. Overnight watch dollar, yields, risk appetite and broker rollover spreads.",
   "sources": [
     {
-      "title": "Reuters gold 16:34 GMT observation",
+      "title": "Reuters global markets December 8",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar report 12:45 GMT",
+      "url": "https://uk.marketscreener.com/news/dollar-near-21-month-high-as-risk-appetite-stays-fragile-fed-awaited-ce7850dad880f624",
+      "published_utc": "2026-12-08T12:45:00Z"
+    },
+    {
+      "title": "Reuters gold report December 8",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "Kitco AM gold report",
-      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
+      "title": "Reuters morning gold report 05:36 GMT",
+      "url": "https://uk.marketscreener.com/news/gold-subdued-as-markets-await-fed-decision-ce7851d3d18af524",
+      "published_utc": "2026-12-08T05:36:00Z"
+    },
+    {
+      "title": "Reuters productivity revision",
+      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
       "published_utc": null
     },
     {
