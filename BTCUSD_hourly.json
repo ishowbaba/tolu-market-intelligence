@@ -1,19 +1,19 @@
 {
-  "wire": "TMI2H|BTCUSD|1796764699|1796770099|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "8 Dec 2026 21:18:19 GMT supplied check time. Blockmetric 20:58 UTC snapshot BTC $47,469 versus previous $47,662 (-0.40%), range $46,205–48,118 unchanged. Tracked liquidations $99.4m versus $99.1m, 61% longs; 20:00 hour $236k longs and $111k shorts. OI $10.6bn down 3% on day; Hyperliquid funding returned to +3.1% APR from -16.4%, easing venue-specific short positioning warning; not independent global confirmation. CVD +$188m. No material directional reversal established. Retain elevated caution from earlier exceptional deleveraging and imminent Fed decision risk, not from routine funding normalization. News search returned previously covered analyst disagreement and Fed anticipation; no fresh high-impact headline verified. BLS calendar accessed but CPI row not independently reverified. No confirmed immediate catalyst; incomplete coverage of official macro, ETF flows, exchange security, regulatory, on-chain, independent spot, DXY and yields. M5 closed candle and retest confirmation, beware false breaks and abnormal spreads. No live ARC readings. Hourly not continuous. Timestamp supplied run time, not measured completion.",
+  "wire": "TMI2H|BTCUSD|1796767541|1796772941|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "8 Dec 2026 22:05:41 GMT supplied check time (completion time not independently measured). Blockmetric 21:29 UTC snapshot BTC $47,453 versus 20:58 $47,469 (-0.034%); range unchanged $46,205–48,118. Tracked liquidations $99.5m versus $99.4m, 61% longs; OI $10.6bn down 3% on day; Hyperliquid funding +10.2% APR versus +3.1%; CVD +$197m. No material new directional change established in retrieved evidence. Retain elevated caution for earlier exceptional deleveraging and pending Fed decision, not routine funding changes. Reuters video today addresses existing encryption concerns, exact publication time not verified; no new compromise established. Search also surfaced retrospective liquidation reporting, not fresh event. Baseline expired at 21:00 GMT; heartbeat does not renew it. Independent spot, ETF flows, DXY, yields, regulatory, exchange status, on-chain and official calendar coverage incomplete; CPI row not independently reverified. No immediate catalyst confirmed. M5 closed-candle/retest confirmation and abnormal spread awareness; no live ARC readings. Hourly checks not continuous.",
   "sources": [
     {
-      "title": "Blockmetric 20:58 UTC snapshot",
+      "title": "Blockmetric 21:29 UTC snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "The Block analyst outlook",
-      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-      "published_utc": 1796735400
+      "title": "Reuters Inside ETFs video",
+      "url": "https://www.reuters.com/video/watch/idRW407608122026RP1/",
+      "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS December calendar (accessed, row not verified)",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
