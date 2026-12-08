@@ -1,20 +1,10 @@
 {
-  "wire": "TMI2H|XAUUSD|1796747175|1796752575|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Check 16:26:15 GMT supplied run time. Reuters reports revised Q3 productivity 4.9% versus 4.5% expected and unit labor costs -2.0% versus initial -0.7%; scheduled 13:30 GMT release outside freshness window. Kitco reports early US gold weakness despite easing labor costs, consistent with existing Fed tightening concerns; exact timezone of article timestamp and independently verified current market reactions unavailable. Reuters reports new Iran shipping sanctions today, but exact timing, official corroboration and material incremental supply impact not established. No verified high-impact override or exceptional new caution. CPI remains listed Dec 10 13:30 GMT. Incomplete fresh coverage of Fed, Treasury, CME, ETF, trade figures, geopolitics and live XAUUSD/DXY/nominal and real yields. Expired baseline not renewed. NORMAL is not proof of calm. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796750811|1796756211|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "17:26:51 GMT check (supplied check timestamp). New full baseline NEUTRAL/MEDIUM supersedes old hourly assessment. Reuters gold coverage repeats the baseline observation and Fed expectations; Iran sanctions already covered in preceding hourly check. WSJ settlement report lacks verified observation/publication timing for this window and does not establish a new directional change. Fed recent postings show no new policy announcement. BLS CPI schedule accessed but exact entry not independently reverified this run. No sufficiently fresh corroborated high-impact evidence; NO_DATA rather than NONE. Existing full-report elevated FOMC/CPI caution retained, not a new warning. Live spot, DXY, nominal/real yields, Treasury, BEA, CME and ETF coverage incomplete; no live indicator readings. Calendar unchanged.",
   "sources": [
     {
-      "title": "Reuters productivity revision",
-      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "BLS productivity release",
-      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
-      "published_utc": 1796736600
-    },
-    {
-      "title": "Kitco gold report",
-      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
+      "title": "Reuters gold",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
     {
@@ -23,8 +13,18 @@
       "published_utc": null
     },
     {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "WSJ gold settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
+      "published_utc": null
+    },
+    {
+      "title": "Fed recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
   ],
