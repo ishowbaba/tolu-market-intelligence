@@ -1,10 +1,20 @@
 {
-  "wire": "TMI2H|BTCUSD|1796743819|1796749219|1796738319|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "8 Dec 15:30 GMT check (runtime clock, not independently verified completion). Binance BTCUSDT rolling ticker close 15:17:03 GMT approximately, 46716.34, 24h -0.644%, high 48266.67 low 46524.15, volume 29792.24468 BTC. Price weakness versus earlier observations but no verified causal attribution or cross-venue confirmation; no high-impact directional override established. Farside Dec 7 partial +214m unchanged, Invesco pending. Reuters productivity revision already covered; Reuters encryption concerns previously covered. Kraken dual-currency maintenance scheduled 14:00–14:15 UTC, not a verified systemic BTC disruption; Coinbase Zeta migration unrelated. Elevated caution retained for recent liquidation stress and Fed/CPI risk in baseline. No fresh confirmed CPI reschedule; official calendar not independently rechecked this run. Fresh DXY, yields, liquidations, funding, on-chain and comprehensive regulator coverage incomplete. M5 closed-candle confirmation and false-break risk; no live indicator readings. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796747191|1796752591|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "8 Dec 2026 16:26:31 GMT run clock (not independently verified completion). New full baseline BEARISH/MEDIUM at 16:04 GMT; previous hourly belongs to older baseline. Blockmetric 16:21 GMT snapshot $46,347, down 2.2% since midnight, low $46,205 versus baseline $46,526; tracked liquidations $76.3m versus $61.8m, 74% longs, OI down 3.7%, funding +11% APR Hyperliquid, taker CVD -$17.7m versus -$49.7m earlier. Provider-specific, not global; reinforces existing bearish risk but positive partial-hour taker flow cautions against assuming continuation. SEC official Dec 8 proposal on broker-dealer capital and custody rules corroborated by Reuters; proposal not final, exact release time and immediate BTC reaction unverified, no sufficient directional reversal evidence. Farside Dec 7 partial +$214m unchanged, Tuesday pending. BLS confirms CPI Dec 10 13:30 GMT unchanged. Elevated caution retained for liquidation stress and policy risk. Independent live spot, DXY, yields, exchange security, on-chain and wider regulatory coverage incomplete; no claim of absence. No additional immediate catalyst verified. M5 closed-candle confirmation, beware false breaks and abnormal spreads; no live indicator claims. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance spot rolling ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "title": "Blockmetric 16:21 GMT snapshot",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "SEC broker-dealer proposal fact sheet",
+      "url": "https://www.sec.gov/files/34-107081-fact-sheet.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters SEC proposal",
+      "url": "https://www.reuters.com/legal/government/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-2026-12-08/",
       "published_utc": null
     },
     {
@@ -13,23 +23,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters productivity revision",
-      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters existing encryption concerns",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
-      "published_utc": 1796738400
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
