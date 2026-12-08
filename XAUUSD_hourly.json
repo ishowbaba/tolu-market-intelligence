@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2H|XAUUSD|1796758352|1796763752|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "8 Dec 2026 19:32:32 GMT check-start timestamp. Reuters updated gold coverage reports spot down 0.3% at $3765.81, compared with baseline Reuters observation $3775.95; exact new quote time and independent corroboration unavailable. Fed hike pricing reported unchanged at 95% quarter-point/5% half-point; no verified material new directional evidence. Official Fed calendar confirms Dec 9 19:00 GMT decision and 19:30 press conference. Retain existing elevated scheduled-event caution; no new warning established. NO_DATA because fresh coverage incomplete: DXY, nominal/real yields, Treasury/BEA/CME/ETF and geopolitical developments not independently verified; CPI calendar accessed but exact date not reverified in this run. Baseline NEUTRAL/MEDIUM unchanged, calendar untouched. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796761496|1796766896|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "8 December 2026 20:24:56 GMT check-start. New full baseline NEUTRAL/MEDIUM supersedes prior hourly baseline. Reuters gold coverage repeats previously reported weakness and Fed hike expectations; no independently timestamped new high-impact directional evidence within the last 90 minutes. NO_DATA due to incomplete fresh coverage, not a confirmed absence of developments. DXY, nominal and real yields, ETF flows, Treasury, BEA, CME and geopolitical updates not independently verified. Retain elevated caution ahead of scheduled FOMC decision Dec 9 19:00 GMT and press conference 19:30 GMT, confirmed on official Fed calendar. CPI schedule accessed but exact date not independently reconfirmed in this check; full calendar untouched. No live indicator readings.",
   "sources": [
     {
-      "title": "Reuters gold update",
+      "title": "Reuters gold coverage December 8",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
