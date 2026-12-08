@@ -1,10 +1,15 @@
 {
-  "wire": "TMI2H|BTCUSD|1796697377|1796702777|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 02:36 GMT check: Binance BTCUSDT 47384.92 at 1796697377006, +1.04% versus prior 46897.73; rolling high 48766.96 low 46066.66 volume 47677.459 BTC, range 5.86% of low. Existing elevated volatility persists. Farside now shows partial Dec 7 ETF inflows $343.8m (FBTC $340.4m, HODL $3.4m); other funds unreported, final net and exact update time unverified, no directional override on incomplete figures. Reuters repeats existing encryption concerns; exchange status notices concern existing migrations. Baseline expired; heartbeat does not renew it. Independent BTCUSD, fresh derivatives, macro, regulatory and on-chain coverage incomplete. PUB uses exchange observation time. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796701702|1796707102|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 03:48 GMT: RBA officially held 4.85%, matching Reuters expectation; restrictive policy remains, no material BTC directional surprise established. Reuters reports continued Asian risk-off, BTC $46801.20 down 1.89%, US 10y 4.987%, DXY flat; exact observation and publication times unverified. Binance BTCUSDT 47146.50 at 1796701693003, down 0.50% versus previous 47384.92; rolling high 48766.96 low 46066.66 volume 46714.89813 BTC, range 5.86% of low supports existing elevated caution following exceptional selloff. Farside partial Dec 7 net remains +343.8m, incomplete. No high-impact directional change established. Baseline expired; heartbeat does not renew it. Independent timestamped BTCUSD, derivatives, real yields, on-chain and comprehensive regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance spot ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "title": "RBA decision",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Asian markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
       "published_utc": null
     },
     {
@@ -13,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
       "published_utc": null
     },
     {
