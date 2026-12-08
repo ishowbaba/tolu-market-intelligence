@@ -1,24 +1,19 @@
 {
-  "wire": "TMI2H|XAUUSD|1796703365|1796708765|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "RBA held cash rate at 4.85% as expected at scheduled 03:30 GMT decision; no verified material gold directional surprise. Reuters Asian gold coverage reiterates existing Fed hike expectations; syndicated publication 01:55 GMT outside 90-minute window. Fed postings unchanged. Live gold, DXY and yields unverified; wider Treasury, BEA, CME, ETF and geopolitical coverage incomplete. Expired baseline not renewed. RBA press conference scheduled 04:30 GMT. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796706623|1796712023|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters Asian markets reports expected Fed hike and RBA hold; gold broadly steady, no verified high-impact incremental surprise. Exact wire update times and independent live gold, DXY and yields unverified; RBA press conference details and wider Treasury, BEA, CME, ETF and geopolitical coverage incomplete. Fed postings unchanged. Expired baseline not renewed. PUB supplied check time.",
   "sources": [
     {
-      "title": "RBA monetary policy decision",
-      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-      "published_utc": 1796700600
-    },
-    {
-      "title": "Reuters FX expectations",
-      "url": "https://www.reuters.com/world/africa/aussie-dollar-slips-ahead-rba-decision-fed-meeting-looms-2026-12-08/",
+      "title": "Reuters Asian markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "Reuters gold via Business Times",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-steady-investors-await-fed-decision",
-      "published_utc": 1796694900
+      "title": "Reuters gold",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "published_utc": null
     },
     {
-      "title": "Fed recent postings",
+      "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     }
