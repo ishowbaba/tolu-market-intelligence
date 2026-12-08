@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796701702|1796707102|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 03:48 GMT: RBA officially held 4.85%, matching Reuters expectation; restrictive policy remains, no material BTC directional surprise established. Reuters reports continued Asian risk-off, BTC $46801.20 down 1.89%, US 10y 4.987%, DXY flat; exact observation and publication times unverified. Binance BTCUSDT 47146.50 at 1796701693003, down 0.50% versus previous 47384.92; rolling high 48766.96 low 46066.66 volume 46714.89813 BTC, range 5.86% of low supports existing elevated caution following exceptional selloff. Farside partial Dec 7 net remains +343.8m, incomplete. No high-impact directional change established. Baseline expired; heartbeat does not renew it. Independent timestamped BTCUSD, derivatives, real yields, on-chain and comprehensive regulatory coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796707546|1796712946|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 05:25:46 GMT check: Binance BTCUSDT 47394.92 at 1796707541008, +0.53% versus prior 47146.50; rolling high 48766.96 low 46066.66 volume 44421.88979 BTC; 5.86% range supports continuing elevated caution. Farside Dec 7 partial net inflow now +214m versus +343.8m previously; IBIT -119.6m, FBTC +340.4m, ARKB +30m, MSBT -40.2m, HODL +3.4m; two funds unreported, publication time unknown. Reuters reports modest Asian equity recovery, continued crypto weakness, exact quote times unverified. SEC Dec 7 Empery filing confirms sale of all BTC, but timing and size of sales and fresh market impact not verified; not a new live sale. No material new directional override established. Fed decision Dec 9 19:00 GMT; BLS CPI Dec 10 13:30 GMT unchanged. Baseline expired; heartbeat does not renew it. Coverage incomplete for live derivatives, independent BTCUSD, yields, DXY, on-chain and comprehensive exchange/regulatory checks. Hourly not continuous.",
   "sources": [
     {
-      "title": "RBA decision",
-      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Asian markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
       "published_utc": null
     },
     {
@@ -18,8 +13,18 @@
       "published_utc": null
     },
     {
-      "title": "Binance spot ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
@@ -30,6 +35,11 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Empery SEC filing dated Dec 7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/empery_8k.htm",
       "published_utc": null
     }
   ],
