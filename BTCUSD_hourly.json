@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796710046|1796715446|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 06:07:26 GMT check. Binance BTCUSDT 47567.60 at 1796710038004, +0.36% versus previous 47394.92; rolling high 48766.96 low 46066.66 volume 43357.89455 BTC. Existing 5.86% high/low range corroborates elevated caution, not a new directional catalyst. Latest settled Binance USD-M BTCUSDT funding -0.000416% at 1796688000000, near zero, not extreme. Farside Dec 7 partial +214m unchanged, two funds unreported. Reuters and CoinDesk coverage reiterates known encryption risks and weekend deleveraging; no newly verified high-impact override in reviewed evidence. Exchange status pages show previously known token migrations. Baseline expired; heartbeat does not renew it. Fresh independent BTCUSD, DXY, yields, live liquidations, on-chain and comprehensive official regulatory/calendar coverage incomplete; exact news publication times within 90 minutes not established. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796716955|1796722355|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 08:02:35 GMT check. Reuters latest global markets coverage shows Asian shares and USD edging higher, BTC subdued; no verified new high-impact directional catalyst relative to baseline. Farside Dec 7 net reported +214m unchanged, one fund blank; exact update time unknown. Binance BTCUSDT 47582.99, rolling high 48766.96 low 46066.66, volume 39346.50 BTC, observation 1796716968012 ms UTC; snapshot predates check and is not a live quote. Retain elevated caution given recent exceptional volatility and unresolved encryption risk; no new directional override. Baseline expired; heartbeat does not renew it. Fresh derivatives, independent BTCUSD, yields, exchange status, on-chain and official regulatory/calendar coverage incomplete; exact news update times unverified. Hourly not continuous.",
   "sources": [
     {
-      "title": "Binance spot ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
-      "published_utc": null
-    },
-    {
-      "title": "Binance settled funding",
-      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
       "published_utc": null
     },
     {
@@ -18,23 +13,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk historical liquidations",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
-      "published_utc": null
-    },
-    {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
       "published_utc": null
     }
   ],
