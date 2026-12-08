@@ -1,87 +1,64 @@
 {
-  "wire": "TMI2D|BTCUSD|1796659077|1796677200|NEUTRAL|MEDIUM|CPI_VERIFIED|1796745600|1796700600,WATCH,HIGH: RBA rate decision;1796704200,WATCH,HIGH: RBA press conference|ELEVATED",
-  "summary": "Dec 7 fresh research: Reuters BTC $47600 up 2.3% reported, exact quote time unavailable; AP US session reports BTC near $46000, Nasdaq -1.3%, S&P -0.6%, 10y 5.02%, exact observation times unavailable. Recovery losing momentum versus midday reported $48450. Strategy filing mirror and The Block report 500 BTC bought Nov 30-Dec 6 for $24.1m; not a live purchase. Reuters reports Abu Dhabi regulator reviewing Binance governance and outsourcing following October hack, not a new hack. CoinDesk 11:41 UTC reports BTC coin-denominated OI -2.9% while USD OI +2.9%, negative funding and one-week implied vol about 95%; Blockmetric 11:32 UTC six-venue liquidations $119m, shorts $89.9m, three-venue USD OI $11.1bn. Farside Friday outflow $535.7m, Monday unreported. Reuters and CoinDesk expect Fed hike, AP conflicting cut claim excluded from directional inference. Mixed medium confidence, elevated caution due to violent recovery and reversal risk, security review and weak tech. BLS freshly verified CPI Dec 10 13:30 UTC outside horizon; coverage extended through Dec 8 16:00 UTC. RBA events verified, advisory only. Other calendars not exhaustive. No live chart or order signal.",
+  "wire": "TMI2D|BTCUSD|1796738319|1796749200|NEUTRAL|MEDIUM|CPI_VERIFIED|1796911080|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "Dec 8 fresh research: Farside Dec 7 preliminary net inflow $214m, Fidelity +340.4m and BlackRock -119.6m; one issuer pending. Prior Friday -535.7m. Reuters 02:08 UTC update BTC $47389.62 down 0.7%, DXY 104.60, US 10y 4.9794%, CME-derived 93.6% probability of 25bp hike; historical snapshot not live. Blockmetric 05:58 UTC BTC $47545, seven-venue liquidations $25.5m, 64% longs, three-venue OI $10.8bn down 1.8%, Hyperliquid funding +11% APR. RBA held 4.85% as expected. Mixed evidence: ETF improvement versus restrictive Fed outlook and fragile recovery. Elevated caution due to recent liquidation stress and imminent Fed/CPI. Official BLS calendar confirms Dec 10 CPI 13:30 UTC; Fed Dec 9 19:00 and 19:30 UTC advisory only. Calendar extended to include known CPI within 48h; no other high-impact events verified in checked calendars, not exhaustive. No live chart or order signal.",
   "sources": [
     {
-      "title": "Reuters BTC",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Binance regulatory review",
-      "url": "https://www.reuters.com/legal/government/binances-chief-regulator-says-it-is-reviewing-exchanges-governance-outsourcing-2026-12-07/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk derivatives",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-      "published_utc": 1796643660
-    },
-    {
-      "title": "Blockmetric 11:32 UTC snapshot",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "Strategy filing mirror",
-      "url": "https://www.secinfo.com/d14D5a.NetFe.htm",
-      "published_utc": null
-    },
-    {
-      "title": "The Block Strategy purchase",
-      "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-      "published_utc": 1796648940
-    },
-    {
-      "title": "Farside",
+      "title": "Farside ETF flows",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/",
+      "title": "Reuters FX and BTC",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
+      "published_utc": 1796695680
+    },
+    {
+      "title": "Blockmetric 05:58 UTC snapshot",
+      "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "AP US equities",
-      "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+      "title": "RBA outcome report",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/australias-central-bank-keeps-policy-restrictive-markets-eye-earlier-easing",
       "published_utc": null
     },
     {
-      "title": "BLS",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Fed",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BEA",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "RBA",
-      "url": "https://www.rba.gov.au/schedules-events/calendar/",
-      "published_utc": null
+      "title": "The Block analyst divergence",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+      "published_utc": 1796735400
     }
   ],
   "events": [
     {
-      "title": "HIGH: RBA rate decision",
-      "time_utc": 1796700600,
+      "title": "HIGH: FOMC decision",
+      "time_utc": 1796842800,
       "kind": "WATCH",
       "impact": "high",
-      "source": "https://www.rba.gov.au/schedules-events/calendar/"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-      "title": "HIGH: RBA press conference",
-      "time_utc": 1796704200,
+      "title": "HIGH: FOMC press conference",
+      "time_utc": 1796844600,
       "kind": "WATCH",
       "impact": "high",
-      "source": "https://www.rba.gov.au/schedules-events/calendar/"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "title": "US CPI",
+      "time_utc": 1796909400,
+      "kind": "CPI",
+      "impact": "high",
+      "source": "https://www.bls.gov/schedule/2026/12_sched.htm"
     }
   ]
 }
