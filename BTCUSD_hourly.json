@@ -1,20 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796747191|1796752591|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "8 Dec 2026 16:26:31 GMT run clock (not independently verified completion). New full baseline BEARISH/MEDIUM at 16:04 GMT; previous hourly belongs to older baseline. Blockmetric 16:21 GMT snapshot $46,347, down 2.2% since midnight, low $46,205 versus baseline $46,526; tracked liquidations $76.3m versus $61.8m, 74% longs, OI down 3.7%, funding +11% APR Hyperliquid, taker CVD -$17.7m versus -$49.7m earlier. Provider-specific, not global; reinforces existing bearish risk but positive partial-hour taker flow cautions against assuming continuation. SEC official Dec 8 proposal on broker-dealer capital and custody rules corroborated by Reuters; proposal not final, exact release time and immediate BTC reaction unverified, no sufficient directional reversal evidence. Farside Dec 7 partial +$214m unchanged, Tuesday pending. BLS confirms CPI Dec 10 13:30 GMT unchanged. Elevated caution retained for liquidation stress and policy risk. Independent live spot, DXY, yields, exchange security, on-chain and wider regulatory coverage incomplete; no claim of absence. No additional immediate catalyst verified. M5 closed-candle confirmation, beware false breaks and abnormal spreads; no live indicator claims. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796751671|1796757071|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "8 Dec 2026 17:41:11 GMT verified check clock. Blockmetric 17:21 GMT snapshot BTC $46,471, down 2% since midnight, versus $46,347 at prior check; session low unchanged $46,205. Tracked liquidations $80.2m versus $76.3m, 74% longs; OI down 3% to $10.6bn, Hyperliquid funding +11% APR; taker CVD +$130m and partial 17:00 hour +$92.3m, indicating rebound pressure but not verified spot-led reversal. Provider-specific figures, not global. No material directional change to bearish medium baseline established; retain elevated caution for liquidation stress and Fed risk. Farside Dec 7 $214m now all cells populated, Dec 8 pending, not zero; conflicting earlier tracker totals not reconciled. BLS CPI Dec 10 13:30 GMT unchanged. Reuters Dec 7 security concerns already covered. Independent spot, DXY, yields, exchange security, on-chain and comprehensive regulatory coverage incomplete; no new immediate catalyst verified. M5 closed candles and retest confirmation, beware false breaks and abnormal spreads; no live indicator claims. Hourly not continuous.",
   "sources": [
     {
-      "title": "Blockmetric 16:21 GMT snapshot",
+      "title": "Blockmetric 17:21 GMT snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "SEC broker-dealer proposal fact sheet",
-      "url": "https://www.sec.gov/files/34-107081-fact-sheet.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters SEC proposal",
-      "url": "https://www.reuters.com/legal/government/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-2026-12-08/",
       "published_utc": null
     },
     {
@@ -25,6 +15,11 @@
     {
       "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters prior security coverage",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     }
   ],
