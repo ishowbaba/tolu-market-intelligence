@@ -1,20 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796697684|1796703084|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters Asian gold coverage indicates steady gold ahead of Fed decision, but exact publication time and independent live reactions not verified; no established high-impact directional delta. Fed postings show Dec 7 consumer credit. RBA decision 03:30 GMT and press conference 04:30 GMT already scheduled, not new surprises. Baseline expired; no renewal. Treasury, BEA, CME, ETF and geopolitical coverage incomplete. PUB supplied check time.",
+  "wire": "TMI2H|XAUUSD|1796700120|1796705520|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Search returned mostly stale Reuters coverage; Dec 7 China reserve headline lacks verified publication time and corroboration in freshness window. Fed recent postings unchanged (Dec 7 consumer credit). No verified high-impact delta; live gold, dollar and yields unverified. Baseline expired; no renewal. Treasury, BEA, CME, ETF, geopolitical and CPI schedule detail coverage incomplete. PUB supplied check time.",
   "sources": [
     {
-      "title": "Reuters Asian gold",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "title": "Reuters China gold reserves",
+      "url": "https://www.reuters.com/markets/asia/china-set-become-third-largest-country-holder-official-gold-reserves-2026-12-07/",
       "published_utc": null
     },
     {
       "title": "Federal Reserve recent postings",
       "url": "https://www.federalreserve.gov/recentpostings.htm",
-      "published_utc": null
-    },
-    {
-      "title": "RBA calendar",
-      "url": "https://www.rba.gov.au/coming-up/",
       "published_utc": null
     },
     {
