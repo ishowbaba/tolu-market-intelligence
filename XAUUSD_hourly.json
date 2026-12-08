@@ -1,24 +1,29 @@
 {
-  "wire": "TMI2H|XAUUSD|1796742505|1796747905|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Check 15:08:25 GMT supplied check time. Reuters reports modest gold gains and unchanged broad Fed hike expectations; exact update time and independent market reactions unverified. Scheduled 13:30 GMT productivity and trade releases now indexed by Reuters/BLS/BEA, but actual figures and consensus surprises not verified from retrieved excerpts. No verified material directional change. CPI calendar updated Dec 7 still lists Dec 10 13:30 GMT. Coverage incomplete for Fed/Treasury/CME, ETF, geopolitics and live XAUUSD/DXY/nominal and real yields. Expired baseline not renewed. NORMAL is not proof of calm. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796747175|1796752575|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Check 16:26:15 GMT supplied run time. Reuters reports revised Q3 productivity 4.9% versus 4.5% expected and unit labor costs -2.0% versus initial -0.7%; scheduled 13:30 GMT release outside freshness window. Kitco reports early US gold weakness despite easing labor costs, consistent with existing Fed tightening concerns; exact timezone of article timestamp and independently verified current market reactions unavailable. Reuters reports new Iran shipping sanctions today, but exact timing, official corroboration and material incremental supply impact not established. No verified high-impact override or exceptional new caution. CPI remains listed Dec 10 13:30 GMT. Incomplete fresh coverage of Fed, Treasury, CME, ETF, trade figures, geopolitics and live XAUUSD/DXY/nominal and real yields. Expired baseline not renewed. NORMAL is not proof of calm. No live indicator readings.",
   "sources": [
     {
-      "title": "Reuters gold",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "title": "Reuters productivity revision",
+      "url": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "BLS productivity",
-      "url": "https://www.bls.gov/news.release/pdf/prod2.pdf",
+      "title": "BLS productivity release",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+      "published_utc": 1796736600
+    },
+    {
+      "title": "Kitco gold report",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
       "published_utc": null
     },
     {
-      "title": "BEA October trade",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "title": "Reuters Iran sanctions",
+      "url": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
