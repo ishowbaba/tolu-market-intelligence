@@ -1,10 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796761496|1796766896|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "8 December 2026 20:24:56 GMT check-start. New full baseline NEUTRAL/MEDIUM supersedes prior hourly baseline. Reuters gold coverage repeats previously reported weakness and Fed hike expectations; no independently timestamped new high-impact directional evidence within the last 90 minutes. NO_DATA due to incomplete fresh coverage, not a confirmed absence of developments. DXY, nominal and real yields, ETF flows, Treasury, BEA, CME and geopolitical updates not independently verified. Retain elevated caution ahead of scheduled FOMC decision Dec 9 19:00 GMT and press conference 19:30 GMT, confirmed on official Fed calendar. CPI schedule accessed but exact date not independently reconfirmed in this check; full calendar untouched. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796764166|1796769566|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "8 December 2026 21:09:26 GMT check start. Reuters gold report repeats pre-Fed weakness and rate-hike expectations already in neutral/medium baseline; Iran shipping sanctions previously covered. Reuters oil settlement reports modest gains on existing Middle East supply concerns, insufficient to establish a new gold directional shock. Exact article update times within 90 minutes and independent XAUUSD/DXY/nominal and real yield reactions not verified. Treasury, BEA, CME, ETF and broader geopolitical coverage incomplete. NO_DATA rather than NONE; no established override for this baseline. Retain elevated caution: official Fed calendar confirms Dec 9 decision 19:00 GMT and press conference 19:30 GMT. BLS CPI page accessed but exact date not independently confirmed in retrieved excerpt; calendar untouched. No live indicator readings; watch closed-candle confirmation and rollover spreads.",
   "sources": [
     {
-      "title": "Reuters gold coverage December 8",
+      "title": "Reuters gold",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters oil settlement",
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Iran sanctions",
+      "url": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
       "published_utc": null
     },
     {
