@@ -1,36 +1,36 @@
 {
-  "wire": "TMI2H|BTCUSD|1796729389|1796734789|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 11:29:49 GMT check: Farside Dec 7 partial ETF inflow remains $214m, one fund missing. Reuters Dec 7 and CoinDesk Dec 7 document existing exceptional selloff and security risk; no new escalation verified. Retain elevated caution given recent exceptional liquidation episode and upcoming Fed decision, not a fresh directional signal. Coinbase and Kraken status pages reviewed; visible incidents concern other assets/payment channels, no new systemic BTC incident established. BLS confirms CPI Dec 10 13:30 GMT and revised productivity/costs Dec 8 13:30 GMT. Binance ticker inaccessible; fresh price, funding, liquidations, yields, DXY, on-chain and comprehensive regulatory coverage incomplete. No qualifying new directional evidence in sources reviewed; full baseline expired and not renewed. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796733450|1796738850|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 12:37:30 GMT check. Binance BTCUSDT 47845.99, 24h +1.408%, high 48266.67 low 46066.66 volume 33349.20898 BTC; exchange observation 1796733464009 ms UTC. Latest settled funding +0.002549% at 1796716800 UTC, not extreme. Farside Dec 7 partial inflow $214m unchanged, one fund outstanding. Barron's Tuesday report describes modest recovery and existing encryption concerns; exact publication time unverified. Reuters and CoinDesk historical selloff already covered. No new high-impact directional change verified. Retain elevated caution given continuing wide range and recent exceptional deleveraging. Full baseline expired, not renewed. Independent BTCUSD, live liquidations, yields, DXY, on-chain and comprehensive regulatory/security coverage incomplete. Hourly not continuous.",
   "sources": [
+    {
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "published_utc": null
+    },
+    {
+      "title": "Binance funding history",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
+      "published_utc": null
+    },
     {
       "title": "Farside ETF flows",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
-      "title": "Reuters existing security risk",
+      "title": "Barron's Bitcoin recovery",
+      "url": "https://www.barrons.com/articles/bitcoin-price-crypto-xrp-selloff-49e4e7a5",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters existing encryption concerns",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
     },
     {
       "title": "CoinDesk historical liquidations",
       "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase status",
-      "url": "https://status.coinbase.com/",
-      "published_utc": null
-    },
-    {
-      "title": "Kraken status",
-      "url": "https://status.kraken.com/",
-      "published_utc": null
+      "published_utc": 1796662020
     }
   ],
   "events": []
