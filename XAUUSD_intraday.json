@@ -1,62 +1,54 @@
 {
-  "wire": "TMI2D|XAUUSD|1796626856|1796648400|BEARISH|MEDIUM|CPI_VERIFIED|1796716800|1796700600,WATCH,HIGH: RBA rate decision;1796704200,WATCH,HIGH: RBA press conference|ELEVATED",
-  "summary": "Reuters reports spot gold down 0.7% at 3764.36 at 05:22 UTC and firm dollar near yearly highs; reported FedWatch 95% quarter-point hike and 5% half-point hike. Bearish near-term tilt, medium confidence; weak US jobs and defensive demand offset. Elevated caution due to material oil supply disruption and conflicting risk channels. ICIS reports Brent up 1.3% at 02:26 UTC. H15 latest observations Dec 3, not live. CPI freshly verified through Dec 8 08:00 UTC; next CPI Dec 10 13:30 outside horizon. RBA decision and press conference advisory WATCH; no US high-impact event identified today. China reserves release time not officially confirmed. Global calendar not exhaustive. No fresh primary ETF or CFTC data. Advisory only.",
+  "wire": "TMI2D|XAUUSD|1796749020|1796763600|NEUTRAL|MEDIUM|CPI_VERIFIED|1796947140|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "8 Dec 2026 16:57 GMT manual recovery full gold briefing. NEUTRAL / MEDIUM; elevated caution ahead of FOMC and CPI. Reuters reports spot gold little changed at $3775.95 at 16:34 GMT, versus prior-session high $3822.83; February futures up 0.4% at $3800.50. Reuters cites CME pricing of 95% for a quarter-point hike and 5% for a half-point hike, not independently live verified. Higher rates can weigh on bullion but weak November employment and uncertainty over the 2027 policy path offset; no confirmed directional consensus. Kitco separately reports early US gold weakness ahead of Fed. Latest DXY, nominal and real yields, ETF flows and live MT4 readings not independently verified. No directional trade authorisation on neutral: pause new scalps and trend entries under v2.13 rules until a valid directional update; manage existing positions normally. BLS official CPI calendar freshly checked: Dec 10 13:30 GMT, hard entry lock 13:00–14:30 GMT. Fed official calendar: Dec 9 19:00 decision and 19:30 press conference, advisory WATCH. CPI coverage through Dec 10 23:59 GMT; other global calendar coverage not exhaustive. For subsequent directional reassessment, a sustained recovery above prior high or a confirmed breakdown with corroborating dollar/yields may support a bias change; no forecast or live order signal. Older hourly baseline superseded by this new report.",
   "sources": [
     {
-      "title": "Reuters gold Dec 7",
-      "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
+      "title": "Reuters gold 16:34 GMT observation",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "ICIS oil Dec 7",
-      "url": "https://www.icis.com/explore/resources/news/2026/12/07/11244752/oil-rises-on-mideast-supply-concerns-amid-shipping-incidents-houthi-saudi-tensions/",
+      "title": "Kitco AM gold report",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
       "published_utc": null
     },
     {
-      "title": "Fed H15 Dec 4",
-      "url": "https://www.federalreserve.gov/releases/h15/",
-      "published_utc": 1796418900
-    },
-    {
-      "title": "BLS CPI",
+      "title": "BLS official CPI schedule",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December",
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Fed December",
+      "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "RBA",
-      "url": "https://www.rba.gov.au/coming-up/",
       "published_utc": null
     }
   ],
   "events": [
     {
-      "title": "HIGH: RBA rate decision",
-      "time_utc": 1796700600,
+      "title": "HIGH: FOMC decision",
+      "time_utc": 1796842800,
       "kind": "WATCH",
       "impact": "high",
-      "source": "https://www.rba.gov.au/coming-up/"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
-      "title": "HIGH: RBA press conference",
-      "time_utc": 1796704200,
+      "title": "HIGH: FOMC press conference",
+      "time_utc": 1796844600,
       "kind": "WATCH",
       "impact": "high",
-      "source": "https://www.rba.gov.au/coming-up/"
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "title": "US CPI",
+      "time_utc": 1796909400,
+      "kind": "CPI",
+      "impact": "high",
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
     }
   ]
 }
