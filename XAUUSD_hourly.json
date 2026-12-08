@@ -1,15 +1,15 @@
 {
-  "wire": "TMI2H|XAUUSD|1796752213|1796757613|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "8 Dec 2026 17:50:13 GMT check timestamp. Reuters gold report repeats full baseline observation and Fed expectations; no independently timed new high-impact directional evidence. XTB commentary likewise describes pre-Fed consolidation but exact observation time unverified. BLS official CPI schedule confirms Dec 10 08:30 ET (13:30 GMT), no reschedule. Retain existing elevated FOMC/CPI caution, not a new warning. NO_DATA because fresh coverage is incomplete: independent spot, DXY, nominal/real yields, Fed/Treasury announcements, BEA, CME, ETF and geopolitical developments not comprehensively verified. No live indicator readings. Baseline NEUTRAL/MEDIUM unchanged; calendar untouched.",
+  "wire": "TMI2H|XAUUSD|1796758352|1796763752|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "8 Dec 2026 19:32:32 GMT check-start timestamp. Reuters updated gold coverage reports spot down 0.3% at $3765.81, compared with baseline Reuters observation $3775.95; exact new quote time and independent corroboration unavailable. Fed hike pricing reported unchanged at 95% quarter-point/5% half-point; no verified material new directional evidence. Official Fed calendar confirms Dec 9 19:00 GMT decision and 19:30 press conference. Retain existing elevated scheduled-event caution; no new warning established. NO_DATA because fresh coverage incomplete: DXY, nominal/real yields, Treasury/BEA/CME/ETF and geopolitical developments not independently verified; CPI calendar accessed but exact date not reverified in this run. Baseline NEUTRAL/MEDIUM unchanged, calendar untouched. No live indicator readings.",
   "sources": [
     {
-      "title": "Reuters gold",
+      "title": "Reuters gold update",
       "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
       "published_utc": null
     },
     {
-      "title": "XTB gold commentary",
-      "url": "https://www.xtb.com/int/market-analysis/news-and-research/chart-of-the-day-gold-rebounds-from-local-lows-with-the-fed-expected-to-set-further-direction-08-12-2026",
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
