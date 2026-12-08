@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796685804|1796691204|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 7 23:23 GMT check: Binance BTCUSDT 47975.89 at 23:23:21 GMT, +0.39% versus prior 47788.10; rolling high 48766.96 low 45867.57 volume 47366.16 BTC, range 6.32% of low supports existing elevated caution. Reuters repeats encryption concerns; exchange notices previously covered. Farside Dec 7 flows still unreported, not zero. Fed and BLS calendars checked; CPI unchanged Dec 10 13:30 GMT. No verified material new directional catalyst. Baseline expired 21:00 GMT; NONE does not extend it. Exact news update times, independent BTCUSD, derivatives, yields, on-chain and comprehensive regulator coverage incomplete. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796689600|1796695000|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 check: Binance BTCUSDT 47218.64, down 1.58% from previous 47975.89; rolling high 48766.96 low 45867.57 volume 47861.22 BTC. Existing 6.32% range supports elevated caution. Reuters and CoinDesk repeat prior security and weekend liquidation developments; Farside Dec 7 flows unreported, not zero. Reviewed exchange status notices do not establish new systemic disruption. No verified new high-impact directional catalyst. Full baseline expired; heartbeat does not renew it. PUB uses exchange observation time, not independently verified completion time. Independent BTCUSD, fresh derivatives, macro, on-chain and regulatory coverage incomplete. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -11,6 +11,11 @@
       "title": "Reuters Bitcoin",
       "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
       "published_utc": null
+    },
+    {
+      "title": "CoinDesk weekend liquidations",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+      "published_utc": 1796662020
     },
     {
       "title": "Coinbase status",
@@ -25,16 +30,6 @@
     {
       "title": "Farside",
       "url": "https://farside.co.uk/btc/",
-      "published_utc": null
-    },
-    {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
