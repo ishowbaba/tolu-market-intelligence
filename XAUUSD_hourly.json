@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796750811|1796756211|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "17:26:51 GMT check (supplied check timestamp). New full baseline NEUTRAL/MEDIUM supersedes old hourly assessment. Reuters gold coverage repeats the baseline observation and Fed expectations; Iran sanctions already covered in preceding hourly check. WSJ settlement report lacks verified observation/publication timing for this window and does not establish a new directional change. Fed recent postings show no new policy announcement. BLS CPI schedule accessed but exact entry not independently reverified this run. No sufficiently fresh corroborated high-impact evidence; NO_DATA rather than NONE. Existing full-report elevated FOMC/CPI caution retained, not a new warning. Live spot, DXY, nominal/real yields, Treasury, BEA, CME and ETF coverage incomplete; no live indicator readings. Calendar unchanged.",
+  "wire": "TMI2H|XAUUSD|1796752213|1796757613|1796749312|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "8 Dec 2026 17:50:13 GMT check timestamp. Reuters gold report repeats full baseline observation and Fed expectations; no independently timed new high-impact directional evidence. XTB commentary likewise describes pre-Fed consolidation but exact observation time unverified. BLS official CPI schedule confirms Dec 10 08:30 ET (13:30 GMT), no reschedule. Retain existing elevated FOMC/CPI caution, not a new warning. NO_DATA because fresh coverage is incomplete: independent spot, DXY, nominal/real yields, Fed/Treasury announcements, BEA, CME, ETF and geopolitical developments not comprehensively verified. No live indicator readings. Baseline NEUTRAL/MEDIUM unchanged; calendar untouched.",
   "sources": [
     {
       "title": "Reuters gold",
@@ -8,18 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Iran sanctions",
-      "url": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ gold settlement",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b",
-      "published_utc": null
-    },
-    {
-      "title": "Fed recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "title": "XTB gold commentary",
+      "url": "https://www.xtb.com/int/market-analysis/news-and-research/chart-of-the-day-gold-rebounds-from-local-lows-with-the-fed-expected-to-set-further-direction-08-12-2026",
       "published_utc": null
     },
     {
