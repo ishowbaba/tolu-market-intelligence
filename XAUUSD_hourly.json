@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796764166|1796769566|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "8 December 2026 21:09:26 GMT check start. Reuters gold report repeats pre-Fed weakness and rate-hike expectations already in neutral/medium baseline; Iran shipping sanctions previously covered. Reuters oil settlement reports modest gains on existing Middle East supply concerns, insufficient to establish a new gold directional shock. Exact article update times within 90 minutes and independent XAUUSD/DXY/nominal and real yield reactions not verified. Treasury, BEA, CME, ETF and broader geopolitical coverage incomplete. NO_DATA rather than NONE; no established override for this baseline. Retain elevated caution: official Fed calendar confirms Dec 9 decision 19:00 GMT and press conference 19:30 GMT. BLS CPI page accessed but exact date not independently confirmed in retrieved excerpt; calendar untouched. No live indicator readings; watch closed-candle confirmation and rollover spreads.",
+  "wire": "TMI2H|XAUUSD|1796769847|1796775247|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "8 December 2026 22:44:07 GMT check start. Reuters gold and oil reporting reiterates pre-Fed positioning and existing Middle East supply concerns; no verified material directional change from evening neutral baseline. Exact fresh publication times and independently verified spot, DXY, nominal and real yield reactions unavailable; wider Treasury, BEA, CME, ETF and geopolitical coverage incomplete. NO_DATA, not NONE. Official Fed and BLS calendars reconfirm Dec 9 19:00 GMT decision and 19:30 press conference, Dec 10 13:30 GMT CPI; no reschedule. Elevated caution retained for major scheduled releases. No live ARC readings; closed candle confirmation and rollover spread awareness. Calendar unchanged.",
   "sources": [
     {
       "title": "Reuters gold",
@@ -8,13 +8,8 @@
       "published_utc": null
     },
     {
-      "title": "Reuters oil settlement",
+      "title": "Reuters oil",
       "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Iran sanctions",
-      "url": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
       "published_utc": null
     },
     {
@@ -23,8 +18,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
