@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|BTCUSD|1796693157|1796698557|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "Dec 8 01:25 GMT check: Binance BTCUSDT 46897.73 at exchange timestamp 1796693163012, down 0.68% versus previous 47218.64; rolling high 48766.96 low 45978.90 volume 47798.96 BTC, range 6.06% of low. Existing exceptional volatility persists. Reuters and CoinDesk repeat prior encryption and deleveraging concerns; Farside Dec 7 flows unreported; reviewed exchange notices concern token migrations. No verified new high-impact directional catalyst in reviewed sources. Baseline expired; heartbeat does not renew it. Independent BTCUSD, fresh derivatives, macro, regulatory and on-chain coverage incomplete; exact fresh news timestamps unavailable. Hourly not continuous.",
+  "wire": "TMI2H|BTCUSD|1796697377|1796702777|1796659077|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Dec 8 02:36 GMT check: Binance BTCUSDT 47384.92 at 1796697377006, +1.04% versus prior 46897.73; rolling high 48766.96 low 46066.66 volume 47677.459 BTC, range 5.86% of low. Existing elevated volatility persists. Farside now shows partial Dec 7 ETF inflows $343.8m (FBTC $340.4m, HODL $3.4m); other funds unreported, final net and exact update time unverified, no directional override on incomplete figures. Reuters repeats existing encryption concerns; exchange status notices concern existing migrations. Baseline expired; heartbeat does not renew it. Independent BTCUSD, fresh derivatives, macro, regulatory and on-chain coverage incomplete. PUB uses exchange observation time. Hourly not continuous.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -8,14 +8,14 @@
       "published_utc": null
     },
     {
-      "title": "Reuters",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
-      "title": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-      "published_utc": 1796643660
+      "title": "Reuters",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "published_utc": null
     },
     {
       "title": "Coinbase status",
@@ -25,11 +25,6 @@
     {
       "title": "Kraken status",
       "url": "https://status.kraken.com/",
-      "published_utc": null
-    },
-    {
-      "title": "Farside",
-      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     }
   ],
