@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2H|XAUUSD|1796733592|1796738992|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
-  "summary": "Reuters gold broadly steady ahead of Fed; exact latest update time unverified. Reuters oil headline indicates renewed Hormuz risk but timing, magnitude and independent corroboration insufficient for new high-impact caution or bias. Fed postings latest Dec 7; BEA trade scheduled 13:30 GMT. Fresh coverage incomplete; live gold, DXY and yields unverified. Baseline expired. PUB supplied check-start time.",
+  "wire": "TMI2H|XAUUSD|1796735395|1796740795|1796626856|0|UNKNOWN|LOW|NO_DATA|NORMAL",
+  "summary": "Reuters gold broadly steady; reported Fed pricing 93% quarter-point hike versus earlier 95%, not a material surprise; exact update time unverified. Fed recent postings latest Dec 7. BLS revised productivity and costs and BEA trade scheduled 13:30 GMT today; CPI Dec 10 13:30 GMT unchanged. Fresh high-impact coverage incomplete; live gold, dollar and yields unverified. Baseline expired. PUB supplied check-start time.",
   "sources": [
     {
       "title": "Reuters gold",
@@ -8,13 +8,13 @@
       "published_utc": null
     },
     {
-      "title": "Reuters oil",
-      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "title": "Fed recent postings",
+      "url": "https://www.federalreserve.gov/recentpostings.htm",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve recent postings",
-      "url": "https://www.federalreserve.gov/recentpostings.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
