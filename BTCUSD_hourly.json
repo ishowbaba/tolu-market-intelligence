@@ -1,15 +1,20 @@
 {
-  "wire": "TMI2H|BTCUSD|1796789282|1796794682|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "9 Dec 2026 04:08:02 GMT verified check time. Blockmetric 03:50 UTC snapshot BTC $47,201, down 0.3% since midnight, versus prior 03:05 snapshot $47,027. Tracked day liquidations $8.1m, 67% longs, OI down 0.7% to $10.5bn; annualised funding Hyperliquid +8.9%, Binance +1.9%, Bybit +2.7%. Partial 03:00 hour +0.38%; earlier 02:00 decline 1.42% remains exceptional relative to provider historical average 0.39%. Retain elevated caution on recent volatility and pre-Fed risk, no material directional reversal established. Reuters reports DXY 104.77 and BTC $47,442.5, observation time not independently verified; no causal attribution. BLS calendar confirms CPI Dec 10 13:30 GMT unchanged. Full baseline expired; heartbeat does not renew it. No immediate catalyst verified. Independent live spot, yields, ETF issuer flows, security, regulatory and on-chain coverage incomplete. No claim of absence. M5 closed-candle confirmation and spread awareness; no live indicator readings. Hourly checks not continuous.",
+  "wire": "TMI2H|BTCUSD|1796792875|1796798275|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "Checked 9 Dec 2026 05:07:55 GMT. Blockmetric 04:46 UTC snapshot BTC $47,453 (+0.3% since midnight), versus previous $47,201; tracked liquidations $8.7m (64% longs), OI -0.4% to $10.5bn, Hyperliquid funding +3.1% APR, Binance +3.9%, Bybit +4.1% at 04:45. The 03:00 hour recovered 0.86%, partial 04:00 hour +0.05%; no corroborated high-impact directional reversal. Earlier 02:00 decline of 1.42% and confirmed Fed decision today 19:00 GMT, press conference 19:30, support continued elevated caution. Reuters reports Asian technology weakness and strong dollar, exact observation time unverified. Provider reports 1,795 BTC transfer at 04:05, ownership and sale unverified; no directional inference. BLS confirms CPI Dec 10 13:30 GMT unchanged. Baseline expired; heartbeat does not renew it. Independent spot, yields, ETF issuer flows, regulatory and exchange security coverage incomplete; no claim of absence. No immediate catalyst verified. M5 closed-candle confirmation and spread awareness; no live indicator claims. Hourly checks not continuous.",
   "sources": [
     {
-      "title": "Blockmetric 03:50 UTC snapshot",
+      "title": "Blockmetric 04:46 UTC snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "Reuters dollar and Fed preview December 9",
-      "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
+      "title": "Reuters Asian markets December 9",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
