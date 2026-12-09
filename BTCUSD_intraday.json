@@ -1,35 +1,60 @@
 {
-  "wire": "TMI2D|BTCUSD|1796807687|1796865287|BEARISH|MEDIUM|CPI_VERIFIED|1796914800|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 Dec 2026 09:14 GMT: bearish underlying intraday tilt, medium confidence, not a technical entry. Strong dollar and expected Fed tightening weigh on risk assets; CoinDesk reports December ETF outflows despite Monday's renewed $214m inflows. Crypto.news at 06:05 UTC reports recovery toward $47,500 but rising exchange inflows and pessimism. Prior hourly 09:04 provider snapshot reports further recovery and short liquidation pressure; this is meaningful counterevidence, and ETF totals conflict across trackers. A sustained spot-led recovery and improving fund flows could invalidate the bearish tilt. No independent live quote, current yields or consolidated ETF flows confirmed. FOMC decision 19:00 GMT and press conference 19:30 GMT today verified on Fed calendar; US CPI Dec 10 13:30 GMT verified on BLS calendar, lock 13:00-14:30 GMT. Elevated caution. Full baseline replaces prior hourly assessments. Hourly silence, neutral placeholders and expired heartbeat timestamps do not change this bias. A new verified material development warrants a new full assessment or directional delta. Preserve technical confirmation, CPI and risk safeguards; no live MT4 observations.",
+  "wire": "TMI2D|BTCUSD|1796832281|1796889881|NEUTRAL|MEDIUM|CPI_VERIFIED|1796922000|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 Dec 2026 16:04 GMT. Mixed/neutral, medium confidence, upgraded from bearish baseline: material institutional demand and US-session recovery offset restrictive macro and squeeze risk. Farside confirms Dec 7 +214.0m and Dec 8 +418.2m USD ETF flows, corroborated by The Block (SoSoValue +213.88m/+418.13m); Dec 9 pending, not zero. Bitcoin Magazine reports Coinbase high $49,892 at 13:43 GMT, near $49,500 at writing (exact time unavailable), and $380m aggregate crypto liquidations over 24h, mostly shorts; not BTC-only. Reuters reports BTC up over 6% and at 15:01 GMT S&P +0.35%, Nasdaq +0.32%, Dow +0.39%; recovery despite firm dollar, not proof of causation. WSJ reports BTC crossed $50k, exact time unavailable. Reuters dollar index 104.7 and CME-derived 95% probability of 25bp hike versus 5% 50bp, quote time unspecified. RBNZ raised 25bp to 3% as expected; kiwi initially rose. FXStreet 10:11 GMT reports US 10y 4.979%, BTC around $48,128–48,167. Crypto.news 06:05 reports $26.52bn daily trading volume (not independently verified spot-only), CryptoQuant attributed 115,353 BTC exchange deposits over first week of December; deposits do not prove sales. Reuters Dec 7 cryptography concerns remain background, no verified chain compromise. Current exact BTC quote, spot-only volume, funding, OI, basis, real/2y yields, new regulatory/security/government/miner/stablecoin events not independently verified. Elevated caution due to FOMC and CPI and squeeze. Official Fed 19:00 decision and 19:30 press conference today WATCH only; BLS Dec 10 13:30 CPI hard lock 13:00–14:30 GMT. CPI calendar checked through Dec 10 17:00 GMT. CPI consensus not verified. More restrictive projections or hotter CPI plus failed recovery and renewed long liquidations would favour bearish reassessment; sustained spot-led acceptance above $50k with easing yields and supportive flows would favour bullish reassessment. ARC M5: use closed rejection in genuine mixed/range only, trend setups on aligned M15/H1, avoid countertrend fades in breakout, wait 2–3 closed candles after liquidation spikes and normal spreads; discretionary not validated. Not a live chart or order signal; not a financial advisor. BTC trades 24/7, ETF flows lag weekday sessions, weekend liquidity can thin. Watch Fed, US close 21:00, ETF reporting as available, CPI tomorrow. No hourly write.",
   "sources": [
     {
-      "title": "Reuters dollar near 21-month high",
+      "title": "Farside ETF flows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "The Block ETF flows",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "published_utc": "2026-12-09T09:16:00Z"
+    },
+    {
+      "title": "Bitcoin Magazine recovery",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
+      "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters US equities",
+      "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+      "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters dollar and Fed",
       "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
-      "published_utc": "2026-12-09T01:40:45Z"
+      "published_utc": "2026-12-09"
     },
     {
-      "title": "Federal Reserve calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
+      "title": "FXStreet cross asset snapshot",
+      "url": "https://www.fxstreet.com//analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011",
+      "published_utc": "2026-12-09T10:11:13Z"
     },
     {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk ETF flows and options",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-      "published_utc": "2026-12-08"
-    },
-    {
-      "title": "Crypto.news Bitcoin recovery and exchange inflows",
+      "title": "Crypto.news exchange deposits",
       "url": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/",
       "published_utc": "2026-12-09T06:05:00Z"
     },
     {
-      "title": "Blockmetric provider snapshot cited by earlier hourly feed",
-      "url": "https://blockmetric.io/bitcoin-today",
+      "title": "WSJ Bitcoin recovery",
+      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/bitcoin-jumps-as-etf-investors-buy-the-dip-uLEuNefrDHI9FznWHC0w",
+      "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters cryptography risk",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "published_utc": "2026-12-07"
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
