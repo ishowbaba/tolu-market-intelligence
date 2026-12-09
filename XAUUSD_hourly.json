@@ -1,14 +1,9 @@
 {
-  "wire": "TMI2H|XAUUSD|1796798778|1796804178|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 06:46 GMT check. Reuters Morning Bid reports continued expectation of a quarter-point Fed increase and weak Asian technology shares; exact publication time and independent market reaction not verified. Earlier Reuters gold observation at 04:08 GMT is already covered, not a new trigger. No verified material directional shift; fresh 60–90 minute coverage, official surprise announcements and independent dollar/nominal/real yield observations incomplete. Fed calendar confirms decision 19:00 GMT and press conference 19:30 GMT today; retain elevated scheduled-event caution. No verified CPI reschedule; no calendar edits. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796802377|1796807777|1796799448|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 07:46 GMT check. New full baseline is neutral/medium; old hourly revision not carried. Reuters reports modest gold weakness ahead of expected quarter-point Fed hike, with pricing 95% versus 5% for a larger move; exact observation and publication times not verified, so no material new directional override. ETF outflows already in baseline. Independent DXY, nominal and real yield reactions and broader fresh geopolitical/official coverage incomplete. Retain elevated caution for officially scheduled FOMC decision 19:00 GMT and press conference 19:30 GMT. No verified CPI reschedule; no calendar changes. No live indicator readings.",
   "sources": [
     {
-      "title": "Reuters Morning Bid: Poised for 25 basis points",
-      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-09/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters gold report",
+      "title": "Reuters gold subdued ahead of Fed",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
       "published_utc": null
     },
