@@ -1,10 +1,20 @@
 {
-  "wire": "TMI2H|BTCUSD|1796803676|1796809076|1796745855|1796803676|NEUTRAL|MEDIUM|CHANGE|ELEVATED",
-  "summary": "9 Dec 2026 08:07:56 GMT check. Fresh 07:43 GMT Blockmetric snapshot shows BTC $48,239 (+1.9% UTC day), high $48,420, above prior baseline $48,118 reference; 07:00 partial hour +1.37%, $24.2m short liquidations and +$178m taker CVD. Day tracked liquidations $36.8m (19% longs), OI +1.6% to $10.8bn, Hyperliquid funding +11% APR. Compared with previous 06:45 snapshot $47,422 and $11.3m liquidations, this is a material short squeeze and neutralizes prior bearish assessment, but does not establish sustained bullish spot demand. Single provider, medium confidence, no independent fresh spot confirmation. Reuters Asian tech weakness and dollar strength previously covered; exact update time unverified. Fed decision 19:00 GMT and press conference 19:30 today confirmed; BLS CPI Dec 10 13:30 GMT unchanged. Elevated caution for squeeze and policy risk. Full baseline expired; this does not renew it. ETF issuer flows, yields, exchange security, regulatory and on-chain coverage incomplete. No immediate catalyst verified. M5 closed-candle confirmation, beware false breaks and spreads; no live indicator claims. Hourly checks not continuous.",
+  "wire": "TMI2H|BTCUSD|1796807266|1796812666|1796745855|1796803676|NEUTRAL|MEDIUM|CARRY|ELEVATED",
+  "summary": "9 Dec 2026 09:07:46 GMT run reference. Blockmetric 09:04 UTC snapshot corroborates earlier neutralization: BTC $48,461, +2.4% UTC day, high $48,524; tracked liquidations $39.2m, $31.6m shorts; OI +3.1% to $10.9bn, funding +7.7% APR. 08:00 hour closed +0.61% but taker CVD negative $4.5m, so no fresh bullish override; prior short squeeze remains relevant, not proof of spot demand. Provider-specific data, independent spot confirmation unavailable. Cointelegraph via TradingView reports Tuesday ETF inflows $418m per SoSoValue, exact publication time and issuer reconciliation unverified. Reuters reports proposed EU KuCoin transaction ban, not enacted; timing and market reaction unverified. Reuters Asian markets report dollar strength and tech weakness, previously covered. Fed calendar confirms 19:00 GMT decision and 19:30 press conference; elevated caution for policy risk and squeeze. CPI page retrieved but exact December entry not independently extracted this run; no verified reschedule. Baseline expired; carry does not renew it. Regulatory, security, on-chain, yields and issuer coverage incomplete. M5 closed candles and false-break/spread caution; no live indicator readings. Hourly not continuous.",
   "sources": [
     {
-      "title": "Blockmetric 07:43 UTC snapshot",
+      "title": "Blockmetric 09:04 UTC snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Cointelegraph ETF flows",
+      "url": "https://www.tradingview.com/news/cointelegraph%3A8f6b477dd094b%3A0-bitcoin-etfs-draw-632m-after-six-weeks-of-7-8b-in-outflows/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters KuCoin proposal",
+      "url": "https://www.reuters.com/world/commission-proposes-transaction-ban-kucoin-22nd-package-russia-sanctions-2026-12-08/",
       "published_utc": null
     },
     {
@@ -13,13 +23,13 @@
       "published_utc": null
     },
     {
-      "title": "Fed December calendar",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "title": "BLS CPI calendar",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
   ],
