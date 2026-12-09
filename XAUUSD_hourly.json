@@ -1,30 +1,25 @@
 {
-  "wire": "TMI2H|XAUUSD|1796777185|1796782585|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 00:46:25 GMT check. Reuters witness report syndicated by Straits Times at 23:31 GMT December 8, updated 23:58 GMT, describes a strike in central Riyadh; damage and wider economic impact unconfirmed. AFP and Ajel separately report coalition interceptions, not independent confirmation of the same strike. Existing regional escalation and oil risk warrant continued caution, but safe-haven demand and inflation/rate channels conflict; no verified directional override or independently verified contemporaneous gold, DXY, nominal or real yield reaction. Earlier gas facility news already covered. Fed official calendar reconfirms December 9 19:00 GMT decision and 19:30 press conference; BLS confirms December 10 13:30 GMT CPI, unchanged. Wider Treasury, BEA, CME, ETF coverage incomplete; NO_DATA rather than NONE. No live ARC readings. M5 confirmation and spread stability remain important.",
+  "wire": "TMI2H|XAUUSD|1796782503|1796787903|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 02:15 GMT check. Reuters reports spot gold broadly steady at 01:20 GMT ahead of Fed decision; reported rate expectations unchanged from baseline. Independent contemporaneous gold, DXY, nominal and real yield reactions not verified. World Gold Council December 8 report confirms November ETF outflows of $1.6bn, ending four months of inflows; monthly retrospective, exact release hour unknown, not a fresh intraday shock. Riyadh strike previously covered; FT follow-up reports damage but exact publication time and market impact unverified. No established high-impact directional override. Fed calendar reconfirms scheduled decision 19:00 GMT and press conference 19:30 GMT; elevated caution retained for geopolitical uncertainty and major scheduled release risk. Wider official and live market coverage incomplete; NO_DATA rather than NONE. No live ARC readings; M5 closed-candle confirmation and spread stability remain important. No CPI calendar modification.",
   "sources": [
     {
-      "title": "Reuters witness report via Straits Times",
-      "url": "https://www.straitstimes.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-to-attack-tower-reuters-witness-says",
-      "published_utc": "2026-12-08T23:31:00Z"
-    },
-    {
-      "title": "AFP coalition interception report",
-      "url": "https://www.nampa.org/text/23085558",
+      "title": "Reuters gold report, observation at 01:20 GMT",
+      "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
       "published_utc": null
     },
     {
-      "title": "Ajel coalition statement",
-      "url": "https://english.ajel.sa/saudi-arabia/d3ai32v06",
-      "published_utc": "2026-12-08T21:10:00Z"
+      "title": "World Gold Council November ETF flows, December 8",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "published_utc": null
+    },
+    {
+      "title": "Financial Times Riyadh follow-up",
+      "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc",
+      "published_utc": null
     },
     {
       "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
