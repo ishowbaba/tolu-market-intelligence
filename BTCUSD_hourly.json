@@ -1,15 +1,10 @@
 {
-  "wire": "TMI2H|BTCUSD|1796776265|1796781665|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
-  "summary": "9 Dec 2026 00:31:05 GMT verified check time. Blockmetric 8 Dec 23:59 UTC final daily snapshot BTC $47,299 versus prior 22:44 $47,545 (-0.52%); tracked liquidations $102m versus $101m, 61% longs, OI $10.6bn down 3.5% on day, Hyperliquid funding +11% APR, taker CVD +$165m. Provider-specific data; no new UTC-day snapshot yet. No material new directional change in retrieved evidence. Elevated caution retained given documented deleveraging and pending Fed decision. Full baseline expired and not renewed. Reuters coverage of encryption concerns and CoinDesk options/ETF coverage are older, not new alerts. BLS calendar confirms CPI Dec 10 13:30 GMT unchanged. Independent spot, DXY, yields, latest ETF flows, exchange security, regulatory and on-chain coverage incomplete; no immediate catalyst verified. M5 closed-candle confirmation and spread awareness; no live indicator readings. Hourly checking is not continuous.",
+  "wire": "TMI2H|BTCUSD|1796781996|1796787396|1796745855|0|UNKNOWN|LOW|NONE|ELEVATED",
+  "summary": "9 Dec 2026 02:06:36 GMT supplied check time. Blockmetric 01:33 UTC snapshot BTC $47,395, +0.2% since midnight, tracked liquidations $348k (25% longs), OI $10.6bn down $4.1m, Hyperliquid funding +3.8% annualised, Bybit -1% at 01:30. Daily liquidation counter reset at midnight; not directly comparable with prior daily total. No material directional change established in retrieved evidence. Reported 3,738 BTC transfer at 00:21 is not independently verified and does not establish selling. Reuters and CoinDesk coverage retrieved is older. Elevated caution retained for previously documented deleveraging and pending Fed decision; full baseline expired and not renewed. Independent spot, DXY, yields, ETF flows, official regulatory and exchange security coverage incomplete. CPI calendar retrieved but release row not independently rechecked this run. No immediate catalyst verified. M5 closed-candle confirmation and spread awareness; no live indicator readings. Hourly checks are not continuous.",
   "sources": [
     {
-      "title": "Blockmetric 23:59 UTC snapshot",
+      "title": "Blockmetric 01:33 UTC market snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
@@ -18,7 +13,7 @@
       "published_utc": null
     },
     {
-      "title": "CoinDesk earlier ETF and options coverage",
+      "title": "CoinDesk earlier derivatives coverage",
       "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
       "published_utc": "2026-12-08T11:37:00Z"
     }
