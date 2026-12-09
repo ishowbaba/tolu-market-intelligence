@@ -1,7 +1,27 @@
 {
-  "wire": "TMI2D|BTCUSD|1796832281|1796889881|NEUTRAL|MEDIUM|CPI_VERIFIED|1796922000|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 Dec 2026 16:04 GMT. Mixed/neutral, medium confidence, upgraded from bearish baseline: material institutional demand and US-session recovery offset restrictive macro and squeeze risk. Farside confirms Dec 7 +214.0m and Dec 8 +418.2m USD ETF flows, corroborated by The Block (SoSoValue +213.88m/+418.13m); Dec 9 pending, not zero. Bitcoin Magazine reports Coinbase high $49,892 at 13:43 GMT, near $49,500 at writing (exact time unavailable), and $380m aggregate crypto liquidations over 24h, mostly shorts; not BTC-only. Reuters reports BTC up over 6% and at 15:01 GMT S&P +0.35%, Nasdaq +0.32%, Dow +0.39%; recovery despite firm dollar, not proof of causation. WSJ reports BTC crossed $50k, exact time unavailable. Reuters dollar index 104.7 and CME-derived 95% probability of 25bp hike versus 5% 50bp, quote time unspecified. RBNZ raised 25bp to 3% as expected; kiwi initially rose. FXStreet 10:11 GMT reports US 10y 4.979%, BTC around $48,128–48,167. Crypto.news 06:05 reports $26.52bn daily trading volume (not independently verified spot-only), CryptoQuant attributed 115,353 BTC exchange deposits over first week of December; deposits do not prove sales. Reuters Dec 7 cryptography concerns remain background, no verified chain compromise. Current exact BTC quote, spot-only volume, funding, OI, basis, real/2y yields, new regulatory/security/government/miner/stablecoin events not independently verified. Elevated caution due to FOMC and CPI and squeeze. Official Fed 19:00 decision and 19:30 press conference today WATCH only; BLS Dec 10 13:30 CPI hard lock 13:00–14:30 GMT. CPI calendar checked through Dec 10 17:00 GMT. CPI consensus not verified. More restrictive projections or hotter CPI plus failed recovery and renewed long liquidations would favour bearish reassessment; sustained spot-led acceptance above $50k with easing yields and supportive flows would favour bullish reassessment. ARC M5: use closed rejection in genuine mixed/range only, trend setups on aligned M15/H1, avoid countertrend fades in breakout, wait 2–3 closed candles after liquidation spikes and normal spreads; discretionary not validated. Not a live chart or order signal; not a financial advisor. BTC trades 24/7, ETF flows lag weekday sessions, weekend liquidity can thin. Watch Fed, US close 21:00, ETF reporting as available, CPI tomorrow. No hourly write.",
+  "wire": "TMI2D|BTCUSD|1796844840|1796902440|BEARISH|MEDIUM|CPI_VERIFIED|1796931240|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 December 2026 19:34 GMT manual recovery and fresh post-FOMC full assessment. Fed officially raised rates 25bp to 4.00–4.25% at 19:00 GMT, unanimous 12–0, broadly anticipated; Reuters 19:14 GMT reports projections imply at least two further quarter-point increases in 2027, with eight of 18 officials projecting three. Reuters initial reaction: DXY +0.4% at 105.12, Nasdaq and S&P 500 down 0.9%, US 2-year yield +2.7bp to 4.85%, 10-year yield -1bp to 5%. These are reported post-release snapshots, not live quotes. Press conference scheduled 19:30 GMT, its remarks and subsequent price reaction not yet verified. BEARISH / MEDIUM macro tilt replaces the earlier mixed baseline: hawkish forward projections, stronger USD and weaker equities present a new risk-asset headwind. Earlier baseline documented strong ETF demand and a recovery toward $50k; that counterevidence remains relevant and is not a fresh post-Fed observation. No independently verified post-decision BTC quote, liquidations, funding or ETF flows. Sustained spot-led strength despite USD appreciation, or reversal of dollar/equity reaction, would invalidate the bearish tilt. ELEVATED caution for Fed press conference and CPI. Official BLS calendar confirms November CPI Thursday 10 December at 13:30 GMT; hard lock remains 13:00–14:30 GMT. FOMC and other scheduled events are WATCH only. No live MT4 observations or orders; directional news is advisory, require technical confirmation and preserve all risk controls. No hourly file write. Calendar verified for next 24 hours for CPI; existing high-impact entries retained. Not a financial advisor.",
   "sources": [
+    {
+      "title": "Federal Reserve FOMC statement, 25bp hike",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "Federal Reserve economic projections",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "Reuters post-FOMC cross-asset reaction",
+      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+      "published_utc": "2026-12-09T19:14:36Z"
+    },
+    {
+      "title": "BLS official CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
     {
       "title": "Farside ETF flows",
       "url": "https://farside.co.uk/btc/",
