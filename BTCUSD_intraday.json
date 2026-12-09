@@ -1,55 +1,35 @@
 {
-  "wire": "TMI2D|BTCUSD|1796745855|1796763600|BEARISH|MEDIUM|CPI_VERIFIED|1796911080|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "8 Dec 2026 16:04 GMT US session: downgrade from neutral to bearish medium confidence. Blockmetric 15:52 UTC reports BTC $46,560, down 1.8% since midnight, range $46,526-$48,118, versus morning $47,545. Tracked liquidations $61.8m (68% longs, $42.3m long and $19.5m short), versus $25.5m earlier; OI down 3.2% to $10.6bn, taker CVD -$49.7m. Hyperliquid annualised funding displayed +11%, but provider payment-direction wording conflicts with conventional positive funding, so no directional inference from that field. Coverage is provider-specific, not global. Reuters 15:07 UTC equity observation: S&P +0.18%, Nasdaq +0.37%, Dow +0.15%; BTC weakness despite equity rebound suggests crypto-specific selling pressure, not proof of causation. Reuters expects 25bp Fed hike tomorrow; Investopedia reports roughly 95% probability earlier today, not live. Farside still shows preliminary Dec 7 +$214m, one issuer missing, Fidelity +$340.4m and BlackRock -$119.6m; other trackers report +$345m or preliminary +$374.5m, so final amount unresolved. Prior week roughly $1.8bn outflows per The Block Dec 7 06:11 UTC. Tuesday flows pending, not zero. Wintermute's reported cautious view would change with BTC above $50k and weekly inflows; analyst opinion only. AI/quantum security concerns remain sentiment risk, not evidence of a chain compromise. No independently verified fresh security incident, regulatory decision, treasury trade, on-chain ownership, spot volume, exact live quote, 24h move, current DXY/yields, basis or options data; no claim of absence. BLS calendar freshly checked, modified Dec 7, confirms CPI Dec 10 13:30 GMT; hard lock 13:00-14:30. Fed official calendar confirms Dec 9 19:00 decision and 19:30 press conference, WATCH only; no other high-impact event verified in immediate 24h, coverage not exhaustive. Preserve prior CPI coverage horizon. Cooler CPI or less restrictive Fed guidance could support BTC; hotter CPI or hawkish surprise could pressure it. Forecast/previous CPI not verified. Elevated caution due to increasing long liquidations and near-term policy risk. Conditional M5 filters: bearish M15/H1 alignment and closed-candle rejection/retest favor trend continuation; avoid lower-zone countertrend buys during sustained breakdown, wait multiple closed candles after liquidation spikes, avoid abnormal spreads. Bias improves to neutral if $46,526 low holds and spot-led recovery stabilizes; bullish if sustained reclaim of $48,118 with spot demand and improving flows; bearish reinforced by sustained break below session low and further long liquidations. Levels are historical references not live ARC readings. BTC trades 24/7; ETF reporting lags and macro venues have weekday sessions; weekend liquidity can be thinner. Watch US afternoon spot demand, yields and equity divergence, ETF updates after cash close, tomorrow Fed. Advisory only, no live chart or order signal.",
+  "wire": "TMI2D|BTCUSD|1796807687|1796865287|BEARISH|MEDIUM|CPI_VERIFIED|1796914800|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 Dec 2026 09:14 GMT: bearish underlying intraday tilt, medium confidence, not a technical entry. Strong dollar and expected Fed tightening weigh on risk assets; CoinDesk reports December ETF outflows despite Monday's renewed $214m inflows. Crypto.news at 06:05 UTC reports recovery toward $47,500 but rising exchange inflows and pessimism. Prior hourly 09:04 provider snapshot reports further recovery and short liquidation pressure; this is meaningful counterevidence, and ETF totals conflict across trackers. A sustained spot-led recovery and improving fund flows could invalidate the bearish tilt. No independent live quote, current yields or consolidated ETF flows confirmed. FOMC decision 19:00 GMT and press conference 19:30 GMT today verified on Fed calendar; US CPI Dec 10 13:30 GMT verified on BLS calendar, lock 13:00-14:30 GMT. Elevated caution. Full baseline replaces prior hourly assessments. Hourly silence, neutral placeholders and expired heartbeat timestamps do not change this bias. A new verified material development warrants a new full assessment or directional delta. Preserve technical confirmation, CPI and risk safeguards; no live MT4 observations.",
   "sources": [
     {
-      "title": "Blockmetric 15:52 UTC market snapshot",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
+      "title": "Reuters dollar near 21-month high",
+      "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
+      "published_utc": "2026-12-09T01:40:45Z"
     },
     {
-      "title": "Reuters US equities 15:07 UTC observation",
-      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/",
-      "published_utc": null
-    },
-    {
-      "title": "Farside ETF flows",
-      "url": "https://farside.co.uk/btc/",
-      "published_utc": null
-    },
-    {
-      "title": "Cryptensive ETF flows",
-      "url": "https://www.cryptensive.com/dashboards/bitcoin-etf-flows/",
-      "published_utc": null
-    },
-    {
-      "title": "LC Insight preliminary ETF flows",
-      "url": "https://lcinsight.net/news/etf-and-whale-flows-december-8-bitcoin-etfs-take-in-an-early-374-5m.html",
-      "published_utc": null
-    },
-    {
-      "title": "The Block weekly ETF withdrawals",
-      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "published_utc": 1796623860
-    },
-    {
-      "title": "Investopedia market preview",
-      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-08-2026-12351715",
-      "published_utc": null
-    },
-    {
-      "title": "Wintermute reported outlook",
-      "url": "https://www.tradingview.com/news/binance_news%3Aa019602ab094b%3A0-wintermute-says-bitcoin-above-50-000-and-weekly-spot-etf-inflows-would-overturn-its-cautious-view/",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Fed calendar",
+      "title": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "CoinDesk ETF flows and options",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "published_utc": "2026-12-08"
+    },
+    {
+      "title": "Crypto.news Bitcoin recovery and exchange inflows",
+      "url": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/",
+      "published_utc": "2026-12-09T06:05:00Z"
+    },
+    {
+      "title": "Blockmetric provider snapshot cited by earlier hourly feed",
+      "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     }
   ],
@@ -73,7 +53,7 @@
       "time_utc": 1796909400,
       "kind": "CPI",
       "impact": "high",
-      "source": "https://www.bls.gov/schedule/2026/12_sched.htm"
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
     }
   ]
 }
