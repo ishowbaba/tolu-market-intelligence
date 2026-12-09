@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2H|XAUUSD|1796785844|1796791244|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 03:10:44 GMT check. Reuters gold coverage repeats the previously assessed steady gold and expected Fed tightening narrative; no independently verified new high-impact directional development since the preceding check. Exact article update time and independent contemporaneous XAU/USD, DXY, nominal and real yield reactions remain unverified. Broader geopolitical, Treasury, BEA, CME and official news coverage incomplete; NO_DATA rather than NONE if no prior override. Official Fed calendar reconfirms decision today 19:00 GMT and press conference 19:30 GMT; BLS reconfirms CPI December 10 at 13:30 GMT. Existing elevated caution retained for scheduled major release risk, not a new shock. No calendar modification or live ARC readings.",
+  "wire": "TMI2H|XAUUSD|1796786009|1796791409|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 03:13:29 GMT check. Reuters gold article reports little changed spot at 01:20 GMT, not a fresh observation since preceding check; Fed tightening expectations and November ETF outflows already covered. Search returned mostly older reports; independent current dollar, nominal and real yield reactions and broad official/geopolitical coverage remain incomplete. No verified material new directional override. Fed calendar confirms 19:00 GMT decision and 19:30 press conference today; BLS confirms December 10 CPI 13:30 GMT. Elevated caution retained for scheduled release risk, not a new shock. No calendar modification or live indicator claims.",
   "sources": [
     {
-      "title": "Reuters gold report December 9, previously covered",
+      "title": "Reuters gold report December 9 (previously covered)",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
       "published_utc": null
     },
