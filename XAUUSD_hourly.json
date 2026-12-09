@@ -1,10 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796802377|1796807777|1796799448|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 07:46 GMT check. New full baseline is neutral/medium; old hourly revision not carried. Reuters reports modest gold weakness ahead of expected quarter-point Fed hike, with pricing 95% versus 5% for a larger move; exact observation and publication times not verified, so no material new directional override. ETF outflows already in baseline. Independent DXY, nominal and real yield reactions and broader fresh geopolitical/official coverage incomplete. Retain elevated caution for officially scheduled FOMC decision 19:00 GMT and press conference 19:30 GMT. No verified CPI reschedule; no calendar changes. No live indicator readings.",
+  "wire": "TMI2H|XAUUSD|1796805977|1796811377|1796799448|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 08:46 GMT check. Reuters reports broadly steady spot gold and 94% quarter-point hike pricing, versus 95% in preceding hourly assessment; not a material shift. Exact Reuters update and quote observation times not verified. Business Times morning coverage also describes narrow-range trading ahead of Fed. Reuters oil report describes little change amid inventory and shipping risks; no independently confirmed new gold-moving shock. ETF outflows already in baseline. Independent DXY and nominal/real yield reactions and comprehensive official/geopolitical coverage incomplete; no verified directional override, not a claim of absence. Elevated caution retained for scheduled FOMC 19:00 GMT and press conference 19:30 GMT. No verified CPI reschedule; calendar untouched. No live MT4 readings.",
   "sources": [
     {
-      "title": "Reuters gold subdued ahead of Fed",
+      "title": "Reuters gold steady ahead of Fed",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+      "published_utc": null
+    },
+    {
+      "title": "Business Times gold narrow range",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-trades-narrow-range-ahead-fed-interest-rate-decision",
+      "published_utc": "2026-12-09T04:28:00Z"
+    },
+    {
+      "title": "Reuters oil and shipping risks",
+      "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
       "published_utc": null
     },
     {
