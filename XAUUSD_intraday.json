@@ -1,39 +1,14 @@
 {
-  "wire": "TMI2D|XAUUSD|1796799448|1796821200|NEUTRAL|MEDIUM|CPI_VERIFIED|1796914800|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 December 2026 London morning, 2026-12-09T06:57:28.000Z. Mixed/neutral medium confidence, unchanged from evening baseline but fresh evidence of Asian gold resilience and institutional outflows. Reuters at 04:22 GMT reported spot gold +0.6% at $3779.51 as of 04:08 GMT, not a live quote, and CME pricing 94% quarter-point hike versus 6% half-point hike. Dollar near 21-month high per Reuters 01:39 GMT; defensive USD demand and anticipated tightening restrain bullion, while tech equity weakness and Iran-related oil supply disruption can support haven demand but also raise inflation and rate expectations. Reuters Asian markets reported RBNZ raised 25bp to 3%; no independent immediate gold reaction isolated. AP reported China November CPI 0.6% year on year versus 0.6% expected and 0.7% prior; no isolated gold reaction verified. December 4 Reuters reported US payrolls -6000 versus +90000 expected and falling two-year yields, evidence of competing growth risk, not today's release. WGC December 8 report: November ETF outflows $1.6bn and holdings down 21 tonnes, ending four months of inflows; COMEX net longs fell 89 tonnes to 471 tonnes, monthly positioning not live CFTC. Q3 official purchases 321 tonnes per WGC November 3, structural support rather than an intraday trigger. No independently verified current 2y/10y/real yield levels, latest CFTC report, new physical buying figures, or new banking/fiscal shock; no claim of absence. Today 14:45 GMT Canada decision and 15:30 press conference officially scheduled; Scotiabank December 4 consensus 2.75% versus 2.50%, hawkish surprise could lift global yields but CAD strength may weaken USD, so secondary to Fed. 19:00 GMT FOMC decision and projections, 19:30 press conference officially verified; expected quarter-point hike, larger move or higher projected path could raise real yields/USD and hurt gold, less hawkish guidance could lift gold. 10 December 13:30 GMT US CPI officially verified, hard lock 13:00-14:30 GMT; hotter core/headline could strengthen tightening expectations, softer could ease them; consensus not verified. Coverage through 10 December 15:00 GMT freshly verified. Other high-impact global events not exhaustively verified. Elevated caution for Fed and CPI and competing risk flows; non-CPI events advisory only. M5 advisory, not an entry: wait for closed-candle ARC rejection and M15/H1 regime confirmation; avoid countertrend box reversals in trends, range scalp only in confirmed range/mixed regime, avoid unstable spreads and initial release spikes. Bullish reassessment if USD and real yields fall with gold strength; bearish if they rise with gold weakness. No live MT4 readings. Unscheduled news timing unknowable. Source dates without exact timestamps are date-only or null.",
+  "wire": "TMI2D|XAUUSD|1796807687|1796865287|BEARISH|MEDIUM|CPI_VERIFIED|1796914800|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 Dec 2026 09:14 GMT: slightly bearish intraday tilt, medium confidence, not a technical entry. Reuters reports dollar near 21-month high and a widely priced 25bp Fed hike (94% in earlier Reuters gold coverage); November gold ETF withdrawals of $1.6bn add headwind. Gold held steady or rose in Asian trading despite these headwinds, so a neutral/range scenario is plausible; no confirmed fresh real-yield or live quote. A weaker dollar or less hawkish Fed guidance would invalidate the bearish tilt. FOMC decision 19:00 GMT and press conference 19:30 GMT today verified on Fed calendar; US CPI Dec 10 13:30 GMT verified on BLS calendar, lock 13:00-14:30 GMT. Elevated caution. Full baseline replaces prior hourly assessments. Hourly silence, neutral placeholders and expired heartbeat timestamps do not change this bias. A new verified material development warrants a new full assessment or directional delta. Preserve technical confirmation, CPI and risk safeguards; no live MT4 observations.",
   "sources": [
     {
-      "title": "Reuters Asian gold report",
-      "url": "https://ae.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122",
-      "published_utc": "2026-12-09T04:22:00Z"
+      "title": "Reuters dollar near 21-month high",
+      "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
+      "published_utc": "2026-12-09T01:40:45Z"
     },
     {
-      "title": "Reuters dollar report",
-      "url": "https://uk.marketscreener.com/news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-ce7850dadf8fff26",
-      "published_utc": "2026-12-09T01:39:00Z"
-    },
-    {
-      "title": "Reuters Asian markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
-      "published_utc": null
-    },
-    {
-      "title": "WGC November ETF report",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": "2026-12-08"
-    },
-    {
-      "title": "WGC Q3 official demand",
-      "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3",
-      "published_utc": "2026-11-03"
-    },
-    {
-      "title": "Reuters jobs reaction",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/",
-      "published_utc": null
-    },
-    {
-      "title": "Fed calendar",
+      "title": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
@@ -43,19 +18,14 @@
       "published_utc": null
     },
     {
-      "title": "Bank of Canada advisory",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
-      "published_utc": null
+      "title": "Reuters gold steady ahead of Fed",
+      "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+      "published_utc": "2026-12-09T01:47:17Z"
     },
     {
-      "title": "Scotiabank weekly consensus",
-      "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/the-global-week-ahead/globalweekahead20261204.pdf",
-      "published_utc": "2026-12-04"
-    },
-    {
-      "title": "AP Asian markets and China inflation",
-      "url": "https://apnews.com/article/4edcac40c482ff96b1e1e8588b523aed",
-      "published_utc": null
+      "title": "Reuters gold ticks up",
+      "url": "https://uk.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122",
+      "published_utc": "2026-12-09"
     }
   ],
   "events": [
