@@ -1,16 +1,21 @@
 {
-  "wire": "TMI2H|XAUUSD|1796776826|1796782226|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 00:40:26 GMT check start. Reuters December 8 closing gold coverage (syndicated 19:14 GMT) predates the preceding check and reiterates baseline pre-FOMC positioning. Reuters global markets update reports a Houthi drone strike on a Saudi gas facility and oil gains, but exact update and strike times and independent confirmation were not obtained; cannot establish a fresh high-impact gold override. No independently verified contemporaneous XAUUSD, DXY, nominal or real yield reactions. Wider official Treasury, BEA, CME, ETF and geopolitical coverage incomplete. NO_DATA rather than NONE. Official Fed calendar reconfirms December 9 decision 19:00 GMT and press conference 19:30 GMT; retain elevated caution. BLS CPI page retrieved but December entry not verified in excerpt; no calendar modification. No live ARC readings; await closed M5 confirmation and avoid unstable spreads.",
+  "wire": "TMI2H|XAUUSD|1796777185|1796782585|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 00:46:25 GMT check. Reuters witness report syndicated by Straits Times at 23:31 GMT December 8, updated 23:58 GMT, describes a strike in central Riyadh; damage and wider economic impact unconfirmed. AFP and Ajel separately report coalition interceptions, not independent confirmation of the same strike. Existing regional escalation and oil risk warrant continued caution, but safe-haven demand and inflation/rate channels conflict; no verified directional override or independently verified contemporaneous gold, DXY, nominal or real yield reaction. Earlier gas facility news already covered. Fed official calendar reconfirms December 9 19:00 GMT decision and 19:30 press conference; BLS confirms December 10 13:30 GMT CPI, unchanged. Wider Treasury, BEA, CME, ETF coverage incomplete; NO_DATA rather than NONE. No live ARC readings. M5 confirmation and spread stability remain important.",
   "sources": [
     {
-      "title": "Reuters closing gold via Mint",
-      "url": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html",
-      "published_utc": "2026-12-08T19:14:00Z"
+      "title": "Reuters witness report via Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-to-attack-tower-reuters-witness-says",
+      "published_utc": "2026-12-08T23:31:00Z"
     },
     {
-      "title": "Reuters global markets December 8",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+      "title": "AFP coalition interception report",
+      "url": "https://www.nampa.org/text/23085558",
       "published_utc": null
+    },
+    {
+      "title": "Ajel coalition statement",
+      "url": "https://english.ajel.sa/saudi-arabia/d3ai32v06",
+      "published_utc": "2026-12-08T21:10:00Z"
     },
     {
       "title": "Federal Reserve December calendar",
@@ -18,8 +23,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
