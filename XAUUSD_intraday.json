@@ -1,7 +1,32 @@
 {
-  "wire": "TMI2D|XAUUSD|1796807687|1796865287|BEARISH|MEDIUM|CPI_VERIFIED|1796914800|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 Dec 2026 09:14 GMT: slightly bearish intraday tilt, medium confidence, not a technical entry. Reuters reports dollar near 21-month high and a widely priced 25bp Fed hike (94% in earlier Reuters gold coverage); November gold ETF withdrawals of $1.6bn add headwind. Gold held steady or rose in Asian trading despite these headwinds, so a neutral/range scenario is plausible; no confirmed fresh real-yield or live quote. A weaker dollar or less hawkish Fed guidance would invalidate the bearish tilt. FOMC decision 19:00 GMT and press conference 19:30 GMT today verified on Fed calendar; US CPI Dec 10 13:30 GMT verified on BLS calendar, lock 13:00-14:30 GMT. Elevated caution. Full baseline replaces prior hourly assessments. Hourly silence, neutral placeholders and expired heartbeat timestamps do not change this bias. A new verified material development warrants a new full assessment or directional delta. Preserve technical confirmation, CPI and risk safeguards; no live MT4 observations.",
+  "wire": "TMI2D|XAUUSD|1796844840|1796902440|BEARISH|MEDIUM|CPI_VERIFIED|1796931240|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 December 2026 19:34 GMT manual recovery and fresh post-FOMC full assessment. Fed officially raised rates 25bp to 4.00–4.25% at 19:00 GMT, unanimous 12–0, broadly anticipated; Reuters 19:14 GMT reports projections imply at least two further quarter-point increases in 2027, with eight of 18 officials projecting three. Reuters initial reaction: DXY +0.4% at 105.12, Nasdaq and S&P 500 down 0.9%, US 2-year yield +2.7bp to 4.85%, 10-year yield -1bp to 5%. These are reported post-release snapshots, not live quotes. Press conference scheduled 19:30 GMT, its remarks and subsequent price reaction not yet verified. BEARISH / MEDIUM macro tilt maintained: stronger USD and higher front-end rates are headwinds, but falling 10-year yield and defensive demand complicate the reaction. Reuters earlier reported gold +0.7% to $3,784.12 at 14:18 GMT before Fed, demonstrating resilience; no independent post-decision spot gold or real-yield quote verified. A sustained dollar reversal, lower real yields or haven-driven gold strength would invalidate the tilt. ELEVATED caution for Fed press conference and CPI. Official BLS calendar confirms November CPI Thursday 10 December at 13:30 GMT; hard lock remains 13:00–14:30 GMT. FOMC and other scheduled events are WATCH only. No live MT4 observations or orders; directional news is advisory, require technical confirmation and preserve all risk controls. No hourly file write. Calendar verified for next 24 hours for CPI; existing high-impact entries retained. Not a financial advisor.",
   "sources": [
+    {
+      "title": "Federal Reserve FOMC statement, 25bp hike",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "Federal Reserve economic projections",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "Reuters post-FOMC cross-asset reaction",
+      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+      "published_utc": "2026-12-09T19:14:36Z"
+    },
+    {
+      "title": "BLS official CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters pre-Fed gold recovery via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/gold-gains-dollar-takes-breather-investors-await-fed-verdict",
+      "published_utc": "2026-12-09"
+    },
     {
       "title": "Reuters dollar near 21-month high",
       "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
@@ -10,11 +35,6 @@
     {
       "title": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
