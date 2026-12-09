@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|XAUUSD|1796844840|1796902440|BEARISH|MEDIUM|CPI_VERIFIED|1796931240|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 December 2026 19:34 GMT manual recovery and fresh post-FOMC full assessment. Fed officially raised rates 25bp to 4.00–4.25% at 19:00 GMT, unanimous 12–0, broadly anticipated; Reuters 19:14 GMT reports projections imply at least two further quarter-point increases in 2027, with eight of 18 officials projecting three. Reuters initial reaction: DXY +0.4% at 105.12, Nasdaq and S&P 500 down 0.9%, US 2-year yield +2.7bp to 4.85%, 10-year yield -1bp to 5%. These are reported post-release snapshots, not live quotes. Press conference scheduled 19:30 GMT, its remarks and subsequent price reaction not yet verified. BEARISH / MEDIUM macro tilt maintained: stronger USD and higher front-end rates are headwinds, but falling 10-year yield and defensive demand complicate the reaction. Reuters earlier reported gold +0.7% to $3,784.12 at 14:18 GMT before Fed, demonstrating resilience; no independent post-decision spot gold or real-yield quote verified. A sustained dollar reversal, lower real yields or haven-driven gold strength would invalidate the tilt. ELEVATED caution for Fed press conference and CPI. Official BLS calendar confirms November CPI Thursday 10 December at 13:30 GMT; hard lock remains 13:00–14:30 GMT. FOMC and other scheduled events are WATCH only. No live MT4 observations or orders; directional news is advisory, require technical confirmation and preserve all risk controls. No hourly file write. Calendar verified for next 24 hours for CPI; existing high-impact entries retained. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1796846313|1796903913|BEARISH|MEDIUM|CPI_VERIFIED|1796932800|1796827500,WATCH,HIGH: Bank of Canada decision;1796830200,WATCH,HIGH: Bank of Canada press conference;1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
+  "summary": "9 December 2026 19:58 GMT. Material post-FOMC confirmation: Reuters reports spot gold fell 0.8% to $3,726.48 at 19:17 GMT, reversing an earlier gain near 1%. Official Fed statement at 19:00 GMT confirms unanimous 25bp hike to 4.00–4.25%, broadly expected; Reuters reports projections imply at least two further quarter-point hikes in 2027, eight of 18 officials expecting three. Fed describes resilient spending and elevated inflation. The actual gold reversal strengthens the earlier bearish macro assessment; higher expected rates increase the opportunity cost of holding gold, although the actual real-yield move is unverified. Earlier Reuters morning report cited CME pricing near 95% for a quarter-point hike, so the future path rather than the expected hike alone matters. That report also cited WGC November ETF withdrawals of $1.6bn, ending four months of inflows, a secondary demand headwind rather than a live flow reading. Previous baseline recorded initial dollar strength and rising two-year yields but falling ten-year yields; those snapshots are not independently refreshed here. No verified current DXY, real yields, post-press-conference quotes, fresh positioning, central-bank buying or geopolitical developments; no claim that none occurred. Press conference began at 19:30 GMT; detailed remarks not verified. Bearish medium confidence, elevated caution given the observed reversal and tomorrow CPI. A sustained dollar reversal, falling real yields or resilient gold despite hawkish policy would weaken the bias. BLS official schedule freshly confirms November CPI on 10 December at 13:30 GMT; hard lock 13:00–14:30 GMT. Consensus and prior not verified. Hotter inflation could reinforce tightening and pressure gold; softer inflation could reverse the move. CPI coverage checked through 10 December 20:00 GMT; broader global calendar not exhaustive. M5 ARC context: news bias is not an entry; in trend regimes require M15/H1 alignment and closed-candle confirmation, avoid chasing initial breaks and countertrend box reversals; in range/mixed regimes wait for confirmed rejection and stable spreads, especially after Fed and CPI. No live chart observations. No hourly writes or orders. Not a financial advisor.",
   "sources": [
     {
       "title": "Federal Reserve FOMC statement, 25bp hike",
@@ -46,6 +46,21 @@
       "title": "Reuters gold ticks up",
       "url": "https://uk.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122",
       "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters gold reverses after Fed hike",
+      "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+      "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters Fed decision and projections",
+      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+      "published_utc": "2026-12-09"
+    },
+    {
+      "title": "Reuters morning gold and ETF flows",
+      "url": "https://uk.marketscreener.com/news/gold-ticks-up-with-fed-rate-decision-on-tap-ce7850dadf80f122",
+      "published_utc": "2026-12-09T04:22:00Z"
     }
   ],
   "events": [
