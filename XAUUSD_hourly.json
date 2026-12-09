@@ -1,25 +1,20 @@
 {
-  "wire": "TMI2H|XAUUSD|1796782503|1796787903|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 02:15 GMT check. Reuters reports spot gold broadly steady at 01:20 GMT ahead of Fed decision; reported rate expectations unchanged from baseline. Independent contemporaneous gold, DXY, nominal and real yield reactions not verified. World Gold Council December 8 report confirms November ETF outflows of $1.6bn, ending four months of inflows; monthly retrospective, exact release hour unknown, not a fresh intraday shock. Riyadh strike previously covered; FT follow-up reports damage but exact publication time and market impact unverified. No established high-impact directional override. Fed calendar reconfirms scheduled decision 19:00 GMT and press conference 19:30 GMT; elevated caution retained for geopolitical uncertainty and major scheduled release risk. Wider official and live market coverage incomplete; NO_DATA rather than NONE. No live ARC readings; M5 closed-candle confirmation and spread stability remain important. No CPI calendar modification.",
+  "wire": "TMI2H|XAUUSD|1796785844|1796791244|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 03:10:44 GMT check. Reuters gold coverage repeats the previously assessed steady gold and expected Fed tightening narrative; no independently verified new high-impact directional development since the preceding check. Exact article update time and independent contemporaneous XAU/USD, DXY, nominal and real yield reactions remain unverified. Broader geopolitical, Treasury, BEA, CME and official news coverage incomplete; NO_DATA rather than NONE if no prior override. Official Fed calendar reconfirms decision today 19:00 GMT and press conference 19:30 GMT; BLS reconfirms CPI December 10 at 13:30 GMT. Existing elevated caution retained for scheduled major release risk, not a new shock. No calendar modification or live ARC readings.",
   "sources": [
     {
-      "title": "Reuters gold report, observation at 01:20 GMT",
+      "title": "Reuters gold report December 9, previously covered",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
-      "published_utc": null
-    },
-    {
-      "title": "World Gold Council November ETF flows, December 8",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": null
-    },
-    {
-      "title": "Financial Times Riyadh follow-up",
-      "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc",
       "published_utc": null
     },
     {
       "title": "Federal Reserve December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
   ],
