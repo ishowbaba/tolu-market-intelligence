@@ -1,9 +1,14 @@
 {
-  "wire": "TMI2H|XAUUSD|1796791577|1796796977|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 04:46:17 GMT check. Reuters updated gold reporting with a 04:08 GMT observation of a 0.6% rise to $3,779.51, ahead of the Fed decision; independently verified spot, DXY and nominal/real yield reactions unavailable. This is a reported observation, not a live quote or confirmed surprise. Rate expectations and November ETF withdrawals are already covered; no verified high-impact directional change from neutral baseline. Wider official and geopolitical coverage incomplete. Fed calendar reconfirms decision 19:00 GMT and press conference 19:30 GMT today; BLS CPI schedule consulted, no verified rescheduling. Retain elevated scheduled-event caution. No calendar changes or live indicator claims.",
+  "wire": "TMI2H|XAUUSD|1796798778|1796804178|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 06:46 GMT check. Reuters Morning Bid reports continued expectation of a quarter-point Fed increase and weak Asian technology shares; exact publication time and independent market reaction not verified. Earlier Reuters gold observation at 04:08 GMT is already covered, not a new trigger. No verified material directional shift; fresh 60–90 minute coverage, official surprise announcements and independent dollar/nominal/real yield observations incomplete. Fed calendar confirms decision 19:00 GMT and press conference 19:30 GMT today; retain elevated scheduled-event caution. No verified CPI reschedule; no calendar edits. No live indicator readings.",
   "sources": [
     {
-      "title": "Reuters gold update, observation 04:08 GMT",
+      "title": "Reuters Morning Bid: Poised for 25 basis points",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-09/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters gold report",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
       "published_utc": null
     },
