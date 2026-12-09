@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2H|XAUUSD|1796786009|1796791409|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
-  "summary": "9 December 2026 03:13:29 GMT check. Reuters gold article reports little changed spot at 01:20 GMT, not a fresh observation since preceding check; Fed tightening expectations and November ETF outflows already covered. Search returned mostly older reports; independent current dollar, nominal and real yield reactions and broad official/geopolitical coverage remain incomplete. No verified material new directional override. Fed calendar confirms 19:00 GMT decision and 19:30 press conference today; BLS confirms December 10 CPI 13:30 GMT. Elevated caution retained for scheduled release risk, not a new shock. No calendar modification or live indicator claims.",
+  "wire": "TMI2H|XAUUSD|1796791577|1796796977|1796759963|0|UNKNOWN|LOW|NO_DATA|ELEVATED",
+  "summary": "9 December 2026 04:46:17 GMT check. Reuters updated gold reporting with a 04:08 GMT observation of a 0.6% rise to $3,779.51, ahead of the Fed decision; independently verified spot, DXY and nominal/real yield reactions unavailable. This is a reported observation, not a live quote or confirmed surprise. Rate expectations and November ETF withdrawals are already covered; no verified high-impact directional change from neutral baseline. Wider official and geopolitical coverage incomplete. Fed calendar reconfirms decision 19:00 GMT and press conference 19:30 GMT today; BLS CPI schedule consulted, no verified rescheduling. Retain elevated scheduled-event caution. No calendar changes or live indicator claims.",
   "sources": [
     {
-      "title": "Reuters gold report December 9 (previously covered)",
+      "title": "Reuters gold update, observation 04:08 GMT",
       "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
       "published_utc": null
     },
@@ -13,7 +13,7 @@
       "published_utc": null
     },
     {
-      "title": "BLS CPI release schedule",
+      "title": "BLS CPI schedule",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     }
