@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1796911500|1796969100|BEARISH|MEDIUM|CPI_VERIFIED|1796997600|1796909400,CPI,US CPI|ELEVATED",
-  "summary": "10 December 2026 14:05 GMT — REVALIDATED bearish/medium; CPI outcome is new, not a new bearish surprise. BLS at 13:30 GMT: headline -0.1% monthly vs -0.1% consensus and +0.4% prior; 3.7% annual; core +0.2% monthly vs +0.2% consensus and +0.3% prior, 2.9% annual vs 2.9% expected. Energy -4.6%, shelter +0.4%. Reuters confirms consensus; WSJ reports broadly flat Treasury yields after release, no major repricing of inflation outlook. Fed yesterday 19:00 GMT raised 25bp to 4–4.25% unanimously; further tightening projections remain a headwind. Earlier Reuters reported Nasdaq futures -0.8%, S&P futures -0.5%, dollar near 21-month high, January hike probability 74.6%; these are pre-release observations, not live post-CPI quotes. Binance BTCUSDT spot 14:04:01 GMT 48315.46, rolling -2.752%, volume 42648.39 BTC, turnover 2.112bn USDT, range 47505.40–51100.24. Coinbase BTC/USD retrieval 48181.885, no exchange timestamp; distinct venues and quote currencies. Binance closed 15m bars: 13:30 release candle high 48823.55 low 47905.38 close 48065.42 vs pre-release close 48508.93; next close 48149.79. At 14:00 closed-bar returns approximately +0.18% over 15m, -0.19% over 1h, +0.76% over 4h (10:00 close 47785.85); latest ticker shows partial recovery, not sustained reversal. Release candle volume 1411.52 BTC vs preceding 474.59. No causal attribution solely from timing. Binance USDT perpetual funding at 08:00 GMT +0.003093%, open interest 110296.378 BTC at 14:04:09 GMT; single venue, no liquidation totals verified. Farside Dec 7/8/9 inflows 214/418.2/177.1m USD, total 809.3m; Dec 10 blank entries not zero final flows. ETF demand and modest four-hour recovery counter bearish tilt. Security concerns remain background, no verified new breach; no confirmed fresh regulatory action, treasury transaction, miner or on-chain catalyst. Exact live DXY, 2y/10y/real yields, cross-market liquidation, basis, options expiry and stablecoin data not verified. BLS schedule freshly confirms next CPI Jan 13 2027; coverage through Dec 11 14:00 GMT, retain active CPI lock 13:00–14:30 GMT today. No additional high-impact event verified, not a claim of exhaustive absence. US cash equity open 14:30 GMT is a liquidity transition, not a hard lock. Sustained recovery above 49000 then 50000 with improving equities and softer dollar/yields would challenge bearish bias; renewed break below 47505 with weak risk appetite supports continuation. ARC M5 advisory: respect active lock, wait multiple closed candles and normalized spreads, use M15/H1 alignment; avoid countertrend range buys in sustained bearish regime. BTC 24/7, ETF and macro venues session-bound; weekend liquidity risk. No MT4 chart access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1796915029|1796972629|BEARISH|MEDIUM|CPI_VERIFIED|1797001429|-|ELEVATED",
+  "summary": "10 Dec 2026 15:03:49 GMT — REVALIDATED bearish/medium, elevated caution. New US cash-open evidence: Reuters reports Nasdaq -0.6%, S&P -0.7%, US 2y 4.84% (+6bp), 10y 4.97% (+3bp), DXY 105.1 (+0.5%) at opening reaction, not continuous live quotes. This contrasts with earlier flat bond response. BLS 13:30 CPI headline -0.1% monthly vs -0.1% expected and +0.4% prior, annual 3.7%; core +0.2% monthly vs +0.2% expected, annual 2.9%; energy -4.6%, shelter +0.4%. Reuters reports claims 193k vs 191k expected. Fed Dec 9 19:00 raised 25bp to 4–4.25%; no new decision. Binance BTCUSDT spot 15:03:35 GMT 47563.17, -5.733% rolling 24h, 40451.35 BTC volume, 1.998bn USDT turnover, range 47486.15–51100.24. Down 1.56% from prior 48315.46 ticker. Closed 15m bars at 15:00 close 47881.34 vs 48150.75 at 14:45, 48149.79 at 14:00, 48179.18 at 11:00 (approximately -0.56%, -0.56%, -0.62% respectively). Multiple closes lower since 14:30; current low marginally below prior 47505.40. Coinbase BTC/USD returned 48186.415 without exchange timestamp, materially divergent from Binance; do not treat as synchronized live USD price. CoinDesk earlier reported sub-48000 before CPI, corroborating broad weakness but not exact current price. Binance perpetual OI 110635.761 BTC at 15:03:39, up about 0.31% from prior; funding +0.003093% at 08:00 unchanged. No verified current aggregate liquidations; Crypto Times cites historical CoinGlass 273m USD BTC liquidations at Dec 9 19:55 UTC, mostly shorts, not current. Farside Dec 7–9 inflows 214/418.2/177.1m USD remain counterevidence; Dec 10 entries blank, not final zero. MarketWatch reports Coinbase CFO downplaying encryption risk; not evidence of a confirmed breach or resolution. CFTC chair remarks Dec 8 reported by The Block are background, not new rule. No verified new government transfer, miner change, stablecoin depeg, treasury trade or exchange outage. Real yields, current rate probabilities, options expiry/basis and synchronized USD spot unavailable. BLS schedule freshly verified next CPI Jan 13 2027; today's lock ended 14:30 GMT, no active CPI lock; coverage through Dec 11 15:03:49 GMT. No other high-impact event confirmed in this review, not exhaustive absence. Watch US cash session and ETF reporting after close; BTC trades 24/7, macro/ETF venues do not, weekend liquidity thinner. Sustained recovery above 49000 then 50000 alongside softer yields/USD and improving equities would invalidate bearish tilt; sustained break below 47486 supports continuation, not a guaranteed target. ARC M5 advisory: wait multiple closed candles and normalized spreads, align M15/H1 regime, avoid countertrend range buys during bearish trend; no live chart access. Not a financial advisor.",
   "sources": [
     {
       "title": "BLS November CPI",
@@ -10,11 +10,6 @@
     {
       "title": "Reuters CPI consensus and outcome",
       "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ bond response",
-      "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/bond-market-shrugs-off-cpi-data-1oCSakc2mODOdsDllRe7",
       "published_utc": null
     },
     {
@@ -58,18 +53,35 @@
       "published_utc": null
     },
     {
-      "title": "Reuters European session markets",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
+      "title": "Reuters post-CPI cash open reaction",
+      "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
       "published_utc": null
+    },
+    {
+      "title": "Reuters claims and futures",
+      "url": "https://www.investing.com/news/economy-news/wall-street-futures-extend-declines-after-economic-data-5079546",
+      "published_utc": "2026-12-10T13:43:00Z"
+    },
+    {
+      "title": "CoinDesk pre-CPI BTC",
+      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+      "published_utc": "2026-12-10T04:48:00Z"
+    },
+    {
+      "title": "Crypto Times historical liquidations",
+      "url": "https://www.cryptotimes.io/2026/12/10/bitcoin-trades-below-50k-after-fed-rate-hike-as-liquidations-hit-273m/",
+      "published_utc": null
+    },
+    {
+      "title": "MarketWatch Coinbase CFO",
+      "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b",
+      "published_utc": null
+    },
+    {
+      "title": "The Block CFTC remarks",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+      "published_utc": "2026-12-09T03:29:00Z"
     }
   ],
-  "events": [
-    {
-      "title": "US CPI",
-      "time_utc": 1796909400,
-      "kind": "CPI",
-      "impact": "high",
-      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
-    }
-  ]
+  "events": []
 }
