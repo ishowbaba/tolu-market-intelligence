@@ -1,21 +1,36 @@
 {
-  "wire": "TMI2D|XAUUSD|1796914566|1796972166|BEARISH|MEDIUM|CPI_VERIFIED|1797000966|-|ELEVATED",
-  "summary": "10 December 2026 14:56 GMT — REVALIDATED unchanged BEARISH/MEDIUM. New post-release evidence: official BLS at 13:30 GMT reports headline CPI -0.1% monthly versus +0.4% prior, annual 3.7%; core +0.2% monthly versus +0.3% prior and 2.9% annual versus 2.6% prior. Annual figures matched expectations according to FXStreet; headline monthly also matched its preview. Gasoline fell 8.6%, shelter rose 0.4%. FXStreet at 14:14:53 GMT reported spot around $3770, down 2%, DXY around 105, claims 193k versus 191k forecast and 181k prior (secondary report). Reuters observed spot $3781.52 at 14:23 GMT, down 1.4% on session, earlier low $3753.79; futures separately $3804.20. Reuters reports stronger dollar and rising benchmark 10y yield. Independent reports agree on session weakness despite modest rebound; no exact 15m/1h/4h series verified. Reuters publication metadata predates updated observations so update timestamp unknown. Softer monthly inflation and weaker claims are counterweights, but annual core acceleration and Fed tightening remain dominant in reported market reaction. Official Fed yesterday raised target to 4–4.25%; reported projections imply further hikes. No current real yield, 2y, exact FedWatch, ETF, physical demand, CFTC or fresh geopolitical flow verified; do not infer them. CPI hard lock ended 14:30 GMT; BLS schedule confirms next CPI Jan 13, coverage through tomorrow 14:56 GMT. No other high-impact event independently confirmed, broader calendar incomplete. Elevated caution for post-CPI volatility and repricing. Sustained gold recovery with falling dollar and yields would invalidate bearish tilt; no single candle flip. M5 ARC conditional filter: trend-aligned closed rejection/retest only if M15/H1 bearish; avoid chasing or countertrend box buys in trend; wait for normal spreads and stable price. No live ARC or MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1796936605|1796994205|BEARISH|MEDIUM|CPI_VERIFIED|1797023005|1797015600,WATCH,HIGH: Fed Waller discussion;1797016500,WATCH,HIGH: Fed Cook speech|ELEVATED",
+  "summary": "2026-12-10T21:03:25.000Z — REVALIDATED unchanged BEARISH/MEDIUM. New evening evidence relative to 14:56 baseline: Reuters spot $3738.02 at 16:41 GMT and $3709.57 at 19:17 GMT (down 3.3% session), versus $3781.52 at 14:23 in prior report, about 1.9% further decline over nearly five hours. Independent FXStreet at publication 18:52:45 GMT reports spot $3719 and DXY 105.46 up 0.83%, 10y nominal yield 4.911% down 5bp. This corroborates sustained selling, but contradicts a simple rising-yield explanation: dollar strength and restrictive policy expectations dominate despite falling long yields. Reuters futures settlement $3745.80 separately, not spot. No verified 21:00 quote or exact 15m/1h/4h bars. Fed raised 25bp to 4–4.25% yesterday 19:00 GMT; FXStreet reports projections broadly favour further hikes. BLS 13:30 GMT CPI headline -0.1% monthly vs +0.4% prior, annual 3.7%; core +0.2% monthly vs +0.3% prior, annual 2.9% vs 2.6%. FXStreet consensus matched; claims 193k vs 191k forecast and 181k prior per FXStreet. Soft monthly inflation and weaker labour data are counterevidence, but gold fell further after release. WGC outlook published today notes Asian/European investment and central bank buying cushioned 2026 decline; lower yields and growth stress could support recovery, not an intraday flow signal. No verified current real yields, 2y, direct FedWatch, fresh ETF/CFTC, fiscal or geopolitical flow figures; no fabricated causal claims. CPI lock ended 14:30 GMT; official BLS CPI and December calendars confirm next CPI Jan 13, no CPI next 24h. Official Fed calendar confirms Waller payments discussion Friday 19:00 GMT and Cook financial stability speech 19:15 GMT; advisory only, elevated sensitivity if policy comments emerge. Other regional Fed appearances reported but official timing not confirmed; broader calendar not exhaustive. No further major scheduled release confirmed tonight. Unscheduled headlines have no known time. Late US session near daily rollover, spreads may widen; avoid chasing extended selloff. M5 ARC: only trend-aligned closed rejection/retest if M15/H1 bearish; in mixed/range prefer upper-zone confirmed rejection, no countertrend box buys in established trend. Sustained gold recovery with dollar weakening and easing rate expectations would invalidate bearish tilt; falling nominal yields alone insufficient. No live MT4/ARC access. Not a financial advisor.",
   "sources": [
+    {
+      "title": "Reuters evening gold report via MarketScreener",
+      "url": "https://uk.marketscreener.com/news/gold-set-for-biggest-intraday-drop-in-over-one-month-as-fed-outlook-weighs-ce7850d8db80f621",
+      "published_utc": "2026-12-10T19:26:00Z"
+    },
+    {
+      "title": "FXStreet evening gold and dollar report",
+      "url": "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852",
+      "published_utc": "2026-12-10T18:52:45Z"
+    },
+    {
+      "title": "Reuters 16:41 spot observation",
+      "url": "https://www.marketscreener.com/news/gold-set-for-biggest-intraday-drop-in-over-two-weeks-as-fed-outlook-weighs-ce7850d8db88f025",
+      "published_utc": "2026-12-10T16:56:00Z"
+    },
+    {
+      "title": "World Gold Council 2027 outlook dated December 10",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "published_utc": null
+    },
+    {
+      "title": "Federal Reserve December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
     {
       "title": "BLS November CPI release",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "published_utc": "2026-12-10T13:30:00Z"
-    },
-    {
-      "title": "Reuters post-CPI spot observation 14:23 GMT",
-      "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/",
-      "published_utc": null
-    },
-    {
-      "title": "FXStreet post-CPI market assessment",
-      "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104",
-      "published_utc": "2026-12-10T14:14:53Z"
     },
     {
       "title": "Federal Reserve statement",
@@ -33,5 +48,16 @@
       "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: Fed Waller discussion",
+      "time_utc": 1797015600,
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "title": "HIGH: Fed Cook speech",
+      "time_utc": 1797016500,
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ]
 }
