@@ -1,25 +1,30 @@
 {
-  "wire": "TMI2D|BTCUSD|1796844840|1796902440|BEARISH|MEDIUM|CPI_VERIFIED|1796931240|1796842800,WATCH,HIGH: FOMC decision;1796844600,WATCH,HIGH: FOMC press conference;1796909400,CPI,US CPI|ELEVATED",
-  "summary": "9 December 2026 19:34 GMT manual recovery and fresh post-FOMC full assessment. Fed officially raised rates 25bp to 4.00–4.25% at 19:00 GMT, unanimous 12–0, broadly anticipated; Reuters 19:14 GMT reports projections imply at least two further quarter-point increases in 2027, with eight of 18 officials projecting three. Reuters initial reaction: DXY +0.4% at 105.12, Nasdaq and S&P 500 down 0.9%, US 2-year yield +2.7bp to 4.85%, 10-year yield -1bp to 5%. These are reported post-release snapshots, not live quotes. Press conference scheduled 19:30 GMT, its remarks and subsequent price reaction not yet verified. BEARISH / MEDIUM macro tilt replaces the earlier mixed baseline: hawkish forward projections, stronger USD and weaker equities present a new risk-asset headwind. Earlier baseline documented strong ETF demand and a recovery toward $50k; that counterevidence remains relevant and is not a fresh post-Fed observation. No independently verified post-decision BTC quote, liquidations, funding or ETF flows. Sustained spot-led strength despite USD appreciation, or reversal of dollar/equity reaction, would invalidate the bearish tilt. ELEVATED caution for Fed press conference and CPI. Official BLS calendar confirms November CPI Thursday 10 December at 13:30 GMT; hard lock remains 13:00–14:30 GMT. FOMC and other scheduled events are WATCH only. No live MT4 observations or orders; directional news is advisory, require technical confirmation and preserve all risk controls. No hourly file write. Calendar verified for next 24 hours for CPI; existing high-impact entries retained. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1796886199|1796943799|BEARISH|MEDIUM|CPI_VERIFIED|1796976000|1796909400,CPI,US CPI|ELEVATED",
+  "summary": "10 December 2026 morning GMT: REVALIDATED bearish / medium, not a new sell signal. Fresh Asian-session evidence: CoinDesk at 04:48 UTC reported BTC below $49k, nearly 3% lower since midnight, and Nasdaq futures down 1%; crypto.news at 05:55 corroborated sub-$49k trading. Coinbase BTC/USD endpoint retrieved during 07:03 research returned $48,714.585 (no exchange timestamp; retrieval snapshot only). Yesterday's rebound toward $51k has faded. Fed raised 25bp to 4–4.25% unanimously yesterday at 19:00 GMT; Reuters reports at least two further hikes projected for 2027. Counterevidence: Reuters closing snapshot showed 2y 4.8%, 10y 4.96%, DXY 104.6, Nasdaq +0.2% and S&P +0.01%, reversing initial risk-off reaction; these are yesterday's observations, not current quotes. Farside now reports Dec 9 net ETF inflows $177.1m, following $418.2m Dec 8 and $214m Dec 7; positive demand but smaller latest inflow, subject to reporting revisions and not real-time buying. No causal attribution to ETF flows or Fed alone. Current price weakness and renewed tech weakness outweigh this support for now; sustained recovery above $50–51k with improving equities and easing USD/yields would invalidate bearish bias; further weakness alongside hotter CPI and rising yields reinforces it. CPI today 13:30 GMT verified directly with BLS; hard lock 13:00–14:30 GMT. CoinDesk cites FactSet headline forecast 3.7% YoY, core 2.9% YoY, headline monthly -0.1% vs +0.4% October; actual pending. Cooler core inflation with lower yields could support BTC; hotter core could pressure it. Elevated caution due to CPI and post-Fed repricing. CPI coverage through Dec 11 08:00 GMT; next CPI Jan 13 per BLS. Other high-impact events not independently confirmed. Binance public endpoints inaccessible; exact 15m/1h/4h changes, spot volume, live funding/OI/liquidations, real yields and current rate probabilities not verified. No independently verified new regulatory/security/network or government wallet catalyst; reported large transfer not treated as sale or confirmed ownership. BTC trades 24/7; ETF and macro markets operate weekday sessions, weekend liquidity can be thinner. ARC M5: bearish tilt favors trend-aligned confirmation only if M15/H1 agree; avoid countertrend lower-zone buys during sustained selloff, require multiple closed candles after release or squeeze, avoid abnormal spreads; no live ARC or MT4 access. Advisory only; not a financial advisor.",
   "sources": [
     {
-      "title": "Federal Reserve FOMC statement, 25bp hike",
+      "title": "Federal Reserve decision",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Federal Reserve economic projections",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "title": "Reuters post-FOMC cross-asset reaction",
+      "title": "Reuters closing market reaction",
       "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
-      "published_utc": "2026-12-09T19:14:36Z"
+      "published_utc": null
     },
     {
-      "title": "BLS official CPI schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "CoinDesk Asian session",
+      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+      "published_utc": "2026-12-10T04:48:00Z"
+    },
+    {
+      "title": "Crypto.news morning report",
+      "url": "https://crypto.news/bitcoin-price-us-cpi-etf-inflows-price-prediction/",
+      "published_utc": "2026-12-10T05:55:00Z"
+    },
+    {
+      "title": "Coinbase BTC USD spot endpoint",
+      "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
       "published_utc": null
     },
     {
@@ -28,71 +33,17 @@
       "published_utc": null
     },
     {
-      "title": "The Block ETF flows",
-      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-      "published_utc": "2026-12-09T09:16:00Z"
-    },
-    {
-      "title": "Bitcoin Magazine recovery",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
-      "published_utc": "2026-12-09"
-    },
-    {
-      "title": "Reuters US equities",
-      "url": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
-      "published_utc": "2026-12-09"
-    },
-    {
-      "title": "Reuters dollar and Fed",
-      "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/",
-      "published_utc": "2026-12-09"
-    },
-    {
-      "title": "FXStreet cross asset snapshot",
-      "url": "https://www.fxstreet.com//analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011",
-      "published_utc": "2026-12-09T10:11:13Z"
-    },
-    {
-      "title": "Crypto.news exchange deposits",
-      "url": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision/",
-      "published_utc": "2026-12-09T06:05:00Z"
-    },
-    {
-      "title": "WSJ Bitcoin recovery",
-      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/bitcoin-jumps-as-etf-investors-buy-the-dip-uLEuNefrDHI9FznWHC0w",
-      "published_utc": "2026-12-09"
-    },
-    {
-      "title": "Reuters cryptography risk",
-      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-      "published_utc": "2026-12-07"
-    },
-    {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS December schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: FOMC decision",
-      "time_utc": 1796842800,
-      "kind": "WATCH",
-      "impact": "high",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
-    {
-      "title": "HIGH: FOMC press conference",
-      "time_utc": 1796844600,
-      "kind": "WATCH",
-      "impact": "high",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
     {
       "title": "US CPI",
       "time_utc": 1796909400,
