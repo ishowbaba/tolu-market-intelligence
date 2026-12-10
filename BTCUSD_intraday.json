@@ -1,16 +1,11 @@
 {
-  "wire": "TMI2D|BTCUSD|1796897089|1796954689|BEARISH|MEDIUM|CPI_VERIFIED|1796986800|1796909400,CPI,US CPI|ELEVATED",
-  "summary": "10 December 2026 10:04 GMT: REVALIDATED bearish / medium. Fresh Coinbase BTC/USD spot retrieval $47,744.195 (endpoint has no exchange timestamp); Binance BTCUSDT rolling ticker $47,877.51, -1.020% over 24h, range 47,505.40–51,100.24 USDT, volume 45,261.80 BTC, quote turnover 2.246bn USDT. Binance observation timestamp 2026-12-10T10:04:45.001Z (exchange clock); distinct USD and USDT venues, not identical quotes. Compared with prior baseline Coinbase $48,714.585, current retrieval is about 2% lower; continued weakness corroborates bearish assessment, not a single candle reversal. CoinDesk 04:48 UTC reported sub-$49k BTC and Nasdaq futures down 1%; those are earlier observations, not current equity quotes. Fed official statement Dec 9 19:00 UTC confirms unanimous 25bp hike to 4–4.25%, elevated inflation and resilient activity. TradingKey reports further tightening projections; primary dot plot not independently inspected this run. Counterevidence: Farside rechecked Dec 7 +$214m, Dec 8 +$418.2m, Dec 9 +$177.1m; three-day demand remains supportive but has not prevented price decline, and latest flow is smaller. Reporting lag means no inference of live purchases; today's flow not available. BLS official CPI schedule confirms Dec 10 13:30 GMT, next Jan 13; hard lock 13:00–14:30 GMT today; coverage through Dec 11 11:00 GMT. CoinDesk FactSet forecast headline 3.7% YoY, core 2.9% YoY, monthly headline -0.1% vs +0.4% October; actual pending. Hotter core with rising yields reinforces bearish risk; cooler inflation with sustained BTC recovery above 49k then 50–51k and improving equities/easing yields invalidates current tilt. Elevated caution due to CPI and post-Fed volatility. No other high-impact event independently confirmed for wire; reported options expiry not verified directly. Exact 15m/1h/4h changes, current DXY, nominal/real yields, funding, OI, liquidations, rate probabilities and fresh regulatory/security/on-chain catalysts not independently verified this run; no claim of absence or wallet ownership. BTC 24/7 versus weekday macro/ETF sessions; weekend liquidity may thin. ARC M5 advisory: trend-aligned closed-candle confirmation with M15/H1 agreement; avoid countertrend lower-zone buys during persistent decline, wait multiple closed candles after release/squeeze and normal spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1796904307|1796961907|BEARISH|MEDIUM|CPI_VERIFIED|1796986800|1796909400,CPI,US CPI|ELEVATED",
+  "summary": "10 December 2026 12:05 GMT — REVALIDATED bearish / medium, with a modest rebound and elevated CPI risk. Binance BTCUSDT spot at 12:04:54 UTC: 48177.59 USDT, rolling 24h -0.909%, high 51100.24, low 47505.40, volume 44290.43 BTC, turnover 2.198bn USDT. Coinbase BTC/USD retrieval 48109.525 USD, no exchange timestamp supplied; approximately 0.77% above previous 10:04 baseline quote 47744.195. Distinct venues and currencies; rebound does not yet reverse broader weakness. Reuters Dec 10 European session reported stronger dollar (104.8, +0.3%), 10y yield 4.95% broadly steady, Nasdaq futures -1.1%, S&P futures -0.6%, and CME-derived January hike probability 74.6%; article observation clock not specified, not live quotes. Fed Dec 9 19:00 UTC confirmed unanimous 25bp hike to 4–4.25%; independent reporting indicates further tightening projected. Equity weakness and dollar strength support bearish tilt; steady yields and spot rebound are counterevidence. Farside rechecked Dec 7/8/9 net inflows $214m/$418.2m/$177.1m; Dec 10 blank constituent entries are not confirmed zero flows. ETF demand supportive but lagged. CoinDesk 09:52 UTC reported BTC near 47700 and reduced downside option bets; not current derivatives readings. Reuters reports industry post-quantum security initiative, not evidence of an actual Bitcoin breach. Reported early-miner transfers not independently verified on-chain; no sale or ownership inference. CPI at 13:30 GMT, lock 13:00–14:30 GMT; retain prior verified calendar horizon Dec 11 11:00 GMT without extension because current BLS page lookup did not locate date text; independently reported schedule agrees. Consensus headline 3.7% YoY, core 2.9% YoY, headline monthly -0.1% vs +0.4% October, actual pending. Hot core plus stronger dollar and renewed break below 47505 supports bearish continuation; cooler CPI with sustained recovery above 49000 then 50000–51100 and easing dollar/yields or improving equities would challenge or invalidate bias. Avoid interpreting one candle as reversal. ARC M5 advisory only: respect CPI lock, wait multiple closed candles and normal spreads, use M15/H1 alignment, avoid countertrend lower-zone buys during sustained bearish regime. BTC trades 24/7 unlike ETF/macro venues; weekend liquidity may thin. Exact 15m/1h/4h returns, 2y/real yields, live funding/OI/liquidations, options expiry timing, other high-impact calendar additions and primary regulatory/security/on-chain developments not verified; no claim of absence. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Federal Reserve decision",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "title": "Reuters closing market reaction",
-      "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
-      "published_utc": null
     },
     {
       "title": "CoinDesk Asian session",
@@ -48,9 +43,14 @@
       "published_utc": null
     },
     {
-      "title": "TradingKey post-Fed analysis",
-      "url": "https://www.tradingkey.com/analysis/cryptocurrencies/btc/262343219-crypto-bitcoin-btc-price-cpi-fed-fomc-2027-dat-tradingkey",
+      "title": "Reuters European session markets",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
       "published_utc": null
+    },
+    {
+      "title": "CoinDesk morning update",
+      "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+      "published_utc": "2026-12-10T09:52:00Z"
     }
   ],
   "events": [
