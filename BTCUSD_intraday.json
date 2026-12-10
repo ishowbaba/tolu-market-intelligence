@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1796915029|1796972629|BEARISH|MEDIUM|CPI_VERIFIED|1797001429|-|ELEVATED",
-  "summary": "10 Dec 2026 15:03:49 GMT — REVALIDATED bearish/medium, elevated caution. New US cash-open evidence: Reuters reports Nasdaq -0.6%, S&P -0.7%, US 2y 4.84% (+6bp), 10y 4.97% (+3bp), DXY 105.1 (+0.5%) at opening reaction, not continuous live quotes. This contrasts with earlier flat bond response. BLS 13:30 CPI headline -0.1% monthly vs -0.1% expected and +0.4% prior, annual 3.7%; core +0.2% monthly vs +0.2% expected, annual 2.9%; energy -4.6%, shelter +0.4%. Reuters reports claims 193k vs 191k expected. Fed Dec 9 19:00 raised 25bp to 4–4.25%; no new decision. Binance BTCUSDT spot 15:03:35 GMT 47563.17, -5.733% rolling 24h, 40451.35 BTC volume, 1.998bn USDT turnover, range 47486.15–51100.24. Down 1.56% from prior 48315.46 ticker. Closed 15m bars at 15:00 close 47881.34 vs 48150.75 at 14:45, 48149.79 at 14:00, 48179.18 at 11:00 (approximately -0.56%, -0.56%, -0.62% respectively). Multiple closes lower since 14:30; current low marginally below prior 47505.40. Coinbase BTC/USD returned 48186.415 without exchange timestamp, materially divergent from Binance; do not treat as synchronized live USD price. CoinDesk earlier reported sub-48000 before CPI, corroborating broad weakness but not exact current price. Binance perpetual OI 110635.761 BTC at 15:03:39, up about 0.31% from prior; funding +0.003093% at 08:00 unchanged. No verified current aggregate liquidations; Crypto Times cites historical CoinGlass 273m USD BTC liquidations at Dec 9 19:55 UTC, mostly shorts, not current. Farside Dec 7–9 inflows 214/418.2/177.1m USD remain counterevidence; Dec 10 entries blank, not final zero. MarketWatch reports Coinbase CFO downplaying encryption risk; not evidence of a confirmed breach or resolution. CFTC chair remarks Dec 8 reported by The Block are background, not new rule. No verified new government transfer, miner change, stablecoin depeg, treasury trade or exchange outage. Real yields, current rate probabilities, options expiry/basis and synchronized USD spot unavailable. BLS schedule freshly verified next CPI Jan 13 2027; today's lock ended 14:30 GMT, no active CPI lock; coverage through Dec 11 15:03:49 GMT. No other high-impact event confirmed in this review, not exhaustive absence. Watch US cash session and ETF reporting after close; BTC trades 24/7, macro/ETF venues do not, weekend liquidity thinner. Sustained recovery above 49000 then 50000 alongside softer yields/USD and improving equities would invalidate bearish tilt; sustained break below 47486 supports continuation, not a guaranteed target. ARC M5 advisory: wait multiple closed candles and normalized spreads, align M15/H1 regime, avoid countertrend range buys during bearish trend; no live chart access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1796922282|1796979882|BEARISH|MEDIUM|CPI_VERIFIED|1797008682|1796976000,WATCH,HIGH: Deribit weekly BTC options expiry|ELEVATED",
+  "summary": "2026-12-10T17:04:42.000Z — REVALIDATED bearish/medium; elevated caution. Fresh Binance BTCUSDT spot 47684.15000000 USDT, -6.169% rolling 24h, 39090.07810000 BTC volume, 1918311286.20805900 USDT turnover; range 47182.44000000–51100.24000000. Coinbase BTC/USD retrieval $47559.225 without exchange timestamp corroborates broad weakness, not synchronized quote. Closed Binance 15m candles ending 17:00 47585.71 vs 47571.74 at 16:45, 47240.03 at 16:00, 48416.67 at 13:00: approximately +0.03%, +0.73%, -1.72%. Bounce from 47182.44 is counterevidence, not yet sustained reversal; prior 15:03 baseline ticker 47563.17. Binance perpetual OI 110839.559 BTC at 17:04:12 vs prior 110635.761; funding at 16:00 -0.000101% vs +0.003093% at 08:00, indicating reduced long premium and potential squeeze risk, not proof of liquidation. New AP US cash-session report: at 16:15 GMT S&P -1.7%, Nasdaq -1.6%, Dow -2.1%; AP reports CME implied probability of three or more hikes by November 2027 rose to 39.6% from 32.6% yesterday, secondary attribution not independently live verified. Reuters earlier reports rising yields and dollar at cash open; no fresh exact DXY or nominal/real yields verified. BLS 13:30 CPI -0.1% monthly vs Reuters consensus -0.1%, prior +0.4%; annual 3.7%; core +0.2% monthly and 2.9% annual, matching expectations; energy -4.6%, shelter +0.4%. Equity weakness despite softer headline indicates persistent tightening concerns, not proven causal attribution. Fed Dec 9 19:00 raised 25bp to 4–4.25%, unchanged news. Farside Dec 7–9 net inflows 214/418.2/177.1m USD, total 809.3m, counterevidence; Dec 10 blank, not final zero. Deribit official scheduled maintenance today 09:00 UTC, no verified ongoing outage. No verified fresh material regulatory action, government transfer, treasury trade, stablecoin depeg or aggregate liquidation totals; current basis and real yields unavailable. Tomorrow 08:00 GMT weekly BTC options expiry reported by CoinLab and KCEX citing Deribit instrument data; size estimates differ, omitted; advisory only. BLS official schedule next CPI Jan 13 2027, today's lock ended 14:30; coverage verified through next 24h. Fed Goolsbee speech reported 14:40 GMT tomorrow, primary timing not independently confirmed; Waller payments 19:00 and Cook financial stability 19:15 official Fed calendar, outside next 24h and not confirmed high-impact policy announcements. Watch US equity close and ETF flow reporting, no exact flow publication time. BTC trades 24/7 unlike weekday macro and ETF venues; weekend liquidity may thin. Sustained recovery above 48000 then 49000 with softer dollar/yields and equity stabilization would weaken bearish bias; below 47182 with sustained closes supports continuation. ARC M5 advisory only: wait multiple closed candles and normal spreads; M15/H1 trend alignment, avoid countertrend range buys in bearish regime; avoid chasing lows given funding flip and bounce. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "BLS November CPI",
@@ -58,30 +58,41 @@
       "published_utc": null
     },
     {
-      "title": "Reuters claims and futures",
-      "url": "https://www.investing.com/news/economy-news/wall-street-futures-extend-declines-after-economic-data-5079546",
-      "published_utc": "2026-12-10T13:43:00Z"
-    },
-    {
-      "title": "CoinDesk pre-CPI BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-      "published_utc": "2026-12-10T04:48:00Z"
-    },
-    {
-      "title": "Crypto Times historical liquidations",
-      "url": "https://www.cryptotimes.io/2026/12/10/bitcoin-trades-below-50k-after-fed-rate-hike-as-liquidations-hit-273m/",
+      "title": "AP US cash-session risk repricing",
+      "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
       "published_utc": null
     },
     {
-      "title": "MarketWatch Coinbase CFO",
-      "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b",
+      "title": "Deribit maintenance notice",
+      "url": "https://support.deribit.com/hc/en-us/articles/41177084651677-10-December-2026",
       "published_utc": null
     },
     {
-      "title": "The Block CFTC remarks",
-      "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
-      "published_utc": "2026-12-09T03:29:00Z"
+      "title": "CoinLab expiry outlook",
+      "url": "https://coinlab.info/en/d/2026-12-10.html",
+      "published_utc": null
+    },
+    {
+      "title": "KCEX expiry calendar",
+      "url": "https://blog.kcex.com/kcex-guide/crypto-calendar-december-8-21-2026-fed-cpi-expiries-cftc/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: Deribit weekly BTC options expiry",
+      "time_utc": 1796976000,
+      "kind": "WATCH",
+      "impact": "high",
+      "sources": [
+        "https://coinlab.info/en/d/2026-12-10.html",
+        "https://blog.kcex.com/kcex-guide/crypto-calendar-december-8-21-2026-fed-cpi-expiries-cftc/"
+      ]
+    }
+  ]
 }
