@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1796922282|1796979882|BEARISH|MEDIUM|CPI_VERIFIED|1797008682|1796976000,WATCH,HIGH: Deribit weekly BTC options expiry|ELEVATED",
-  "summary": "2026-12-10T17:04:42.000Z — REVALIDATED bearish/medium; elevated caution. Fresh Binance BTCUSDT spot 47684.15000000 USDT, -6.169% rolling 24h, 39090.07810000 BTC volume, 1918311286.20805900 USDT turnover; range 47182.44000000–51100.24000000. Coinbase BTC/USD retrieval $47559.225 without exchange timestamp corroborates broad weakness, not synchronized quote. Closed Binance 15m candles ending 17:00 47585.71 vs 47571.74 at 16:45, 47240.03 at 16:00, 48416.67 at 13:00: approximately +0.03%, +0.73%, -1.72%. Bounce from 47182.44 is counterevidence, not yet sustained reversal; prior 15:03 baseline ticker 47563.17. Binance perpetual OI 110839.559 BTC at 17:04:12 vs prior 110635.761; funding at 16:00 -0.000101% vs +0.003093% at 08:00, indicating reduced long premium and potential squeeze risk, not proof of liquidation. New AP US cash-session report: at 16:15 GMT S&P -1.7%, Nasdaq -1.6%, Dow -2.1%; AP reports CME implied probability of three or more hikes by November 2027 rose to 39.6% from 32.6% yesterday, secondary attribution not independently live verified. Reuters earlier reports rising yields and dollar at cash open; no fresh exact DXY or nominal/real yields verified. BLS 13:30 CPI -0.1% monthly vs Reuters consensus -0.1%, prior +0.4%; annual 3.7%; core +0.2% monthly and 2.9% annual, matching expectations; energy -4.6%, shelter +0.4%. Equity weakness despite softer headline indicates persistent tightening concerns, not proven causal attribution. Fed Dec 9 19:00 raised 25bp to 4–4.25%, unchanged news. Farside Dec 7–9 net inflows 214/418.2/177.1m USD, total 809.3m, counterevidence; Dec 10 blank, not final zero. Deribit official scheduled maintenance today 09:00 UTC, no verified ongoing outage. No verified fresh material regulatory action, government transfer, treasury trade, stablecoin depeg or aggregate liquidation totals; current basis and real yields unavailable. Tomorrow 08:00 GMT weekly BTC options expiry reported by CoinLab and KCEX citing Deribit instrument data; size estimates differ, omitted; advisory only. BLS official schedule next CPI Jan 13 2027, today's lock ended 14:30; coverage verified through next 24h. Fed Goolsbee speech reported 14:40 GMT tomorrow, primary timing not independently confirmed; Waller payments 19:00 and Cook financial stability 19:15 official Fed calendar, outside next 24h and not confirmed high-impact policy announcements. Watch US equity close and ETF flow reporting, no exact flow publication time. BTC trades 24/7 unlike weekday macro and ETF venues; weekend liquidity may thin. Sustained recovery above 48000 then 49000 with softer dollar/yields and equity stabilization would weaken bearish bias; below 47182 with sustained closes supports continuation. ARC M5 advisory only: wait multiple closed candles and normal spreads; M15/H1 trend alignment, avoid countertrend range buys in bearish regime; avoid chasing lows given funding flip and bounce. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1796925810|1796983410|BEARISH|MEDIUM|CPI_VERIFIED|1797012210|1796976000,WATCH,HIGH: Deribit weekly BTC options expiry|ELEVATED",
+  "summary": "2026-12-10 18:03 GMT REVALIDATED bearish / medium; elevated caution. Binance BTCUSDT spot 47545.01 at 18:03:18 UTC, rolling -6.560%, volume 37755.02033 BTC, turnover 1.848bn USDT, low 47182.44 high 51054.07. Coinbase BTC/USD retrieval 47502.975 (no exchange timestamp); Reuters reports 47535.93, corroborating broad weakness. Closed Binance 15m candles ending 18:00 47506.50 vs 47632.38 at 17:45, 47585.71 at 17:00 and 48150.75 at 14:00: -0.26%, -0.17%, -1.34% respectively. Prior 17:04 ticker 47684.15; modest retreat, not fresh breakdown. Perpetual OI 110908.076 BTC at 18:03:28 vs 110839.559 previous hour; last funding 16:00 -0.000101%, unchanged, vs +0.003093% at 08:00. Short squeeze risk persists; no verified liquidation totals or basis. Fresh Reuters cross-market report: DXY 105.44 +0.81%, two-year yield 4.794% +1.44bp, ten-year 4.935% -0.38bp, S&P -1.64%, Nasdaq -1.53%, Dow -2.07%, January hike probability 78.1% vs 74.1% prior session (Reuters citing CME; exact market observation time not supplied). Nvidia down over 4% amid filing-related concerns, Broadcom up about 3.5%; risk weakness not universal. Reuters also reports over 80 crypto firms committing to post-quantum security development, not proof of an active Bitcoin exploit. BLS CPI at 13:30 headline -0.1% monthly matching consensus vs +0.4% prior, annual 3.7%, core +0.2% monthly and 2.9% annual; softer headline has not prevented dollar strength and risk selling. Fed Dec 9 19:00 raised 25bp to 4–4.25%, unchanged catalyst. Farside Dec 7–9 inflows 214/418.2/177.1m USD total 809.3m, meaningful counterevidence; Dec 10 blank not final zero. No independently verified new government/treasury sale, exchange outage, stablecoin depeg or regulatory shock; real yields and network metrics unavailable. BLS calendar freshly verified next CPI Jan 13 2027; today's lock ended 14:30, no CPI in next 24h. Retain tomorrow 08:00 GMT weekly Deribit expiry advisory from prior corroborated sources; not a hard lock. Goolsbee speech timing not independently confirmed. Watch US equity close 21:00 GMT and subsequent ETF reporting, exact flow release time unconfirmed. BTC 24/7 unlike macro and ETF venues; weekend liquidity may thin. Sustained recovery above 48000 then 49000 with softer USD/front-end yields and equity stabilization would weaken bearish assessment; sustained closes below 47182 support continuation. M5 ARC advisory: require multiple closed candles and M15/H1 alignment, avoid chasing lows or countertrend range buys in bearish regime, wait for normal spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "BLS November CPI",
@@ -53,16 +53,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters post-CPI cash open reaction",
-      "url": "https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/",
-      "published_utc": null
-    },
-    {
-      "title": "AP US cash-session risk repricing",
-      "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
-      "published_utc": null
-    },
-    {
       "title": "Deribit maintenance notice",
       "url": "https://support.deribit.com/hc/en-us/articles/41177084651677-10-December-2026",
       "published_utc": null
@@ -80,6 +70,11 @@
     {
       "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters cross-market update December 10",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10/",
       "published_utc": null
     }
   ],
