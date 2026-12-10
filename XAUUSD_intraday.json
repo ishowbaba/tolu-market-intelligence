@@ -1,16 +1,21 @@
 {
-  "wire": "TMI2D|XAUUSD|1796871848|1796929448|BEARISH|MEDIUM|CPI_VERIFIED|1796976000|1796909400,CPI,US CPI|ELEVATED",
-  "summary": "10 December 2026 03:04 GMT — REVISED from bullish to bearish, medium confidence, elevated caution. Fresh Asian-session Reuters observations show spot gold at $3,815.42 at 00:15 GMT and $3,763.08 at 01:55 GMT, a decline of approximately 1.37% between observations, reversing much of yesterday's late recovery. The latter report gives a 1.9% session decline; futures are a separate instrument. The two observations are from the same news agency, not independent price feeds. The official Fed statement confirms a unanimous 25bp hike to 4–4.25%, resilient activity and persistent inflation. Reuters reports further tightening projected in 2027. The sustained overnight repricing supports a bearish effective intraday assessment rather than yesterday's bullish relief rally. Counterweights: yesterday's lower nominal yields and possible safe-haven demand; FXStreet reports yen support from expected Japanese tightening, potentially restraining broad dollar strength. Current DXY, 2y/10y and real yields, exact 15m/1h/4h returns, independent spot corroboration, current FedWatch and new ETF/physical/positioning or geopolitical flows not verified. No invented causality or live quote. BLS official schedule checked: November CPI today 13:30 GMT, hard lock 13:00–14:30 GMT; next CPI January 13. Coverage through December 11 08:00 GMT. Hotter CPI could reinforce tightening and gold downside; softer CPI and sustained recovery alongside falling yields could invalidate bearish tilt. Consensus not independently verified. No other high-impact event independently confirmed; routine claims omitted. M5 ARC: favour confirmed trend alignment and retests, avoid countertrend lower-box buys during sustained bearish regime; in range/mixed require closed rejection and avoid chasing. Wait for spreads and price to settle around CPI. Advisory only, no live chart or MT4 ingestion claim. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1796914566|1796972166|BEARISH|MEDIUM|CPI_VERIFIED|1797000966|-|ELEVATED",
+  "summary": "10 December 2026 14:56 GMT — REVALIDATED unchanged BEARISH/MEDIUM. New post-release evidence: official BLS at 13:30 GMT reports headline CPI -0.1% monthly versus +0.4% prior, annual 3.7%; core +0.2% monthly versus +0.3% prior and 2.9% annual versus 2.6% prior. Annual figures matched expectations according to FXStreet; headline monthly also matched its preview. Gasoline fell 8.6%, shelter rose 0.4%. FXStreet at 14:14:53 GMT reported spot around $3770, down 2%, DXY around 105, claims 193k versus 191k forecast and 181k prior (secondary report). Reuters observed spot $3781.52 at 14:23 GMT, down 1.4% on session, earlier low $3753.79; futures separately $3804.20. Reuters reports stronger dollar and rising benchmark 10y yield. Independent reports agree on session weakness despite modest rebound; no exact 15m/1h/4h series verified. Reuters publication metadata predates updated observations so update timestamp unknown. Softer monthly inflation and weaker claims are counterweights, but annual core acceleration and Fed tightening remain dominant in reported market reaction. Official Fed yesterday raised target to 4–4.25%; reported projections imply further hikes. No current real yield, 2y, exact FedWatch, ETF, physical demand, CFTC or fresh geopolitical flow verified; do not infer them. CPI hard lock ended 14:30 GMT; BLS schedule confirms next CPI Jan 13, coverage through tomorrow 14:56 GMT. No other high-impact event independently confirmed, broader calendar incomplete. Elevated caution for post-CPI volatility and repricing. Sustained gold recovery with falling dollar and yields would invalidate bearish tilt; no single candle flip. M5 ARC conditional filter: trend-aligned closed rejection/retest only if M15/H1 bearish; avoid chasing or countertrend box buys in trend; wait for normal spreads and stable price. No live ARC or MT4 access. Not a financial advisor.",
   "sources": [
     {
-      "title": "Reuters Asian gold decline; observation 01:55 GMT",
+      "title": "BLS November CPI release",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "published_utc": "2026-12-10T13:30:00Z"
+    },
+    {
+      "title": "Reuters post-CPI spot observation 14:23 GMT",
       "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/",
       "published_utc": null
     },
     {
-      "title": "Reuters via Economic Times; observation 00:15 GMT",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms",
-      "published_utc": "2026-12-10T02:09:25Z"
+      "title": "FXStreet post-CPI market assessment",
+      "url": "https://www.fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104",
+      "published_utc": "2026-12-10T14:14:53Z"
     },
     {
       "title": "Federal Reserve statement",
@@ -18,23 +23,15 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "FXStreet yen and BOJ outlook",
-      "url": "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103",
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS CPI official schedule",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "US CPI",
-      "time_utc": 1796909400,
-      "kind": "CPI",
-      "impact": "high",
-      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
-    }
-  ]
+  "events": []
 }
