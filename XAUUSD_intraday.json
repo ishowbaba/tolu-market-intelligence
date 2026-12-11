@@ -1,61 +1,21 @@
 {
-  "wire": "TMI2D|XAUUSD|1796961804|1797019404|BEARISH|MEDIUM|CPI_VERIFIED|1797062604|1797015600,WATCH,HIGH: Fed Waller discussion;1797016500,WATCH,HIGH: Fed Cook speech|ELEVATED",
-  "summary": "2026-12-11 04:03 GMT — REVALIDATED unchanged BEARISH/MEDIUM. Fresh Reuters Friday report observes spot $3648 at 02:44 GMT, down 0.9% on session and 3.7% on week; earlier Reuters $3650.79 at 02:11, independently consistent with 1Trader $3654 at 02:38 (secondary provider). Compared with prior Bloomberg $3683.24 at 23:25 Thursday, decline about 0.96% over 3h19m; exact 15m/1h/4h bars unavailable, not live quotes. Reuters reports dollar near 21-month peak and January hike pricing 77% attributed to CME, not directly verified. Futures $3669.50 distinct from spot. Reuters Asian markets report renewed AI financing worries after Nscale paused data-centre work; equities falling and bonds/dollar attracting demand. Lower nominal yields are counterevidence but gold continues declining; dollar and restrictive policy dominate observed direction, liquidation is possible not proven. Fed raised 25bp to 4–4.25% Wednesday; Thursday CPI headline -0.1% monthly, core +0.2% monthly and 2.9% annual per prior official release. No new US data confirmed since midnight. China balanced-trade pledge ahead of next week's Trump-Xi meeting is background, not a proven gold driver. No verified current DXY level, 2y or real yields, fresh ETF/CFTC or central-bank buying; no invented values. Official BLS CPI schedule rechecked, next Jan 13 13:30 GMT, no active lock. Fed calendar rechecked Waller payments discussion 19:00 GMT, Cook financial stability speech 19:15 GMT; advisory only, hawkish surprises could strengthen USD, dovish remarks reverse pressure. Other high-impact releases not independently confirmed; broader calendar incomplete. Unscheduled news has no known break time. M5 ARC: bearish filter not entry; favour closed rejection/retest with M15/H1 bearish alignment, avoid chasing extended decline and countertrend box buys in trend. Mixed/range upper-zone rejection only with confirmation; stand aside during abnormal spreads or conflicting regime. Sustained gold recovery with weaker dollar and easing rate expectations invalidates bias. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1796986902|1797044502|NEUTRAL|MEDIUM|CPI_VERIFIED|1797073302|1797015600,WATCH,HIGH: Fed Waller discussion;1797016500,WATCH,HIGH: Fed Cook speech|ELEVATED",
+  "summary": "2026-12-11T11:01:42.000Z REVISED BEARISH to NEUTRAL/MEDIUM effective intraday; underlying policy tilt bearish. Reuters spot 3722.36 at 09:37 GMT +1.1% session after 3640.99 low; versus 3665.84 at 06:45 (+1.54% over 2h52m) and prior baseline 3648 at 02:44 (+2.04%). FXStreet 09:52:52 reports recovery near 3730, independently corroborating sustained reversal. Exact 15m/1h/4h bars unavailable. Reuters reports 10y nominal yield down 4bp to two-week low, dollar retreat and oil down nearly 5% amid easing Iran conflict concerns. Lower energy inflation risk and bond demand support gold; FXStreet reports equity weakness amid AI infrastructure financing concerns. Fed 25bp hike to 4–4.25% Wednesday remains counterweight; weekly gold still negative. Thursday CPI headline -0.1% monthly, core +0.2%; gold fell despite softer headline. No fresh verified 2y/real yield levels, direct FedWatch, ETF or CFTC flows, central bank purchases or new US macro actuals. No invented figures. BLS monthly and CPI calendars confirm no CPI today or next 24h; next Jan 13 13:30 GMT. Fed Waller payments 19:00 and Cook financial stability 19:15 GMT advisory only; hawkish comments could reverse rebound, dovish comments reinforce it. Other macro calendar coverage incomplete. No scheduled CPI hard lock. M5 ARC: mixed news filter, do not force bearish continuation or chase recovery; wait for closed rejection/retest and M15/H1 alignment, avoid countertrend box trades in trend, stand aside on conflicting regimes or abnormal spreads. Sustained recovery with falling USD/yields would support bullish revision; renewed dollar/yield rise and failed recovery support bearish revision. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
-      "title": "Reuters Friday spot gold observation 02:44 GMT",
+      "title": "Reuters European rebound, spot observation 09:37 GMT",
       "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
       "published_utc": null
     },
     {
-      "title": "Reuters earlier observation 02:11 GMT via Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
-      "published_utc": "2026-12-11T02:30:57Z"
+      "title": "FXStreet independent European market report",
+      "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-finds-support-at-3-635-area-to-return-above-3-700-202612110952",
+      "published_utc": "2026-12-11T09:52:52Z"
     },
     {
-      "title": "1Trader Asian spot observation 02:38 GMT",
-      "url": "https://1trader.com/en/gold-price-2026-12-11/",
-      "published_utc": "2026-12-11T02:41:00Z"
-    },
-    {
-      "title": "Reuters Asian markets and AI financing",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
-      "published_utc": null
-    },
-    {
-      "title": "Bloomberg via Business Times, Asian spot observation 10 Dec 23:25 UTC",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets",
-      "published_utc": "2026-12-11T00:38:00Z"
-    },
-    {
-      "title": "FXStreet early Asian session",
-      "url": "https://www.fxstreet.com/news/gold-tumbles-below-3-700-as-fed-raises-rates-and-signals-more-increases-next-year-202612102320",
-      "published_utc": "2026-12-10T23:20:42Z"
-    },
-    {
-      "title": "Saxo Asia market quick take December 11",
-      "url": "https://www.mindset.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters evening gold report via MarketScreener",
-      "url": "https://uk.marketscreener.com/news/gold-set-for-biggest-intraday-drop-in-over-one-month-as-fed-outlook-weighs-ce7850d8db80f621",
-      "published_utc": "2026-12-10T19:26:00Z"
-    },
-    {
-      "title": "FXStreet evening gold and dollar report",
-      "url": "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852",
-      "published_utc": "2026-12-10T18:52:45Z"
-    },
-    {
-      "title": "Reuters 16:41 spot observation",
-      "url": "https://www.marketscreener.com/news/gold-set-for-biggest-intraday-drop-in-over-two-weeks-as-fed-outlook-weighs-ce7850d8db88f025",
-      "published_utc": "2026-12-10T16:56:00Z"
-    },
-    {
-      "title": "World Gold Council 2027 outlook dated December 10",
-      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
-      "published_utc": null
+      "title": "Reuters earlier spot observation 06:45 GMT",
+      "url": "https://uk.marketscreener.com/news/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook-ce7850d8dd81f022",
+      "published_utc": "2026-12-11T03:08:00Z"
     },
     {
       "title": "Federal Reserve December calendar",
