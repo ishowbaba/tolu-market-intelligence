@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1796997358|1797054958|BEARISH|MEDIUM|CPI_VERIFIED|1797083758|1797015600,WATCH,HIGH: Fed Waller payments discussion;1797016500,WATCH,HIGH: Fed Cook financial stability speech|ELEVATED",
-  "summary": "2026-12-11T13:55:58.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Fresh Binance BTCUSDT spot 46600.23 at 13:55:26.004 GMT Dec 11, -3.015% rolling 24h, 26922.94346 BTC volume, 1.26958bn USDT turnover; Coinbase BTC/USD 46713.495 retrieved this run without exchange timestamp, not synchronized. Closed 13:45 46704.11 vs 13:30 46721.83 (-0.038%), 12:45 46755.92 (-0.111%), 09:45 46865.01 (-0.343%), midnight 46920.25 (-0.461%); ticker down 0.59% from previous baseline 46878.10. Recovery failed to hold above 47141.31; session low 46211.53 remains intact. Binance perpetual OI 111818.594 BTC at 13:55:21.616 GMT vs 112598.607 prior baseline, falling leverage alongside price, not proof of long liquidation. Funding last settled 08:00 +0.002755% vs midnight +0.006635%. Farside Dec 10 net -40.8m USD, Dec 7-9 +809.3m counterevidence; Dec 11 blank issuer entries are not final zero flows. Fresh independent WSJ Dec 11 reports BTC 46466, corroborates weakness, exact observation time unavailable. IBD Dec 11 premarket report describes Nasdaq futures slightly higher and other major futures flat after Thursday selloff; counterevidence to earlier broad risk-off futures report, no synchronized tick or exact publication time confirmed. Oil easing amid reported de-escalation hopes may ease inflation pressure, not verified causal BTC driver. Fed Dec 9 19:00 GMT raised 25bp to 4-4.25%; Dec 10 CPI headline -0.1% monthly, core +0.2% monthly and 2.9% annual; softer headline did not prevent selloff. The Block Dec 11 05:35 UTC newsletter reports quarterly long liquidations near $10bn and dormant transfer; not current liquidations or proof of sale. Earlier Ledger warning remains background, no verified exploit. Secondary options calendar updated 12:36 UTC indicates Derive daily expiry Dec 12 08:00 GMT; materiality and primary confirmation unavailable, advisory only outside wire. No verified fresh DXY, 2y/10y real or nominal yields, rate probabilities, live liquidation totals, basis, government transfers, stablecoin depegs or regulatory/security developments; no inference of absence. BLS CPI schedule and December calendar rechecked: next Jan 13 13:30 GMT, no CPI lock next 24h. Fed Waller payments 19:00 and Cook financial stability 19:15 GMT today confirmed, advisory only; hawkish surprise downside, dovish upside. US equities/ETF cash session 14:30-21:00 GMT, ETF reporting time unconfirmed. Other high-impact events not confirmed. BTC 24/7, weekend liquidity may thin. Sustained reclaim 47141 then 47441/48000 with spot demand and equity stabilization would weaken bearish bias; sustained break 46211 reinforces. ARC M5: wait multiple closed candles and retest with M15/H1 alignment, normal spreads; avoid chasing lows or countertrend fades in confirmed trend. Bias not entry signal. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797019517|1797077117|BEARISH|MEDIUM|CPI_VERIFIED|1797105917|-|ELEVATED",
+  "summary": "2026-12-11T20:05:17.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT spot 46601.54 at 20:04:40.006 GMT Dec 11, -1.997% rolling 24h, 28854.03663 BTC volume and 1.34846bn USDT turnover, range 45649.23–47662.48. Coinbase BTC/USD 46658.905 retrieved this run, exchange timestamp unavailable, not synchronized. Essentially flat vs prior baseline 46600.23 but new lower rolling low and failed recovery near 47066.84. Closed 20:00 46649.71 vs 19:45 46693.26 (-0.093%), 19:00 46811.36 (-0.345%), 16:00 46707.93 (-0.125%); vs prior midnight reference 46920.25 (-0.577%). Binance USDT perpetual OI 108142.256 BTC at 20:04:37.858 GMT, down from 111818.594 earlier; funding 16:00 +0.000301% vs 08:00 +0.002755%. Deleveraging and near-flat funding reduce evidence of crowded longs, not proof of actual liquidations. AP Friday reports S&P +0.9%, Nasdaq +1.4%, Dow +0.3%, Brent down 5.6% to 85.13, exact observation time unavailable. WSJ reports 10y yield reached 4.871% Friday, not a live quote. Equity rebound and easing oil/yields are material bullish counterevidence, but BTC has not sustained recovery; retain bearish effective tilt, not a fresh acceleration call. Fed Dec 9 19:00 GMT hike 25bp to 4–4.25%; Dec 10 CPI headline -0.1% monthly, core +0.2% monthly and 2.9% annual from prior verified baseline; consensus not verified this run. Softer headline did not prevent weakness. Farside and independent f1ow agree Dec 10 ETF net -40.8m USD, Dec 7–9 +809.3m counterevidence; f1ow 17:46 UTC snapshot Friday flows not reported, not zero. Secondary reporting today describes SEC proposed broker bankruptcy protections for BTC; primary text not verified, proposal not enacted, no demonstrated price impact. No verified new security incident, government or institutional transfer, miner change, stablecoin depeg, actual liquidation totals, options expiry size, basis, DXY, 2y/real yields or rate probabilities; absence not inferred. Fed Waller 19:00 and Cook 19:15 GMT scheduled today now elapsed, remarks not verified; no attribution of price move to speakers. BLS December calendar and CPI schedule checked: no CPI in next 24h, no active hard lock. No confirmed upcoming high-impact scheduled release in checked BLS/Fed calendars; secondary report of US government funding deadline midnight ET (05:00 GMT Saturday), official confirmation unavailable, monitor only. US equity/ETF cash close 21:00 GMT Friday; ETF reporting time not confirmed. BTC trades 24/7, weekend liquidity and broker spreads may deteriorate. Sustained reclaim 47067 then 47441/48000 with spot demand and broad risk stabilization weakens bearish tilt; sustained break 45649 reinforces. ARC M5: avoid chasing lows; wait multiple closed candles and retest with M15/H1 alignment, normal spreads; no countertrend fades in confirmed trend. Bias not entry signal. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "BLS November CPI",
@@ -78,34 +78,30 @@
       "published_utc": null
     },
     {
-      "title": "IBD Friday premarket counterevidence",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/",
+      "title": "AP Friday equity rebound",
+      "url": "https://apnews.com/article/c7c4583ff8491399ed73805531756146",
       "published_utc": null
     },
     {
-      "title": "Derive secondary expiry calendar",
-      "url": "https://0xm.app/learn/options/bitcoin-options-expiry-calendar",
+      "title": "WSJ Friday bond yields",
+      "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a",
+      "published_utc": null
+    },
+    {
+      "title": "Independent ETF flow crosscheck",
+      "url": "https://www.f1ow.com/etf-flows/btc",
+      "published_utc": null
+    },
+    {
+      "title": "SEC proposal secondary report",
+      "url": "https://www.crowdfundinsider.com/2026/12/328790-sec-proposes-rule-15c3-6-to-strengthen-bankruptcy-protections-for-bitcoin-btc-held-at-us-brokers/",
+      "published_utc": null
+    },
+    {
+      "title": "Friday macro and funding deadline reporting",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-11",
       "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: Fed Waller payments discussion",
-      "time_utc": 1797015600,
-      "kind": "WATCH",
-      "impact": "high",
-      "sources": [
-        "https://www.federalreserve.gov/newsevents/2026-December.htm"
-      ]
-    },
-    {
-      "title": "HIGH: Fed Cook financial stability speech",
-      "time_utc": 1797016500,
-      "kind": "WATCH",
-      "impact": "high",
-      "sources": [
-        "https://www.federalreserve.gov/newsevents/2026-December.htm"
-      ]
-    }
-  ]
+  "events": []
 }
