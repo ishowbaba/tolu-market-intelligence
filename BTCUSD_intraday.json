@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797091034|1797148634|BULLISH|MEDIUM|CPI_VERIFIED|1797177434|-|ELEVATED",
-  "summary": "2026-12-12T15:57:14.000Z GMT REVALIDATED BULLISH MEDIUM effective intraday, bearish underlying macro. Fresh Binance BTCUSDT (not USD) 48117.48 at 15:56:50 GMT, +2.776% rolling 24h, 18958.36846 BTC volume, range 46407.29–48287.99; Coinbase BTC/USD 48095.935 retrieved this run without exchange timestamp. Compared with previous 48054.99 +0.13%; completed 15m closes 48018.18,48119.99,48207.20,48101.83; latest close -0.22% versus preceding, -0.02% versus four candles earlier 48110.49, +0.87% versus 47682.83 four hours earlier. New high 48287.99 on 495.33 BTC candle, subsequent rejection on 150.34 BTC; repeated closes above 48000 support retention, not acceleration. OI 108500.889 BTC at 15:56:48.585 GMT down from 108711.579; latest verified funding +0.002353% at 08:00 GMT. CoinDesk 13:38 GMT reports earlier derivatives-led recovery with buyer-initiated perp imbalance $176.5m versus spot selling imbalance $40m; not proof of liquidations or current imbalance. Weekly close reference 46492 per CoinDesk. Farside rechecked Friday -197.2m USD, Thursday -40.8m, Mon-Wed +809.3m, week +571.3m; no live weekend ETF flows. Fed official Dec 9 19:00 GMT +25bp to 4–4.25%, inflation elevated; historical Friday Nasdaq +1.09%, S&P +0.28%, Dow -0.31%, 10y 4.881% per prior Reuters baseline, not fresh quotes. New counterevidence relative to prior feed: Ledger app security issue reported by The Block and Cointelegraph, latter reports fixes for seven additional apps; not evidence Bitcoin protocol compromised or systemic loss. Senate funding bill passed, AP reports awaiting signature; no independently verified signature. BLS CPI schedule and December calendar rechecked, next CPI Jan 13 2027 13:30 GMT, no CPI lock next 24h; Fed calendar no weekend speakers. No confirmed high-impact scheduled event identified within next 24h; crypto expiry and regulatory coverage incomplete. Exact DXY, real yields, current liquidation totals, basis, on-chain transfers, stablecoin and miner metrics not independently verified; no claim of absence. BTC trades continuously while US macro and ETF markets closed. Bullish invalidation repeated M15/H1 closes below 48000 then 47740 with selling participation; below 47555 strengthens bearish case. Acceptance above 48288 with spot participation supports continuation; avoid chasing leverage-led spikes. ARC M5 trend-aligned closed candle retest, avoid countertrend upper-zone shorts in bullish regime, wait multiple closes and normal broker spreads; no live MT4 access. Bias not entry. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797109028|1797166628|NEUTRAL|MEDIUM|CPI_VERIFIED|1797195428|-|ELEVATED",
+  "summary": "2026-12-12T20:57:08.000Z GMT REVISED BULLISH to NEUTRAL MEDIUM, underlying macro bearish. Binance BTCUSDT (not USD) 47827.88 at 2026-12-12T20:56:52.001Z, +2.790% rolling 24h, volume 16842.89643 BTC, range 46407.29–48287.99. Coinbase BTC/USD 47802.555 retrieved this run, exchange timestamp unavailable. Repeated completed 15m closes below 48000 invalidate prior bullish acceptance; latest completed close 47777.18 vs 47808.00 preceding (-0.064%), 47777.79 four candles earlier (flat), 48101.81 sixteen candles earlier (-0.675%); ticker -0.60% vs prior 48117.48. Stabilization above 47647.11 and positive daily return argue against outright bearish flip. OI 106569.365 BTC at 2026-12-12T20:56:43.459Z, down 1.78% from prior 108500.889; funding turned negative -0.001782% at 16:00 GMT from +0.002353% at 08:00. Consistent with deleveraging but not proof of liquidations. Farside rechecked Friday -197.2m, Thursday -40.8m, weekly +571.3m; no live weekend ETF flows. CoinDesk 13:38 GMT earlier derivatives-led recovery, spot selling imbalance, weekly reference 46492; not new news. Fed Dec 9 19:00 GMT +25bp to 4–4.25% rechecked, inflation elevated. Ledger older Taproot app flaw reported Dec 11 13:14 GMT by The Block, not new or evidence of protocol compromise. No verified new systemic security or regulatory catalyst in search. BLS December and CPI calendars rechecked, no CPI or Fed speaker next 24h; no confirmed high-impact scheduled events identified, crypto expiry and regulatory coverage incomplete. Weekend US cash equities, ETF and macro markets closed, BTC trades 24/7. Current DXY, yields, liquidation totals, basis, on-chain, miner and stablecoin metrics not verified; prior Friday macro observations not live. Bullish reassessment requires sustained M15/H1 reclaim 48000 then 48288 with spot participation; bearish reassessment requires sustained break below 47647 then 47555 with selling participation. ARC M5 wait closed candle rejection/retest and M15/H1 alignment, avoid chasing leverage spikes, wait multiple closes and normal spreads; no live MT4 access. Bias not entry. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -78,11 +78,6 @@
       "published_utc": "2026-12-12T13:38:00Z"
     },
     {
-      "title": "Ledger expanded warning reporting",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?_nocache=1760483655440&nc=1760483655440&sid=e502c348f476f6f0",
-      "published_utc": null
-    },
-    {
       "title": "The Block security newsletter",
       "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
       "published_utc": "2026-12-12T05:40:00Z"
@@ -91,6 +86,11 @@
       "title": "AP funding status",
       "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313",
       "published_utc": null
+    },
+    {
+      "title": "The Block Ledger original report",
+      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "published_utc": "2026-12-11T13:14:00Z"
     }
   ],
   "events": []
