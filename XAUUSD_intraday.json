@@ -1,36 +1,56 @@
 {
-  "wire": "TMI2D|XAUUSD|1796986902|1797044502|NEUTRAL|MEDIUM|CPI_VERIFIED|1797073302|1797015600,WATCH,HIGH: Fed Waller discussion;1797016500,WATCH,HIGH: Fed Cook speech|ELEVATED",
-  "summary": "2026-12-11T11:01:42.000Z REVISED BEARISH to NEUTRAL/MEDIUM effective intraday; underlying policy tilt bearish. Reuters spot 3722.36 at 09:37 GMT +1.1% session after 3640.99 low; versus 3665.84 at 06:45 (+1.54% over 2h52m) and prior baseline 3648 at 02:44 (+2.04%). FXStreet 09:52:52 reports recovery near 3730, independently corroborating sustained reversal. Exact 15m/1h/4h bars unavailable. Reuters reports 10y nominal yield down 4bp to two-week low, dollar retreat and oil down nearly 5% amid easing Iran conflict concerns. Lower energy inflation risk and bond demand support gold; FXStreet reports equity weakness amid AI infrastructure financing concerns. Fed 25bp hike to 4–4.25% Wednesday remains counterweight; weekly gold still negative. Thursday CPI headline -0.1% monthly, core +0.2%; gold fell despite softer headline. No fresh verified 2y/real yield levels, direct FedWatch, ETF or CFTC flows, central bank purchases or new US macro actuals. No invented figures. BLS monthly and CPI calendars confirm no CPI today or next 24h; next Jan 13 13:30 GMT. Fed Waller payments 19:00 and Cook financial stability 19:15 GMT advisory only; hawkish comments could reverse rebound, dovish comments reinforce it. Other macro calendar coverage incomplete. No scheduled CPI hard lock. M5 ARC: mixed news filter, do not force bearish continuation or chase recovery; wait for closed rejection/retest and M15/H1 alignment, avoid countertrend box trades in trend, stand aside on conflicting regimes or abnormal spreads. Sustained recovery with falling USD/yields would support bullish revision; renewed dollar/yield rise and failed recovery support bearish revision. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1797055247|1797112847|NEUTRAL|MEDIUM|CPI_VERIFIED|1797141647|-|ELEVATED",
+  "summary": "2026-12-12T06:00:47.000Z UK GMT. REVALIDATED NEUTRAL/MEDIUM, expired baseline recovered with newly verified Friday closing data and weekend fiscal news; underlying Fed policy tilt bearish. Market CLOSED Saturday; no live movement. Friday Dec 11 broker-specific XAUUSD daily close 3730.82 at 22:00 GMT (+1.31%); Investing.com daily close 3722.54 (+1.08%, cutoff not confirmed). OTC feeds differ; both corroborate recovery, not a universal spot fixing. Reuters observed 3726.90 at 19:03 GMT (+1.2%), after 3641 low; versus previous published 3722.36 at 09:37, broker close roughly +0.23%, cross-provider comparison indicative only. Exact 15m/1h/4h unavailable. Weekly loss despite Friday rebound. DXY Friday close 105.51 versus 105.67 Thursday, still elevated. Official Treasury Friday 2y 4.74% and 10y 4.88% versus 4.78% and 4.93% Thursday (published 20:46 GMT); lower nominal yields supported gold, Friday real yield not independently verified. Fed Dec 9 raised 25bp to 4–4.25%, persistent inflation and further tightening expectations counter recovery; direct FedWatch unavailable. Thursday CPI headline -0.1% monthly, core +0.2%; gold fell despite softer headline as policy expectations dominated. No verified new Saturday macro actuals. Reuters Friday cross-asset wrap: Brent fell 6% to 84.77 on easing Iran-war risk, equities partly recovered, bank shares remained weak. Lower energy inflation may ease rate pressure but reduced geopolitical premium and improved risk appetite may reduce gold haven demand. New weekend Reuters report: Senate passed stopgap funding through March 19, presidential signature not confirmed; deadline 05:01 GMT Saturday already passed, actual shutdown status unverified, no observable gold reaction while closed. WGC Dec 8 report: November ETF outflows $1.6bn, holdings down 21t, COMEX net longs down 89t to 471t; year-to-date ETF inflows $40bn. WGC Dec 3: October official net purchases 40t, China 26t and Poland 17t; structural support, not fresh intraday flows. Latest CFTC and Fed speaker remarks not verified. Calendar: BLS monthly and CPI schedules confirm no CPI in next 24h, next Jan 13 13:30 GMT; Fed and BEA calendars show no major weekend scheduled events. No confirmed high-impact releases in checked weekend horizon; other international calendar coverage incomplete. CME gold futures reopen Sunday Dec 13 23:00 GMT; spot broker hours may differ. No CPI lock currently. Elevated caution for weekend gap and fiscal/geopolitical uncertainty. M5 ARC: no weekend trades; at reopen wait for normal spreads, closed rejection/retest and M15/H1 regime alignment; avoid countertrend box reversals in trend and stand aside on conflicting signals. Sustained gold strength with weaker dollar and falling real yields supports bullish revision; renewed dollar/yield strength and failed Friday rebound supports bearish revision. No live MT4 access; directional filter not entry signal. Not a financial advisor.",
   "sources": [
     {
-      "title": "Reuters European rebound, spot observation 09:37 GMT",
+      "title": "Reuters Friday spot observation 19:03 GMT",
       "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/",
       "published_utc": null
     },
     {
-      "title": "FXStreet independent European market report",
-      "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-finds-support-at-3-635-area-to-return-above-3-700-202612110952",
-      "published_utc": "2026-12-11T09:52:52Z"
-    },
-    {
-      "title": "Reuters earlier spot observation 06:45 GMT",
-      "url": "https://uk.marketscreener.com/news/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook-ce7850d8dd81f022",
-      "published_utc": "2026-12-11T03:08:00Z"
-    },
-    {
-      "title": "Federal Reserve December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "title": "Broker historical spot close at 17:00 New York",
+      "url": "https://crystalballmarkets.com/markets/xauusd/history",
       "published_utc": null
     },
     {
-      "title": "BLS November CPI release",
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "published_utc": "2026-12-10T13:30:00Z"
+      "title": "Independent spot daily historical series",
+      "url": "https://www.investing.com/currencies/xau-usd-historical-data?_pmch=1672440172683",
+      "published_utc": null
     },
     {
-      "title": "Federal Reserve statement",
+      "title": "Treasury official nominal curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
+      "published_utc": "2026-12-11T20:46:00Z"
+    },
+    {
+      "title": "DXY historical close",
+      "url": "https://www.investing.com/indices/usdollar-historical-data?cid=1224074",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters cross asset Friday wrap",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters weekend funding bill",
+      "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed decision",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "WGC November ETF and positioning report (Dec 8)",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "published_utc": null
+    },
+    {
+      "title": "WGC October central bank purchases (Dec 3)",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "published_utc": null
     },
     {
       "title": "BLS CPI schedule",
@@ -38,21 +58,25 @@
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
+      "title": "BLS December schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "CME futures trading hours",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold/specs?videoId=6374908590112",
       "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: Fed Waller discussion",
-      "time_utc": 1797015600,
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
-    {
-      "title": "HIGH: Fed Cook speech",
-      "time_utc": 1797016500,
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    }
-  ]
+  "events": []
 }
