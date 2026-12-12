@@ -1,34 +1,29 @@
 {
-  "wire": "TMI2D|BTCUSD|1797044141|1797101741|NEUTRAL|MEDIUM|CPI_VERIFIED|1797130541|1797051660,WATCH,HIGH: US funding deadline|ELEVATED",
-  "summary": "2026-12-12T02:55:41.000Z GMT REVALIDATED NEUTRAL MEDIUM ELEVATED. Underlying macro bearish, effective weekend bias balanced. Fresh Binance BTCUSDT (not USD) 47387.03000000 at 2026-12-12T02:55:41.012Z, 24h 1.267%, volume 27160.43700000 BTC, turnover 1267494054.83402410 USDT, range 45649.23000000–47646.74000000. Coinbase BTC/USD 47366.095 retrieved this run, no exchange timestamp. Completed 02:30 GMT candle 47492.67 vs 02:15 47424.93 (+0.14%), 01:30 47406.95 (+0.18%), 22:30 46821.03 (+1.43%); midnight reference 46962.88 (+1.13% at completed close). Multiple closes above 47441 but failure to sustain above 47646.74 and lighter recent volume (02:30 158 BTC vs midnight 632); no decisive bullish reversal. OI 108031.863 BTC at 02:55:22 GMT vs prior baseline 107734.050; last funding midnight -0.000112%, prior Friday 16:00 +0.000301%; rising OI during recovery adds leverage risk, not proof of liquidation. Farside Friday provisional -121.4m USD, IBIT and BRRR missing, Thursday final -40.8m independently corroborated; Dec 7–9 +809.3m. No weekend ETF trading, reporting lag. Reuters and AP confirm Senate final passage of funding extension to March 19; signature not verified, 05:01 GMT deadline retained as advisory; reduced shutdown risk but no causal attribution to BTC. Fed official Dec 9 19:00 GMT +25bp to 4–4.25%, continuing inflation concern; prior Friday Waller further tightening remarks remain background, not new. Prior BLS Dec 10 CPI headline -0.1% monthly, 3.7% annual, core +0.2% monthly, 2.9% annual; consensus unavailable. Friday S&P +0.3%, Nasdaq +1.1%, Dow -0.3% prior verified close, not live. No fresh verified DXY, nominal/real yields, rate probabilities, liquidation totals, basis, options size, on-chain flows, miner changes, stablecoin depeg or security incident; no claim of absence. Official BLS CPI schedule inspected: next Jan 13 13:30 GMT; no CPI lock in next 24h. Fed calendar no weekend speakers identified. No other confirmed high-impact scheduled catalyst; other crypto event coverage incomplete. Weekend thin liquidity, macro and ETF venues closed. Bullish reassessment on sustained M15/H1 closes above 47647 then 48000 with stronger spot participation and corroboration; bearish on sustained loss of 47067 then 46407/45649. ARC M5 wait multiple closed candles and retest, avoid countertrend fades in aligned M15/H1 trends, avoid wide spreads and squeeze chasing. Neutral news bias not entry signal. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797087431|1797145031|BULLISH|MEDIUM|CPI_VERIFIED|1797173831|-|ELEVATED",
+  "summary": "2026-12-12T14:57:11.000Z GMT REVISED NEUTRAL to BULLISH MEDIUM effective intraday; underlying macro remains bearish. Material sustained repricing: Binance BTCUSDT (not USD) 48054.99 at 2026-12-12T14:56:48.013Z, +4.994% rolling 24h, 21758.986 BTC volume, range 45649.23–48215.65. Coinbase BTC/USD 48070.96 retrieved this run, exchange timestamp unavailable. Completed 15m closes 48014.28, 48144.65, 48110.49 establish repeated acceptance above 48000; latest completed close +0.34% versus four candles earlier 47849.65, +0.71% versus 47772.91 four hours earlier, -0.071% versus preceding close. Breakout candle volume 468.76 BTC versus preceding 155.75; subsequent pullback and lower volume temper conviction. CoinDesk Dec 12 independently reports recovery toward 48000. Binance OI 108711.579 BTC at 2026-12-12T14:56:29.634Z vs prior baseline 108031.863; funding +0.002353% at 2026-12-12T08:00:00.002Z, modest positive, rising leverage not proof of short liquidations. Farside Friday Dec 11 reported -197.2m USD (IBIT -75.8m FBTC -121.4m), Thursday -40.8m; Mon-Wed +809.3m, net week +571.3m. No weekend ETF trading; Friday data reporting lag, not live flows. Fed Dec 9 19:00 GMT raised 25bp to 4–4.25%; Reuters Dec 11/12 officials continue inflation concerns, Waller supports further hikes, Goolsbee warns faster tightening possible. Reuters Friday close Nasdaq +1.09%, S&P +0.28%, Dow -0.31%, 10y nominal 4.881%, dollar slightly weaker, oil lower; these are historical not live. Friday BTC weakness despite equity rebound followed by weekend recovery, no proven causal attribution. Senate passed funding bill, Reuters/AP Dec 12; signature not independently verified; deadline 05:01 GMT elapsed, removed past advisory, watch actual funding status unscheduled. BLS official CPI schedule next Jan 13 2027 13:30 GMT; no CPI lock next 24h. No confirmed high-impact scheduled weekend event identified; crypto expiry and regulatory calendar coverage incomplete. DXY exact, real yields, liquidation totals, basis, on-chain flows, security and stablecoin changes not verified; no assertion of absence. Bullish bias invalidated by repeated M15/H1 failure below 48000 and 47740 with selling participation; sustained loss 47555 strengthens bearish case. Further acceptance above 48215 with spot volume supports continuation. ARC M5 trend-aligned closed candle retest only, avoid upper-zone countertrend shorts in bullish regime and chasing squeeze; wait multiple closes, avoid wide spreads and thin weekend liquidity. Bias not entry; no MT4 access. Not a financial advisor.",
   "sources": [
     {
-      "title": "BLS November CPI",
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "published_utc": "2026-12-10T13:30:00Z"
+      "title": "Binance spot ticker",
+      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "published_utc": null
     },
     {
-      "title": "Binance spot candles",
+      "title": "Binance candles",
       "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=15m",
       "published_utc": null
     },
     {
-      "title": "Binance perpetual funding",
-      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
-      "published_utc": null
-    },
-    {
-      "title": "Binance perpetual open interest",
+      "title": "Binance OI",
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
       "published_utc": null
     },
     {
-      "title": "Federal Reserve decision",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
+      "title": "Binance funding",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
+      "published_utc": null
     },
     {
-      "title": "Coinbase BTC USD spot endpoint",
+      "title": "Coinbase USD spot",
       "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
       "published_utc": null
     },
@@ -43,101 +38,45 @@
       "published_utc": null
     },
     {
-      "title": "Binance BTCUSDT spot rolling ticker",
-      "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
-      "published_utc": null
-    },
-    {
-      "title": "Official Fed December speaker calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December release calendar",
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
     {
-      "title": "Independent ETF flow crosscheck",
-      "url": "https://www.f1ow.com/etf-flows/btc",
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
       "published_utc": null
     },
     {
-      "title": "Reuters Friday equity close",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+      "title": "Fed decision",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "Reuters Friday markets",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
       "published_utc": null
     },
     {
-      "title": "AP final US index closes December 11",
-      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "title": "Reuters Fed officials",
+      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
       "published_utc": null
     },
     {
-      "title": "Friday closing cross-market snapshot",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026",
+      "title": "CoinDesk weekend recovery",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
       "published_utc": null
     },
     {
-      "title": "SEC official press releases",
-      "url": "https://www.sec.gov/newsroom/press-releases?year=2026",
+      "title": "Reuters funding bill",
+      "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
       "published_utc": null
     },
     {
-      "title": "CFTC official remarks December 10",
-      "url": "https://www.cftc.gov/node",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ Friday BTC weakness",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ Waller further hikes",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/waller-outlines-support-for-more-fed-rate-hikes-1LdbHeQqOrfUFudXCSEs",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Waller remarks",
-      "url": "https://www.reuters.com/world/us/feds-waller-says-he-read-email-rate-demands-trump-deleted-it-2026-12-11/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters funding deadline",
-      "url": "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/",
-      "published_utc": null
-    },
-    {
-      "title": "TFTC ETF flow crosscheck",
-      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026",
-      "published_utc": null
-    },
-    {
-      "title": "Crypto.news historical liquidation report",
-      "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/",
-      "published_utc": "2026-12-11T06:02:00Z"
-    },
-    {
-      "title": "Reuters Senate final passage",
-      "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
-      "published_utc": null
-    },
-    {
-      "title": "AP Senate passage corroboration",
-      "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313",
-      "published_utc": null
-    },
-    {
-      "title": "Independent ETF final-session tracker",
-      "url": "https://bitcoinalmanack.com/etfs/bitcoin-etf-flow-tracker/",
+      "title": "AP funding bill",
+      "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74",
       "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: US funding deadline",
-      "time_utc": "2026-12-12T05:01:00.000Z",
-      "source": "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/"
-    }
-  ]
+  "events": []
 }
