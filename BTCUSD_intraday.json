@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797029850|1797087450|BEARISH|MEDIUM|CPI_VERIFIED|1797116250|-|ELEVATED",
-  "summary": "2026-12-11T22:57:30.000Z REVALIDATED BEARISH MEDIUM ELEVATED, underlying bearish tilt but improving immediate momentum, no fresh acceleration. Binance BTCUSDT spot 46864.98 at 2026-12-11T22:57:05.004Z, rolling -0.320%, volume 27599.00701 BTC, turnover 1.28769bn USDT, range 45649.23–47441.16. Coinbase BTC/USD 46815.145 retrieved this run, exchange timestamp absent. Spot +0.57% vs prior baseline 46601.54; completed 22:45 candle 46821.03 vs 22:30 46808.68 (+0.026%), 21:45 46698.30 (+0.263%), 18:45 46837.46 (-0.035%), midnight reference 46920.25 (-0.211%). Recovery from 46407.29 intraday local low, not yet sustained above 47067. Binance perpetual OI 107821.510 BTC at 2026-12-11T22:56:51.589Z vs 108142.256 prior; funding 16:00 GMT +0.000301% vs 08:00 +0.002755%; rising price with lower OI could reflect covering but no proof of liquidation or intent. Reuters and AP final Friday close: S&P +0.3%, Nasdaq +1.1%, Dow -0.3%, Brent fell about 6%; final equity rebound smaller than earlier S&P intraday reading. Secondary closing snapshot DXY 105.50 (-0.16%), 10y 4.883% (-4.6bp), not live weekend quotes; not independently verified at exact timestamp. BTC recovery and easing macro conditions are meaningful counterevidence, but broader weakness and failure to reclaim prior resistance support retaining bearish bias rather than flipping on rebound. Fed Dec 9 19:00 GMT raised 25bp to 4–4.25%; BLS Dec 10 13:30 GMT headline CPI -0.1% monthly vs +0.4% prior, 3.7% annual, core +0.2% vs +0.3% prior and 2.9% annual; consensus not verified. Softer monthly CPI did not prevent BTC selloff. Farside Dec 10 net -40.8m USD confirmed by f1ow 20:52 GMT snapshot; Dec 7–9 +809.3m; Friday fund entries still blank, displayed total zero is not final. SEC official list confirms Dec 8 proposed crypto broker financial responsibility amendments, not enacted or new today; Dec 11 capital raising staff report no verified BTC-specific catalyst. CFTC Dec 10 FSOC remarks on nonbank designation not a fresh BTC rule. No verified fresh major hack, custody outage, stablecoin depeg, miner change, government/treasury transfers, actual liquidation totals, options expiry size, basis, 2y/real yields or rate probabilities; no assertion of absence. Fed Waller 19:00 and Cook 19:15 GMT events elapsed, remarks not verified. BLS monthly and CPI calendars independently inspected: next CPI Jan 13 13:30 GMT, no active lock, no confirmed high-impact events in next 24h on checked BLS/Fed calendars; other industry events not exhaustively verified. Prior reported US funding deadline 05:00 GMT Saturday remains unconfirmed, watch only. Friday ETF/equity cash session ended 21:00 GMT; ETF reporting time not confirmed; crypto trades continuously, weekend liquidity/spreads may deteriorate. Sustained reclaim 47067 then 47441 with spot demand and stable funding weakens bearish tilt; sustained above 48000 with corroboration supports bullish reassessment; break 46407 then 45649 reinforces downside. ARC M5 advisory: avoid chasing lows or fading confirmed M15/H1 trends, wait multiple closed candles and retest with normal spreads; bias is not an entry signal. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797037519|1797095119|NEUTRAL|MEDIUM|CPI_VERIFIED|1797123919|1797051660,WATCH,HIGH: US funding deadline|ELEVATED",
+  "summary": "2026-12-12T01:05:19.000Z REVISED to NEUTRAL MEDIUM ELEVATED for effective intraday bias; underlying macro tilt remains bearish. Fresh Binance BTCUSDT spot 47291.12 at 01:04:41.001 GMT, rolling -0.164%, volume 27606.47213 BTC, turnover 1.288bn USDT, range 45649.23–47441.16. Coinbase BTC/USD 47139.515 retrieved this run without exchange timestamp; not synchronized. Binance completed 00:45 candle 47184.01 versus 00:30 47219.57 (-0.075%), 23:45 46962.88 (+0.47%), 20:45 46523.07 (+1.42%); midnight reference 46962.88 (+0.70% at ticker); +0.91% versus prior 46864.98. Multiple closes above prior 47067 invalidation threshold, midnight breakout volume 632.10 BTC and subsequent consolidation above threshold, but 47441 not yet reclaimed. Perpetual OI 107734.050 BTC at 01:04:40.058 vs 107821.510 prior; midnight funding -0.000112% versus +0.000301% at 16:00 Friday. Rising spot with slightly falling OI and negative funding suggests possible covering, not proof of liquidations. Balanced effective bias rather than outright bullish because macro headwinds persist: Fed Dec 9 19:00 GMT raised 25bp to 4–4.25%; fresh verification of Friday Waller remarks via WSJ indicates support for another 50bp early 2027; Reuters confirms he dismissed White House rate-cut pressure. Event 19:00 GMT Friday, exact article publication time unavailable. Prior BLS CPI Dec 10 headline -0.1% monthly vs +0.4% prior, annual 3.7%, core +0.2% vs +0.3% prior and annual 2.9%; consensus not independently verified this run. Friday equity close previously verified S&P +0.3%, Nasdaq +1.1%, Dow -0.3%, not live weekend prices. No fresh independently verified DXY, nominal/real yields or rate probabilities. Farside Dec 10 -40.8m USD vs TFTC -41.1m (small reporting difference); Dec 7–9 +809.3m Farside. Dec 11 incomplete entries, zero displayed not final. No new ETF trading Saturday; reporting time unconfirmed. Reuters and AP confirm US funding deadline 05:01 GMT Saturday per Reuters, Senate procedural advancement but final passage/signature not verified; avoidance may ease risk, lapse may worsen risk or increase volatility; advisory only. Official BLS monthly and CPI calendars rechecked, next CPI Jan 13 13:30 GMT, no active lock; no other confirmed high-impact scheduled events on inspected Fed/BLS calendars in next 24h. No independently verified new security incident, regulation, treasury purchase, government transfer, stablecoin depeg, miner change, basis, options size or current liquidation totals; not evidence of absence. Crypto.news Dec 11 06:02 GMT reported historical 404m USD BTC futures liquidations, not independently corroborated and not current. Weekend liquidity and spread risk elevated; crypto trades continuously, US cash equities/ETF and macro venues closed. Sustained above 47441 then 48000 with spot volume and corroboration would support bullish reassessment; loss of 47067 followed by 46407 and 45649 would reinforce bearish reassessment. ARC M5: avoid countertrend fades during confirmed M15/H1 trend; wait multiple closed candles and retest, normal spreads, no chasing squeeze; neutral news bias not entry signal. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "BLS November CPI",
@@ -91,7 +91,38 @@
       "title": "WSJ Friday BTC weakness",
       "url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9",
       "published_utc": null
+    },
+    {
+      "title": "WSJ Waller further hikes",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/waller-outlines-support-for-more-fed-rate-hikes-1LdbHeQqOrfUFudXCSEs",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Waller remarks",
+      "url": "https://www.reuters.com/world/us/feds-waller-says-he-read-email-rate-demands-trump-deleted-it-2026-12-11/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters funding deadline",
+      "url": "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/",
+      "published_utc": null
+    },
+    {
+      "title": "TFTC ETF flow crosscheck",
+      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+      "published_utc": null
+    },
+    {
+      "title": "Crypto.news historical liquidation report",
+      "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/",
+      "published_utc": "2026-12-11T06:02:00Z"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: US funding deadline",
+      "time_utc": "2026-12-12T05:01:00.000Z",
+      "source": "https://www.reuters.com/legal/government/us-senate-advances-stopgap-bill-avert-weekend-government-shutdown-2026-12-11/"
+    }
+  ]
 }
