@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797166822|1797224422|BEARISH|MEDIUM|CPI_VERIFIED|1797253222|-|ELEVATED",
-  "summary": "2026-12-13T13:00:22.000Z GMT REVISED BULLISH to BEARISH MEDIUM; previous bullish breakout invalidated by sustained repricing, not a new headline. Binance BTCUSDT (not USD) 47774.80000000 at 2026-12-13T13:00:22.012Z, rolling 24h 0.023%, volume 15757.59334000 BTC, range 47405.13000000–48745.12000000. Coinbase BTC/USD 47750.765 retrieved near 13:00 GMT, exchange timestamp unavailable. Completed M15 candles through 12:45 GMT show 47765.87 vs 47680.18 prior (+0.18%), 47682.11 one hour earlier (+0.18%), 48299.98 four hours earlier (-1.11%); versus 06:04 baseline 48436.01 down about 1.38%. Repeated closes below 48288 and 48000; selling candle closing 10:45 GMT volume 420.29 BTC versus 118.64 on recent recovery candle; exact candle times refer to UTC close boundaries. OI 105548.296 BTC at 12:59:51 GMT versus 106436.601 at 06:03 (-0.83%); funding -0.000220% at 08:00 GMT versus +0.001966% at midnight. Consistent with deleveraging, not proof of liquidation causation. Counterevidence: price stabilising near 47500 and small recent rebound, negative funding creates squeeze risk; no confirmed sustained break below 47500. Farside rechecked Friday -197.2m USD, Thursday -40.8m, weekly +571.3m; The Block Dec 12 19:01 GMT independently reports +570.9m weekly and same Friday outflow. No weekend ETF sessions. Fed Dec 9 19:00 GMT raised 25bp to 4–4.25%, inflation elevated; Forex.com Dec 12 analysis highlights restrictive policy as headwind, not a new policy event. Sunday secondary report cites aggregate crypto liquidations about $83m through 03:00 GMT, not fresh or BTC-specific; Strategy 500 BTC purchase week ending Dec 6 reported from filing, not independently checked this run. Reuters Dec 13 G20 outlook flags US-China trade truce and AI chip restrictions, Monday summit headline risk, precise time unconfirmed. No verified fresh BTC exploit or regulatory decision; older Ledger issue remains background. BLS CPI schedule next Jan 13 2027 13:30 GMT, December calendar and Fed Board calendar rechecked; no confirmed timed high-impact event within next 24h in checked sources. G20 and reported CFTC comment deadline timing unconfirmed, not encoded; broader calendar coverage incomplete. Sunday BTC trades 24/7, cash equities/ETF and most macro venues closed. DXY, yields, rate probabilities, actual current liquidations, basis, on-chain, miner and stablecoin data not verified; no numbers invented. Bearish invalidation sustained M15/H1 reclaim of 48000 then 48288 with spot participation; continuation requires acceptance below 47500/47405, otherwise consolidation or squeeze possible. ARC M5 advisory: aligned bearish regime and closed upper-zone rejection/retest only, avoid chasing lows or countertrend reversals during impulse; wait multiple closes and normal spreads, especially weekend. No live MT4 access. Bias not entry signal. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797170626|1797228226|BEARISH|MEDIUM|CPI_VERIFIED|1797257026|-|ELEVATED",
+  "summary": "2026-12-13T14:03:46.000Z UK GMT REVALIDATED BEARISH MEDIUM, unchanged from 13:00 baseline. Fresh Binance BTCUSDT spot 47816.02000000, 24h -0.214%, volume 15546.37206000 BTC, range 47405.13000000–48745.12000000, exchange timestamp 2026-12-13T14:03:46.000Z. Coinbase BTC/USD 47780.365 retrieved this run, exchange timestamp absent. Completed M15 through 14:00: 47883.74 versus 47985 at 13:45 (-0.21%), 47766.68 at 13:00 (+0.25%), 48053.25 at 10:00 (-0.35%); morning baseline 48436.01 (prior report) remains above current price. Intrahour high 48090 rejected, no sustained reclaim. OI 105679.386 BTC at 14:03:18 versus 105548.296 prior (+0.12%); funding -0.000220% at 08:00, unchanged since last run. Small rebound and negative funding create squeeze risk; no confirmed break below 47500. Farside rechecked Friday -197.2m, Thursday -40.8m, week +571.3m USD, bullish weekly counterevidence; no weekend ETF session. Crypto.news Dec 13 07:45 discusses ETF recovery and whale selling; wallet intent and size not independently verified, not a new hourly catalyst. CoinDesk Dec 12 13:38 reported derivatives-led rebound, not fresh news. Fed Dec 9 19:00 official 25bp hike to 4–4.25%, elevated inflation remains headwind. No new verified regulatory/security catalyst this run. BLS CPI and December calendars independently checked: next CPI Jan 13 2027 13:30 GMT; no CPI within horizon; Fed Board calendar no scheduled speaker through Monday afternoon. No confirmed timed high-impact event in checked calendars through next 24h; broader coverage incomplete, G20 headline risk timing unconfirmed. Sunday BTC 24/7; cash equities and ETFs closed; watch weekday reopening and liquidity. Current DXY/yields, rate odds, actual liquidations, basis, options, on-chain, miner and stablecoin metrics not verified; omitted. Bearish invalidation sustained M15/H1 acceptance above 48000 then 48288 with spot participation; continuation requires acceptance below 47500/47405. ARC M5 advisory only: bearish aligned regime and confirmed upper-zone rejection/retest; avoid chasing lows and countertrend reversals in impulse; wait multiple closes and normal spreads. No live MT4 access; bias not entry signal. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -58,34 +58,9 @@
       "published_utc": "2026-12-12T13:38:00Z"
     },
     {
-      "title": "The Block security newsletter",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-      "published_utc": "2026-12-12T05:40:00Z"
-    },
-    {
-      "title": "The Block Ledger original report",
-      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-      "published_utc": "2026-12-11T13:14:00Z"
-    },
-    {
-      "title": "The Block weekly ETF flows",
-      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "published_utc": "2026-12-12T19:01:00Z"
-    },
-    {
-      "title": "Reuters G20 outlook December 13",
-      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
-      "published_utc": null
-    },
-    {
-      "title": "Sunday crypto market report",
-      "url": "https://blockchainreporter.net/bitcoin-news-today/",
-      "published_utc": null
-    },
-    {
-      "title": "Forex.com weekly crypto outlook December 12",
-      "url": "https://www.forex.com/en-uk/news-and-analysis/crypto-outlook-is-the-fed-limiting-the-market-s-recovery/",
-      "published_utc": null
+      "title": "Crypto.news Sunday ETF recovery counterevidence",
+      "url": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/",
+      "published_utc": "2026-12-13T07:45:00Z"
     }
   ],
   "events": []
