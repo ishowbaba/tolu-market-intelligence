@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797141843|1797199443|BULLISH|MEDIUM|CPI_VERIFIED|1797228243|-|ELEVATED",
-  "summary": "2026-12-13T06:04:03.000Z GMT REVISED from NEUTRAL to BULLISH MEDIUM effective intraday; underlying macro remains bearish. Fresh Binance BTCUSDT (not USD) 48436.01000000 at 2026-12-13T06:04:03.002Z, 2.014% rolling 24h, 14310.86396000 BTC spot volume, range 47387.67000000–48745.12000000. Coinbase BTC/USD 48441.885 retrieved this run, exchange timestamp absent. Completed 06:00 GMT M15 close 48437.21 vs 48497.35 prior (-0.124%), 48104.95 one hour earlier (+0.691%), 47885.56 four hours earlier (+1.152%); four successive closes above prior 48288 resistance, breakout candle 05:00–05:15 traded 709.98 BTC vs 213.54 preceding, subsequent pullback held above 48365.10. This is sustained repricing with observable spot participation, not proof of spot-led causation. OI 106436.601 BTC at 06:03:34 GMT vs prior 106657.422 (-0.207%), funding +0.001966% at 00:00 GMT unchanged; compatible with short covering but not proof. BlockchainReporter Dec 13 reports aggregate crypto liquidations about $83m through 03:00 GMT, shorts $51.5m, longs $31.9m, secondary data not BTC-specific or independently verified. Farside rechecked Friday -197.2m, Thursday -40.8m, week +571.3m; The Block Dec 12 19:01 GMT headline corroborates rounded weekly inflow but quick take gives 570.9m, minor discrepancy; no weekend ETF flows. CoinDesk Dec 12 13:38 GMT earlier derivatives-led rebound remains counterevidence. Fed Dec 9 19:00 GMT +25bp to 4–4.25%, elevated inflation, official statement rechecked. Sunday news search surfaced WSJ reporting institutional funding of postquantum research and debate over legacy signatures; exact publication time not verified, no confirmed protocol change or exploit, not attributed to price move. G20 trade and tech headlines remain risk, precise event time not confirmed. BLS CPI schedule and December calendar independently checked: next CPI Jan 13 2027 13:30 GMT, no CPI through next 24h; Fed calendar no speaker in horizon. No confirmed high-impact scheduled event in checked calendars; regulatory and crypto expiry coverage incomplete. Weekend cash equities, ETF and macro venues closed, BTC trades 24/7. DXY, yields, rate probabilities, basis, miner, on-chain, stablecoin and new regulatory/security events not independently verified; no invented figures. Bullish bias invalidated by sustained M15/H1 loss of 48288 and 48000, bearish reassessment below 47513/47383 with selling participation; continuation requires holding breakout and reclaiming 48745 with volume. ARC M5 favour aligned trend setups only after closed rejection/retest, avoid countertrend sells and chasing spikes, wait multiple closes and normal broker spreads; no live MT4 access. Bias not entry. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797166822|1797224422|BEARISH|MEDIUM|CPI_VERIFIED|1797253222|-|ELEVATED",
+  "summary": "2026-12-13T13:00:22.000Z GMT REVISED BULLISH to BEARISH MEDIUM; previous bullish breakout invalidated by sustained repricing, not a new headline. Binance BTCUSDT (not USD) 47774.80000000 at 2026-12-13T13:00:22.012Z, rolling 24h 0.023%, volume 15757.59334000 BTC, range 47405.13000000–48745.12000000. Coinbase BTC/USD 47750.765 retrieved near 13:00 GMT, exchange timestamp unavailable. Completed M15 candles through 12:45 GMT show 47765.87 vs 47680.18 prior (+0.18%), 47682.11 one hour earlier (+0.18%), 48299.98 four hours earlier (-1.11%); versus 06:04 baseline 48436.01 down about 1.38%. Repeated closes below 48288 and 48000; selling candle closing 10:45 GMT volume 420.29 BTC versus 118.64 on recent recovery candle; exact candle times refer to UTC close boundaries. OI 105548.296 BTC at 12:59:51 GMT versus 106436.601 at 06:03 (-0.83%); funding -0.000220% at 08:00 GMT versus +0.001966% at midnight. Consistent with deleveraging, not proof of liquidation causation. Counterevidence: price stabilising near 47500 and small recent rebound, negative funding creates squeeze risk; no confirmed sustained break below 47500. Farside rechecked Friday -197.2m USD, Thursday -40.8m, weekly +571.3m; The Block Dec 12 19:01 GMT independently reports +570.9m weekly and same Friday outflow. No weekend ETF sessions. Fed Dec 9 19:00 GMT raised 25bp to 4–4.25%, inflation elevated; Forex.com Dec 12 analysis highlights restrictive policy as headwind, not a new policy event. Sunday secondary report cites aggregate crypto liquidations about $83m through 03:00 GMT, not fresh or BTC-specific; Strategy 500 BTC purchase week ending Dec 6 reported from filing, not independently checked this run. Reuters Dec 13 G20 outlook flags US-China trade truce and AI chip restrictions, Monday summit headline risk, precise time unconfirmed. No verified fresh BTC exploit or regulatory decision; older Ledger issue remains background. BLS CPI schedule next Jan 13 2027 13:30 GMT, December calendar and Fed Board calendar rechecked; no confirmed timed high-impact event within next 24h in checked sources. G20 and reported CFTC comment deadline timing unconfirmed, not encoded; broader calendar coverage incomplete. Sunday BTC trades 24/7, cash equities/ETF and most macro venues closed. DXY, yields, rate probabilities, actual current liquidations, basis, on-chain, miner and stablecoin data not verified; no numbers invented. Bearish invalidation sustained M15/H1 reclaim of 48000 then 48288 with spot participation; continuation requires acceptance below 47500/47405, otherwise consolidation or squeeze possible. ARC M5 advisory: aligned bearish regime and closed upper-zone rejection/retest only, avoid chasing lows or countertrend reversals during impulse; wait multiple closes and normal spreads, especially weekend. No live MT4 access. Bias not entry signal. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,16 +53,6 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Reuters Friday markets",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Fed officials",
-      "url": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
-      "published_utc": null
-    },
-    {
       "title": "CoinDesk derivatives-led recovery",
       "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
       "published_utc": "2026-12-12T13:38:00Z"
@@ -83,14 +73,9 @@
       "published_utc": "2026-12-12T19:01:00Z"
     },
     {
-      "title": "Reuters G20 trade outlook",
-      "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+      "title": "Reuters G20 outlook December 13",
+      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
       "published_utc": null
-    },
-    {
-      "title": "Reuters SEC proposal Dec 8",
-      "url": "https://www.marketscreener.com/news/us-sec-proposes-changes-to-broker-dealer-rules-for-crypto-assets-ce7850dada8cfe24",
-      "published_utc": "2026-12-08T15:34:00Z"
     },
     {
       "title": "Sunday crypto market report",
@@ -98,8 +83,8 @@
       "published_utc": null
     },
     {
-      "title": "WSJ postquantum governance reporting",
-      "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947",
+      "title": "Forex.com weekly crypto outlook December 12",
+      "url": "https://www.forex.com/en-uk/news-and-analysis/crypto-outlook-is-the-fed-limiting-the-market-s-recovery/",
       "published_utc": null
     }
   ],
