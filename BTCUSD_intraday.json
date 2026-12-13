@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797109028|1797166628|NEUTRAL|MEDIUM|CPI_VERIFIED|1797195428|-|ELEVATED",
-  "summary": "2026-12-12T20:57:08.000Z GMT REVISED BULLISH to NEUTRAL MEDIUM, underlying macro bearish. Binance BTCUSDT (not USD) 47827.88 at 2026-12-12T20:56:52.001Z, +2.790% rolling 24h, volume 16842.89643 BTC, range 46407.29–48287.99. Coinbase BTC/USD 47802.555 retrieved this run, exchange timestamp unavailable. Repeated completed 15m closes below 48000 invalidate prior bullish acceptance; latest completed close 47777.18 vs 47808.00 preceding (-0.064%), 47777.79 four candles earlier (flat), 48101.81 sixteen candles earlier (-0.675%); ticker -0.60% vs prior 48117.48. Stabilization above 47647.11 and positive daily return argue against outright bearish flip. OI 106569.365 BTC at 2026-12-12T20:56:43.459Z, down 1.78% from prior 108500.889; funding turned negative -0.001782% at 16:00 GMT from +0.002353% at 08:00. Consistent with deleveraging but not proof of liquidations. Farside rechecked Friday -197.2m, Thursday -40.8m, weekly +571.3m; no live weekend ETF flows. CoinDesk 13:38 GMT earlier derivatives-led recovery, spot selling imbalance, weekly reference 46492; not new news. Fed Dec 9 19:00 GMT +25bp to 4–4.25% rechecked, inflation elevated. Ledger older Taproot app flaw reported Dec 11 13:14 GMT by The Block, not new or evidence of protocol compromise. No verified new systemic security or regulatory catalyst in search. BLS December and CPI calendars rechecked, no CPI or Fed speaker next 24h; no confirmed high-impact scheduled events identified, crypto expiry and regulatory coverage incomplete. Weekend US cash equities, ETF and macro markets closed, BTC trades 24/7. Current DXY, yields, liquidation totals, basis, on-chain, miner and stablecoin metrics not verified; prior Friday macro observations not live. Bullish reassessment requires sustained M15/H1 reclaim 48000 then 48288 with spot participation; bearish reassessment requires sustained break below 47647 then 47555 with selling participation. ARC M5 wait closed candle rejection/retest and M15/H1 alignment, avoid chasing leverage spikes, wait multiple closes and normal spreads; no live MT4 access. Bias not entry. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797131052|1797188652|NEUTRAL|MEDIUM|CPI_VERIFIED|1797217452|-|ELEVATED",
+  "summary": "2026-12-13T03:04:12.000Z GMT REVALIDATED NEUTRAL MEDIUM, underlying macro bearish, short-term recovery. Binance BTCUSDT (not USD) 47984.43 at 03:03:57 GMT Dec 13, +1.108% rolling 24h, volume 14606.49 BTC, range 47383.40–48287.99. Coinbase BTC/USD 47915.845 retrieved this run, exchange timestamp unavailable. Completed 15m close at 03:00 47949.89 vs 47939.16 prior (+0.022%), 47885.56 four candles earlier (+0.134%), 48045.62 sixteen candles earlier (-0.199%); sharp earlier selloff to 47512.98 close on 711 BTC volume, followed by recovery on generally lower volume. Ticker +0.327% vs prior baseline 47827.88. Still no completed acceptance above 48000. OI 106657.422 BTC at 2026-12-13T03:03:53.968Z, +0.083% vs prior; funding +0.001966% at 00:00 GMT, versus -0.001782% previous. Not proof of liquidations or spot-led buying. Farside rechecked Friday -197.2m, Thursday -40.8m, week +571.3m; The Block Dec 12 19:01 GMT confirms first positive week after six weeks of outflows; no live weekend ETF flows. CoinDesk Dec 12 13:38 GMT earlier derivatives-led recovery and spot selling imbalance remain counterevidence, not fresh events. Fed Dec 9 19:00 GMT +25bp to 4–4.25%, elevated inflation, official statement rechecked. Reuters Dec 12 G20 trade outlook: prospective Vietnam deal and China tariff truce discussions next week, no confirmed new US-China agreement; risk appetite catalyst not immediate BTC causation. Dec 8 SEC broker-dealer custody/capital proposal is not final law. No independently confirmed new systemic security incident in search; older Ledger issue not protocol compromise. BLS CPI schedule confirms next Jan 13 2027 13:30 GMT, no CPI next 24h; Fed calendar no speaker in horizon. No confirmed high-impact scheduled event in checked calendars through next 03:04 GMT; crypto expiry and regulatory calendar coverage incomplete. Weekend cash equities, ETF and macro markets closed; BTC trades 24/7. DXY, yields, liquidations, basis, miner, on-chain and stablecoin metrics not verified, no invented numbers. Bullish reassessment requires sustained M15/H1 reclaim 48000 then 48288 with spot participation; bearish reassessment requires sustained break below 47513 then 47383 with selling participation. ARC M5 wait closed candle rejection/retest and M15/H1 alignment, avoid chasing leverage spikes, wait multiple closes and normal spreads; no live MT4 access. Bias not entry. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -68,11 +68,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters funding bill",
-      "url": "https://www.reuters.com/world/us-senate-passes-stopgap-bill-avert-weekend-government-shutdown-2026-12-12/",
-      "published_utc": null
-    },
-    {
       "title": "CoinDesk derivatives-led recovery",
       "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
       "published_utc": "2026-12-12T13:38:00Z"
@@ -83,14 +78,24 @@
       "published_utc": "2026-12-12T05:40:00Z"
     },
     {
-      "title": "AP funding status",
-      "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313",
-      "published_utc": null
-    },
-    {
       "title": "The Block Ledger original report",
       "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
       "published_utc": "2026-12-11T13:14:00Z"
+    },
+    {
+      "title": "The Block weekly ETF flows",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "published_utc": "2026-12-12T19:01:00Z"
+    },
+    {
+      "title": "Reuters G20 trade outlook",
+      "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters SEC proposal Dec 8",
+      "url": "https://www.marketscreener.com/news/us-sec-proposes-changes-to-broker-dealer-rules-for-crypto-assets-ce7850dada8cfe24",
+      "published_utc": "2026-12-08T15:34:00Z"
     }
   ],
   "events": []
