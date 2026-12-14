@@ -1,54 +1,64 @@
 {
-  "wire": "TMI2D|XAUUSD|1797245744|1797303344|BEARISH|MEDIUM|CPI_VERIFIED|1797343200|1797255000,WATCH,HIGH: Canada CPI;1797341400,WATCH,HIGH: US PPI|ELEVATED",
-  "summary": "2026-12-14 10:55 GMT REVISED BEARISH/MEDIUM ELEVATED. London session sustained repricing invalidates weekend neutral baseline. Reuters spot 3725.79 at 01:19, 3703.04 at 03:45, 3694.10 at 08:59 (-1% session), report updated 09:12; decline approximately 0.85% across 7h40m. Independent Aurum spot 3704.80 at 07:36, DXY 105.63 versus Friday 105.55; FXNX 3697 at 08:06 GMT, Swiftedge perpetual (not spot) also weak near 3697 at 09:32. Exact 15m/1h/4h and later spot not verified. Reuters reports renewed oil rise after Houthi attacks, dollar near 21-month high and January Fed hike odds 83% attributed to CME, not direct CME verification. Oil inflation and rate expectations currently dominate haven channel; Friday rebound and possible diplomatic easing remain counterweights. Friday nominal yields 2y 4.74%, 10y 4.88% historical, no independently verified current real or nominal yields. Japan Tankan improved per Reuters, exact actual/consensus not checked; no direct gold causality. No fresh ETF/CFTC or central bank flow numbers; prior WGC context historical only. Official BLS CPI and monthly schedules confirm next CPI Jan 13 13:30 GMT, no lock through Dec 15 14:00 GMT. Canada CPI 13:30 today retained from prior official verification, secondary advisory; US PPI tomorrow 13:30 confirmed, WATCH not CPI. Strong PPI may reinforce USD/rates and gold weakness; soft may reverse. Fed Board no major policy speech today; Bowman opening remarks tomorrow 12:00 GMT financial stability topic, lower impact; testimony 15:00 GMT outside horizon. BEA no major release in horizon. G20 trade announcements time not confirmed; international coverage incomplete. No verified US high-impact actual today. M5 ARC: bearish filter only, favour closed rejection/retest with M15/H1 bearish alignment; avoid lower-zone countertrend buys in trend, avoid chasing and abnormal spreads. Sustained recovery above London breakdown with weaker USD and easing real yields would invalidate bearish tilt; oil reversal or dovish repricing warrants reassessment. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1797267895|1797325495|BEARISH|MEDIUM|CPI_VERIFIED|1797354300|1797341400,WATCH,HIGH: US PPI|ELEVATED",
+  "summary": "2026-12-14T17:04:55.000Z REVALIDATED BEARISH/MEDIUM ELEVATED. US session extends London decline: Reuters spot 3668.81 at 16:30 GMT (-1.6% session), versus 3684.62 at 10:52 and prior baseline 3694.10 at 08:59; about -0.43% over 5h38m and -0.68% since London observation. Independent FXEmpire spot 3690.52 at 10:07 and FXStreet USD strength assessment corroborate direction; WSJ futures weakness is separate from spot. Exact 15m/1h/4h moves unavailable. Reuters February futures 3690.40, not spot. Reuters reports dollar near 21-month peak, oil up over 1% on renewed Middle East hostilities, January hike pricing 85% versus earlier 83% (attributed to CME, not direct verification). Fed official Dec 9 raised 25bp to 4-4.25%; Bloomberg reports Musalem today sees further increases through spring conditional on strong economy. Oil supply risk -> inflation/rate expectations and USD demand -> gold pressure; haven demand and lower nominal yields are counterweights. MarketWatch reports 2y around 4.75% and 10y 4.87%, both lower on its comparison basis; exact observation time and current real yields not verified, so no claim yields rose with gold decline. Canada CPI released 13:30 GMT, annual 2.4% vs 2.6% expected, monthly -0.6% vs -0.4% per FOREX.com; CAD weakened, direct gold reaction not isolated. No verified fresh US major data actual today. No new verified ETF/CFTC/physical demand figures; longer-term fiscal and reserve diversification support does not negate intraday weakness. BLS CPI and monthly calendars confirm no US CPI through Dec 15 17:05 GMT; next Jan 13 13:30 GMT. Dec 15 12:00 Bowman prerecorded financial stability remarks and 15:00 regulatory testimony official Fed calendar, lower direct policy relevance; 13:30 US PPI confirmed high-impact WATCH only, consensus/prior not verified; hot print may reinforce USD and rate pressure, soft print may reverse. BEA no release in horizon. International PMI and other regional events not fully verified; unscheduled geopolitical headlines have no confirmed time. M5 ARC directional filter only: favour confirmed bearish rejection/retest with M15/H1 alignment, avoid chasing lows and countertrend lower-box buys during trend; wait through abnormal spreads and PPI volatility. Sustained reclaim of London breakdown with softer USD and easing rate expectations invalidates tilt; monitor oil reversal and haven flows. No live MT4 access. Not a financial advisor. Source publication times null where unverified; observation times explicit.",
   "sources": [
     {
-      "title": "Reuters London gold update",
-      "url": "https://uk.marketscreener.com/news/gold-falls-as-rising-oil-prices-stoke-rate-hike-fears-ce7850d9d18ff421",
-      "published_utc": "2026-12-14T09:12:00Z"
-    },
-    {
-      "title": "Reuters Asia gold",
-      "url": "https://uk.marketscreener.com/news/gold-holds-steady-with-inflation-data-in-focus-ce7850d9dd8bf222",
-      "published_utc": "2026-12-14T01:39:00Z"
-    },
-    {
-      "title": "Reuters early decline",
-      "url": "https://uk.marketscreener.com/news/gold-slips-on-fed-rate-hike-fears-inflation-data-in-focus-ce7850d9dc8afe2c",
-      "published_utc": "2026-12-14T04:02:00Z"
-    },
-    {
-      "title": "Independent spot desk",
-      "url": "https://aurumintelligence.co.uk/research/2026-12-14",
-      "published_utc": "2026-12-14T07:36:00Z"
-    },
-    {
-      "title": "FXNX spot observations",
-      "url": "https://fxnx.com/en/analysis/xauusd",
+      "title": "Reuters US session gold",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "FXStreet independent assessment",
-      "url": "https://www.fxstreet.com/news/gold-slides-back-to-3-700-as-fed-hike-bets-and-bullish-usd-continue-to-cap-upside-202612140454",
+      "title": "Reuters earlier spot observation",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-14/gold-falls-rising-oil-prices-stoke-rate-hike-fears",
       "published_utc": null
     },
     {
-      "title": "Swiftedge perpetual corroboration",
-      "url": "https://swiftedge.uk/gold",
+      "title": "FXEmpire independent spot",
+      "url": "https://www.fxempire.com/forecasts/article/gold-price-forecast-credit-stress-adds-risk-as-fed-hike-fears-persist-1652042",
+      "published_utc": "2026-12-14T10:07:00Z"
+    },
+    {
+      "title": "FXStreet independent USD assessment",
+      "url": "https://www.fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109",
       "published_utc": null
     },
     {
-      "title": "BLS CPI",
+      "title": "MarketWatch nominal yields",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/treasury-yields-edge-lower-after-last-week-s-drops-0ugKuROstywziETIwQmg",
+      "published_utc": null
+    },
+    {
+      "title": "Bloomberg Musalem interview report",
+      "url": "https://theedgemalaysia.com/node/829706",
+      "published_utc": "2026-12-14T15:26:00Z"
+    },
+    {
+      "title": "FOREX.com Canada inflation and FX",
+      "url": "https://www.forex.com/en-sg/news-and-analysis/usd-cad-forecast-canadian-dollar-loses-ground-following-inflation-data/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Canada CPI",
+      "url": "https://www.reuters.com/world/americas/canadas-annual-inflation-rate-falls-sharply-24-november-2026-12-14/",
+      "published_utc": null
+    },
+    {
+      "title": "Fed decision",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "BLS CPI schedule",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS monthly",
+      "title": "BLS monthly schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
+      "title": "Fed Board calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
@@ -58,46 +68,12 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Japan Tankan",
-      "url": "https://www.reuters.com/markets/europe/japan-business-mood-improves-boj-tankan-shows-2026-12-14/",
-      "published_utc": null
-    },
-    {
-      "title": "Statistics Canada official release dates",
-      "url": "https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "Statistics Canada official release time",
-      "url": "https://www150.statcan.gc.ca/n1/dai-quo/info3-eng.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury official nominal curve",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
-      "published_utc": "2026-12-11T20:46:00Z"
-    },
-    {
-      "title": "Fed decision",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "title": "WGC November ETF and positioning report (Dec 8)",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": null
-    },
-    {
-      "title": "WGC October central bank purchases (Dec 3)",
-      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "title": "WSJ futures and counterevidence",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1",
       "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: Canada CPI",
-      "time_utc": 1797255000
-    },
     {
       "title": "HIGH: US PPI",
       "time_utc": 1797341400
