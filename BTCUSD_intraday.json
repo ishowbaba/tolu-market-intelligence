@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797199471|1797257071|BEARISH|MEDIUM|CPI_VERIFIED|1797285871|-|ELEVATED",
-  "summary": "13 December 2026 22:04 GMT REVALIDATED BEARISH MEDIUM, elevated weekend/reopening risk. Binance BTCUSDT spot 47856.45 at 22:04:31 GMT, rolling 24h -0.365%, volume 16537.39731 BTC, range 47405.13–48745.12. Coinbase BTC/USD 47865.275 retrieved this run, exchange timestamp unavailable; independent approximate corroboration only. Completed M15 closes 22:00 47903.60, 21:45 47929.26, 21:00 47951.85, 18:00 48004.70: approximately -0.05%/ -0.10%/ -0.21% over 15m/1h/4h; current quote virtually unchanged versus prior baseline 47856.78. Brief evening closes above 48000 failed to sustain; repeated subsequent closes below it support retained bearish tilt, not a confirmed breakdown. Binance perpetual OI 103991.789 BTC at 22:04:19 GMT, down about 1.66% from prior baseline; 16:00 funding -0.000560%, versus 08:00 -0.000220%. Falling OI and near-flat negative funding indicate reduced outstanding exposure, not proof of liquidations or short direction. Counterevidence: weekly recovery and potential short squeeze. Farside Friday -197.2m USD, Thursday -40.8m, weekly +571.3m; FinanceFeeds Dec 13 independently reports approximately +570.9m weekly on SoSoValue, ending six weeks of withdrawals; methodological difference, no Sunday ETF flow. Fed Dec 9 19:00 GMT official 25bp hike to 4–4.25% and elevated inflation remain underlying headwinds, not new news. FinanceFeeds Sunday report corroborates failed morning advance and upcoming central bank tightening risks; no causation inferred. BLS CPI and monthly calendars independently checked: no CPI through next 24h, next Jan 13 2027 13:30 GMT; PPI Dec 15 13:30 GMT outside horizon, advisory only. Fed Board calendar no Dec 14 speaker. Federal Register confirms CFTC crypto retail rulemaking comment deadline Dec 14, exact time not confirmed; not a final rule or timed high-impact wire event. No confirmed timed high-impact event in checked calendars for next 24h; broader calendar coverage incomplete. Watch Sunday futures reopening, Monday cash equity/ETF session and regulatory headlines; BTC trades 24/7 while ETF cash market closed Sunday. Current DXY, yields, rate odds, actual macro consensus comparisons, liquidations, options, basis, miner/on-chain and stablecoin metrics not independently verified; no confirmed fresh security or institutional transaction catalyst in sources checked. Invalidation: sustained M15/H1 acceptance above 48000 then 48288 with spot participation; downside continuation requires acceptance below 47500/47405. ARC M5 advisory: aligned bearish regime and closed upper-zone rejection/retest, avoid chasing lows, countertrend reversals during impulse, or wide spreads; wait multiple closed candles around reopening. No live MT4 access; bias not entry signal. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797249413|1797307013|BEARISH|MEDIUM|CPI_VERIFIED|1797357413|1797341400,WATCH,HIGH: US PPI|ELEVATED",
+  "summary": "14 Dec 2026 11:56 GMT REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT 46964.12 at 11:56:53 UTC, 24h -1.524%, 17055.72715 BTC volume, low 46691.23. Coinbase BTC/USD 46739.115 retrieved this run, no exchange timestamp and material venue discrepancy; not synchronized. Completed Binance M15 close 11:45 46829.92 vs 11:30 46914.99, 10:45 46889.29, 07:45 47338.09: approximately -0.18%, -0.13%, -1.07% respectively. Spot quote down 1.86% from prior baseline 47856.45; intrabar bounce not reversal. OI 105046.394 BTC at 11:56:35 UTC, up about 1% from prior baseline; funding 08:00 +0.001701% vs midnight +0.000283%; rising exposure during decline is caution not proof of short positioning or liquidation. Bloomberg report 07:55 GMT cites weak US demand and negative Coinbase premium, BTC fell despite rising Asian equities and US futures; evidence against simplistic equity correlation. Reuters Dec 14 technical commentary highlights falling 49k resistance and 45k support, not a prediction. FXStreet Dec 14 reports Iran-related geopolitical uncertainty and weekly ETF inflow 570.89m; Farside confirms Friday -197.2m, weekly +571.3m, no Monday final flow yet. Fed Dec 9 19:00 GMT 25bp hike to 4-4.25% and elevated inflation verified, not new. Counterevidence: easing forced selling reported by Bloomberg and positive weekly ETF flows; potential squeeze. No verified fresh exploit, government sale, depeg, on-chain intent or miner catalyst; current DXY, yields, rate probabilities, basis, liquidation totals and options positioning unavailable. BLS monthly and CPI-specific calendars checked: next CPI Jan 13 13:30 GMT; no CPI in horizon. Dec 15 13:30 GMT PPI advisory only; TD consensus headline -0.2% vs +0.3%, core +0.2% vs +0.3%; hotter favors tightening risk, cooler may ease it. Fed Board confirms Dec 15 12:00 GMT Bowman prerecorded financial stability remarks and 15:00 testimony, outside next 24h; not classified high impact. Dec 14 Musalem media appearance reported by TD 13:30 and FXStreet 13:10 GMT, conflicting timing not confirmed, monitor but no wire event. Monday US cash/ETF open 14:30 GMT; ETF flows reporting later, no fixed official release time verified. BTC trades continuously; macro and ETF weekday sessions resumed. Broader calendar not exhaustive. Bearish invalidation: sustained M15/H1 recovery above 47500 then 48000 with spot demand; renewed acceptance below 46691 supports continuation. ARC M5 advisory only: bearish regime plus closed upper-zone rejection/retest; avoid chasing lows or countertrend buys during impulse; wait multiple closed candles around US open and wide spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,15 +53,35 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "FinanceFeeds Sunday weekly outlook",
-      "url": "https://financefeeds.com/bitcoin-price-week-ahead-btc-near-47600-before-ecb-boj/",
+      "title": "Bloomberg via The Edge, 14 Dec 07:55 GMT",
+      "url": "https://theedgemalaysia.com/node/829626",
+      "published_utc": "2026-12-14T07:55:00Z"
+    },
+    {
+      "title": "Reuters technical commentary Dec 14",
+      "url": "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "CFTC advance rulemaking notice October 13",
-      "url": "https://www.federalregister.gov/d/2026-20888",
+      "title": "FXStreet geopolitical and ETF report",
+      "url": "https://www.fxstreet.com////cryptocurrencies//news//bitcoin-price-forecast-btc-recovery-stalls-as-570-million-in-etf-inflows-meet-rising-iran-tensions-202612140703",
+      "published_utc": null
+    },
+    {
+      "title": "TD calendar Dec 11",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm",
+      "published_utc": null
+    },
+    {
+      "title": "FXStreet calendar",
+      "url": "https://www.fxstreet.com/economic-calendar/United-States",
       "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: US PPI",
+      "time_utc": 1797341400
+    }
+  ]
 }
