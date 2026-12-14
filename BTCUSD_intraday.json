@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797263821|1797321421|BEARISH|MEDIUM|CPI_VERIFIED|1797350221|1797341400,WATCH,HIGH: US PPI|ELEVATED",
-  "summary": "2026-12-14T15:57:01.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT spot 46947.44000000, 24h -1.900%, volume 18691.50995000 BTC, low 46600.00000000; exchange closeTime 2026-12-14T15:57:01.011Z. Coinbase BTC/USD 46886.895 retrieved this run without exchange timestamp, broadly corroborates. Completed M15 closes 15:45 47162.54 vs 15:30 47173.33 (-0.02%), 14:45 46665.05 (+1.07%), 11:45 46829.92 (+0.71%). Current quote has retraced US-session bounce; prior baseline 46964.12 broadly unchanged. New low 46600 and rebound to 47300.99 indicate two-way volatility, not sustained reversal. OI 105809.165 BTC at 15:56:25 UTC vs prior 105046.394; funding last verified 08:00 +0.001701%, not a new funding print. No verified liquidation totals. AP reports US equity rebound (S&P +0.5%, Nasdaq +0.9%, observation time not confirmed), BTC still weak despite risk-on equities. Newsquawk 10:57 GMT DXY 105.74 +0.2%, not live; Reuters reports euro weakness and oil rebound. WSJ reports Musalem sees scope for further hikes and markets pricing two hikes by June, exact probabilities unavailable; Fed Dec 9 19:00 GMT hike to 4-4.25% remains underlying headwind. Farside Friday -197.2m, week +571.3m; Monday blank entries not zero final flows. Decrypt 11:28 GMT independently corroborates first positive week after six weeks of withdrawals. CoinDesk analyst easing forced selling is counterevidence, not verified end of selling. Investing.com reports quantum-risk wallet migration, only small share reportedly reached exchanges; primary on-chain report not independently verified, no inferred ownership or selling. No confirmed new exploit, depeg, government sale, regulatory decision or miner catalyst in retrieved evidence. Current synchronized DXY, 2y/10y real yields, options/basis and liquidation totals unavailable. BLS monthly and CPI-specific calendars independently inspected: next CPI Jan 13 13:30 GMT; no CPI lock in next 24h. Dec 15 13:30 GMT PPI WATCH only; hotter inflation could reinforce tightening, cooler may relieve it. Fed Board Dec 15 12:00 GMT Bowman prerecorded financial stability remarks and 15:00 GMT prudential oversight testimony; not classified high impact. Oracle earnings after US close today reported by market press, exact time not confirmed; AI risk spillover possible. G20 Dec 14-15 headline risk, timing not confirmed. Broader calendar not exhaustive; no verified ETF decision/expiry schedule. BTC 24/7, US cash/ETF weekday trading open, final flows later. Bias invalidation: sustained M15/H1 acceptance above 47500 then 48000 with spot demand; below 46600 supports continuation. ARC M5 advisory: bearish regime and closed upper-zone rejection/retest only; avoid chasing lows, countertrend buys during impulse, wait multiple closed candles after volatile moves and avoid wide spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797282274|1797339874|BEARISH|MEDIUM|CPI_VERIFIED|1797368674|1797341400,WATCH,HIGH: US PPI|ELEVATED",
+  "summary": "2026-12-14T21:04:34.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT spot 46295.92000000, 24h -3.487%, rolling volume 20413.66301000 BTC, low 46150.00000000, exchange timestamp 2026-12-14T21:04:34.010Z. Earlier 21:04:01 GMT quote 46224.97, down 3.634%, versus prior 46947.44. Completed M15 close 21:00 46521.52 vs 20:45 46590.71 (-0.15%), 20:00 46808.32 (-0.61%), 17:00 46849 (-0.70%); further downside in current unfinished candle not a confirmed close. Coinbase BTC/USD 46564.675 retrieved this run without exchange timestamp, corroborates broad weakness but not synchronized. Binance perpetual OI 106063.775 BTC at 21:03:59 GMT vs prior 105809.165; funding 16:00 +0.001016%, down from 08:00 +0.001701%; rising OI does not establish short ownership. Cointelegraph Dec 14 reports CoinGecko BTC 46824 at 16:33 GMT and reported rolling crypto liquidations over $177m including BTC $82.8m, not current synchronized totals; long liquidations dominated aggregate. Reuters Dec 14 identifies higher rate expectations, AI risk and security concerns, falling 10-day average near 49000; its technical outlook is opinion. Reuters later equity and dollar reports indicate chip-led weakness and dollar firmness, contrasting earlier equity bounce; exact synchronized DXY and yields unavailable. Prior Fed Dec 9 hike remains underlying headwind, no new decision verified. Farside Friday -197.2m, week +571.3m; Monday entries still blank, not final zero. Weekly inflows and prior easing forced selling analysis remain counterevidence. No newly verified regulatory decision, exploit, depeg, treasury sale, miner or on-chain catalyst; coverage incomplete, no inference of wallet ownership. Options/basis, real yields, rate probabilities and fresh macro consensus unavailable. BLS monthly and CPI-specific calendars independently inspected: next CPI Jan 13 13:30 GMT; no CPI hard lock in next 24h. Dec 15 12:00 GMT Bowman prerecorded financial stability remarks, 13:30 PPI WATCH only, 15:00 Bowman prudential oversight testimony; hotter PPI could reinforce tightening, cooler could relieve it; forecast not verified. US-China talks reported Tuesday, exact time not confirmed. No verified ETF decision or expiry schedule; broader calendar not exhaustive. BTC trades 24/7; US cash/ETF regular session now closed, flows lag. Bias invalidation: sustained M15/H1 reclaim of 46600 then 47500/48000 with spot demand and improving macro backdrop; sustained acceptance below 46150 supports continuation, not a guaranteed target. ARC M5 advisory: bearish regime and closed upper-zone rejection/retest, avoid chasing lows or countertrend reversals during impulse; wait multiple closed candles after liquidation volatility, avoid wide spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,38 +53,23 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Decrypt ETF and BTC report",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-back-under-47k-etfs-112837027.html",
-      "published_utc": "2026-12-14T11:28:00Z"
-    },
-    {
-      "title": "Newsquawk US opening",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026",
-      "published_utc": "2026-12-14T10:57:00Z"
-    },
-    {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
+      "title": "Reuters BTC analysis",
+      "url": "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "AP US equities",
-      "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c",
+      "title": "Reuters equities",
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "WSJ yields and Musalem",
-      "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555",
+      "title": "Reuters dollar",
+      "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "CoinDesk forced selling analysis",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "published_utc": null
-    },
-    {
-      "title": "Investing.com crypto security report",
-      "url": "https://za.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-4626442",
+      "title": "Cointelegraph liquidations and BTC",
+      "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
       "published_utc": null
     }
   ],
