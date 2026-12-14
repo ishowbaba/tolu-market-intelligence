@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797249413|1797307013|BEARISH|MEDIUM|CPI_VERIFIED|1797357413|1797341400,WATCH,HIGH: US PPI|ELEVATED",
-  "summary": "14 Dec 2026 11:56 GMT REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT 46964.12 at 11:56:53 UTC, 24h -1.524%, 17055.72715 BTC volume, low 46691.23. Coinbase BTC/USD 46739.115 retrieved this run, no exchange timestamp and material venue discrepancy; not synchronized. Completed Binance M15 close 11:45 46829.92 vs 11:30 46914.99, 10:45 46889.29, 07:45 47338.09: approximately -0.18%, -0.13%, -1.07% respectively. Spot quote down 1.86% from prior baseline 47856.45; intrabar bounce not reversal. OI 105046.394 BTC at 11:56:35 UTC, up about 1% from prior baseline; funding 08:00 +0.001701% vs midnight +0.000283%; rising exposure during decline is caution not proof of short positioning or liquidation. Bloomberg report 07:55 GMT cites weak US demand and negative Coinbase premium, BTC fell despite rising Asian equities and US futures; evidence against simplistic equity correlation. Reuters Dec 14 technical commentary highlights falling 49k resistance and 45k support, not a prediction. FXStreet Dec 14 reports Iran-related geopolitical uncertainty and weekly ETF inflow 570.89m; Farside confirms Friday -197.2m, weekly +571.3m, no Monday final flow yet. Fed Dec 9 19:00 GMT 25bp hike to 4-4.25% and elevated inflation verified, not new. Counterevidence: easing forced selling reported by Bloomberg and positive weekly ETF flows; potential squeeze. No verified fresh exploit, government sale, depeg, on-chain intent or miner catalyst; current DXY, yields, rate probabilities, basis, liquidation totals and options positioning unavailable. BLS monthly and CPI-specific calendars checked: next CPI Jan 13 13:30 GMT; no CPI in horizon. Dec 15 13:30 GMT PPI advisory only; TD consensus headline -0.2% vs +0.3%, core +0.2% vs +0.3%; hotter favors tightening risk, cooler may ease it. Fed Board confirms Dec 15 12:00 GMT Bowman prerecorded financial stability remarks and 15:00 testimony, outside next 24h; not classified high impact. Dec 14 Musalem media appearance reported by TD 13:30 and FXStreet 13:10 GMT, conflicting timing not confirmed, monitor but no wire event. Monday US cash/ETF open 14:30 GMT; ETF flows reporting later, no fixed official release time verified. BTC trades continuously; macro and ETF weekday sessions resumed. Broader calendar not exhaustive. Bearish invalidation: sustained M15/H1 recovery above 47500 then 48000 with spot demand; renewed acceptance below 46691 supports continuation. ARC M5 advisory only: bearish regime plus closed upper-zone rejection/retest; avoid chasing lows or countertrend buys during impulse; wait multiple closed candles around US open and wide spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797263821|1797321421|BEARISH|MEDIUM|CPI_VERIFIED|1797350221|1797341400,WATCH,HIGH: US PPI|ELEVATED",
+  "summary": "2026-12-14T15:57:01.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Binance BTCUSDT spot 46947.44000000, 24h -1.900%, volume 18691.50995000 BTC, low 46600.00000000; exchange closeTime 2026-12-14T15:57:01.011Z. Coinbase BTC/USD 46886.895 retrieved this run without exchange timestamp, broadly corroborates. Completed M15 closes 15:45 47162.54 vs 15:30 47173.33 (-0.02%), 14:45 46665.05 (+1.07%), 11:45 46829.92 (+0.71%). Current quote has retraced US-session bounce; prior baseline 46964.12 broadly unchanged. New low 46600 and rebound to 47300.99 indicate two-way volatility, not sustained reversal. OI 105809.165 BTC at 15:56:25 UTC vs prior 105046.394; funding last verified 08:00 +0.001701%, not a new funding print. No verified liquidation totals. AP reports US equity rebound (S&P +0.5%, Nasdaq +0.9%, observation time not confirmed), BTC still weak despite risk-on equities. Newsquawk 10:57 GMT DXY 105.74 +0.2%, not live; Reuters reports euro weakness and oil rebound. WSJ reports Musalem sees scope for further hikes and markets pricing two hikes by June, exact probabilities unavailable; Fed Dec 9 19:00 GMT hike to 4-4.25% remains underlying headwind. Farside Friday -197.2m, week +571.3m; Monday blank entries not zero final flows. Decrypt 11:28 GMT independently corroborates first positive week after six weeks of withdrawals. CoinDesk analyst easing forced selling is counterevidence, not verified end of selling. Investing.com reports quantum-risk wallet migration, only small share reportedly reached exchanges; primary on-chain report not independently verified, no inferred ownership or selling. No confirmed new exploit, depeg, government sale, regulatory decision or miner catalyst in retrieved evidence. Current synchronized DXY, 2y/10y real yields, options/basis and liquidation totals unavailable. BLS monthly and CPI-specific calendars independently inspected: next CPI Jan 13 13:30 GMT; no CPI lock in next 24h. Dec 15 13:30 GMT PPI WATCH only; hotter inflation could reinforce tightening, cooler may relieve it. Fed Board Dec 15 12:00 GMT Bowman prerecorded financial stability remarks and 15:00 GMT prudential oversight testimony; not classified high impact. Oracle earnings after US close today reported by market press, exact time not confirmed; AI risk spillover possible. G20 Dec 14-15 headline risk, timing not confirmed. Broader calendar not exhaustive; no verified ETF decision/expiry schedule. BTC 24/7, US cash/ETF weekday trading open, final flows later. Bias invalidation: sustained M15/H1 acceptance above 47500 then 48000 with spot demand; below 46600 supports continuation. ARC M5 advisory: bearish regime and closed upper-zone rejection/retest only; avoid chasing lows, countertrend buys during impulse, wait multiple closed candles after volatile moves and avoid wide spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,28 +53,38 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Bloomberg via The Edge, 14 Dec 07:55 GMT",
-      "url": "https://theedgemalaysia.com/node/829626",
-      "published_utc": "2026-12-14T07:55:00Z"
+      "title": "Decrypt ETF and BTC report",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-back-under-47k-etfs-112837027.html",
+      "published_utc": "2026-12-14T11:28:00Z"
     },
     {
-      "title": "Reuters technical commentary Dec 14",
-      "url": "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/",
+      "title": "Newsquawk US opening",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026",
+      "published_utc": "2026-12-14T10:57:00Z"
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/",
       "published_utc": null
     },
     {
-      "title": "FXStreet geopolitical and ETF report",
-      "url": "https://www.fxstreet.com////cryptocurrencies//news//bitcoin-price-forecast-btc-recovery-stalls-as-570-million-in-etf-inflows-meet-rising-iran-tensions-202612140703",
+      "title": "AP US equities",
+      "url": "https://apnews.com/article/12f8d875dd55c856d37575647ac9437c",
       "published_utc": null
     },
     {
-      "title": "TD calendar Dec 11",
-      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm",
+      "title": "WSJ yields and Musalem",
+      "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555",
       "published_utc": null
     },
     {
-      "title": "FXStreet calendar",
-      "url": "https://www.fxstreet.com/economic-calendar/United-States",
+      "title": "CoinDesk forced selling analysis",
+      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+      "published_utc": null
+    },
+    {
+      "title": "Investing.com crypto security report",
+      "url": "https://za.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-4626442",
       "published_utc": null
     }
   ],
