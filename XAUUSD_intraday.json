@@ -1,34 +1,34 @@
 {
-  "wire": "TMI2D|XAUUSD|1797339720|1797397320|NEUTRAL|MEDIUM|CPI_VERIFIED|1797426120|1797341400,WATCH,HIGH: US PPI|ELEVATED",
-  "summary": "15 Dec 2026 13:02 GMT REVALIDATED unchanged NEUTRAL/MEDIUM, ELEVATED. Reuters spot observation 12:01 GMT $3696.49 (+0.9% session), February futures $3718.30 separately. Compared with prior baseline 06:27 spot $3695.36, +0.03% over 5h34m; versus 01:33 $3672.29 +0.66%. FXStreet 10:54 report around $3704, DXY 105.93 after exceeding 106, corroborates recovery but lack of follow-through; exact 15m/1h/4h returns unavailable. Reuters reports 2y yield heading for fifth daily decline, 10y flat; lower nominal yields support gold despite dollar strength and Fed tightening. Real yields and exact nominal levels not verified. Fed Dec 9 hike and Musalem Monday further tightening comments remain bearish; tech equity weakness supports defensive demand but also USD. Reuters reports Australian central bank sold nearly half its gold reserves, counterweight to broader official demand; ANZ sees continuing official buying. No fresh verified ETF/CFTC figures or fiscal/banking/geopolitical repricing; earlier oil supply risk remains a watch, not new evidence. PPI 13:30 GMT confirmed BLS; FXStreet consensus headline monthly -0.2% vs +0.3%, annual 5.9% vs 6.5%; core monthly +0.2% vs +0.3%, annual 5.1% vs 5.0%. No actual yet. Sticky core/PCE inputs with rising USD/yields would favour bearish reassessment; softer core and sustained gold strength with easing yields/USD favour bullish revision. Bowman 12:00 prerecorded financial stability remarks already scheduled, actual impact unverified; 15:00 regulatory testimony lower direct relevance. Dec 16 14:00 monetary policy Bowman outside 24h horizon. BLS monthly schedule confirms no CPI in next 24h; PPI advisory only. Other regional events not exhaustively verified. ARC M5 neutral filter: require closed-candle rejection/retest and M15/H1 alignment, avoid chasing or countertrend fades, wait through PPI volatility and spread normalization. No live chart access. Not a financial advisor. Public raw endpoint inaccessible via web tool, authenticated readback required.",
+  "wire": "TMI2D|XAUUSD|1797354242|1797411842|NEUTRAL|MEDIUM|CPI_VERIFIED|1797440642|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
+  "summary": "15 Dec 2026 17:04 GMT REVALIDATED unchanged NEUTRAL/MEDIUM ELEVATED. Fresh post-PPI evidence: Reuters full article observed spot 3680.07 at 14:13 GMT (+0.4% session), down 0.44% from 3696.49 at 12:01; February futures separately 3701.20. Independent FXStreet syndicated at 14:40 reported around 3687. Reuters search update reports 3695.20 at 16:39 (+0.8%) but opened article shows earlier snapshot; later observation provisionally accepted only as indicative, not independently confirmed. Recovery from 14:13 suggests no sustained bearish break; exact 15m/1h/4h returns unavailable. BLS 13:30 PPI headline -0.1% vs -0.2% expected, prior revised +0.1%; annual 5.7%; services +0.5%, energy -6.8%, excluding food energy trade +0.4%. Headline cooling masks sticky inflation, yields initially rose and gold pared gains rather than rallying. Reuters 15:29 reports 2y flat at 4.736%, curve steepening and equities opening higher; MarketWatch reports earlier 2y 4.74%, 10y 4.87% both up 2bp. Dollar firm in earlier reporting; current DXY, real yields and FedWatch probabilities unverified. Fed hike last week and Musalem further tightening remarks remain bearish fundamental tilt; gold still above Monday close and rebound offsets this intraday. Australian reserve sales previously reported; no newly verified ETF/CFTC or fiscal/geopolitical repricing. Trade summit headlines possible, exact time not confirmed. Bowman testimony scheduled 15:00 today, impact unverified. Tomorrow UK GMT 13:30 retail sales, 14:00 Bowman monetary policy, 14:15 industrial production confirmed official; stronger activity or hawkish remarks could lift yields/USD and pressure gold, weaker data opposite; consensus not verified. PMI and other regional schedule not exhaustively verified. BLS CPI schedule confirms no CPI within 24h; PPI advisory only. ARC M5 neutral filter: wait for closed candle rejection/retest and M15/H1 alignment; avoid chasing and countertrend fades in directional regime; wait for spreads to normalize around releases. Sustained lower gold with rising USD/yields would favour bearish revision; sustained recovery with falling USD/yields bullish. No live ARC access. Not a financial advisor. Public raw web retrieval unavailable, authenticated verification required.",
   "sources": [
     {
-      "title": "Reuters London spot and yields",
+      "title": "Reuters post-PPI spot",
       "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
       "published_utc": null
     },
     {
-      "title": "FXStreet independent spot and PPI consensus",
-      "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054",
-      "published_utc": "2026-12-15T10:54:00Z"
+      "title": "FXStreet post-PPI independent report",
+      "url": "https://talkmarkets.com/article/gold-holds-modest-gains-as-us-ppi-data-do-little-to-alter-fed-outlook",
+      "published_utc": "2026-12-15T14:40:00Z"
     },
     {
-      "title": "Reuters updated spot report",
-      "url": "https://www.marketscreener.com/news/gold-prices-climb-with-us-inflation-data-in-focus-ce7850dedf80f723",
-      "published_utc": "2026-12-15T06:44:00Z"
+      "title": "Reuters yields",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612151029RTRSNEWSCOMBINED_L6N47Q0XH_1",
+      "published_utc": "2026-12-15T15:29:00Z"
     },
     {
-      "title": "Reuters earlier spot",
-      "url": "https://sa.marketscreener.com/news/gold-drifts-higher-us-inflation-data-on-radar-ce7850dedf88f525",
-      "published_utc": "2026-12-15T03:31:00Z"
+      "title": "BLS PPI",
+      "url": "https://www.bls.gov/news.release/ppi.htm",
+      "published_utc": "2026-12-15T13:30:00Z"
     },
     {
-      "title": "Fed decision",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
+      "title": "MarketWatch yields",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november/card/treasury-yields-are-rising-after-wholesale-inflation-report-shows-core-ppi-staying-hotter-than-expected-kYdtve4z3z0tB94DNnRc",
+      "published_utc": null
     },
     {
-      "title": "BLS monthly",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
@@ -43,15 +43,33 @@
       "published_utc": null
     },
     {
-      "title": "BEA calendar",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "Census retail sales",
+      "url": "https://www.census.gov/retail/release_schedule.html",
       "published_utc": null
+    },
+    {
+      "title": "Reuters morning spot",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/gold-gains-1-us-yields-ease-ahead-inflation-data",
+      "published_utc": null
+    },
+    {
+      "title": "FXStreet consensus",
+      "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054",
+      "published_utc": "2026-12-15T10:54:00Z"
     }
   ],
   "events": [
     {
-      "title": "HIGH: US PPI",
-      "time_utc": 1797341400
+      "title": "HIGH: US retail sales",
+      "time_utc": 1797427800
+    },
+    {
+      "title": "HIGH: Fed Bowman monetary policy",
+      "time_utc": 1797429600
+    },
+    {
+      "title": "HIGH: US industrial production",
+      "time_utc": 1797430500
     }
   ]
 }
