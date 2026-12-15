@@ -1,7 +1,17 @@
 {
-  "wire": "TMI2D|XAUUSD|1797321547|1797379147|NEUTRAL|MEDIUM|CPI_VERIFIED|1797407947|1797341400,WATCH,HIGH: US PPI|ELEVATED",
-  "summary": "15 Dec 2026 07:59 GMT REVISED BEARISH to NEUTRAL/MEDIUM, ELEVATED. Underlying Fed tilt remains bearish but sustained Asian recovery and competing cross-asset forces invalidate a one-sided intraday filter. Reuters updated at 06:44 GMT: spot 3695.36 at 06:27 (+0.8% session), versus 3695.95 at 03:12 and 3672.29 at 01:33; +0.63% over 4h54m, essentially flat over last 3h15m, +0.72% versus previous baseline observation 3668.81 at 16:30 yesterday. Monday low 3653.89. Futures 3716.70 separate. Exact 15m/1h/4h returns and live London quote unavailable. FXStreet independently reports recovery near 3700 alongside lower nominal bond yields and fragile tech equity sentiment; precise update time unavailable, so no later price asserted. Reuters Asian DXY 105.93, strong after Monday +0.4%; not a live quote. Fed official Dec 9 raised 25bp to 4-4.25%, resilient growth and elevated inflation; Musalem Monday advocated further tightening through spring per Reuters. Strong USD and rate expectations constrain gold; bond haven buying and softer nominal yields reduce opportunity cost, though current 2y/10y and real yields and direct CME probabilities unverified. Reuters oil at 03:53 Brent 84.61 down 0.2% despite Saudi output cuts and Hormuz shipping risk; easing energy pressure may reduce inflation premium, but renewed supply disruption could reverse it. Risk aversion can support both USD and gold; no verified fresh ETF, CFTC, central bank purchases or fiscal/banking flow figures. No verified US major actual yet. BLS confirms 13:30 GMT PPI today (headline/core advisory only); consensus/prior not independently verified. Hot core with USD/yields rising supports bearish reassessment; soft print and sustained gold recovery with easing USD supports bullish revision. Fed calendar 12:00 Bowman prerecorded financial stability remarks, 15:00 regulatory testimony, lower direct policy relevance; Dec 16 14:00 Bowman monetary policy and 14:15 industrial production beyond 24h horizon. BEA next release Dec 18. BLS CPI next Jan 13 13:30 GMT; no CPI lock in verified next 24h. Other regional releases not exhaustively verified. Unscheduled news has no known time. ARC M5: neutral directional filter, require closed-candle rejection/retest and M15/H1 alignment; avoid fading established trends or chasing recovery; wait through PPI spread/slippage and until price settles. No live ARC access. Not a financial advisor. Public raw endpoint inaccessible through web retrieval before publication; authenticated readback required.",
+  "wire": "TMI2D|XAUUSD|1797339720|1797397320|NEUTRAL|MEDIUM|CPI_VERIFIED|1797426120|1797341400,WATCH,HIGH: US PPI|ELEVATED",
+  "summary": "15 Dec 2026 13:02 GMT REVALIDATED unchanged NEUTRAL/MEDIUM, ELEVATED. Reuters spot observation 12:01 GMT $3696.49 (+0.9% session), February futures $3718.30 separately. Compared with prior baseline 06:27 spot $3695.36, +0.03% over 5h34m; versus 01:33 $3672.29 +0.66%. FXStreet 10:54 report around $3704, DXY 105.93 after exceeding 106, corroborates recovery but lack of follow-through; exact 15m/1h/4h returns unavailable. Reuters reports 2y yield heading for fifth daily decline, 10y flat; lower nominal yields support gold despite dollar strength and Fed tightening. Real yields and exact nominal levels not verified. Fed Dec 9 hike and Musalem Monday further tightening comments remain bearish; tech equity weakness supports defensive demand but also USD. Reuters reports Australian central bank sold nearly half its gold reserves, counterweight to broader official demand; ANZ sees continuing official buying. No fresh verified ETF/CFTC figures or fiscal/banking/geopolitical repricing; earlier oil supply risk remains a watch, not new evidence. PPI 13:30 GMT confirmed BLS; FXStreet consensus headline monthly -0.2% vs +0.3%, annual 5.9% vs 6.5%; core monthly +0.2% vs +0.3%, annual 5.1% vs 5.0%. No actual yet. Sticky core/PCE inputs with rising USD/yields would favour bearish reassessment; softer core and sustained gold strength with easing yields/USD favour bullish revision. Bowman 12:00 prerecorded financial stability remarks already scheduled, actual impact unverified; 15:00 regulatory testimony lower direct relevance. Dec 16 14:00 monetary policy Bowman outside 24h horizon. BLS monthly schedule confirms no CPI in next 24h; PPI advisory only. Other regional events not exhaustively verified. ARC M5 neutral filter: require closed-candle rejection/retest and M15/H1 alignment, avoid chasing or countertrend fades, wait through PPI volatility and spread normalization. No live chart access. Not a financial advisor. Public raw endpoint inaccessible via web tool, authenticated readback required.",
   "sources": [
+    {
+      "title": "Reuters London spot and yields",
+      "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/",
+      "published_utc": null
+    },
+    {
+      "title": "FXStreet independent spot and PPI consensus",
+      "url": "https://www.fxstreet.com/news/gold-rebounds-toward-3-700-ahead-of-us-ppi-data-202612151054",
+      "published_utc": "2026-12-15T10:54:00Z"
+    },
     {
       "title": "Reuters updated spot report",
       "url": "https://www.marketscreener.com/news/gold-prices-climb-with-us-inflation-data-in-focus-ce7850dedf80f723",
@@ -11,21 +21,6 @@
       "title": "Reuters earlier spot",
       "url": "https://sa.marketscreener.com/news/gold-drifts-higher-us-inflation-data-on-radar-ce7850dedf88f525",
       "published_utc": "2026-12-15T03:31:00Z"
-    },
-    {
-      "title": "Reuters Asian dollar",
-      "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-      "published_utc": null
-    },
-    {
-      "title": "FXStreet independent gold and yields",
-      "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters oil and supply risk",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drifts-higher-us-inflation-data-radar",
-      "published_utc": null
     },
     {
       "title": "Fed decision",
