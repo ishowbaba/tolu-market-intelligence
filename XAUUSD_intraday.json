@@ -1,95 +1,42 @@
 {
-  "wire": "TMI2D|XAUUSD|1797422474|1797480074|BEARISH|MEDIUM|CPI_VERIFIED|1797508874|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
-  "summary": "16 Dec 2026 London midday REVALIDATED / unchanged BEARISH MEDIUM. Fresh Reuters spot observation 10:10 GMT $3667.99 (-1%), February futures separately $3687.60 (-1.3%). FXStreet 11:00 GMT reports spot around $3652 (-1.36%) and DXY 106.29, 21-month high. Relative to prior 06:30 Reuters spot $3678.94, the later FXStreet quote is approximately 0.73% lower; cross-provider approximate, not exact 4h return. Dollar strength and persistent services inflation reinforce tightening expectations; Reuters attributes 80% January hike pricing to CME, not directly verified. Williams expects additional tightening and inflation target delayed to 2029. Counterevidence: yesterday's bullion rebound and weaker headline PPI; UK CPI 3.6% and composite PMI 50.5 vs 53.4 prior indicate conflicting global growth/inflation forces. Risk aversion can favor USD or bullion; no verified fresh physical/ETF/CFTC flows or live real/nominal yields, exact 15m/1h/4h returns or new geopolitical catalyst. Official Census/Fed schedules confirm 13:30 retail sales (AIB forecast flat vs +0.2%), 14:00 Bowman monetary policy, 14:15 industrial production (+0.1% vs -0.4%). AIB and secondary calendar list 14:45 flash US PMI (composite 53.7 vs 53.7), primary timing not independently confirmed; advisory only. BLS December schedule inspected, last CPI Dec 10, no CPI through next 24h. Tomorrow BoE decision at 12:00 GMT per TD secondary calendar, official timing not checked. Strong US data/hawkish remarks reinforce bearish tilt; weak data with sustained USD/yield easing and gold recovery invalidate it. ARC M5 favor closed-candle upper-zone rejection or retest only with M15/H1 bearish alignment; avoid countertrend reversals in trending regime; wait for spreads and price stabilization around releases. No live ARC access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1797440528|1797498128|BEARISH|MEDIUM|CPI_VERIFIED|1797526928|1797514200,WATCH,HIGH: US import and export prices|ELEVATED",
+  "summary": "16 Dec 2026 17:02 GMT REVALIDATED / unchanged BEARISH MEDIUM. Reuters updated spot observation 16:47 GMT $3620.99 (-2.3% session), futures separately $3639.90 (-2.6%). Spot down approximately 0.56% from 14:21 $3641.46 and 1.28% from 10:10 $3667.99; exact 15m/1h/4h unavailable. Reuters reports dollar near 21-month high and rising 10y yields; January hike pricing 83% attributed to CME, not independently verified. ALM First independently reports morning yields up 1–4bp and retail control group +0.7% vs +0.4% expected despite flat headline. Fed official November industrial production -0.1% vs +0.1% consensus, prior -0.4%; manufacturing -0.2%, counterevidence. Bowman emphasizes persistent inflation but gradual adjustments and monitoring energy prices; AI financing risks could dampen growth. Gold continued lower despite weak industrial output; causation not isolated. No verified live real yields, exact 2y/10y levels, fresh ETF/central bank/CFTC flows or geopolitical price attribution. BLS December calendar confirms no CPI through next 24h; Dec 17 13:30 GMT import/export prices advisory, consensus unverified. Other central bank decisions and claims timing not independently confirmed in this run. No CPI hard lock. Sustained USD/yield retreat and gold recovery would invalidate bearish tilt. ARC M5: favor closed-candle rejection/retest aligned with M15/H1 bearish regime; avoid chasing extended falls and countertrend reversals; wait for spread normalization. No live chart access. Not a financial advisor.",
   "sources": [
     {
-      "title": "FXStreet London gold and dollar update",
-      "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100",
-      "published_utc": "2026-12-16T11:00:00Z"
-    },
-    {
-      "title": "Reuters spot observation 10:10 GMT",
+      "title": "Reuters gold update, observation 16:47 GMT",
       "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
       "published_utc": null
     },
     {
-      "title": "AIB weekly calendar and consensus",
-      "url": "https://www.aib.ie/content/dam/aib/fxcentre/docs/weekly-brief/weekly-market-brief-december-14-18-2026.pdf",
+      "title": "Reuters dollar",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
       "published_utc": null
     },
     {
-      "title": "Reuters UK PMI",
-      "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/",
+      "title": "Fed industrial production",
+      "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm",
+      "published_utc": "2026-12-16T14:15:00Z"
+    },
+    {
+      "title": "ALM First yields and retail sales",
+      "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-16-2026-headlines",
       "published_utc": null
     },
     {
-      "title": "FXStreet Asian gold analysis",
-      "url": "https://www.fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417",
-      "published_utc": "2026-12-16T04:17:00Z"
-    },
-    {
-      "title": "FXStreet gold analysis",
-      "url": "https://www.fxstreet.com/analysis/3-650-has-gold-found-a-temporary-floor-202612160345",
-      "published_utc": "2026-12-16T03:45:00Z"
-    },
-    {
-      "title": "Morningstar calendar",
-      "url": "https://www.morningstar.com/markets/calendar?category=economic-releases&date=2026-12-16",
+      "title": "Reuters Bowman",
+      "url": "https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
       "published_utc": null
     },
     {
-      "title": "Helious secondary consensus",
-      "url": "https://helious.io/calendar/2026-w51",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters late spot report",
-      "url": "https://www.marketscreener.com/news/gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive-ce7850dfda8df126",
-      "published_utc": "2026-12-15T19:19:00Z"
-    },
-    {
-      "title": "BLS PPI",
-      "url": "https://www.bls.gov/news.release/ppi.htm",
-      "published_utc": "2026-12-15T13:30:00Z"
-    },
-    {
-      "title": "BLS calendar",
+      "title": "BLS December calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
-    },
-    {
-      "title": "BLS CPI",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Census retail sales",
-      "url": "https://www.census.gov/retail/release_schedule.html",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters earlier observation 03:37 GMT via Business Times",
-      "url": "https://www.businesstimes.com.sg/companies-markets/nasdaq-futures-rise-after-steep-ai-sell-chip-stocks-stabilise/",
-      "published_utc": "2026-12-16T01:57:00Z"
     }
   ],
   "events": [
     {
-      "title": "HIGH: US retail sales",
-      "time_utc": 1797427800
-    },
-    {
-      "title": "HIGH: Fed Bowman monetary policy",
-      "time_utc": 1797429600
-    },
-    {
-      "title": "HIGH: US industrial production",
-      "time_utc": 1797430500
+      "title": "HIGH: US import and export prices",
+      "time_utc": 1797514200
     }
   ]
 }
