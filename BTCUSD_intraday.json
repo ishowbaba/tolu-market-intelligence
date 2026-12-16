@@ -1,25 +1,45 @@
 {
-  "wire": "TMI2D|BTCUSD|1797353833|1797411433|BEARISH|MEDIUM|CPI_VERIFIED|1797440233|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
-  "summary": "2026-12-15T16:57:13.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED; recovery of expired baseline on fresh evidence. Binance BTCUSDT 45037.74 at 16:56:34 GMT Dec 15, -3.679% rolling 24h, 42755.82574 BTC volume, low 43675 high 46904. Coinbase BTC/USD 44993.74 retrieved this run, exchange timestamp absent, broadly corroborative not synchronized. Completed M15 close 16:45 44986.80 versus 16:30 44880.89 (+0.24%), 15:45 45026.64 (-0.09% over hour), 12:45 45866.59 (-1.92% over four hours). At 13:30 pre-PPI close 45815.17, 13:45 45864.67, then 14:15 45263.33 on 2775.72 BTC volume; subsequent weakness despite initial bounce. Not proof PPI caused decline. Current candle unfinished. Binance perpetual OI 108072.226 BTC at 16:56:26, above prior baseline 105924.3; leverage rebuilding, direction of positions not established. BLS 13:30 PPI headline -0.1% vs TD consensus -0.2%, revised prior +0.1%, annual +5.7%, ex food energy trade +0.4% monthly unchanged, services +0.5%; headline cooling but persistent underlying pressure. Farside Dec 14 provisional -289m, ARKB missing, Dec 15 not final; Friday -197.2m, prior week +571.3m counterevidence. WSJ corroborates outflows and Strategy purchases alongside preferred share repurchases. Reuters today dollar firmness and AI equity concerns; Yahoo 13:55 reported positive equity futures despite BTC weakness, correlation imperfect. No synchronized live DXY, yields, funding, liquidation totals, options basis, regulatory/security, miner or wallet catalyst verified; no invented values. BLS CPI calendar and December schedule confirm no CPI through next 24h; next Jan 13 13:30 GMT. Dec 16 13:30 retail sales (TD forecast 0.0% prior +0.2%), 14:00 Bowman monetary policy speech, 14:15 industrial production per NY Fed; stronger demand/hawkish comments may pressure BTC, weaker data/dovish comments may ease rates but growth fears can offset. 15:00 business inventories and employer costs lower priority; 15:30 Dallas Fed energy survey. US-China talks tonight time not confirmed. ETF reporting lag, no verified scheduled ETF decision or major expiry. BTC trades 24/7; US cash/ETF weekday hours, thinner overnight/weekend liquidity. Invalidation: sustained M15/H1 reclaim 45292 then 45800-46185 with spot demand and easing macro pressure; break 44641 then 43675 reinforces downside. ARC M5 advisory: bearish regime/retest upper zone only with closed confirmation; avoid chasing lows or countertrend reversals in impulse, wait multiple closed candles if leverage volatility, avoid wide spreads. No live MT4 access. Not a financial advisor. Calendar coverage not exhaustive beyond verified CPI and listed major events.",
+  "wire": "TMI2D|BTCUSD|1797404576|1797462176|BEARISH|MEDIUM|CPI_VERIFIED|1797490976|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
+  "summary": "2026-12-16T07:02:56.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Fresh morning evidence: Binance BTCUSDT 44275.28 at 07:02:34 GMT Dec 16, +0.365% rolling 24h, 36029.09516 BTC spot volume, range 43776.56–46185.45. Coinbase BTC/USD 44249.445 retrieved this run, exchange timestamp unavailable, corroborative only. Completed M15 close 07:00 44401.06 versus 06:45 44466.71 (-0.15%), 06:00 44756.42 (-0.79%), 03:00 44822.35 (-0.94%); versus prior baseline 45037.74 about -1.69%. Overnight recovery above 45000 failed; positive rolling daily change is counterevidence, not reversal. OI 110901.791 BTC at 07:02:23 versus prior 108072.226; funding +0.01% at 00:00 GMT, leverage risk elevated, no inference of individual positions. Farside Dec 15 provisional -250.8m (IBIT -140.7m, FBTC -111.4m, HODL +1.3m, ARKB outstanding); Dec 14 -289m provisional; earlier positive week counterevidence. Independent tracker earlier partial -110.1m is not final. Reuters Dec 16 reports dollar near 21-month high, Asian shares initially fell then recovered much of losses, January hike expectations around 81% reported not live CME verification. AP reports Tuesday S&P -1.3%, Nasdaq -0.9%. Fed Dec 9 raised 25bp to 4–4.25%; BLS Dec 15 PPI -0.1% monthly vs prior +0.1%, annual +5.7%, ex food energy trade +0.4%, services +0.5%; prior consensus -0.2% from previous briefing, not freshly verified. Dollar resilience despite softer headline is counter to simple disinflation narrative. CryptoSlate Dec 15 reported Monday Hyperliquid BTC liquidations $121m, historical not current. No verified fresh aggregate liquidation, options basis, live yields, on-chain ownership, security or regulatory catalyst; no claim of absence. Calendar BLS CPI and monthly schedule independently checked: next CPI Jan 13 13:30 GMT, no hard lock today. Dec 16 13:30 retail sales and NY Fed business survey, 14:00 Bowman monetary policy, 14:15 industrial production, 15:00 inventories and employer costs, 15:30 Dallas energy survey. Strong demand/hawkish remarks may strengthen USD; weak demand/dovish remarks may ease rate pressure but growth fears could offset. Forecasts not freshly verified. No confirmed ETF decision or expiry in research; calendar not exhaustive. BTC 24/7, US ETF cash session weekday 14:30–21:00 GMT, reporting lag, thinner weekend liquidity. Invalidation: sustained M15/H1 reclaim 45000 then 45240 and 45800–46185 with spot demand and easing USD/rate pressure; sustained loss of 43776 then 43675 reinforces bearishness. ARC M5 advisory: trend-aligned upper-zone rejection/retest with closed confirmation; avoid chasing lows, countertrend range buys during impulse, wait multiple closes during leverage volatility and avoid wide spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
-      "title": "Binance spot ticker",
+      "title": "Binance spot",
       "url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
       "published_utc": null
     },
     {
-      "title": "Binance M15 candles",
+      "title": "Binance candles",
       "url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=15m",
       "published_utc": null
     },
     {
-      "title": "Binance perpetual OI",
+      "title": "Binance OI",
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
       "published_utc": null
     },
     {
-      "title": "Coinbase USD spot",
+      "title": "Binance funding",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
+      "published_utc": null
+    },
+    {
+      "title": "Coinbase",
       "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
+      "published_utc": null
+    },
+    {
+      "title": "Farside",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Asia",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
       "published_utc": null
     },
     {
@@ -28,12 +48,17 @@
       "published_utc": "2026-12-15T13:30:00Z"
     },
     {
-      "title": "BLS CPI calendar",
+      "title": "Fed decision",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "title": "BLS CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS monthly calendar",
+      "title": "BLS December",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "published_utc": null
     },
@@ -43,34 +68,19 @@
       "published_utc": null
     },
     {
-      "title": "NY Fed economic calendar",
+      "title": "NY Fed calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
       "published_utc": null
     },
     {
-      "title": "Farside",
-      "url": "https://farside.co.uk/btc/",
-      "published_utc": null
+      "title": "CryptoSlate liquidation report",
+      "url": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
+      "published_utc": "2026-12-15T12:50:00Z"
     },
     {
-      "title": "WSJ Bitcoin under pressure",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/bitcoin-under-pressure-again-sP6xMJVuYDgRCeDWpQ2f",
+      "title": "AP equities",
+      "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
       "published_utc": null
-    },
-    {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
-      "published_utc": null
-    },
-    {
-      "title": "TD consensus",
-      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm",
-      "published_utc": null
-    },
-    {
-      "title": "Yahoo premarket",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html",
-      "published_utc": "2026-12-15T13:55:00Z"
     }
   ],
   "events": [
