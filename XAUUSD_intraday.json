@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2D|XAUUSD|1797397408|1797455008|BEARISH|MEDIUM|CPI_VERIFIED|1797483808|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
-  "summary": "16 Dec 2026 05:03 GMT REVALIDATED BEARISH/MEDIUM. Reuters spot observation 03:37 GMT $3682.05 (-0.6%), futures separately $3702.60 (-0.9%). Compared with previous 01:30 spot $3686.46, down 0.12% over 127 minutes; versus Tuesday 19:05 $3711.35 down 0.79%. FXStreet 04:17 GMT independently confirms renewed Asian selling and renewed dollar demand, with nominal yields steady; its 03:45 analysis also confirms loss of $3700. Reuters reports dollar near 21-month high and January hike pricing 83% attributed to CME, not directly verified. Williams tightening remarks and last week's rate hike reinforce opportunity cost; yesterday's mixed PPI and rally remain counterevidence. Middle East shipping tensions may favor dollar or bullion; FXStreet reports renewed regional tensions, not independently verified as specific incidents. No fresh verified real yield, exact DXY, 15m/1h/4h returns, ETF/CFTC or physical demand observations; no new US release yet verified. Official Census and Fed calendars confirm 13:30 retail sales, 14:00 Bowman, 14:15 industrial production GMT; secondary Morningstar calendar also lists 14:45 flash PMIs, 15:00 inventories and housing, 15:30 oil stocks; PMI official timing not independently confirmed, not added to wire. BLS employer compensation 15:00; CPI schedules checked, no CPI in next 24h. Secondary consensus retail 0.0% vs 0.2%, industrial +0.1% vs -0.4%, manufacturing PMI 54.0 vs 53.8, services 54.5 vs 53.8, not official forecasts. Strong data/hawkish speech favors USD and potentially yields; weak data could reverse. ARC M5 favor confirmed upper-zone rejection/retest only with M15/H1 downtrend, avoid countertrend buys in trending regime, wait for spreads and closed candles after releases. Sustained recovery with dollar/yield easing invalidates bearish tilt. No live chart access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1797408296|1797465896|BEARISH|MEDIUM|CPI_VERIFIED|1797483808|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
+  "summary": "16 Dec 2026 08:04 GMT REVALIDATED BEARISH/MEDIUM. Reuters updated spot observation 06:30 GMT $3678.94 (-0.7%), futures separately $3699.10 (-1%). Spot down 0.08% from 03:37 $3682.05 and 0.87% from Tuesday 19:05 $3711.35. FXStreet 04:17 independently corroborates Asian selling and renewed USD demand. Reuters reports dollar near 21-month high and January hike pricing 82% attributed to CME, not directly verified. Williams expects further tightening and inflation target delayed to 2029. Yesterday's mixed PPI and rebound on lower yields are counterevidence; softer yields or renewed safe-haven bullion demand could reverse bias. Regional shipping tensions can support USD and oil inflation rather than bullion. No verified live real yields, precise 15m/1h/4h returns, new ETF/CFTC/physical demand or fresh US release. Official Census and Fed calendars confirm 13:30 retail sales, 14:00 Bowman, 14:15 industrial production GMT; secondary consensus retail 0.0% vs 0.2%, industrial +0.1% vs -0.4%; flash PMIs timing not independently confirmed. BLS calendar checked; existing verified CPI horizon retained, no CPI lock today. Strong data or hawkish speech could reinforce dollar; weak data and sustained gold recovery with dollar/yield easing invalidate bearish tilt. ARC M5 favor confirmed upper-zone rejection/retest only with M15/H1 downtrend; avoid countertrend buys in trending regime and wait for spreads and closed candles after releases. No live chart access. Not a financial advisor.",
   "sources": [
     {
-      "title": "Reuters gold, observation 03:37 GMT",
+      "title": "Reuters gold, updated observation 06:30 GMT",
       "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
       "published_utc": null
     },
@@ -56,6 +56,11 @@
       "title": "Census retail sales",
       "url": "https://www.census.gov/retail/release_schedule.html",
       "published_utc": null
+    },
+    {
+      "title": "Reuters earlier observation 03:37 GMT via Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nasdaq-futures-rise-after-steep-ai-sell-chip-stocks-stabilise/",
+      "published_utc": "2026-12-16T01:57:00Z"
     }
   ],
   "events": [
