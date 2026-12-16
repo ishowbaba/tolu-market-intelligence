@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797404576|1797462176|BEARISH|MEDIUM|CPI_VERIFIED|1797490976|1797427800,WATCH,HIGH: US retail sales;1797429600,WATCH,HIGH: Fed Bowman monetary policy;1797430500,WATCH,HIGH: US industrial production|ELEVATED",
-  "summary": "2026-12-16T07:02:56.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Fresh morning evidence: Binance BTCUSDT 44275.28 at 07:02:34 GMT Dec 16, +0.365% rolling 24h, 36029.09516 BTC spot volume, range 43776.56–46185.45. Coinbase BTC/USD 44249.445 retrieved this run, exchange timestamp unavailable, corroborative only. Completed M15 close 07:00 44401.06 versus 06:45 44466.71 (-0.15%), 06:00 44756.42 (-0.79%), 03:00 44822.35 (-0.94%); versus prior baseline 45037.74 about -1.69%. Overnight recovery above 45000 failed; positive rolling daily change is counterevidence, not reversal. OI 110901.791 BTC at 07:02:23 versus prior 108072.226; funding +0.01% at 00:00 GMT, leverage risk elevated, no inference of individual positions. Farside Dec 15 provisional -250.8m (IBIT -140.7m, FBTC -111.4m, HODL +1.3m, ARKB outstanding); Dec 14 -289m provisional; earlier positive week counterevidence. Independent tracker earlier partial -110.1m is not final. Reuters Dec 16 reports dollar near 21-month high, Asian shares initially fell then recovered much of losses, January hike expectations around 81% reported not live CME verification. AP reports Tuesday S&P -1.3%, Nasdaq -0.9%. Fed Dec 9 raised 25bp to 4–4.25%; BLS Dec 15 PPI -0.1% monthly vs prior +0.1%, annual +5.7%, ex food energy trade +0.4%, services +0.5%; prior consensus -0.2% from previous briefing, not freshly verified. Dollar resilience despite softer headline is counter to simple disinflation narrative. CryptoSlate Dec 15 reported Monday Hyperliquid BTC liquidations $121m, historical not current. No verified fresh aggregate liquidation, options basis, live yields, on-chain ownership, security or regulatory catalyst; no claim of absence. Calendar BLS CPI and monthly schedule independently checked: next CPI Jan 13 13:30 GMT, no hard lock today. Dec 16 13:30 retail sales and NY Fed business survey, 14:00 Bowman monetary policy, 14:15 industrial production, 15:00 inventories and employer costs, 15:30 Dallas energy survey. Strong demand/hawkish remarks may strengthen USD; weak demand/dovish remarks may ease rate pressure but growth fears could offset. Forecasts not freshly verified. No confirmed ETF decision or expiry in research; calendar not exhaustive. BTC 24/7, US ETF cash session weekday 14:30–21:00 GMT, reporting lag, thinner weekend liquidity. Invalidation: sustained M15/H1 reclaim 45000 then 45240 and 45800–46185 with spot demand and easing USD/rate pressure; sustained loss of 43776 then 43675 reinforces bearishness. ARC M5 advisory: trend-aligned upper-zone rejection/retest with closed confirmation; avoid chasing lows, countertrend range buys during impulse, wait multiple closes during leverage volatility and avoid wide spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797444293|1797501893|BEARISH|MEDIUM|CPI_VERIFIED|1797530693|1797513300,WATCH,HIGH: ECB rate decision;1797514200,WATCH,HIGH: US import and export prices;1797515100,WATCH,HIGH: ECB press conference|ELEVATED",
+  "summary": "2026-12-16T18:04:53.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Fresh Binance BTCUSDT spot 42726.24 at 18:04:24 GMT Dec 16, -5.495% rolling 24h, 34316.29867 BTC volume, high 45864.08 low 42547.49. Coinbase BTC/USD 42813.405 retrieved this run, exchange timestamp unavailable, corroborative only. Completed 18:00 M15 close 42699.18 vs 17:45 43012.04 (-0.73%), 17:00 42883.94 (-0.43%), 14:00 43798.37 (-2.51%); vs morning ticker 44275.28 down 3.50%. Prior 43776/43675 support broken. Binance perpetual OI 116971.187 BTC at 18:04:21 vs morning 110901.791, funding +0.006369% at 16:00 vs +0.001373% at 08:00; rising leverage and positive funding despite falling spot increase volatility risk, not proof of liquidation or trader intent. Farside Dec 15 -250.8m and Dec 14 -289m provisional, ARKB outstanding; Dec 16 all blank, not zero flows. The Block 15:15 GMT reports four-session withdrawals around $778m reversing most of $809.3m prior inflows, counterevidence analyst bottom thesis and 46100 recovery threshold. Reuters Dec 16 retail headline flat as expected vs revised +0.3%, control +0.7% vs +0.4% survey (ALM First), industrial output -0.1% vs +0.1% survey, manufacturing -0.2%; mixed growth but resilient core spending supports tightening risk. ALM First reports morning yields up 1-4bp and about 80% January hike pricing, not live CME; Bowman data-dependent. WSJ reports stronger dollar and risk aversion; no synchronized DXY/yield/equity levels or causal attribution. Earlier Fed Dec 9 hike to 4–4.25% and Dec 15 PPI -0.1% monthly remain context not fresh news. No verified current aggregate liquidations, basis, options, security, regulation, miner or on-chain ownership data; not evidence of absence. BLS CPI and December calendar checked: next CPI Jan 13 13:30 GMT, no CPI hard lock in next 24h. Dec 17 ECB decision 13:15 GMT and press conference 13:45 official, US import/export prices 13:30 official. BoE decision Dec 17 confirmed date, noon reported by secondary calendar; US claims/housing/Philly Fed 13:30 reported by secondary calendar, primary timing not independently verified this run, omitted from wire. Hawkish surprises may tighten risk appetite though stronger EUR/GBP may weaken USD; softer US data may ease rate pressure or worsen growth fears. No verified ETF decision or options expiry; calendar not exhaustive. US ETF cash close 21:00 GMT, reporting lag; BTC 24/7 with thinner weekend liquidity. Invalidation: sustained M15/H1 reclaim 43148 then 43675–43776 and 45000 with spot demand and easing USD/rate pressure; break and acceptance below 42547 reinforces bearishness. ARC M5 advisory: trend-aligned upper-zone rejection/retest after closed confirmation, avoid chasing lows or countertrend buys during impulse; wait multiple closes during leverage volatility, avoid wide spreads. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot",
@@ -33,16 +33,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Asia",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
-      "published_utc": null
-    },
-    {
       "title": "BLS PPI",
       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
       "published_utc": "2026-12-15T13:30:00Z"
@@ -63,38 +53,48 @@
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "title": "Reuters retail sales",
+      "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/",
       "published_utc": null
     },
     {
-      "title": "NY Fed calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+      "title": "ALM First macro",
+      "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-16-2026-headlines",
       "published_utc": null
     },
     {
-      "title": "CryptoSlate liquidation report",
-      "url": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
-      "published_utc": "2026-12-15T12:50:00Z"
+      "title": "The Block ETF demand",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "published_utc": "2026-12-16T15:15:00Z"
     },
     {
-      "title": "AP equities",
-      "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
+      "title": "ECB schedule",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+      "published_utc": null
+    },
+    {
+      "title": "BoE dates",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates/",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ market talk",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add",
       "published_utc": null
     }
   ],
   "events": [
     {
-      "title": "HIGH: US retail sales",
-      "time_utc": 1797427800
+      "title": "HIGH: ECB rate decision",
+      "time_utc": 1797513300
     },
     {
-      "title": "HIGH: Fed Bowman monetary policy",
-      "time_utc": 1797429600
+      "title": "HIGH: US import and export prices",
+      "time_utc": 1797514200
     },
     {
-      "title": "HIGH: US industrial production",
-      "time_utc": 1797430500
+      "title": "HIGH: ECB press conference",
+      "time_utc": 1797515100
     }
   ]
 }
