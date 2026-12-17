@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797458644|1797516244|NEUTRAL|MEDIUM|CPI_VERIFIED|1797530693|1797513300,WATCH,HIGH: ECB rate decision;1797514200,WATCH,HIGH: US import and export prices;1797515100,WATCH,HIGH: ECB press conference|ELEVATED",
-  "summary": "2026-12-16 22:04 GMT REVISED effective intraday NEUTRAL MEDIUM ELEVATED; underlying macro and ETF tilt remains bearish but sustained spot recovery invalidates immediate one-way sell filter. Binance BTCUSDT 44133.52 at 22:04:00 GMT, -2.355% 24h, volume 35850.72062 BTC, low 42507 high 45387.15. Closed M15 at 22:00 43976.55 vs 21:45 44023.66 (-0.11%), 21:00 43832.99 (+0.33%), 18:00 42699.18 (+2.99%); current ticker +3.29% vs 18:04 baseline 42726.24. Multiple closes above 43776 former resistance; Coinbase BTCUSD 44010.565 retrieved without venue timestamp, corroborative only. Binance perpetual OI 115873.346 BTC at 22:03:55 vs 116971.187 at 18:04, falling OI during recovery consistent with deleveraging but not proof of short covering. Latest returned funding +0.006369% at 16:00; 00:00 next nominal interval not verified. Reuters Dec 16 closing report S&P +1.17%, Nasdaq +1.48%, Dow +0.43%, chip index +6%; materially improved risk appetite versus earlier session, not proof of BTC causation. Reuters reports January hike pricing 82.7%, not independently live CME verified. Earlier Reuters DXY 106.38 at morning report, no synchronized closing DXY or yields. IBD reports earlier crypto liquidations over $500m, BTC nearly $231m, 77% longs overall; underlying provider/time window not independently verified, secondary only. Farside Dec 14 -289m and Dec 15 -250.8m provisional ARKB missing; Dec 16 all blank, not zero. US ETF cash market closed 21:00 GMT; reporting lag. The Block 15:15 GMT four-session withdrawals around $778m. Earlier retail headline flat as expected, core control +0.7% vs +0.4% survey, industrial output -0.1% vs +0.1%; mixed growth and tightening risk. Prior Fed hike and PPI context not new. No verified new security/regulatory/on-chain/miner catalyst or current basis/options/real yields; not evidence of absence. BLS calendar and CPI schedule retrieved again; existing verified horizon retained conservatively, no CPI lock within it. Dec 17 ECB 13:15, US import/export prices 13:30, ECB press conference 13:45 GMT; BoE noon and US claims/housing/Philly Fed 13:30 secondary schedule only, omitted from wire pending primary confirmation. Hawkish surprises risk tighter liquidity, softer US data may ease rate pressure but growth fears could offset. BTC 24/7, macro and ETFs not; weekend liquidity thinner. Bullish revision requires sustained H1 acceptance above 45000 then 45387 with demand confirmation; bearish revision on sustained loss of 43776 then 43148, especially 42507. ARC M5 avoid automatic countertrend selling into recovery; require closed rejection/retest and M15/H1 alignment, wait multiple closes on leverage volatility, avoid wide spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797473008|1797530608|NEUTRAL|MEDIUM|CPI_VERIFIED|1797559408|1797508800,WATCH,HIGH: BoE rate decision;1797513300,WATCH,HIGH: ECB rate decision;1797514200,WATCH,HIGH: US import and export prices;1797515100,WATCH,HIGH: ECB press conference;1797518700,WATCH,HIGH: ECB staff projections|ELEVATED",
+  "summary": "2026-12-17T02:03:28.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED. Binance BTCUSDT spot 44961.10 at 02:03:00 GMT Dec 17, +0.657% rolling 24h, volume 35675.69501 BTC, range 42507-45363; Coinbase BTCUSD 45069.54 retrieved this run without venue timestamp, corroborative only. Closed M15 at 02:00 45042.04 vs 01:45 45244.46 (-0.45%), 01:00 44373.33 (+1.51%), 22:00 43976.55 (+2.42%), midnight 44038.03 (+2.28%); ticker +1.87% vs prior 22:04 baseline 44133.52. Recovery is sustained but 45000 acceptance not yet established; do not flip bullish on spike. OI 115058.714 BTC at 02:03:00 vs prior 115873.346, falling leverage consistent with position reduction, not proof of short covering. Funding 00:00 +0.005956% vs 16:00 +0.006369%. Fresh Farside Dec 16 partial -160.8m (Fidelity -137.9m, GBTC -22.9m, five funds outstanding); Dec 15 -250.8m and Dec 14 -289m still incomplete. This is reporting lag, not live selling. Reuters Dec 17 Asia report describes stronger Asian equities following US rally, S&P overnight +1.2%, US 10y 4.909%, dollar at 21-month high; exact observation/publication time unavailable, BTC quote in article older than exchange observation. Oil supply risks and expected central bank hikes constrain risk appetite. Prior retail flat, core control +0.7% vs +0.4%, industrial output -0.1% vs +0.1% retained as context not fresh release. Underlying macro/ETF bearish but effective intraday balanced due to sustained recovery and equity support. No independently verified new regulatory/security/miner/on-chain catalyst, liquidation totals, real yields, basis or options metrics; not evidence of absence. BLS monthly and CPI-specific schedules confirm next CPI Jan 13, no hard lock in next 24h. BoE noon officially confirmed, Reuters poll 4.25% vs 4%; ECB 13:15 and 13:45, staff projections 14:45; BLS import/export prices 13:30. Other US releases and BOJ exact time not verified; no fabricated schedule. Hawkish surprises may tighten liquidity but stronger EUR/GBP can weaken USD; softer US prices may help BTC if yields fall. Bullish revision requires sustained H1 acceptance above 45000 and 45363/45387 with demand confirmation; bearish on sustained loss of 43776 then 43148/42507. ARC M5 require closed rejection/retest and M15/H1 alignment, avoid chasing leverage spikes or automatic countertrend sells, wait multiple closes and normal spreads. BTC 24/7, ETFs and macro venues not; weekend liquidity risk. No live MT4 access. Not a financial advisor.",
   "sources": [
     {
       "title": "Binance spot",
@@ -53,16 +53,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters retail sales",
-      "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/",
-      "published_utc": null
-    },
-    {
-      "title": "ALM First macro",
-      "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-16-2026-headlines",
-      "published_utc": null
-    },
-    {
       "title": "The Block ETF demand",
       "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
       "published_utc": "2026-12-16T15:15:00Z"
@@ -73,32 +63,31 @@
       "published_utc": null
     },
     {
-      "title": "BoE dates",
-      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ market talk",
-      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add",
-      "published_utc": null
-    },
-    {
       "title": "Reuters US closing equities",
       "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
       "published_utc": null
     },
     {
-      "title": "Reuters dollar",
-      "url": "https://www.marketscreener.com/news/dollar-advances-against-yen-and-aussie-as-rate-hikes-loom-ce7850dfdf8cf227",
-      "published_utc": "2026-12-16T12:45:00Z"
+      "title": "Reuters Asia markets Dec 17",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+      "published_utc": null
     },
     {
-      "title": "IBD liquidation reporting",
-      "url": "https://www.investors.com/news/bitcoin-price-2026-lows-bitcoin-etf-liquidations-us-dollar-dyx-crypto-stocks/",
+      "title": "BoE official noon release",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters BoE poll",
+      "url": "https://www.globalbankingandfinance.com/boe-hike-rates-4-25-december-17-majority-view-flips-hold/",
       "published_utc": null
     }
   ],
   "events": [
+    {
+      "title": "HIGH: BoE rate decision",
+      "time_utc": 1797508800
+    },
     {
       "title": "HIGH: ECB rate decision",
       "time_utc": 1797513300
@@ -110,6 +99,10 @@
     {
       "title": "HIGH: ECB press conference",
       "time_utc": 1797515100
+    },
+    {
+      "title": "HIGH: ECB staff projections",
+      "time_utc": 1797518700
     }
   ]
 }
