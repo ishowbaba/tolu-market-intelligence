@@ -1,42 +1,64 @@
 {
-  "wire": "TMI2D|XAUUSD|1797440528|1797498128|BEARISH|MEDIUM|CPI_VERIFIED|1797526928|1797514200,WATCH,HIGH: US import and export prices|ELEVATED",
-  "summary": "16 Dec 2026 17:02 GMT REVALIDATED / unchanged BEARISH MEDIUM. Reuters updated spot observation 16:47 GMT $3620.99 (-2.3% session), futures separately $3639.90 (-2.6%). Spot down approximately 0.56% from 14:21 $3641.46 and 1.28% from 10:10 $3667.99; exact 15m/1h/4h unavailable. Reuters reports dollar near 21-month high and rising 10y yields; January hike pricing 83% attributed to CME, not independently verified. ALM First independently reports morning yields up 1–4bp and retail control group +0.7% vs +0.4% expected despite flat headline. Fed official November industrial production -0.1% vs +0.1% consensus, prior -0.4%; manufacturing -0.2%, counterevidence. Bowman emphasizes persistent inflation but gradual adjustments and monitoring energy prices; AI financing risks could dampen growth. Gold continued lower despite weak industrial output; causation not isolated. No verified live real yields, exact 2y/10y levels, fresh ETF/central bank/CFTC flows or geopolitical price attribution. BLS December calendar confirms no CPI through next 24h; Dec 17 13:30 GMT import/export prices advisory, consensus unverified. Other central bank decisions and claims timing not independently confirmed in this run. No CPI hard lock. Sustained USD/yield retreat and gold recovery would invalidate bearish tilt. ARC M5: favor closed-candle rejection/retest aligned with M15/H1 bearish regime; avoid chasing extended falls and countertrend reversals; wait for spread normalization. No live chart access. Not a financial advisor.",
+  "wire": "TMI2D|XAUUSD|1797483509|1797541109|NEUTRAL|MEDIUM|CPI_VERIFIED|1797569909|1797508800,WATCH,HIGH: Bank of England rate decision;1797513300,WATCH,HIGH: ECB rate decision;1797514200,WATCH,HIGH: US import and export prices;1797515100,WATCH,HIGH: ECB press conference|ELEVATED",
+  "summary": "17 Dec 2026 04:58 GMT REVISED effective intraday NEUTRAL MEDIUM; underlying macro tilt remains bearish. Reuters spot observation 03:00 GMT $3676.06 (+0.5% session), futures separately $3695.40 (+1.6%). Spot recovered 1.52% from prior feed 16 Dec 16:47 $3620.99; FXStreet 04:36 independently confirms continuing Asian rebound. This sustained recovery across reports conflicts with bearish-only filter; not a bullish structural reversal. Reuters 02:04 reports DXY 106.56 after 106.65 overnight, still near 21-month high. Treasury official Dec 16 daily 2y 4.71%, 10y 4.90%, up from Dec 15 4.67% and 4.84%; not live yields. Reuters attributes around 80% January hike pricing to CME, not directly verified. Bowman inflation priority and resilient underlying retail spending remain headwinds. WGC Dec 8 November ETF outflows $1.6bn, holdings down 21t and COMEX net longs down 89t to 471t; lagged context, not today's flows. FXStreet reports Middle East escalation risk supporting USD, but gold safe-haven demand also possible; no isolated causal attribution. No verified live real yields, exact 15m/1h/4h returns, fresh official-sector buying or CFTC positioning. Calendar GMT: BoE noon (prior 4%, Reuters market hike expectation), ECB 13:15 (Reuters consensus 2.75% deposit rate), US import/export prices 13:30, ECB press conference 13:45. Stronger European tightening could weaken USD and support gold; higher US inflation could lift USD/yields and pressure gold. Claims, housing, Philly Fed and Fed speeches reported by FXStreet but official timing not confirmed in this run; BoJ Friday time not confirmed. BLS calendar verifies no CPI next 24h; no hard lock. No verified US releases yet today. ARC M5: avoid directional-only filter while rebound conflicts with macro; wait for closed-candle rejection/retest and M15/H1 alignment, avoid chasing and release-window slippage. Renew bearish if rebound fails with USD/yields rising; bullish if sustained gold recovery coincides with broad USD/yield retreat. No chart access. Not a financial advisor.",
   "sources": [
     {
-      "title": "Reuters gold update, observation 16:47 GMT",
-      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
+      "title": "Reuters gold, 03:00 GMT observation",
+      "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
       "published_utc": null
     },
     {
-      "title": "Reuters dollar",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
+      "title": "Reuters dollar via MarketScreener",
+      "url": "https://uk.marketscreener.com/news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings-ce7850dcdf8dff21",
+      "published_utc": "2026-12-17T02:04:00Z"
+    },
+    {
+      "title": "FXStreet Asian gold recovery",
+      "url": "https://www.fxstreet.com/news/gold-recovers-further-from-two-week-low-fed-hike-bets-and-bullish-usd-to-cap-gains-202612170436",
+      "published_utc": "2026-12-17T04:36:00Z"
+    },
+    {
+      "title": "Treasury official rates",
+      "url": "https://home.treasury.gov/",
       "published_utc": null
     },
     {
-      "title": "Fed industrial production",
-      "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm",
-      "published_utc": "2026-12-16T14:15:00Z"
-    },
-    {
-      "title": "ALM First yields and retail sales",
-      "url": "https://www.almfirst.com/resources/beyond-the-headlines/december-16-2026-headlines",
+      "title": "WGC November flows",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
       "published_utc": null
     },
     {
-      "title": "Reuters Bowman",
-      "url": "https://www.reuters.com/markets/us/feds-bowman-says-closely-watching-inflation-clues-next-rate-move-2026-12-16/",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December calendar",
+      "title": "BLS calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "ECB schedule",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+      "published_utc": null
+    },
+    {
+      "title": "BoE decision schedule",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "published_utc": null
     }
   ],
   "events": [
     {
+      "title": "HIGH: Bank of England rate decision",
+      "time_utc": 1797508800
+    },
+    {
+      "title": "HIGH: ECB rate decision",
+      "time_utc": 1797513300
+    },
+    {
       "title": "HIGH: US import and export prices",
       "time_utc": 1797514200
+    },
+    {
+      "title": "HIGH: ECB press conference",
+      "time_utc": 1797515100
     }
   ]
 }
