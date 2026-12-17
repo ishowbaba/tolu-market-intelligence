@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797530200|1797587800|NEUTRAL|MEDIUM|CPI_VERIFIED|1797616600|1797575400,WATCH,HIGH: BoJ governor press conference;1797580800,WATCH,HIGH: Deribit weekly options expiry;1797600600,WATCH,HIGH: US international transactions|ELEVATED",
-  "summary": "17 Dec 2026 17:56 GMT REVALIDATED NEUTRAL MEDIUM ELEVATED, increasingly bullish intraday tilt against bearish institutional flows. Binance BTCUSDT spot 46268.31 at 17:56:40 GMT, +8.176% rolling 24h, 30635.35 BTC volume, range 42507–46408.57; Coinbase BTCUSD 46168.66 retrieved this run without exchange timestamp. Closed M15 at 17:45 46202.05 vs 17:30 46226.86 (-0.05%), 16:45 45667.96 (+1.17%), 13:45 45411.01 (+1.74%); vs prior verified midnight 44038.03 +4.91%. Prior 17:00 ticker 45871.96 to current +0.86%. Three closed M15 bars above 46100 but none above prior 46302 resistance; new high 46408.57 not yet sustained. Binance perpetual OI 114107.090 BTC at 17:56:39 vs 114356.784 at 17:00 (-0.22%); funding 16:00 +0.006037% unchanged from prior run, price rising with declining OI consistent with possible short covering, not proof. Farside rechecked Dec 16 -281.6m, five sessions -1063.6m using displayed rounded rows; Dec 17 all funds blank, not zero. Reuters Dec 17 tech rebound and dollar retreat from 21-month high, ECB hike to 2.75%, BoE surprise hold 4%, oil near $90 on tanker attacks and unusually low claims with cyber/seasonal caveats; Reuters article weekday inconsistency and no synchronized quote times, so no fresh DXY/yield levels asserted. BTC strength despite outflows and tightening risks is material counterevidence to bearish bias. SEC Dec 8 broker-dealer custody proposal verified primary source, not new today or final rule. Prior Reuters corporate treasury sale plans remain background, no verified execution. No verified new CFTC action, security incident, government transfer, miner/network shock, stablecoin depeg, actual liquidation totals, basis, real yields or Fed probabilities; coverage incomplete, no inference of absence. BLS CPI and December calendars rechecked: next CPI Jan 13 2027 13:30 GMT, no hard lock next 24h. BEA Dec 18 13:30 international transactions confirmed; BoJ decision time unconfirmed, prior verified 06:30 governor conference and 08:00 Deribit weekly expiry retained; hawkish Japan surprise could trigger carry unwind, options expiry can amplify volatility, no verified notional. ETF reporting after US close not fixed. BTC trades 24/7, macro and ETF venues weekday, weekend depth can deteriorate. Bullish revision on sustained H1 acceptance above 46409 with spot follow-through and risk appetite; bearish revision on sustained loss of 45065 then 44716 with risk-off confirmation. ARC M5 avoid automatic countertrend sells into recovery, wait multiple closed candles and retest, M15/H1 alignment, avoid abnormal spreads. No live MT4 access. Not a financial advisor.",
+  "wire": "TMI2D|BTCUSD|1797537939|1797595539|NEUTRAL|MEDIUM|CPI_VERIFIED|1797624339|1797575400,WATCH,HIGH: BoJ governor press conference;1797577200,WATCH,HIGH: Binance margin maintenance starts;1797580800,WATCH,HIGH: Deribit weekly options expiry;1797600600,WATCH,HIGH: US international transactions|ELEVATED",
+  "summary": "17 Dec 2026 2026-12-17T20:05:39.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED. Fresh Binance BTCUSDT spot 45875.56 at 20:05:08 GMT +4.583% rolling 24h, volume 28563.60229 BTC, range 43713.48–46493.32. Coinbase BTCUSD 45852 retrieved this run, exchange timestamp unavailable. Closed M15 at 20:00 45890.08 vs 19:45 45974.06 (-0.18%), 19:00 46180.28 (-0.63%), 16:00 45553.11 (+0.74%); prior verified midnight 44038.03 (+4.17% to current ticker); prior 17:56 ticker 46268.31 (-0.85%). Failed to sustain 46409 breakout, several closes below 46100, but still above 45065; bullish recovery has weakened without confirmed bearish reversal. Binance perpetual OI 113482.670 BTC at 20:05:03 vs 114107.090 at 17:56 (-0.55%); funding 16:00 +0.006037%, latest returned. Falling OI during pullback suggests position reduction but cannot identify liquidations or intent. Farside Dec 16 -281.6m confirmed independently by TFTC; Dec 17 all funds blank, not zero; five sessions -1063.6m. Reuters Dec 17 reports tech-led equity rally alongside rising Treasury yields, hawkish Hammack and Goolsbee comments, ECB +25bp to 2.75%, BoE surprise hold 4%, oil supply risk. Reported yields 2y 4.798%, 10y 4.975% and Nasdaq +3.45%, S&P +2.58% are article snapshots with no synchronized quote time, not live values. DOL 13:30 claims 181k vs 195k consensus and revised prior 195k; Reuters 17:04 update notes cyber disruptions may suppress filings. BTC recovery despite tighter rate outlook and ETF withdrawals is counterevidence to bearish fundamental tilt. No verified new SEC/CFTC action, government transfer, miner shock, stablecoin depeg, actual liquidation totals, basis, real yields, DXY or Fed probabilities; incomplete coverage, not proof of absence. Prior SEC custody proposal Dec 8 not new. BLS CPI schedule rechecked next Jan 13 2027 13:30 GMT, no CPI lock next 24h. Dec 18 BoJ decision time unconfirmed, 06:30 governor conference and 08:00 Deribit expiry retained from prior verified calendar; 07:00–10:00 Binance margin maintenance confirmed official Dec 8 announcement, certain regular margin orders may be cancelled, not general spot outage or MT4 outage. BEA 13:30 international transactions confirmed. Hawkish Japan surprise may pressure risk via yen carry unwind; dovish surprise may support recovery. Expiry and maintenance can amplify volatility, no verified expiry notional. ETF reporting after US close not fixed. BTC trades 24/7 unlike weekday macro/ETF venues; weekend liquidity may thin. Bullish revision on sustained H1 acceptance above 46493 with spot follow-through; bearish revision on sustained loss of 45065 then 44716 with risk-off confirmation. ARC M5 wait multiple closed candles and retest with M15/H1 alignment, avoid countertrend entries during squeezes and abnormal spreads. No live MT4 access. Not a financial advisor. Public raw endpoint inaccessible in web retrieval before publication; connector readback required.",
   "sources": [
     {
       "title": "Binance spot",
@@ -81,12 +81,41 @@
       "title": "Independent ETF flow corroboration Dec 17 2026",
       "url": "https://www.bitcoingoodfiatbad.com/charts/bitcoin-etf-flows",
       "published_utc": null
+    },
+    {
+      "title": "US Labor Department claims Dec 17 13:30 GMT",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "published_utc": "2026-12-17T13:30:00Z"
+    },
+    {
+      "title": "Reuters claims update Dec 17",
+      "url": "https://new.streetinsider.com/Reuters/US%2Bweekly%2Bjobless%2Bclaims%2Bback%2Bat%2Bmore%2Bthan%2B57-year%2Blows/27489564.html",
+      "published_utc": "2026-12-17T17:04:00Z"
+    },
+    {
+      "title": "Binance margin maintenance announcement Dec 8",
+      "url": "https://www.binance.com/en-GB/support/announcement/binance-margin-system-maintenance-will-be-postponed-to-2026-12-18-certain-order-types-will-be-cancelled-1339c9dd1c284d43b5a0a43d58d210f6",
+      "published_utc": "2026-12-08T05:00:00Z"
+    },
+    {
+      "title": "TFTC ETF corroboration",
+      "url": "https://www.tftc.io/bitcoin-etf-flows",
+      "published_utc": null
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "published_utc": null
     }
   ],
   "events": [
     {
       "title": "HIGH: BoJ governor press conference",
       "time_utc": 1797575400
+    },
+    {
+      "title": "HIGH: Binance margin maintenance starts",
+      "time_utc": 1797577200
     },
     {
       "title": "HIGH: Deribit weekly options expiry",
