@@ -1,91 +1,57 @@
 {
-  "wire": "TMI2D|XAUUSD|1797490620|1797548220|NEUTRAL|MEDIUM|CPI_VERIFIED|1797577020|1797508800,WATCH,HIGH: Bank of England rate decision;1797513300,WATCH,HIGH: ECB rate decision;1797514200,WATCH,HIGH: US import and export prices;1797514200,WATCH,HIGH: US initial jobless claims;1797514200,WATCH,HIGH: US Philadelphia Fed manufacturing;1797515100,WATCH,HIGH: ECB press conference;1797518700,WATCH,HIGH: ECB staff economic projections|ELEVATED",
-  "summary": "17 Dec 2026 06:57 GMT REVALIDATED unchanged NEUTRAL MEDIUM effective intraday; underlying macro tilt bearish. Reuters spot $3680.96 at 06:32 GMT (+0.6% session), futures separately $3700.40 (+1.7%). Spot +0.13% versus 03:00 $3676.06 and +1.66% versus yesterday 16:47 $3620.99. Earlier independent Markets.com observations $3661.38 at 00:22 and $3667.73 at 01:25 corroborate recovery; exact 15m/1h/4h returns unavailable. Reuters DXY near 106.5 versus overnight 106.65; exact observation clock unclear. Reuters also reports 10y 4.93% in Asian trade, exact clock unclear; previous daily 2y 4.71%, 10y 4.90%, 10y real 2.81% per Treasury Rate Watch, not live real yields; Treasury primary real-yield table did not render. Reuters reports January hike pricing 83% in gold story and 80.4% in FX story, differing snapshots, not directly verified CME. Bowman remains inflation-focused; flat November retail headline masks 0.7% ex autos and petrol growth. FXStreet 03:14 bearish bounce assessment is counterevidence. Fresh Reuters oil report: Brent $88.03 +2.1% at 05:10 amid Middle East shipping disruptions; oil inflation can reinforce rate expectations and USD, offsetting potential gold safe-haven demand. No isolated causal proof. WGC Dec 8 November ETF outflows $1.6bn, holdings -21t, COMEX net longs -89t to 471t; YTD ETF inflows $40bn remain positive. Lagged not current flows; no fresh verified central-bank buying, CFTC, fiscal/banking or tariff catalyst. No verified US releases yet today. GMT calendar: noon BoE prior 4%, hike bets pared back; 13:15 ECB consensus 2.75% deposit rate; 13:30 US import/export prices, initial claims, housing starts and Philly Fed per NY Fed calendar; 13:45 ECB press conference; 14:45 ECB projections; 15:00 pending home sales; 19:00 Fed dealer financing survey; 21:30 Fed balance sheet. Other consensus/prior not verified. BoJ Friday exact time not confirmed. BLS calendar independently checked no CPI within next 24h; no hard lock. Strong US data or inflation can raise yields/USD and pressure gold; weak data may reverse that. Hawkish ECB/BoE may weaken USD but lift global yields. ARC M5: no directional-only bias while rebound conflicts with rates; require closed-candle rejection/retest and M15/H1 regime alignment; avoid chasing and noon to 14:45 release cluster, wait for spreads and volatility to normalise. Bearish revision if recovery fails with USD and yields rising; bullish if sustained recovery with broad USD and yield retreat. No live ARC access. Not a financial advisor. Public raw endpoint not accessible through research service; not proof of outage.",
+  "wire": "TMI2D|XAUUSD|1797526669|1797584269|NEUTRAL|MEDIUM|CPI_VERIFIED|1797613069|1797606000,WATCH,HIGH: US Michigan consumer sentiment and inflation expectations|ELEVATED",
+  "summary": "17 Dec 2026 16:57 GMT REVALIDATED unchanged NEUTRAL MEDIUM; underlying bearish rates tilt. Freshly corroborated post-release observations: Reuters spot 3671.06 at 14:15 GMT +0.3%, February futures 3690.10 +1.4%; independent Investing.com spot 3674.14 at 14:51 +0.4%, futures 3691.72. Spot +0.084% between those observations and -0.185% versus 06:32 baseline 3680.96; not live quotes or exact 15m/1h/4h returns. Kitco post-13:30 claims report spot 3682.02 and later Philly report 3676.17, exact quote clocks unspecified. Claims 181k vs 194k consensus and revised 195k prior; continuing 1.683m vs 1.673m expected and revised 1.653m prior. Philly index 2.3 vs 12 consensus and 6.3 prior per Kitco; prices paid still elevated at 51.3. Consensus varies by provider. Gold initially sideways then eased despite weak factory headline; simultaneous releases prevent isolated attribution. Reuters DXY 106.33 vs Wednesday 106.65, exact quote time unavailable; equity recovery reduced dollar haven demand, ECB +25bp and stronger euro also supportive for bullion. BoE held 4% 5-4, sterling initially weakened. Hammack sees more Fed hikes; Reuters reports 85% January hike pricing versus Investing.com 80%, not direct CME verification; omit as operative probability. Higher yields remain headwind but current 2y/10y and real yields not verified. Oil supply disruption and war-related fuel inflation can lift yields while also supporting haven demand; no fresh verified physical buying, ETF flow, CFTC, tariff or banking shock. WSJ reports Saxo bullish positioning at one-month high and elevated ETF holdings, lagged context not live flows. Prior WGC November outflows remain historical. No confirmed actual import prices or housing/pending sales in this run. Calendar BLS December schedule explicitly shows CPI Dec 10 and none through Dec 18 16:57 GMT; no active CPI lock. Remaining today 19:00 Fed dealer financing survey, 21:30 Fed balance sheet; lower routine impact unless stress surprise. Friday BoJ decision time not confirmed; 15:00 Michigan final sentiment/inflation expectations, 17:45 NY Fed nowcast outside 24h. Strong inflation expectations may lift USD/yields and pressure gold; weak readings may support it. Consensus/prior not verified. Unscheduled news has no known break time. ARC M5 neutral directional filter: require M15/H1 regime alignment and closed-candle rejection/retest at magenta box zones; avoid countertrend reversals during sustained breakout and wait for spreads to normalise. Bullish revision requires sustained gold recovery with USD and yields retreat; bearish revision if rebound fails alongside renewed USD/yield strength. No chart access; not a financial advisor. Public raw endpoint inaccessible via research service, not proof of outage. Publication timestamps null where timezone or exact time unverified.",
   "sources": [
     {
-      "title": "Reuters gold 17 Dec; observation 06:32 GMT",
+      "title": "Reuters gold 17 Dec observation 14:15 GMT",
       "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
       "published_utc": null
     },
     {
-      "title": "Reuters dollar 17 Dec",
+      "title": "Investing.com spot observation 14:51 GMT",
+      "url": "https://za.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-4632772",
+      "published_utc": null
+    },
+    {
+      "title": "Kitco claims report 17 Dec",
+      "url": "https://www.kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
+      "published_utc": null
+    },
+    {
+      "title": "Kitco Philadelphia Fed report 17 Dec",
+      "url": "https://www.kitco.com/news/article/2026-12-17/spot-gold-pulls-back-after-philly-fed-survey-slides-23-december",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters FX 17 Dec",
       "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/",
       "published_utc": null
     },
     {
-      "title": "Reuters oil 17 Dec; observation 05:10 GMT",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
-      "published_utc": null
-    },
-    {
-      "title": "NY Fed December indicators calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury daily rates cross-check",
-      "url": "https://treasuryratewatch.com/daily/",
-      "published_utc": null
-    },
-    {
-      "title": "FXStreet opposing technical outlook",
-      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-remains-a-sell-on-bounce-trade-202612170314",
-      "published_utc": "2026-12-17T03:14:00Z"
-    },
-    {
-      "title": "Markets.com earlier Asian spot observations",
-      "url": "https://www.markets.com/news/gold-price-today-december-17-2026",
-      "published_utc": null
-    },
-    {
-      "title": "WGC November flows",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": null
-    },
-    {
-      "title": "BLS calendar",
+      "title": "BLS December schedule",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "ECB schedule",
-      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+      "title": "NY Fed calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
       "published_utc": null
     },
     {
-      "title": "BoE decision schedule",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ positioning and rebound 17 Dec",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a",
       "published_utc": null
     }
   ],
   "events": [
     {
-      "title": "HIGH: Bank of England rate decision",
-      "time_utc": 1797508800
-    },
-    {
-      "title": "HIGH: ECB rate decision",
-      "time_utc": 1797513300
-    },
-    {
-      "title": "HIGH: US import and export prices",
-      "time_utc": 1797514200
-    },
-    {
-      "title": "HIGH: US initial jobless claims",
-      "time_utc": 1797514200
-    },
-    {
-      "title": "HIGH: US Philadelphia Fed manufacturing",
-      "time_utc": 1797514200
-    },
-    {
-      "title": "HIGH: ECB press conference",
-      "time_utc": 1797515100
-    },
-    {
-      "title": "HIGH: ECB staff economic projections",
-      "time_utc": 1797518700
+      "title": "HIGH: US Michigan consumer sentiment and inflation expectations",
+      "time_utc": 1797606000
     }
   ]
 }
