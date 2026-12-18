@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797584683|1797642283|NEUTRAL|MEDIUM|CPI_VERIFIED|1797671083|1797600600,WATCH,HIGH: US international transactions|ELEVATED",
-  "summary": "18 Dec 2026 2026-12-18T09:04:43.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED, bearish underlying tilt and weakening morning momentum. Binance BTCUSDT 44671.38000000, 24h -0.531%, volume 28581.48021000 BTC, high 46493.32000000 low 44343.18000000; exchange observation 2026-12-18T09:04:43.005Z. Prior 07:03 44885.47; 09:00 closed M15 44711.57 vs 08:45 44608.44, 08:00 44831.15, 05:00 44600.51: short rebound within weaker hour, not confirmed breakdown. Coinbase BTCUSD 44616.82 retrieved this run, no exchange timestamp. Binance OI 113411.306 BTC at 09:03:53 vs 112633.733 at 07:03, funding flipped from +0.003652% midnight to -0.001472% at 08:00; leverage rebuilding with mild negative funding, squeeze risk both ways. Farside Dec 17 -89.4m USD unchanged, Dec 16 -281.6m, six sessions -1153m; reporting lag, not live selling. Bitcoin.com 08:30 reports 399.18m crypto short liquidations during recovery, not BTC-only or current synchronized total; The Block Dec 17 16:20 reported BTC liquidations 230m in its earlier window. Talos Dec 17 reported weekly spot net taker selling 712m and perp selling about 1.5bn, historical window. Reuters 04:42 BoJ 25bp hike to 1.5% as expected; Micron weak guidance offsets prior tech rally. Newsquawk 06:28 published 06:00 snapshot DXY 105.90, US10y 4.98%, Nasdaq futures -1.1%, S&P futures -0.5%; not live at publication. Oil/geopolitical inflation risk persists. No fresh verified 2y/real yields, Fed odds, basis, network or government transfers, depegs or security incident; SEC/CFTC lists checked no new BTC-specific action identified. Quantum concerns reported by The Block 05:40 but not proof of exploit. BLS CPI schedule reconfirmed next Jan 13 13:30 GMT, no CPI next 24h; BEA 13:30 international transactions confirmed, no consensus verified. BoJ briefing, Binance margin maintenance and Deribit expiry earlier today from prior calendar; completion not independently confirmed. US quarterly equity expiry today per Binance research, exact contract times vary; US cash open 14:30 and close 21:00 GMT watch risk appetite; no confirmed additional weekend catalyst, calendar not exhaustive. BTC 24/7, ETF and macro weekday venues; Friday close and weekend thinner liquidity. Retain neutral because price remains within prior range and negative funding/short squeeze counter bearish flows; sustained H1 acceptance below 44343 with spot selling then 43869 supports bearish revision; above 46493 with spot demand and easing macro supports bullish revision. M5 ARC wait multiple closed candles and retest, M15/H1 alignment, avoid countertrend reversals during leverage spikes, abnormal spreads or thin liquidity. Bias not entry; no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool; connector readback required.",
+  "wire": "TMI2D|BTCUSD|1797595226|1797652826|NEUTRAL|MEDIUM|CPI_VERIFIED|1797681626|1797600600,WATCH,HIGH: US international transactions|ELEVATED",
+  "summary": "18 Dec 2026 2026-12-18T12:00:26.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED; bearish underlying tilt, downside risk increased but breakdown not sustained. Binance BTCUSDT 44522.74 at 11:59:49 GMT, 24h -2.675%, spot volume 27374.57458 BTC, high 46493.32 low 44206.30. Coinbase BTCUSD 44384.32 retrieved this run, exchange timestamp unavailable, not synchronized. Closed M15 at 11:45 44491.05 vs 11:30 44508.05, 10:45 44501.28 and 07:45 44814.56; roughly flat last hour, lower four hours and vs prior 09:04 44671.38. At 10:00-10:15 candle fell to 44206.30 with 693 BTC volume and close 44285.40, then recovered above prior 44343 threshold; failed sustained breakdown, not bullish confirmation. OI 114566.978 BTC at 11:59:46 vs 113411.306 at 09:03; funding -0.001472% at 08:00 vs +0.003652% midnight. Leverage increasing with negative funding, squeeze risk. Farside and Decrypt confirm Dec 17 -89.4m USD, six sessions -1153m, no Friday flow yet; less severe than Wednesday -281.6m but still negative. Reuters Dec 18 reports Citi Thursday note cautious on 2027 ETF demand due to quantum risk, not a confirmed exploit; separate Reuters outlook notes Fed tightening and reduced targets, options pricing pressure but not crash base case. Reuters Friday global snapshot Nasdaq futures -0.64%, S&P -0.44%, DXY 105.97, Brent 89.57; observation clock not specified, not live synchronized. BoJ +25bp to 1.5% as expected, ECB hike yesterday, BoE hold; US tech rebound Thursday not sustained in futures. Newsquawk 06:00 snapshot US10y 4.98%, published 06:28; no current 2y/real yields or verified CME probabilities. Reuters Dec 17 EU sanctions include KuCoin and Kyrgyz crypto platforms, Dec 18 FinanceFeeds reports KuCoin EU withdrawal deadline Jan 7; no verified BTC-specific liquidity impact. SEC/CFTC press lists checked; no fresh BTC-specific action identified. No verified current liquidation totals, basis, network/miner changes, wallet flows, depeg or fresh government/treasury transactions; prior Talos Dec 17 weekly selling remains historical. BLS CPI schedule confirms next Jan 13 13:30 GMT, no CPI next 24h; BEA 13:30 GMT international transactions confirmed, consensus unavailable; 15:00 experimental state spending lower relevance. US cash open 14:30 close 21:00, quarterly equity expiry today per Reuters, exact contract times vary; no confirmed weekend high-impact event identified, calendar not exhaustive. BTC 24/7, ETF and macro weekday venues; weekend thin liquidity risk. Retain neutral despite bearish demand and lower low because recovery above prior threshold and negative funding; bearish revision on sustained H1 acceptance below 44206 with spot selling, then 43869 watch; bullish on sustained recovery above 46493 with spot demand and easing macro. M5 ARC wait multiple closed candles and retest, M15/H1 alignment; avoid countertrend range reversals during liquidation spikes, abnormal spreads or thin liquidity. Bias not entry; no MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool; connector readback required.",
   "sources": [
     {
       "title": "Binance spot",
@@ -33,21 +33,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters global markets Dec 17",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters corporate treasury risk Dec 17",
-      "url": "https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/",
-      "published_utc": null
-    },
-    {
-      "title": "BoE",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "published_utc": null
-    },
-    {
       "title": "BLS CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
@@ -58,69 +43,14 @@
       "published_utc": null
     },
     {
-      "title": "BoJ schedule",
-      "url": "https://www.boj.or.jp/about/calendar",
-      "published_utc": null
-    },
-    {
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Options calendar",
-      "url": "https://eclipse.trading/en/markets/calendar/",
-      "published_utc": null
-    },
-    {
-      "title": "SEC custody proposal issued Dec 8 2026",
-      "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41",
-      "published_utc": null
-    },
-    {
-      "title": "Independent ETF flow corroboration Dec 17 2026",
-      "url": "https://www.bitcoingoodfiatbad.com/charts/bitcoin-etf-flows",
-      "published_utc": null
-    },
-    {
-      "title": "US Labor Department claims Dec 17 13:30 GMT",
-      "url": "https://www.dol.gov/ui/data.pdf",
-      "published_utc": "2026-12-17T13:30:00Z"
-    },
-    {
-      "title": "Reuters claims update Dec 17",
-      "url": "https://new.streetinsider.com/Reuters/US%2Bweekly%2Bjobless%2Bclaims%2Bback%2Bat%2Bmore%2Bthan%2B57-year%2Blows/27489564.html",
-      "published_utc": "2026-12-17T17:04:00Z"
-    },
-    {
-      "title": "Binance margin maintenance announcement Dec 8",
-      "url": "https://www.binance.com/en-GB/support/announcement/binance-margin-system-maintenance-will-be-postponed-to-2026-12-18-certain-order-types-will-be-cancelled-1339c9dd1c284d43b5a0a43d58d210f6",
-      "published_utc": "2026-12-08T05:00:00Z"
-    },
-    {
-      "title": "TFTC ETF corroboration",
-      "url": "https://www.tftc.io/bitcoin-etf-flows",
       "published_utc": null
     },
     {
       "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "published_utc": null
-    },
-    {
-      "title": "The Block liquidation report Dec 17",
-      "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-      "published_utc": "2026-12-17T16:20:00Z"
-    },
-    {
-      "title": "The Block SEC staff lending pools",
-      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "published_utc": "2026-12-16T22:35:00Z"
-    },
-    {
-      "title": "Dow Jones late US session update",
-      "url": "https://uk.marketscreener.com/news/bitcoin-surges-as-wider-crypto-market-bounces-2nd-update-ce7850dddd8ef720",
-      "published_utc": "2026-12-17T20:58:00Z"
     },
     {
       "title": "SEC press releases",
@@ -133,43 +63,8 @@
       "published_utc": null
     },
     {
-      "title": "AP US equity close Dec 17",
-      "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab",
-      "published_utc": null
-    },
-    {
-      "title": "Motley Fool late crypto update",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
-      "published_utc": "2026-12-17T22:44:00Z"
-    },
-    {
       "title": "Talos weekly market data Dec 17",
       "url": "https://www.talos.com/insights/state-of-the-market-2026-12-17",
-      "published_utc": null
-    },
-    {
-      "title": "Coindaro Dec 17 market snapshot",
-      "url": "https://www.coindaro.com/bitcoin-price-46141-short-squeeze-etf-outflows-ecb-boe-boj/",
-      "published_utc": "2026-12-17T18:14:00Z"
-    },
-    {
-      "title": "KCEX calendar Dec 14",
-      "url": "https://blog.kcex.com/markets/crypto-calendar-december-14-27-2026-ppi-pce-options-expiry/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Friday FX and BoJ outlook Dec 18",
-      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Asian markets Dec 18",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-      "published_utc": null
-    },
-    {
-      "title": "BoJ release schedule",
-      "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
       "published_utc": null
     },
     {
@@ -178,23 +73,38 @@
       "published_utc": null
     },
     {
-      "title": "Reuters via MarketScreener Dec 18",
-      "url": "https://uk.marketscreener.com/news/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes-ce7850dddf80f127",
-      "published_utc": "2026-12-18T04:42:00Z"
-    },
-    {
       "title": "Newsquawk European opening",
       "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026",
       "published_utc": "2026-12-18T06:28:00Z"
     },
     {
-      "title": "Bitcoin.com liquidation report",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-kalshi-odds-100k-before-25k-shorts-liquidated/",
-      "published_utc": "2026-12-18T08:30:00Z"
+      "title": "Reuters Friday BTC outlook",
+      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
+      "published_utc": null
     },
     {
-      "title": "Binance research equity expiry",
-      "url": "https://www.binance.com/en-PH/research/analysis/weekly-market-commentary-2026-12-14",
+      "title": "Reuters Citi ETF outlook",
+      "url": "https://www.reuters.com/business/finance/crypto-etfs-could-struggle-inflows-2027-encryption-risks-loom-citi-says-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Friday global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters EU sanctions",
+      "url": "https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/",
+      "published_utc": null
+    },
+    {
+      "title": "KuCoin withdrawal report",
+      "url": "https://financefeeds.com/kucoin-urges-eu-users-to-withdraw-before-jan-7-as-it-challenges-sanctions-ban/",
+      "published_utc": null
+    },
+    {
+      "title": "Decrypt ETF corroboration",
+      "url": "https://decrypt.co/?pub1kgprdc=734",
       "published_utc": null
     }
   ],
