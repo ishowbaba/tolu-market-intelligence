@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797599138|1797656738|NEUTRAL|MEDIUM|CPI_VERIFIED|1797685538|1797600600,WATCH,HIGH: US international transactions|ELEVATED",
-  "summary": "2026-12-18T13:05:38.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED; bearish underlying tilt, renewed downside pressure but no sustained break of 44206. Binance BTCUSDT 44304.15 at 13:05:18 GMT, 24h -2.844%, rolling spot volume 26805.12158 BTC, high 46493.32 low 44206.30; down from 44522.74 at 11:59:49. Closed M15 at 13:00 44322.43 vs 12:45 44481.72, 12:00 44491.05 and 09:00 44631.00 (close times); lower 15m/1h/4h, renewed test of morning low, not yet H1 acceptance below it. Coinbase BTCUSD 44456.18 retrieved this run, exchange timestamp unavailable; independent CoinGecko snapshot reported by Crypto Times at 10:00 GMT 44384.47, not synchronized. Binance OI 114711.767 BTC at 13:04:57 vs 114566.978 at 11:59:46, last settled funding -0.001472% at 08:00 vs +0.003652% midnight; increasing leverage and negative funding create squeeze risk, not proof of short ownership. Crypto Times reports $486m market-wide liquidations, window/source not independently verified so not operative. Farside rechecked Dec 17 -89.4m, six sessions -1153m, Friday blank not zero final; easing outflows counterevidence but demand still weak. Reuters Dec 18 global themes reports markets pricing roughly two further Fed hikes in 2027, no verified meeting-specific probability; next Wednesday PCE not today. Reuters Citi quantum concern is outlook not confirmed exploit; prior BoJ hike to 1.5%, ECB hike and BoE hold remain background, not new headlines. Prior 12:00 briefing Reuters futures Nasdaq -0.64%, S&P -0.44%, DXY 105.97 and 06:00 US10y 4.98% are historical snapshots, no synchronized fresh yields, DXY or equity readings. SEC/CFTC lists rechecked no new BTC-specific action identified; Dec 8 SEC crypto custody proposal historical. No independently verified new hack, depeg, government or treasury transfer, miner/network change, basis or liquidation cluster. BLS CPI schedule rechecked next Jan 13 13:30 GMT, no CPI in next 24h; BEA confirms today 13:30 international transactions (consensus unavailable), 15:00 experimental state spending lower relevance. US cash open 14:30 close 21:00, quarterly equity expiry risk; no verified weekend high-impact event identified, calendar not exhaustive. Stronger USD/yields or weak tech after US open would reinforce downside, easing would support recovery; no causal claim. BTC 24/7 vs weekday ETF/macro venues; weekend liquidity risk. Bearish revision on sustained H1 acceptance below 44206 with spot selling, 43869 next watch; bullish on sustained recovery above 46493 with spot demand and easing macro. M5 ARC multiple closed candles and retest, M15/H1 alignment, avoid countertrend reversals during liquidation spikes and abnormal spreads. Bias not entry, no MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool; connector readback required.",
+  "wire": "TMI2D|BTCUSD|1797602718|1797660318|BEARISH|MEDIUM|CPI_VERIFIED|1797689118|-|ELEVATED",
+  "summary": "2026-12-18T14:05:18.000Z REVISED from NEUTRAL MEDIUM ELEVATED. Binance BTCUSDT 44062.05000000 at 2026-12-18T14:05:18.012Z, 24h -2.977%, spot volume 27305.35227000 BTC, range 43817.80000000-46493.32000000. Closed 14:00 GMT 44106.18 vs 13:45 43996.54, 13:00 44322.43, 10:00 44285.40; H1 close below previous 44206 support and multiple M15 closes below, with 666.88 BTC volume in 13:15-13:30 candle, supports downside repricing rather than single wick. Coinbase BTCUSD 43888.53 retrieved this run without venue timestamp, directional corroboration only. Binance OI 116241.796 BTC at 2026-12-18T14:04:54.733Z vs 114711.767 prior; settled funding -0.001472% at 08:00 GMT, squeeze risk. Farside Dec17 -89.4m, six sessions -1153m, Friday unreported; Reuters outlook mentions recent inflows inconsistent with dated Farside table, prefer dated fund breakdown. CoinShares Dec18 attributes weakness to liquidity and AI risk, notes rebound despite withdrawals; interpretation not proven causation. Investopedia Friday premarket Nasdaq futures -0.4%, S&P -0.2%, yields lower, Strategy -5%, Coinbase -4%; exact observation times unavailable, no synchronized DXY/yields or real yields. Citi quantum concerns outlook not confirmed exploit. SEC/CFTC lists checked; no fresh BTC-specific action verified. No verified new hack, depeg, on-chain ownership, miner change, liquidation totals or basis. BLS CPI next Jan13 13:30 GMT, no CPI next 24h. BEA current account scheduled 13:30 today, actual unavailable, previous -246bn, conflicting forecasts -325/-328bn; no causal attribution. BEA 15:00 experimental state spending low relevance; Dec23 GDP/PCE. US cash open 14:30 close 21:00, quarterly expiry volatility, no verified weekend high-impact scheduled event. BTC trades 24/7, ETF and macro venues weekday, weekend liquidity risk. Bearish invalidation sustained H1 reclaim 44206 then 44597 with spot demand, bullish reassessment above 46493 with macro support; downside watch 43818. M5 ARC trend alignment M15/H1, wait multiple closed candles and retest, avoid countertrend lower-zone buys during selloff or abnormal spreads. Not a financial advisor; bias not entry, no MT4 access. Public raw endpoint inaccessible to web tool, connector readback required.",
   "sources": [
     {
       "title": "Binance spot",
@@ -116,12 +116,22 @@
       "title": "Reuters global themes Dec 18",
       "url": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
       "published_utc": null
+    },
+    {
+      "title": "CoinShares Dec 18 liquidity analysis",
+      "url": "https://coinshares.com/us/insights/research-data/market-update-18-12-2026/",
+      "published_utc": null
+    },
+    {
+      "title": "Friday premarket risk",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-18-2026-12388745",
+      "published_utc": null
+    },
+    {
+      "title": "BEA scheduled release",
+      "url": "https://www.bea.gov/node/43026",
+      "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: US international transactions",
-      "time_utc": 1797600600
-    }
-  ]
+  "events": []
 }
