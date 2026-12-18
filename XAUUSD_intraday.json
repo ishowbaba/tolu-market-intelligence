@@ -1,9 +1,9 @@
 {
-  "wire": "TMI2D|XAUUSD|1797570269|1797627869|BEARISH|MEDIUM|CPI_VERIFIED|1797656669|1797575400,WATCH,HIGH: BOJ Ueda press conference;1797606000,WATCH,HIGH: US Michigan consumer sentiment and inflation expectations|ELEVATED",
-  "summary": "18 Dec 2026 05:04 GMT REVISED from NEUTRAL to BEARISH MEDIUM, ELEVATED caution. Friday Asian session: Reuters spot 3682.86 at 02:47 GMT (-0.3% session), versus 3686.95 at 00:30 and Thursday 3706.70 at 19:02 (-0.64% across sampled observations). February futures 3701 (-0.9%) distinct from spot. Independent FXStreet Friday analysis reports 3672.48 (exact quote time unavailable) and repeated failure above 3700; multiple observations support fading rebound rather than a single candle. Exact 15m/1h/4h returns unavailable. Gold weakening despite softer USD is bearish evidence, but dollar correction and physical demand limit conviction. Hong Leong Bank reports Thursday close 2y 4.81% (+11bp), 10y 4.99% (+9bp), DXY 106.03 (-0.55%); not live Friday quotes. Official Treasury real-yield table did not expose usable current values. Reuters reports January hike pricing 84%, versus 85% Thursday, not directly verified CME. Hammack expects more tightening; Thursday claims 181k vs 194k expected, Philly manufacturing 2.3 weaker, retail sales flat in November. BOJ official Friday raised 1.25 to 1.5% as expected, 7-2; exact announcement time unconfirmed, Reuters 02:59 yen 161.40 per USD, +0.1% after paring gains; Nikkei futures +1%. Japan November headline CPI 2.5% vs 2.3% prior, core 2.6% vs 2.2%, matching forecasts per bank report. No verified isolated gold reaction to BOJ. Higher global rates and oil supply risk raise inflation and opportunity cost; haven demand and weaker USD can counteract. Tech rebound reduces haven demand, but risk sentiment can reverse. WGC Dec 8 report November ETF outflows $1.6bn, holdings down 21t, COMEX net longs down 89t to 471t; monthly not live. Swiss exports +16% November, India demand supportive, not central bank buying. No verified fresh CFTC or central bank purchases or fiscal/banking shock. Calendar BLS and NY Fed checked through Dec 19 05:04 GMT: no US CPI, no active lock. Today 06:30 Ueda briefing confirmed Reuters, hawkish guidance may strengthen yen and weaken USD but raise global yields; 15:00 Michigan final sentiment/inflation expectations (higher inflation may pressure gold), BLS state employment and annual work experience lower impact; 16:00 Bowman regulatory panel, 17:45 NY Fed nowcast lower impact. Consensus not verified. No other confirmed high-impact US release. Next PCE Dec 23. Unscheduled headlines have no fixed time. ARC M5: favour confirmed upper-box rejection or bearish retest only with M15/H1 alignment; avoid chasing downside or automatic lower-box buys. Stay out around high-impact events until closed candles and spreads settle; slippage risk. Neutralize if gold sustains recovery above 3700 with weaker USD and easing yields; bullish only with sustained corroboration. No live ARC access. Not a financial advisor. Source publication clocks not independently confirmed; observation times above are distinct. Public raw endpoint inaccessible via research service, not proof of outage.",
+  "wire": "TMI2D|XAUUSD|1797580560|1797638160|BEARISH|MEDIUM|CPI_VERIFIED|1797666960|1797606000,WATCH,HIGH: US Michigan consumer sentiment and inflation expectations|ELEVATED",
+  "summary": "18 Dec 2026 07:56 GMT REVALIDATED BEARISH MEDIUM, ELEVATED. Fresh Reuters spot observation 06:24 GMT $3675.76 (-0.5% session), versus 3682.86 at 02:47 (-0.19%) and Thursday 3706.70 at 19:02 (-0.83%). February futures 3694.10 (-1.1%), not spot. FXStreet 07:08 report corroborates softer dollar and yen strength; earlier 04:40 analysis identifies repeated rejection above 3700. Sustained weakness despite dollar correction supports retaining bearish filter, not a single candle. Exact 15m/1h/4h returns unavailable. Reuters reports January hike pricing 85% versus earlier 84%, not independently verified CME; Hammack expects more hikes and Williams sees slower disinflation. Strong claims data reinforces policy headwind. BOJ official 25bp hike to 1.5% as expected, 7-2, effective Dec 21; Reuters reports Nikkei +1.2% at 04:32 GMT, Japanese 10y yield 2.69% after earlier 2.72%, yen firmer. Global tightening and equity recovery weigh on bullion; weaker USD and geopolitical haven demand counteract. Ueda briefing scheduled 06:30 has passed; exact isolated gold reaction and detailed guidance not verified. Middle East energy shock cited in BOJ statement, inflation channel may outweigh haven flows. Prior Thursday nominal US yields 2y 4.81%, 10y 4.99% from bank report, not live; current real yields and DXY levels unavailable. Prior WGC Dec 8 November ETF outflows $1.6bn and COMEX net longs down 89t to 471t are monthly context, not fresh positioning. Swiss exports +16% November supportive physical demand, not central bank buying. No fresh verified CFTC, central bank purchase or fiscal/banking shock. BLS official schedule and NY Fed calendar checked, no CPI through Dec 19 07:56 GMT; no active lock. 15:00 GMT Michigan final sentiment/inflation expectations watch, higher inflation may pressure gold via yields; BLS state employment and annual work experience lower impact same time. 16:00 GMT Bowman regulatory panel per official Fed calendar, watch unexpected policy remarks; 17:45 NY Fed nowcast lower impact from prior calendar. Consensus unavailable. No other verified high-impact US release; next PCE Dec 23 from prior calendar. Unscheduled news has no fixed time. ARC M5: bearish upper-box rejection or retest only with M15/H1 alignment and closed candle; avoid automatic lower-box buys or chasing; wait for spreads and candles to settle around releases. Neutralize on sustained recovery above 3700 with easing yields and USD; bullish only with corroboration. No live ARC access. Not a financial advisor. Source publication clocks unknown unless specified; market observation times distinct. Public raw web retrieval unavailable, not evidence of endpoint outage.",
   "sources": [
     {
-      "title": "Reuters Friday spot observation 02:47 GMT",
+      "title": "Reuters Friday spot observation 06:24 GMT",
       "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
       "published_utc": null
     },
@@ -66,13 +66,19 @@
       "title": "Moneycontrol oil and gold Friday",
       "url": "https://www.tradingview.com/news/moneycontrol%3A6ea1b16fb094b%3A0-commodity-corner-oil-holds-sharp-gains-gold-heads-for-second-straight-weekly-decline/",
       "published_utc": null
+    },
+    {
+      "title": "FXStreet Friday forex update 07:08 GMT",
+      "url": "https://www.fxstreet.com/news/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Friday yen and dollar",
+      "url": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+      "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: BOJ Ueda press conference",
-      "time_utc": 1797575400
-    },
     {
       "title": "HIGH: US Michigan consumer sentiment and inflation expectations",
       "time_utc": 1797606000
