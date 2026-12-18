@@ -1,25 +1,45 @@
 {
-  "wire": "TMI2D|XAUUSD|1797595497|1797653097|BEARISH|MEDIUM|CPI_VERIFIED|1797681897|1797606000,WATCH,HIGH: US Michigan consumer sentiment and inflation expectations|ELEVATED",
-  "summary": "18 Dec 2026 2026-12-18T12:04:57.000Z REVALIDATED BEARISH MEDIUM ELEVATED. Reuters spot $3653.57 at 11:03 GMT, down 1.1% session and 2% week; down 0.60% from 06:24 $3675.76 and 1.43% from Thursday 19:02 $3706.70. February futures $3671.30 down 1.7%, distinct from spot. FXStreet 11:07:51 UTC independently confirms decline over 1%; sustained repricing supports unchanged bearish filter. Exact 15m/1h/4h returns unavailable. Fed inflation concerns including Goolsbee on AI investment reinforce tightening; Reuters attributes 85% January hike pricing to CME, not directly verified. Dollar weekly strength and policy divergence pressure bullion; exact live DXY unavailable. WSJ Friday nominal yields 2y 4.793%, 10y 4.972%, observation clock unspecified; little changed after Thursday rise, so do not attribute all gold losses to fresh yield increases. Live real yields unavailable. BOJ raised 25bp to 1.5% as expected, 7-2; Reuters 08:23 GMT reports Ueda measured guidance, yen pared gains to 161.22/USD and Japanese 10y retreated to 2.69% from 2.72%; Nikkei closed +1.2%. Reduced yen support and equity risk appetite are bearish channels, not proven isolated gold reaction. Middle East oil supply risk can support haven demand but also prolong inflation and tightening. Swiss November exports +16% are physical demand counterweight, not central bank buying. Prior WGC monthly ETF outflows and reduced futures longs remain context only; no fresh verified CFTC or central bank flow, fiscal/banking shock. BLS and NY Fed calendars independently checked: no CPI through Dec 19 noon GMT, no active lock. 15:00 GMT Michigan final sentiment and inflation expectations: secondary consensus 55.7 vs preliminary 55.7, November 51.5, preliminary one-year inflation 3.5%; higher inflation or stronger demand could reinforce hikes, softer inflation could support gold. BLS state employment and work experience at same time lower impact. 16:00 GMT Bowman regulatory panel, unexpected monetary remarks risk; 17:45 GMT NY Fed nowcast lower impact. No other confirmed high-impact US release in checked official calendars; next PCE Dec 23. Unscheduled headlines have no fixed time. Friday expiry-related volatility possible. ARC M5: prefer confirmed upper-box rejection or retest aligned with M15/H1 bearish regime; avoid chasing and automatic lower-box reversal. Wait for spreads and closed candles after 15:00 release. Sustained recovery above 3700 with easing USD/yields would weaken bearish bias; corroborated recovery needed for bullish revision. No live ARC access. Not a financial advisor. Publication clocks null when unavailable. Public raw retrieval unavailable via research service, not confirmed endpoint outage.",
+  "wire": "TMI2D|XAUUSD|1797620680|1797678280|BEARISH|MEDIUM|CPI_VERIFIED|1797707080|-|ELEVATED",
+  "summary": "18 Dec 2026 19:04 GMT REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Reuters spot 3651 at 16:58 GMT down 1.2% session and about 2.2% week; earlier 14:11 3635.69, 12:24 3655.27, 11:03 3653.57. Recovery from 14:11 about 0.42%, still below midday and Thursday 19:02 3706.70 by 1.50%. Independent FXEmpire XAU 3648.55 at 16:35 down 1.14%. February futures 3668.30 down 1.8%, not spot. Exact 15m/1h/4h returns and current tick unavailable; do not chase the low. Fresh Williams interview indicates demand-driven inflation including AI investment may require tighter policy; no specific rate path. Reuters reports January hike pricing 85% attributed to CME, not direct verification. Barchart 17:17 GMT reports DXY +0.32% and stronger dollar after Michigan. Michigan 15:00 GMT final sentiment 56.4 vs Reuters consensus 55.7 and November 51.5; one-year inflation 3.5% vs preliminary 3.5 and November 3.7; five-year 3.2 vs preliminary 3.2 and November 3.3. Stronger sentiment supports tightening but softer monthly inflation expectations counter it. Gold recovered from pre-release low despite stronger sentiment; exact immediate reaction and causality unverified. Barchart also reports leading indicators -0.5% vs -0.1% expected and current account deficit $361.4bn vs $339bn expected; weaker growth and external balance counter dollar strength. MarketWatch reports 10y 4.981% little changed after prior rise; observation time unavailable; Reuters later describes rising 10y, so precise change not established. Earlier WSJ 2y 4.793% and 10y 4.972% untimed, not live. Real yields unavailable. BOJ 25bp hike to 1.5% and measured guidance, ECB hike and BOE hold remain earlier context. Reuters reports subdued Asian physical demand, countering Thursday Swiss export growth; no fresh verified central bank buying, ETF or CFTC positioning. Middle East energy risk may support haven demand but also inflation and higher rates; no independently verified new shock. No new fiscal/banking shock established. Official BLS schedule last modified Dec 7 and NY Fed calendar checked: no CPI through Dec 19 19:04 GMT, no active lock. Michigan and Bowman scheduled times passed; Bowman remarks not verified. Fed H.8/H.15 21:15 GMT routine low impact; no confirmed remaining high-impact release in checked calendars through Saturday. Friday expiry and weekend liquidity/gap risk elevated; exact broker close unverified. Next major PCE/GDP Dec 23 13:30 GMT per NY Fed. ARC M5 conditional filter: upper magenta box rejection or retest only with closed candle and M15/H1 bearish alignment; avoid automatic lower-zone buys and chasing; stay out on wide spreads or conflicting regime. Sustained recovery with falling USD and yields would invalidate bearish tilt; single bounce insufficient. Not a financial advisor. No live ARC access. Publication times null when unavailable. Raw endpoint research access unavailable, not confirmed outage.",
   "sources": [
     {
-      "title": "Reuters spot observation 11:03 GMT",
+      "title": "Reuters spot observation 16:58 GMT Dec 18",
       "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
       "published_utc": null
     },
     {
-      "title": "FXStreet independent midday report",
-      "url": "https://www.fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107",
-      "published_utc": 1797592071
+      "title": "Reuters 14:11 spot observation via MarketScreener, published 14:27 GMT",
+      "url": "https://www.marketscreener.com/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-ce7850d2d880f720",
+      "published_utc": 1797604020
     },
     {
-      "title": "Reuters Ueda briefing reaction via MarketScreener",
-      "url": "https://uk.marketscreener.com/news/japan-yields-retreat-from-highs-yen-pares-gains-on-boj-s-measured-tone-ce7850ddd18cf327",
-      "published_utc": 1797582180
+      "title": "FXEmpire XAU observation and publication 16:35 GMT",
+      "url": "https://www.fxempire.com/forecasts/article/gold-near-3600-as-hawkish-fed-outlook-drives-second-weekly-loss-1653643",
+      "published_utc": 1797611700
     },
     {
-      "title": "WSJ Treasury yields Friday",
-      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e",
+      "title": "Michigan official final December survey",
+      "url": "https://www.sca.isr.umich.edu/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Michigan release and consensus",
+      "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Williams Friday interview",
+      "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Barchart dollar and US data, 17:17 GMT",
+      "url": "https://www.nasdaq.com/articles/dollar-firms-hawkish-fed-president-williams",
+      "published_utc": 1797614220
+    },
+    {
+      "title": "MarketWatch nominal yield context",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts/card/treasury-yields-take-a-pause-after-pop-higher-D1NamjHWXLa712I18lxJ",
       "published_utc": null
     },
     {
@@ -38,11 +58,6 @@
       "published_utc": null
     },
     {
-      "title": "Morning independent commentary and consensus",
-      "url": "https://www.investorideas.com/news/2026/mining/12181-daily-gold-trading-report-friday-december-18-2026.asp",
-      "published_utc": null
-    },
-    {
       "title": "BOJ official decision Dec 18",
       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "published_utc": null
@@ -53,10 +68,5 @@
       "published_utc": null
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: US Michigan consumer sentiment and inflation expectations",
-      "time_utc": 1797606000
-    }
-  ]
+  "events": []
 }
