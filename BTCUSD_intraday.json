@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797577407|1797635007|NEUTRAL|MEDIUM|CPI_VERIFIED|1797663807|1797575400,WATCH,HIGH: BoJ governor press conference;1797577200,WATCH,HIGH: Binance margin maintenance starts;1797580800,WATCH,HIGH: Deribit weekly options expiry;1797600600,WATCH,HIGH: US international transactions|ELEVATED",
-  "summary": "18 Dec 2026 07:03 GMT REVALIDATED NEUTRAL MEDIUM ELEVATED; bearish underlying tilt. Binance BTCUSDT 44885.47 at 07:03:20 UTC, 24h -0.494%, spot volume 28527.71206 BTC, high 46493.32 low 44343.18. Down 0.45% from prior 45087.21. Closed M15 at 07:00 44851.32 vs 06:45 44864.60, 06:00 44836.44, 03:00 44547.58: mixed short-term recovery after overnight weakness. Coinbase BTCUSD 44793.19 retrieved this run, exchange timestamp absent. Binance OI 112633.733 BTC at 07:03:26 UTC vs prior 111189.184, rising leverage; last funding +0.003652% at midnight, not fresh settlement. Farside Dec 17 complete row -89.4m USD vs prior partial -53m; Dec 16 -281.6m; six sessions total -1153m. Reporting lag, not live selling. BoJ raised 25bp to 1.5% as expected, official Dec 18 decision and Reuters corroboration. Reuters Dec 18 reports yen 160.83 per dollar, Nasdaq futures -0.9% after tech rally, DXY 105.97, US 10y 4.983%, Brent 89.57; exact observation times unavailable, not synchronized. Micron weak outlook and oil inflation risk offset prior equity rally; Fed tightening remains headwind. Reuters earlier reported January hike probability 84%, not independently live verified. No fresh verified 2y/real yields, liquidations, basis, security incidents, on-chain transfers or depegs. SEC/CFTC press lists inspected, no new material BTC-specific action identified. BLS CPI schedule confirms next Jan 13 13:30 GMT; no CPI next 24h. Retained prior verified 06:30 BoJ briefing, 07:00 Binance margin maintenance and 08:00 Deribit expiry; BEA 13:30 international transactions reconfirmed. No confirmed additional high-impact weekend event; calendar not exhaustive. H1 acceptance below 44343 then 43869 with sustained selling supports bearish revision; above 46493 with spot demand and easing macro pressure supports bullish revision. M5 ARC wait multiple closed candles and retest, M15/H1 alignment, avoid countertrend squeezes and abnormal spreads. BTC 24/7, macro and ETF weekday sessions, weekend liquidity risk. Bias not entry; no live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, connector readback required.",
+  "wire": "TMI2D|BTCUSD|1797584683|1797642283|NEUTRAL|MEDIUM|CPI_VERIFIED|1797671083|1797600600,WATCH,HIGH: US international transactions|ELEVATED",
+  "summary": "18 Dec 2026 2026-12-18T09:04:43.000Z REVALIDATED NEUTRAL MEDIUM ELEVATED, bearish underlying tilt and weakening morning momentum. Binance BTCUSDT 44671.38000000, 24h -0.531%, volume 28581.48021000 BTC, high 46493.32000000 low 44343.18000000; exchange observation 2026-12-18T09:04:43.005Z. Prior 07:03 44885.47; 09:00 closed M15 44711.57 vs 08:45 44608.44, 08:00 44831.15, 05:00 44600.51: short rebound within weaker hour, not confirmed breakdown. Coinbase BTCUSD 44616.82 retrieved this run, no exchange timestamp. Binance OI 113411.306 BTC at 09:03:53 vs 112633.733 at 07:03, funding flipped from +0.003652% midnight to -0.001472% at 08:00; leverage rebuilding with mild negative funding, squeeze risk both ways. Farside Dec 17 -89.4m USD unchanged, Dec 16 -281.6m, six sessions -1153m; reporting lag, not live selling. Bitcoin.com 08:30 reports 399.18m crypto short liquidations during recovery, not BTC-only or current synchronized total; The Block Dec 17 16:20 reported BTC liquidations 230m in its earlier window. Talos Dec 17 reported weekly spot net taker selling 712m and perp selling about 1.5bn, historical window. Reuters 04:42 BoJ 25bp hike to 1.5% as expected; Micron weak guidance offsets prior tech rally. Newsquawk 06:28 published 06:00 snapshot DXY 105.90, US10y 4.98%, Nasdaq futures -1.1%, S&P futures -0.5%; not live at publication. Oil/geopolitical inflation risk persists. No fresh verified 2y/real yields, Fed odds, basis, network or government transfers, depegs or security incident; SEC/CFTC lists checked no new BTC-specific action identified. Quantum concerns reported by The Block 05:40 but not proof of exploit. BLS CPI schedule reconfirmed next Jan 13 13:30 GMT, no CPI next 24h; BEA 13:30 international transactions confirmed, no consensus verified. BoJ briefing, Binance margin maintenance and Deribit expiry earlier today from prior calendar; completion not independently confirmed. US quarterly equity expiry today per Binance research, exact contract times vary; US cash open 14:30 and close 21:00 GMT watch risk appetite; no confirmed additional weekend catalyst, calendar not exhaustive. BTC 24/7, ETF and macro weekday venues; Friday close and weekend thinner liquidity. Retain neutral because price remains within prior range and negative funding/short squeeze counter bearish flows; sustained H1 acceptance below 44343 with spot selling then 43869 supports bearish revision; above 46493 with spot demand and easing macro supports bullish revision. M5 ARC wait multiple closed candles and retest, M15/H1 alignment, avoid countertrend reversals during leverage spikes, abnormal spreads or thin liquidity. Bias not entry; no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool; connector readback required.",
   "sources": [
     {
       "title": "Binance spot",
@@ -176,21 +176,29 @@
       "title": "BoJ decision Dec 18",
       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "published_utc": null
+    },
+    {
+      "title": "Reuters via MarketScreener Dec 18",
+      "url": "https://uk.marketscreener.com/news/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes-ce7850dddf80f127",
+      "published_utc": "2026-12-18T04:42:00Z"
+    },
+    {
+      "title": "Newsquawk European opening",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026",
+      "published_utc": "2026-12-18T06:28:00Z"
+    },
+    {
+      "title": "Bitcoin.com liquidation report",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-kalshi-odds-100k-before-25k-shorts-liquidated/",
+      "published_utc": "2026-12-18T08:30:00Z"
+    },
+    {
+      "title": "Binance research equity expiry",
+      "url": "https://www.binance.com/en-PH/research/analysis/weekly-market-commentary-2026-12-14",
+      "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: BoJ governor press conference",
-      "time_utc": 1797575400
-    },
-    {
-      "title": "HIGH: Binance margin maintenance starts",
-      "time_utc": 1797577200
-    },
-    {
-      "title": "HIGH: Deribit weekly options expiry",
-      "time_utc": 1797580800
-    },
     {
       "title": "HIGH: US international transactions",
       "time_utc": 1797600600
