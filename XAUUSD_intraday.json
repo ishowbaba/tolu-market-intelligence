@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|XAUUSD|1797627540|1797685140|BEARISH|MEDIUM|CPI_VERIFIED|1797713940|-|ELEVATED",
-  "summary": "18 Dec 2026 20:59 GMT REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Fresh Reuters observation 19:03 GMT spot $3657.16 down 1% Friday and over 2% week; up 0.17% from 16:58 $3651 and 0.59% from 14:11 $3635.69, still 1.34% below Thursday 19:02 $3706.70. February futures settled $3677.90 down 1.5%, not spot. Forbes Middle East reports spot $3647.95 at 17:16 GMT, DXY 106.29 +0.23%, 10y 4.985% vs 4.971% prior close; publication metadata internally inconsistent so observation corroborative only. WSJ reports 10y 4.989% and front-month futures settlement $3659.10 down 1.5%; precise yield observation time unavailable. No verified current 2y or real yield or exact 15m/1h/4h returns. Late rebound is counterevidence but not sustained reversal. Reuters reports January hike pricing 85% attributed to CME, not direct verification; Williams demand-driven inflation remarks and Hammack/Goolsbee hawkish context support dollar and nominal yields, raising opportunity cost of bullion; real-yield transmission not directly verified. Michigan 15:00 GMT sentiment 56.4 vs 55.7 consensus and 51.5 prior, one-year inflation expectations 3.5% vs 3.7% prior, five-year 3.2% vs 3.3%; mixed implications, gold recovered from earlier low despite stronger sentiment, immediate causal reaction unverified. Leading indicators -0.5% vs -0.1% expected and current account deficit $361.4bn vs $339bn expected counter tightening narrative (earlier Barchart). BOJ hike, ECB hike and BOE hold earlier context. Asian physical demand subdued per Reuters; no fresh verified ETF, central-bank or CFTC figures. Reuters reports tariff refund expansion at 20:13 GMT; potential fiscal/price effects ambiguous, no verified gold reaction. No confirmed new geopolitical shock driving gold. BLS and NY Fed December calendars and Fed calendar checked; no CPI or major confirmed remaining macro through Saturday 20:59 GMT; no CPI lock. Routine Fed releases not hard locks. Friday late session, weekend gap and liquidity risks elevated; exact broker close and last spot close not verified. Next week PCE/GDP Dec 23 13:30 GMT per NY Fed. ARC M5 conditional bearish trend filter only on closed candle rejection/retest with M15/H1 alignment; avoid chasing or automatic lower-zone buys; stand aside on wide spreads or conflicting regime. Sustained gold recovery alongside easing USD/yields invalidates bearish tilt. Not a financial advisor; no live ARC or MT4 access. Raw endpoint inaccessible through research service, not confirmed outage.",
+  "wire": "TMI2D|XAUUSD|1797677869|1797735469|BEARISH|MEDIUM|CPI_VERIFIED|1797764269|-|ELEVATED",
+  "summary": "2026-12-19T10:57:49.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED; weekend closed, conditional next-session outlook only. Fresh independent review of Friday closing wrap and weekend maritime news, not live price action. CME regular Friday close 22:00 GMT and Sunday reopen 23:00 GMT; OANDA spot CFD Friday 21:59 and Sunday 23:05 GMT, user's broker unverified. Reuters Dec 18 gold at 19:03 GMT $3657.16 down 1%, week down over 2%; February futures settlement $3677.90 down 1.5%, CME delayed February quote $3671.10 at 20:34 GMT is not spot or final settlement. Reuters global closing wrap spot $3656.01 down 1.05%, exact observation time and final spot close unverified. DXY 106.29 +0.25%, 2y 4.815% +2.43bp, 10y 4.979% +0.82bp per same wrap; exact observation times unavailable. Nasdaq +1.92% and broad equity rally suggest reduced defensive demand. Fed tightening expectations remain headwind; Reuters reports 58bp priced for 2027, January hike odds 85% reported not independently verified CME. Real yield official table did not expose values; no claim of real yield change. New corroboration of late Friday Black Sea merchant shipping incidents from Romanian authorities via Reuters, plus Saturday Russian allegations disputed/unverified; potential safe-haven demand and gap risk, but energy/food inflation could reinforce rate expectations. Middle East tanker attacks and Brent rise add competing inflation and safety channels. No weekend price reaction possible. WGC Dec 14 review reported earlier ETF inflows and higher futures net longs, short-term options more bearish; dated counterevidence, not current flow. CFTC-derived Arc Research reports managed money net long 106910 down 719, positions dated Dec 16, release Dec 18 20:30 GMT; secondary source, official figures not independently verified. No fresh verified central-bank purchases or banking/fiscal shock. Friday Michigan sentiment 56.4 vs 55.7 expected and 51.5 prior, one-year inflation expectations 3.5% vs 3.7% prior per previous baseline; mixed, no isolated causal reaction verified. No 15m/1h/4h weekend returns. BLS full December schedule inspected: last CPI Dec 10, no CPI through next 24h; NY Fed and Board calendars no major scheduled weekend releases or speakers, no hard lock. Next NY Fed labor survey Monday 16:00 GMT, Wednesday Dec 23 13:30 GMT PCE/GDP/durable goods, Reuters core PCE annual consensus 3.3%; PCE advisory only. Unscheduled news time not confirmed. ARC M5: no live chart access; conditional trend-following upper-zone rejection/retest with closed candle and M15/H1 agreement after reopening spreads settle; no automatic lower-zone reversal or chasing gaps. Sustained gold recovery with weaker USD/yields or verified material safe-haven repricing invalidates bearish tilt. Stand aside on conflicting regime or wide spreads. Not a financial advisor. Raw endpoint inaccessible via research service, not proof of outage. Prior event timestamps retained in sources.",
   "sources": [
     {
       "title": "Reuters spot observation 16:58 GMT Dec 18",
@@ -85,6 +85,46 @@
     {
       "title": "Forbes Middle East spot corroboration",
       "url": "https://www.forbesmiddleeast.com/money/markets/gold-heads-for-second-weekly-loss-as-dollar-strengthens",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets Friday closing wrap",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Romania maritime escalation late Friday",
+      "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Black Sea allegations Saturday",
+      "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/",
+      "published_utc": null
+    },
+    {
+      "title": "CME gold hours and delayed February futures",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold/specs?videoId=6372751428112",
+      "published_utc": null
+    },
+    {
+      "title": "OANDA UK metals hours",
+      "url": "https://www.oanda.com/uk-en/trading/hours-of-operation/",
+      "published_utc": null
+    },
+    {
+      "title": "WGC weekly review December 14",
+      "url": "https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "Arc Research CFTC-derived positioning released Dec 18 20:30 GMT",
+      "url": "https://www.getarcresearch.com/commodities/gold/cot",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters next week outlook",
+      "url": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
       "published_utc": null
     }
   ],
