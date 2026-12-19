@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797605823|1797663423|NEUTRAL|MEDIUM|CPI_VERIFIED|1797692223|-|ELEVATED",
-  "summary": "2026-12-18 14:57 GMT REVISED from BEARISH MEDIUM to NEUTRAL MEDIUM: effective intraday downside invalidated by multiple closed M15 candles reclaiming 44206 and 44597, but not a confirmed bullish trend. Binance BTCUSDT 44717.30 at 14:57:03 GMT, 24h -3.020%, spot volume 27564.18496 BTC, range 43817.80–46493.32. Closed 14:45 45072.39 vs 14:30 44215.21, 14:00 44106.18, 13:45 43996.54, 10:45 44622.94. 14:30–14:45 volume 807.80 BTC, taker buy 569.85; subsequent incomplete candle hit 45550 then retreated, volume 1416.82 BTC at retrieval. OI 115033.830 BTC at 14:56:46 GMT vs 116241.796 at 14:04:54; funding -0.001472% settled 08:00 GMT. Rebound with falling OI consistent with short covering but not proof of liquidation; no verified liquidation totals. Coinbase BTCUSD 44394.88 retrieved without venue timestamp, not synchronized. Farside Thursday -89.4m, Friday all funds unreported, not zero flows; underlying demand remains bearish. Bitcoin Magazine reported 43773.67 at 13:30 GMT, venue unspecified. Newsquawk 10:35 GMT DXY 106.11 +0.1%, 10y 4.97%, Nasdaq futures -0.5%, S&P futures -0.2%; BoJ +25bp to 1.50% as expected. MarketWatch reports 10y 4.981% and 85% January hike pricing, observation time unverified, not live probability. Micron weakness despite earnings beat; current equity and yield reaction not synchronized. Citi encryption risk is outlook not verified exploit. No fresh confirmed BTC-specific SEC/CFTC action, hack, depeg, miner or on-chain catalyst established. No verified 2y/real yield, basis or current account actual. BLS CPI next Jan13 13:30 GMT, no CPI lock next 24h. Michigan final sentiment 15:00 GMT reported by calendar, preliminary 55.7 vs November 51.5, consensus 55.7–55.8; higher inflation expectations may pressure BTC via yields, lower may help; official exact release time not independently confirmed so advisory only, not wire event. Quarterly equity expiry and US close 21:00 GMT, weekend liquidity risk; ETF reporting lag, no verified weekend high-impact event. BTC trades 24/7 unlike weekday macro/ETF venues. Bullish reassessment on sustained H1 acceptance above 45550 with spot demand and supportive macro; bearish reassessment on sustained loss of 44206 then 43818. M5 ARC wait multiple closed candles and retest, M15/H1 alignment, avoid chasing squeeze or countertrend reversal in abnormal spreads. Not a financial advisor; bias not entry; no MT4 access. Raw endpoint inaccessible via web tool, connector readback required.",
+  "wire": "TMI2D|BTCUSD|1797645809|1797703409|BULLISH|MEDIUM|CPI_VERIFIED|1797732209|-|ELEVATED",
+  "summary": "2026-12-19 02:03 GMT REVISED NEUTRAL to BULLISH MEDIUM effective intraday, underlying institutional/macro tilt remains bearish. Binance BTCUSDT 46996.31 at 02:03:28 GMT, +3.974% rolling 24h, volume 28615.10572 BTC, high 47279.22 low 43817.80. Coinbase BTCUSD 46978.53 retrieved this run without venue timestamp; corroborates approximate level not exact synchronization. Closed M15 at 02:00 47022.05 vs 01:45 47126.18, 01:00 46319.21, 00:00 45741.63, 22:00 46027.35; multiple closes above prior 45550 invalidation threshold and successive higher hourly closes, not single candle. 00:30-00:45 breakout volume 1038.91 BTC with 712.33 taker buy, followed by 01:15-01:30 829.09 BTC and 01:30-01:45 860.16 BTC. OI 114126.371 BTC at 02:02:59 GMT vs prior reported 113936.308, modest rebuilding; settled 00:00 funding +0.009262% vs prior +0.006071%; leverage risk rising, no verified actual liquidation totals. Friday Farside partial -10.2m USD, five funds outstanding including IBIT; Thursday -89.4m, Mon-Thu -915m corroborated by Economic Times Dec18/19 report; no weekend ETF trading, reporting lag not live buying. Reuters Dec18 S&P +1.46%, Nasdaq +1.92%, broad risk recovery despite Micron weakness; Newsquawk 21:41 GMT dollar up, Treasury flat, Williams hawkish, Michigan sentiment revised higher; BTC rising despite macro headwinds, causation unproven. Reuters Dec18 longer-term BTC outlook subdued, quantum concerns prospective not confirmed exploit. SEC/CFTC releases checked, no new direct BTC catalyst identified. No verified current DXY, nominal/real yields, rate probabilities, stablecoin depeg, miner, government transfers, basis, options or liquidation totals; not evidence of absence. BLS CPI schedule next Jan13 13:30 GMT; no CPI in next 24h, BEA next Dec23, no confirmed high-impact weekend event identified. BTC spot 24/7, weekday equities and ETF venues closed; thinner weekend liquidity and leverage warrant elevated caution. Bullish bias invalidated by sustained H1 loss of 46319 then 45550 with selling volume; acceptance above 47279 supports continuation, rejection and falling spot demand warrant neutral reassessment. ARC M5 trend-following only on confirmed retest and M15/H1 alignment, avoid countertrend sells during sustained rally and chasing spikes; wait multiple closed candles and normal spreads. Not a financial advisor; bias not entry; no MT4 access. Public raw endpoint inaccessible via research service, not proof of endpoint failure.",
   "sources": [
     {
       "title": "Binance spot",
@@ -43,58 +43,43 @@
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
+      "title": "Fed December",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA",
       "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     },
     {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
-      "published_utc": null
-    },
-    {
-      "title": "SEC press releases",
+      "title": "SEC",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "published_utc": null
     },
     {
-      "title": "CFTC press releases",
+      "title": "CFTC",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
       "published_utc": null
     },
     {
-      "title": "BEA scheduled release",
-      "url": "https://www.bea.gov/node/43026",
+      "title": "Reuters equities",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
       "published_utc": null
     },
     {
-      "title": "Newsquawk US opening",
-      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026",
-      "published_utc": "2026-12-18T10:58:00Z"
-    },
-    {
-      "title": "Bitcoin Magazine morning selloff",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+      "title": "Reuters BTC outlook",
+      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
       "published_utc": null
     },
     {
-      "title": "Michigan preliminary results",
-      "url": "https://www.sca.isr.umich.edu/",
-      "published_utc": null
+      "title": "Newsquawk close",
+      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+      "published_utc": "2026-12-18T21:41:00Z"
     },
     {
-      "title": "Michigan final release calendar",
-      "url": "https://www.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5093306",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters ETF outlook",
-      "url": "https://www.reuters.com/business/finance/crypto-etfs-could-struggle-inflows-2027-encryption-risks-loom-citi-says-2026-12-18/",
-      "published_utc": null
-    },
-    {
-      "title": "MarketWatch yields",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts/card/treasury-yields-take-a-pause-after-pop-higher-D1NamjHWXLa712I18lxJ",
+      "title": "Economic Times ETF",
+      "url": "https://economictimes.indiatimes.com/world/business/bitcoin-btc-usd-and-ethereum-eth-usd-prices-recover-today-from-weekly-lows-but-915-million-in-btc-etf-outflows-and-weak-demand-weigh-on-crypto-market-recovery-key-price-levels-to-watch/articleshow/136863021.cms",
       "published_utc": null
     }
   ],
