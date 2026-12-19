@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797645809|1797703409|BULLISH|MEDIUM|CPI_VERIFIED|1797732209|-|ELEVATED",
-  "summary": "2026-12-19 02:03 GMT REVISED NEUTRAL to BULLISH MEDIUM effective intraday, underlying institutional/macro tilt remains bearish. Binance BTCUSDT 46996.31 at 02:03:28 GMT, +3.974% rolling 24h, volume 28615.10572 BTC, high 47279.22 low 43817.80. Coinbase BTCUSD 46978.53 retrieved this run without venue timestamp; corroborates approximate level not exact synchronization. Closed M15 at 02:00 47022.05 vs 01:45 47126.18, 01:00 46319.21, 00:00 45741.63, 22:00 46027.35; multiple closes above prior 45550 invalidation threshold and successive higher hourly closes, not single candle. 00:30-00:45 breakout volume 1038.91 BTC with 712.33 taker buy, followed by 01:15-01:30 829.09 BTC and 01:30-01:45 860.16 BTC. OI 114126.371 BTC at 02:02:59 GMT vs prior reported 113936.308, modest rebuilding; settled 00:00 funding +0.009262% vs prior +0.006071%; leverage risk rising, no verified actual liquidation totals. Friday Farside partial -10.2m USD, five funds outstanding including IBIT; Thursday -89.4m, Mon-Thu -915m corroborated by Economic Times Dec18/19 report; no weekend ETF trading, reporting lag not live buying. Reuters Dec18 S&P +1.46%, Nasdaq +1.92%, broad risk recovery despite Micron weakness; Newsquawk 21:41 GMT dollar up, Treasury flat, Williams hawkish, Michigan sentiment revised higher; BTC rising despite macro headwinds, causation unproven. Reuters Dec18 longer-term BTC outlook subdued, quantum concerns prospective not confirmed exploit. SEC/CFTC releases checked, no new direct BTC catalyst identified. No verified current DXY, nominal/real yields, rate probabilities, stablecoin depeg, miner, government transfers, basis, options or liquidation totals; not evidence of absence. BLS CPI schedule next Jan13 13:30 GMT; no CPI in next 24h, BEA next Dec23, no confirmed high-impact weekend event identified. BTC spot 24/7, weekday equities and ETF venues closed; thinner weekend liquidity and leverage warrant elevated caution. Bullish bias invalidated by sustained H1 loss of 46319 then 45550 with selling volume; acceptance above 47279 supports continuation, rejection and falling spot demand warrant neutral reassessment. ARC M5 trend-following only on confirmed retest and M15/H1 alignment, avoid countertrend sells during sustained rally and chasing spikes; wait multiple closed candles and normal spreads. Not a financial advisor; bias not entry; no MT4 access. Public raw endpoint inaccessible via research service, not proof of endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1797674549|1797732149|BULLISH|MEDIUM|CPI_VERIFIED|1797760949|-|ELEVATED",
+  "summary": "2026-12-19T10:02:29.000Z REVALIDATED BULLISH MEDIUM, unchanged effective intraday, underlying macro/institutional tilt still bearish but Friday flow improved materially. Binance BTCUSDT at 10:02:00 GMT 47014.13 +6.066% rolling 24h, volume 27534.41445 BTC, high 47478 low 43817.80. Coinbase BTCUSD 46944.99 retrieved this run without venue timestamp, approximate independent corroboration only; timestamped endpoint inaccessible. Investing.com observed BTCUSD 47081.9 at 05:58 GMT. Completed M15 close 09:59 47073.59, 09:44 46972.39; H1 08:59 46986.64 and 05:59 47047.99: broadly sideways after overnight advance, rejected 47478, not fresh breakout acceptance. Compared with 02:03 baseline 46996.31 little net change. OI 115149.365 BTC at 10:01:55 vs 114126.371 at baseline; 08:00 funding +0.006468% vs 00:00 +0.009262%, leverage rebuilt despite softer funding. Farside Friday completed +12.6m USD vs prior partial -10.2m, IBIT +18.6m, FBTC +3m, weekly -902.4m corroborated by crypto.news 06:50 GMT. No weekend ETF trading; reporting lag. Reuters Dec18 longer-term rate and quantum concerns remain headwinds, not new exploit. Investing.com and Bitcoin.com report 7522.59 BTC moved from dormant addresses Dec17-18, no identified exchange destinations in principal cluster; ownership and intent unverified, no direct explorer verification. Reported Binance sanctions-related restrictions on 16 providers, primary notice not independently verified. Galaxy research reported by Crypto Briefing Dec18 suggests custodial migrations inflated apparent on-chain losses; not proof of buying. SEC/CFTC releases inspected no fresh direct BTC catalyst identified. BLS CPI and monthly calendars confirm next CPI Jan13 13:30 GMT, no CPI through next 24h; Fed calendar and BEA schedule no confirmed major weekend macro event, next BEA Dec23. No verified material crypto expiry size/time, actual liquidations, basis, current DXY/yields, rate probabilities, stablecoin depeg, miner or government transfers; no claim of absence. BTC trades 24/7; weekday equity and ETF venues closed, weekend liquidity elevated risk. Retain bullish bias while H1 holds 46319 and 45550; sustained loss with sell volume invalidates, acceptance above 47478 strengthens, repeated rejection and weakening spot demand warrants neutral reassessment. ARC M5 conditional trend-following only after closed-candle retest and M15/H1 alignment, avoid chasing spikes and countertrend sells during sustained rally; wait multiple closes and normal spreads. Not a financial advisor; no MT4 access, bias not entry. Raw endpoint inaccessible through research service, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -73,14 +73,24 @@
       "published_utc": null
     },
     {
-      "title": "Newsquawk close",
-      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
-      "published_utc": "2026-12-18T21:41:00Z"
+      "title": "Friday ETF flow corroboration",
+      "url": "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/",
+      "published_utc": "2026-12-19T06:50:00Z"
     },
     {
-      "title": "Economic Times ETF",
-      "url": "https://economictimes.indiatimes.com/world/business/bitcoin-btc-usd-and-ethereum-eth-usd-prices-recover-today-from-weekly-lows-but-915-million-in-btc-etf-outflows-and-weak-demand-weigh-on-crypto-market-recovery-key-price-levels-to-watch/articleshow/136863021.cms",
+      "title": "Saturday price and custody",
+      "url": "https://ca.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5022223",
       "published_utc": null
+    },
+    {
+      "title": "Dormant transfers reporting",
+      "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
+      "published_utc": "2026-12-19T02:00:00Z"
+    },
+    {
+      "title": "Custodial migration analysis",
+      "url": "https://cryptobriefing.com/galaxy-research-bitcoin-custodial-migrations-overstated-losses/",
+      "published_utc": "2026-12-18T20:38:00Z"
     }
   ],
   "events": []
