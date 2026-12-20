@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|XAUUSD|1797677869|1797735469|BEARISH|MEDIUM|CPI_VERIFIED|1797764269|-|ELEVATED",
-  "summary": "2026-12-19T10:57:49.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED; weekend closed, conditional next-session outlook only. Fresh independent review of Friday closing wrap and weekend maritime news, not live price action. CME regular Friday close 22:00 GMT and Sunday reopen 23:00 GMT; OANDA spot CFD Friday 21:59 and Sunday 23:05 GMT, user's broker unverified. Reuters Dec 18 gold at 19:03 GMT $3657.16 down 1%, week down over 2%; February futures settlement $3677.90 down 1.5%, CME delayed February quote $3671.10 at 20:34 GMT is not spot or final settlement. Reuters global closing wrap spot $3656.01 down 1.05%, exact observation time and final spot close unverified. DXY 106.29 +0.25%, 2y 4.815% +2.43bp, 10y 4.979% +0.82bp per same wrap; exact observation times unavailable. Nasdaq +1.92% and broad equity rally suggest reduced defensive demand. Fed tightening expectations remain headwind; Reuters reports 58bp priced for 2027, January hike odds 85% reported not independently verified CME. Real yield official table did not expose values; no claim of real yield change. New corroboration of late Friday Black Sea merchant shipping incidents from Romanian authorities via Reuters, plus Saturday Russian allegations disputed/unverified; potential safe-haven demand and gap risk, but energy/food inflation could reinforce rate expectations. Middle East tanker attacks and Brent rise add competing inflation and safety channels. No weekend price reaction possible. WGC Dec 14 review reported earlier ETF inflows and higher futures net longs, short-term options more bearish; dated counterevidence, not current flow. CFTC-derived Arc Research reports managed money net long 106910 down 719, positions dated Dec 16, release Dec 18 20:30 GMT; secondary source, official figures not independently verified. No fresh verified central-bank purchases or banking/fiscal shock. Friday Michigan sentiment 56.4 vs 55.7 expected and 51.5 prior, one-year inflation expectations 3.5% vs 3.7% prior per previous baseline; mixed, no isolated causal reaction verified. No 15m/1h/4h weekend returns. BLS full December schedule inspected: last CPI Dec 10, no CPI through next 24h; NY Fed and Board calendars no major scheduled weekend releases or speakers, no hard lock. Next NY Fed labor survey Monday 16:00 GMT, Wednesday Dec 23 13:30 GMT PCE/GDP/durable goods, Reuters core PCE annual consensus 3.3%; PCE advisory only. Unscheduled news time not confirmed. ARC M5: no live chart access; conditional trend-following upper-zone rejection/retest with closed candle and M15/H1 agreement after reopening spreads settle; no automatic lower-zone reversal or chasing gaps. Sustained gold recovery with weaker USD/yields or verified material safe-haven repricing invalidates bearish tilt. Stand aside on conflicting regime or wide spreads. Not a financial advisor. Raw endpoint inaccessible via research service, not proof of outage. Prior event timestamps retained in sources.",
+  "wire": "TMI2D|XAUUSD|1797743054|1797800654|BEARISH|MEDIUM|CPI_VERIFIED|1797829454|1797814800,WATCH,HIGH: China loan prime rates|ELEVATED",
+  "summary": "2026-12-20T05:04:14.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED; expired baseline recovered by fresh weekend research. Market closed; conditional next-session tilt, not live signal. OANDA official XAU CFD hours Friday 21:59 GMT close Sunday 23:05 GMT reopen; broker-specific, actual last spot tick unverified. Reuters Dec 18 spot 3657.16 at 19:03 GMT down 1%, week down over 2%; February futures settlement 3677.90 down 1.5%, distinct from spot. WSJ Dec 19 corroborates nominal 2y 4.815% and 10y 4.978%; exact observation time not established. Prior Reuters wrap DXY 106.29 +0.25% historical only; no weekend repricing or 15m/1h/4h returns. Treasury December real yield table checked but values not exposed; no inferred real yield change. Reuters reports FedWatch January hike odds 85% Friday, not independently verified direct CME. Hammack expects further hikes, Goolsbee inflation focus; stronger USD and higher opportunity cost remain dominant observed Friday forces. Fresh evidence relative to committed baseline: Reuters Dec 19 Saudi Red Sea port threats and additional claimed power facility strikes, latest strikes not independently confirmed; Friday disruption confirmed by Saudi authorities. Potential safe-haven buying versus energy inflation and further tightening; no observed weekend gold reaction. Ukraine proposed extending holiday truces and new talks after New Year per Anadolu Dec 18 updated Dec 19, counterweight to Black Sea escalation, not confirmed lasting peace. WGC Dec 3 October official buying 40t, Dec 8 November ETF outflows $1.6bn, Dec 14 weekly review earlier renewed inflows and higher futures net longs but bearish short-term options; dated structural support not live demand. Prior CFTC-derived positioning unverified officially; no fresh verified banking shock. Prior Friday Michigan sentiment 56.4 vs 55.7 consensus, 51.5 prior, inflation expectations 3.5 vs 3.7 prior; no isolated reaction verified. BLS monthly and CPI-specific calendars freshly inspected: no CPI through horizon, next Jan 13 2027 13:30 GMT. Fed Board and NY Fed calendars no major US weekend releases or speakers identified; no Sunday US data verified. CFETS official monthly rule shifts Sunday 20th to next business day Monday 21 Dec 01:00 GMT China LPR; prior 1y 3.00%, 5y 3.50%, Reuters expects unchanged; surprise cut may weaken CNY/USD channel but support growth and gold demand, impact ambiguous. NY Fed labor survey Monday 16:00 GMT beyond horizon; Wednesday PCE/GDP/durable goods 13:30 GMT per NY Fed, Reuters core PCE consensus 3.3% annual; stronger inflation bearish via rates, weaker potentially bullish. PCE not CPI lock. Unscheduled news time not confirmed. ARC M5 conditional upper-zone rejection/retest only after spread normalisation and closed candle with M15/H1 agreement; avoid chasing gaps or automatic countertrend lower-zone reversals. Sustained gold recovery with weaker dollar/yields or verified haven repricing invalidates bearish tilt. No chart access. Not a financial advisor. Public raw endpoint research access failed, not evidence of endpoint outage.",
   "sources": [
     {
       "title": "Reuters spot observation 16:58 GMT Dec 18",
@@ -126,7 +126,52 @@
       "title": "Reuters next week outlook",
       "url": "https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/",
       "published_utc": null
+    },
+    {
+      "title": "Reuters Saudi port threats Dec 19",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Saudi power claims Dec 19",
+      "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
+      "published_utc": null
+    },
+    {
+      "title": "Anadolu holiday truce update Dec 19",
+      "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year/4164141",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI specific schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "CFETS LPR publication rule",
+      "url": "https://www.chinamoney.org.cn/english/bmklpr/",
+      "published_utc": null
+    },
+    {
+      "title": "WGC October central bank buying Dec 3",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury real yield table unavailable values",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ nominal yields Dec 19",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e",
+      "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: China loan prime rates",
+      "time_utc": 1797814800
+    }
+  ]
 }
