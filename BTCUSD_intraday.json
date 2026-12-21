@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797674549|1797732149|BULLISH|MEDIUM|CPI_VERIFIED|1797760949|-|ELEVATED",
-  "summary": "2026-12-19T10:02:29.000Z REVALIDATED BULLISH MEDIUM, unchanged effective intraday, underlying macro/institutional tilt still bearish but Friday flow improved materially. Binance BTCUSDT at 10:02:00 GMT 47014.13 +6.066% rolling 24h, volume 27534.41445 BTC, high 47478 low 43817.80. Coinbase BTCUSD 46944.99 retrieved this run without venue timestamp, approximate independent corroboration only; timestamped endpoint inaccessible. Investing.com observed BTCUSD 47081.9 at 05:58 GMT. Completed M15 close 09:59 47073.59, 09:44 46972.39; H1 08:59 46986.64 and 05:59 47047.99: broadly sideways after overnight advance, rejected 47478, not fresh breakout acceptance. Compared with 02:03 baseline 46996.31 little net change. OI 115149.365 BTC at 10:01:55 vs 114126.371 at baseline; 08:00 funding +0.006468% vs 00:00 +0.009262%, leverage rebuilt despite softer funding. Farside Friday completed +12.6m USD vs prior partial -10.2m, IBIT +18.6m, FBTC +3m, weekly -902.4m corroborated by crypto.news 06:50 GMT. No weekend ETF trading; reporting lag. Reuters Dec18 longer-term rate and quantum concerns remain headwinds, not new exploit. Investing.com and Bitcoin.com report 7522.59 BTC moved from dormant addresses Dec17-18, no identified exchange destinations in principal cluster; ownership and intent unverified, no direct explorer verification. Reported Binance sanctions-related restrictions on 16 providers, primary notice not independently verified. Galaxy research reported by Crypto Briefing Dec18 suggests custodial migrations inflated apparent on-chain losses; not proof of buying. SEC/CFTC releases inspected no fresh direct BTC catalyst identified. BLS CPI and monthly calendars confirm next CPI Jan13 13:30 GMT, no CPI through next 24h; Fed calendar and BEA schedule no confirmed major weekend macro event, next BEA Dec23. No verified material crypto expiry size/time, actual liquidations, basis, current DXY/yields, rate probabilities, stablecoin depeg, miner or government transfers; no claim of absence. BTC trades 24/7; weekday equity and ETF venues closed, weekend liquidity elevated risk. Retain bullish bias while H1 holds 46319 and 45550; sustained loss with sell volume invalidates, acceptance above 47478 strengthens, repeated rejection and weakening spot demand warrants neutral reassessment. ARC M5 conditional trend-following only after closed-candle retest and M15/H1 alignment, avoid chasing spikes and countertrend sells during sustained rally; wait multiple closes and normal spreads. Not a financial advisor; no MT4 access, bias not entry. Raw endpoint inaccessible through research service, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1797847204|1797904804|BEARISH|MEDIUM|CPI_VERIFIED|1797933604|1797922800,WATCH,HIGH: UK GDP|ELEVATED",
+  "summary": "2026-12-21 10:00 GMT REVISED BEARISH MEDIUM from expired Saturday bullish baseline; fresh sustained repricing invalidates prior 46319/45550 support. Binance BTCUSDT ticker observed 09:59:54.011 GMT 45341.18, -2.442% rolling 24h, 18112.01104 BTC spot volume, high 47442.16 low 45260. Coinbase BTCUSD 45319.78 retrieved this run, venue timestamp unavailable, approximate independent corroboration not synchronized. Last fully closed M15 at 09:44 45407.51 vs 09:29 45317.94, 08:44 45694.14, 05:44 45598.34; latest 09:59 ticker implies decline of 1.38% since 07:59 45977.76 and 2.37% since midnight 46442.97. Heavy spot turnover on 08:15 and 08:45 candles (489 and 449 BTC), morning recovery reversed, lower lows. 09:00 OI 114065.971 BTC vs 08:00 114034.107; funding 08:00 +0.001263% vs midnight +0.005012%; cooling funding not proof of reversal. CryptoDOM reports 07:41-08:27 selloff and $1.9m long liquidations, Blockmetric earlier 00:00-04:43 $11.3m liquidations 89% longs; different coverage, not additive. Reuters Dec21 DXY 106.31 down 0.1%, yields edging up, reported January hike odds 83.8%, Asian equities higher, oil Brent 90.53 amid supply risks; BTC weakness despite softer dollar and stronger equities suggests relative weakness, not proof of causation. Investing.com 04:46 report observed BTCUSD 45535 at 03:58. Farside Friday +12.6m, weekly -902.4m; Monday ETF session 14:30-21:00 GMT, flows reported later, no weekend flows. SEC/CFTC press lists inspected no new direct BTC catalyst identified; older quantum concerns not verified breach. No verified fresh government/treasury purchases, miner/hash changes, depeg, basis, options size, real yields or exact current nominal yields; omit. Chicago Fed CFNAI 13:30 today (prior -0.06 reported, no verified consensus), lower activity may ease rate fears but severe weakness risk-off; US cash open 14:30; UK GDP 07:00 tomorrow, stronger GBP may soften DXY but indirect BTC effect; US confidence tomorrow 15:00 beyond 24h, consensus 101.5 US Bank vs 103.3 prior, stronger may raise yields; Dec23 13:30 GDP and PCE official, core PCE consensus 0.2% monthly vs 0.3% prior per US Bank. No BLS CPI within 24h per two official calendars; next Jan13 13:30 GMT. Other event/expiry timing not confirmed. BTC 24/7 vs weekday ETF/macro, holiday liquidity elevated. Bearish bias invalidated by sustained H1 reclaim 45978-46085 with spot demand and easing macro pressure; below 45260 with confirmed sell volume reinforces, avoid chasing breakdown. ARC M5 conditional upper-zone rejection or retest with M15/H1 alignment; avoid countertrend buys during sustained selling; wait multiple closed candles after liquidation spikes and normal spreads. Not a financial advisor; no live MT4 access, bias not entry. Public raw research fetch inaccessible, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -14,7 +14,7 @@
     },
     {
       "title": "Binance OI",
-      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
+      "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1h",
       "published_utc": null
     },
     {
@@ -28,8 +28,33 @@
       "published_utc": null
     },
     {
+      "title": "Reuters FX",
+      "url": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters equities",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "published_utc": null
+    },
+    {
+      "title": "Investing.com",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5046277",
+      "published_utc": "2026-12-21T04:46:00Z"
+    },
+    {
       "title": "Farside",
       "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "CryptoDOM",
+      "url": "https://cryptodom.app/today",
       "published_utc": null
     },
     {
@@ -43,13 +68,33 @@
       "published_utc": null
     },
     {
-      "title": "Fed December",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
       "title": "BEA",
       "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
+    {
+      "title": "ONS",
+      "url": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
+      "published_utc": null
+    },
+    {
+      "title": "Conference Board",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "published_utc": null
+    },
+    {
+      "title": "Chicago Fed",
+      "url": "https://www.chicagofed.org/research/data/data-release-calendar",
+      "published_utc": null
+    },
+    {
+      "title": "US Bank forecast",
+      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf",
       "published_utc": null
     },
     {
@@ -61,37 +106,13 @@
       "title": "CFTC",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
       "published_utc": null
-    },
-    {
-      "title": "Reuters equities",
-      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters BTC outlook",
-      "url": "https://www.reuters.com/business/bitcoin-likely-remain-subdued-next-year-after-painful-2026-2026-12-18/",
-      "published_utc": null
-    },
-    {
-      "title": "Friday ETF flow corroboration",
-      "url": "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/",
-      "published_utc": "2026-12-19T06:50:00Z"
-    },
-    {
-      "title": "Saturday price and custody",
-      "url": "https://ca.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5022223",
-      "published_utc": null
-    },
-    {
-      "title": "Dormant transfers reporting",
-      "url": "https://news.bitcoin.com/featured/dormant-bitcoin-movements-exceed-343-million-in-roughly-45-hours/",
-      "published_utc": "2026-12-19T02:00:00Z"
-    },
-    {
-      "title": "Custodial migration analysis",
-      "url": "https://cryptobriefing.com/galaxy-research-bitcoin-custodial-migrations-overstated-losses/",
-      "published_utc": "2026-12-18T20:38:00Z"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: UK GDP",
+      "time_utc": "2026-12-22T07:00:00Z",
+      "source": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026"
+    }
+  ]
 }
