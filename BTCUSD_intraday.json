@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797962516|1798020116|BEARISH|MEDIUM|CPI_VERIFIED|1798048916|1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
-  "summary": "2026-12-22 18:01:56 GMT REVISED NEUTRAL to BEARISH MEDIUM. Binance BTCUSDT spot 18:01:46.001 GMT 45085.58 +0.429% rolling 24h, volume 22533.65743 BTC, range 44468-45917.13. Coinbase BTCUSD 44952.90 retrieved this run without venue timestamp, broadly corroborates region, not synchronized. Completed M15 17:59:59 45065.70 vs 17:44:59 45080.37 (-0.03%), 16:59:59 45370.63 (-0.67%), 13:59:59 45156 (-0.20%); versus prior 15:56 ticker 45512.49 down 0.94%. Multiple lower closes since 16:00, 17:29 candle volume 828 BTC and low 44965.68, recovery stalled; positive 24h change and holding near 45000 are counterevidence. Funding 16:00 +0.008303% vs 08:00 +0.003265%; OI 17:00 114245.493 BTC vs 16:00 114631.666, consistent with deleveraging but not proof of liquidations. Reuters Dec22 reports Nasdaq -1.06%, SP500 -0.53%, 10y 5.02%, Brent 92.87, oil disruption and chip export restrictions; exact market observation time unavailable, not new since prior briefing. Dollar slightly softer, counterevidence. Farside Dec21 -216.6m, independently reported SoSoValue -216.71m by Stocktwits 10:34 GMT Dec22; Dec22 blank, not zero final. Glassnode reported fees down 15.9% weekly despite active addresses near upper band; secondary report, not direct price catalyst. Earlier consumer confidence 92.2 vs 102 consensus and 102.4 revised prior from previous verified briefing; no immediate directional reaction, later decline cannot be attributed solely to release. CoinDesk 05:21 GMT and Wintermute Dec21 report Christmas options expiry around $10bn, primary not verified, outside horizon. BLS CPI schedule next Jan13 13:30 GMT, no CPI lock next 24h; BEA Dec22 confirms Dec23 13:30 GDP/PCE; NY Fed lists durable goods same time and new home sales 15:00, claims date conflicting with Wintermute report so not confirmed. Prior survey GDP 4.3 vs 4.3, core PCE monthly 0.2 vs 0.3, annual 3.3 vs 3.3, durable goods -0.5 vs +0.2; hot inflation with higher yields bearish, cool inflation with stable equities supportive. Fed SEC CFTC pages checked, no new timed BTC-specific event established. Current DXY level, real yields, Fed odds, liquidation totals, basis, on-chain transfers, security and stablecoin data not verified; no assertion of absence. Bias invalidation: sustained H1 reclaim of 45666 with spot participation and improving macro would neutralize; above 45917 with sustained demand supports bullish revision; sustained break/retest below 45000 reinforces bearish case. ARC M5 use closed rejection/retest with M15/H1 agreement; avoid fading strong moves, wait multiple closes around releases and squeezes, avoid wide spreads and thin holiday liquidity. BTC trades 24/7, US ETF regular session 14:30-21:00 GMT weekdays; today's flows pending. Not a financial advisor; no MT4 chart access. Raw URL inaccessible to research tool alone, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1797966201|1798023801|BEARISH|LOW|CPI_VERIFIED|1798052601|1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
+  "summary": "2026-12-22 19:03:21 GMT REVALIDATED BEARISH, confidence LOW (recovery counterevidence). Binance BTCUSDT spot 19:03:14.013 GMT 45264.10, +1.069% rolling 24h, volume 22946.2137 BTC, range 44468–45917.13. Coinbase BTCUSD 45176.79 retrieved this run, venue timestamp unavailable; broadly corroborates price region, not synchronized. Completed M15 18:59:59 45313.47 vs 18:44:59 45298.93 (+0.03%), 17:59:59 45065.70 (+0.55%), 14:59:59 45483.15 (-0.37%). Three rising closes after 18:15, but still below 45666 prior swing; ticker +0.40% versus 18:01 baseline. OI 19:00 114053.878 BTC vs 18:00 114306.008; recovery alongside falling OI consistent with position reduction, not proof of short covering. Funding unchanged at +0.008303% settled 16:00. Underlying bearish tilt retained with lower confidence, not a fresh sell signal. Reuters Dec22 updated reporting Nasdaq -1.6%, S&P -0.8%, chip index -5.5%, oil Brent 92.87, dollar and yields easing; observation times unspecified, equity deterioration versus previous report while BTC recovered is counterevidence. Reuters 15:19 GMT publication reports consensus headline PCE 3.7% annual and core 3.4%, superseding older survey; futures price two hikes next year with possibility of third. Earlier Barrons report 2y 4.858%, 10y 5.017%, January hike odds 85%, not current synchronized readings. Farside Dec21 -216.6m, independently corroborated by CoinMarketCap citing SoSoValue -216.7m; Dec22 still blank, not zero final. CoinMarketCap reports Strategy 1500 BTC purchase Dec14–20, filing not independently inspected; supportive counterevidence, not new intraday execution. CoinDesk 05:21 GMT reports $9.9bn Christmas options expiry, not independently verified primary; outside horizon. Bitcoin.com 17:02 GMT reports $268m aggregate crypto liquidations, $172m longs, not BTC-only and observation time unspecified. SEC/CFTC pages inspected; CFTC Dec22 California event-contract litigation not direct BTC catalyst. BLS monthly and CPI schedules confirm no CPI within next 24h; next Jan13 13:30 GMT. BEA Dec22 confirms Dec23 13:30 GDP/PCE; NY Fed tentative calendar also durable goods 13:30 and new home sales 15:00, claims Dec24 13:30 per NY Fed but conflicting earlier secondary report. Hot PCE with rising yields bearish; cooler PCE and stabilizing equities supportive. Earlier consumer confidence 92.2 vs 102 consensus and revised 102.4 prior per previous briefing, not newly released; immediate causal reaction not established. No new timed Fed speech or BTC-specific regulatory event established. Real yields, current DXY, synchronized macro prices, BTC-specific liquidations, basis, primary options data, government transfers, network and security incidents not independently verified; no claim of absence. Bias invalidation: sustained H1 reclaim 45666 with spot participation and improving macro neutralizes; sustained demand above 45917 supports bullish revision; break/retest below 44952 strengthens bearish case. ARC M5 closed rejection/retest only with M15/H1 agreement; avoid fading impulsive recovery, wait multiple closes around PCE or squeeze, avoid wide spreads/holiday thin liquidity. BTC 24/7; US ETF regular session 14:30–21:00 GMT weekdays, flows lag. Not a financial advisor; no MT4 chart access. Public raw inaccessible to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -68,16 +68,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Dec22",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk Dec22 05:21 GMT",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "published_utc": "2026-12-22T05:21:00Z"
-    },
-    {
       "title": "Alpha Bank survey Dec18",
       "url": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Agores/Global-Markets-Mineswipper/2026/december/GMW_21-25_12_2026.pdf",
       "published_utc": null
@@ -105,6 +95,36 @@
     {
       "title": "Wintermute market update",
       "url": "https://www.wintermute.com/insights/market-color/market-update/market-update-21-december-2026",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters global markets updated",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar and PCE consensus",
+      "url": "https://sa.marketscreener.com/news/dollar-slips-ahead-of-inflation-data-ce7959dad989f12c",
+      "published_utc": "2026-12-22T15:19:00Z"
+    },
+    {
+      "title": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "published_utc": "2026-12-22T05:21:00Z"
+    },
+    {
+      "title": "CoinMarketCap",
+      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-22-2026",
+      "published_utc": null
+    },
+    {
+      "title": "Bitcoin.com liquidations",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k/",
+      "published_utc": "2026-12-22T17:02:00Z"
+    },
+    {
+      "title": "Barrons yields",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A",
       "published_utc": null
     }
   ],
