@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797936991|1797994591|NEUTRAL|MEDIUM|CPI_VERIFIED|1798023391|1797951600,WATCH,HIGH: US consumer confidence|ELEVATED",
-  "summary": "2026-12-22 10:56 GMT REVALIDATED unchanged NEUTRAL MEDIUM. Underlying bearish macro/ETF tilt, effective intraday mixed with renewed recovery. Binance BTCUSDT ticker 10:56:29 GMT 45601.88 +0.973% 24h, 23832.00887 BTC spot volume, high 45917.13 low 44468; Coinbase BTCUSD 45553.10 retrieved this run, venue timestamp unavailable, difference 0.11%; Reuters Dec22 independently reports BTC 45536.4 +1.5% (snapshot, not synchronized). Completed 10:44:59 M15 45592.46 vs 10:29:59 45500 (+0.20%), 09:44:59 45408.47 (+0.41%/1h), 06:44:59 44811.19 (+1.74%/4h); ticker +0.49% since prior 09:56. Recovery on higher turnover in last two completed bars but below 24h high. Binance OI 10:00 115416.434 BTC vs 09:00 115040.819; settled funding 08:00 +0.003265%. Blockmetric Dec22 04:23 UTC reports 19.3m BTC liquidations across tracked venues, 18.8m shorts, historical not current; suggests squeeze risk, not proof of causation. Reported 1321 BTC transfer at 01:51 not independently explorer verified; no ownership or intent inferred. Reuters Dec22 updated European snapshot DXY 106.04, nominal 10y 5.0115%, 2y 4.856%, Nasdaq100 futures -1%, STOXX600 +0.7%; BTC rose despite tech weakness. US House chip restrictions and possible China retaliation remain risks. Farside Dec21 -216.6m, IBIT -102m FBTC -100.8m; Stocktwits citing SoSoValue -216.71m corroborates; ETH +26.6m per Cointelegraph, selective demand. Prior week -902.4m, not new. Today's ETF session 14:30-21:00 GMT; flows lag. Wintermute Dec21 core PPI +0.4% vs +0.2% expected, historical; current Fed odds and real yields not verified. Glassnode Dec21 via Stocktwits reports fees down 15.9% weekly, not a network breach. SEC/CFTC and Fed calendars checked, no new material BTC-specific announcement identified. Christmas Deribit expiry reported 9.8bn, primary size/time not verified. NY Fed calendar 13:30 Philly nonmanufacturing, 15:00 consumer confidence and Richmond manufacturing; strong surprise may lift USD/yields, weak may ease rates or hurt risk appetite; consensus unavailable. Dec23 13:30 GDP/PCE/durable goods beyond 24h, BEA confirmed today. BLS CPI and December calendar confirm no CPI next 24h, next Jan13 13:30 GMT; no hard lock. No verified current aggregate liquidations, basis, real yields, stablecoin depeg, government transfers or new security incident; not assertion of absence. BTC 24/7, holiday liquidity risk. ARC M5 neutral: require M15/H1 regime and closed rejection/retest, wait multiple closes after squeeze, avoid wide spreads; sustained H1 loss of 45000 and failed retest with selling pressure bearish; sustained reclaim 45917 with spot demand and improving macro/flows bullish. No MT4 access. Not a financial advisor. Public raw retrieval unavailable from research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1797947948|1798005548|BEARISH|MEDIUM|CPI_VERIFIED|1798034348|1797951600,WATCH,HIGH: US consumer confidence;1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
+  "summary": "2026-12-22T13:59:08.000Z REVISED from NEUTRAL to BEARISH MEDIUM. Binance BTCUSDT spot 13:58:49 GMT 45118.43, -0.008% rolling 24h, volume 24066.257 BTC, range 44468-45917.13. Coinbase BTCUSD 45123.10 retrieved this run without venue timestamp, corroborates region not synchronized. Completed M15 13:44:59 45194.64 vs 13:29:59 45243.05 (-0.11%), 12:44:59 45326.26 (-0.29%), 09:44:59 45408.47 (-0.47%); ticker down 1.06% from prior 10:56 snapshot 45601.88. Multiple lower closes since morning recovery, current incomplete bar selling on 330 BTC volume not treated as closed. OI 13:00 114321.939 BTC vs 11:00 115401.266, consistent with deleveraging not proof of long liquidation; funding 08:00 +0.003265%. Reuters Dec22 updated snapshot DXY 106.1, 10y 5.0216%, 2y 4.8606%, Nasdaq100 futures -1.4%, STOXX600 +0.4%, BTC +1.3% at 45459.2 and ETH -0.5%; snapshot not synchronized. US chip export restrictions and Chinese retaliation risk, yields higher than previous briefing. Farside Dec21 -216.6m confirmed, IBIT -102m FBTC -100.8m, corroborated by SoSoValue reporting -216.71m; Dec22 blank before US session 14:30-21:00, not zero flow. Prior week -902.4m historical. CoinDesk Dec22 05:21 GMT reports Christmas options expiry around 9.9bn, size differs across reports and primary confirmation unavailable; holiday liquidity risk. Wintermute Dec21 core PPI +0.4% vs +0.2% expected historical, not new. Alpha Bank Dec18 survey consumer confidence 101.5 vs 103.3 prior, Richmond 4 vs 3; Dec23 core PCE YoY 3.3% vs 3.3%, GDP annualized 4.3% vs 4.3%; survey not official actual. NY Fed confirms Philly nonmanufacturing 13:30 today, actual not verified; consumer confidence and Richmond 15:00 today; BEA confirms GDP/PCE tomorrow 13:30, durable goods also NY Fed calendar. Hot inflation or stronger demand lifting yields bearish, softer inflation with stable risk appetite supportive; weak growth may instead hurt risk. BLS December schedule confirms no CPI next 24h, no hard lock. Fed SEC CFTC pages checked no new material BTC-specific release identified. Current aggregate liquidations, real yields, Fed odds, basis, on-chain transfers, stablecoin depeg and security incidents not independently verified; no assertion of absence. Counterevidence: BTC remains above 24h low and Reuters earlier positive snapshot despite tech weakness; declining OI may reduce leverage risk. Sustained recovery above 45612 with spot demand and easing yields invalidates immediate bearish tilt toward neutral; reclaim 45917 with H1 confirmation and supportive flows favors bullish; sustained loss of 45000 and failed retest reinforces bearish. ARC M5 prefer confirmed trend-aligned rejection/retest with M15/H1 agreement, avoid lower-zone countertrend buys during selloff, wait multiple closes around releases or squeezes, avoid wide spreads. BTC 24/7, macro and ETF venues weekday hours. No chart access. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -68,16 +68,6 @@
       "published_utc": null
     },
     {
-      "title": "HIGH: US consumer confidence",
-      "url": "https://www.conference-board.org/topics/consumer-confidence/",
-      "published_utc": null
-    },
-    {
-      "title": "Cointelegraph ETF corroboration Dec21",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-      "published_utc": null
-    },
-    {
       "title": "Reuters Dec22",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
       "published_utc": null
@@ -88,33 +78,18 @@
       "published_utc": null
     },
     {
-      "title": "Strategy Dec21 8-K",
-      "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltfb84e68484b25c96/6b28bb59fd6e8ea177296f02/form-8-k_12-21-2026.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "Christmas expiry report",
-      "url": "https://www.tradingview.com/news/invezz%3Af2abd1d60094b%3A0-why-is-bitcoin-facing-a-9-8-billion-test-on-christmas-day/",
-      "published_utc": null
-    },
-    {
-      "title": "MarketWatch Monday BTC snapshot",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bitcoin-falls-below-45-000-heading-for-its-first-ever-back-to-back-annual-loss-8t0Uwd1Qnh41eBiwRwjl",
-      "published_utc": null
-    },
-    {
-      "title": "Cointelegraph ETF cross-check Dec22",
-      "url": "https://www.tradingview.com/news/cointelegraph:dca92e29d094b:0-ether-etfs-notch-3-day-inflow-streak-as-bitcoin-outflows-resume/",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric Dec22 04:23 UTC observation",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
       "title": "Stocktwits Dec22 ETF and network report",
       "url": "https://www.tradingview.com/news/stocktwits%3A327ec0ba2094b%3A0-bitcoin-faces-holiday-liquidity-squeeze-as-network-fees-sink-to-2020-lows-etf-outflows-top-900m/",
+      "published_utc": null
+    },
+    {
+      "title": "CoinDesk Dec22 05:21 GMT",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "published_utc": "2026-12-22T05:21:00Z"
+    },
+    {
+      "title": "Alpha Bank survey Dec18",
+      "url": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Agores/Global-Markets-Mineswipper/2026/december/GMW_21-25_12_2026.pdf",
       "published_utc": null
     }
   ],
@@ -122,7 +97,12 @@
     {
       "title": "HIGH: US consumer confidence",
       "time_utc": "2026-12-22T15:00:00Z",
-      "source": "https://www.conference-board.org/topics/consumer-confidence/"
+      "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
+    },
+    {
+      "title": "HIGH: US GDP and PCE inflation",
+      "time_utc": "2026-12-23T13:30:00Z",
+      "source": "https://www.bea.gov/news/schedule"
     }
   ]
 }
