@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797966201|1798023801|BEARISH|LOW|CPI_VERIFIED|1798052601|1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
-  "summary": "2026-12-22 19:03:21 GMT REVALIDATED BEARISH, confidence LOW (recovery counterevidence). Binance BTCUSDT spot 19:03:14.013 GMT 45264.10, +1.069% rolling 24h, volume 22946.2137 BTC, range 44468–45917.13. Coinbase BTCUSD 45176.79 retrieved this run, venue timestamp unavailable; broadly corroborates price region, not synchronized. Completed M15 18:59:59 45313.47 vs 18:44:59 45298.93 (+0.03%), 17:59:59 45065.70 (+0.55%), 14:59:59 45483.15 (-0.37%). Three rising closes after 18:15, but still below 45666 prior swing; ticker +0.40% versus 18:01 baseline. OI 19:00 114053.878 BTC vs 18:00 114306.008; recovery alongside falling OI consistent with position reduction, not proof of short covering. Funding unchanged at +0.008303% settled 16:00. Underlying bearish tilt retained with lower confidence, not a fresh sell signal. Reuters Dec22 updated reporting Nasdaq -1.6%, S&P -0.8%, chip index -5.5%, oil Brent 92.87, dollar and yields easing; observation times unspecified, equity deterioration versus previous report while BTC recovered is counterevidence. Reuters 15:19 GMT publication reports consensus headline PCE 3.7% annual and core 3.4%, superseding older survey; futures price two hikes next year with possibility of third. Earlier Barrons report 2y 4.858%, 10y 5.017%, January hike odds 85%, not current synchronized readings. Farside Dec21 -216.6m, independently corroborated by CoinMarketCap citing SoSoValue -216.7m; Dec22 still blank, not zero final. CoinMarketCap reports Strategy 1500 BTC purchase Dec14–20, filing not independently inspected; supportive counterevidence, not new intraday execution. CoinDesk 05:21 GMT reports $9.9bn Christmas options expiry, not independently verified primary; outside horizon. Bitcoin.com 17:02 GMT reports $268m aggregate crypto liquidations, $172m longs, not BTC-only and observation time unspecified. SEC/CFTC pages inspected; CFTC Dec22 California event-contract litigation not direct BTC catalyst. BLS monthly and CPI schedules confirm no CPI within next 24h; next Jan13 13:30 GMT. BEA Dec22 confirms Dec23 13:30 GDP/PCE; NY Fed tentative calendar also durable goods 13:30 and new home sales 15:00, claims Dec24 13:30 per NY Fed but conflicting earlier secondary report. Hot PCE with rising yields bearish; cooler PCE and stabilizing equities supportive. Earlier consumer confidence 92.2 vs 102 consensus and revised 102.4 prior per previous briefing, not newly released; immediate causal reaction not established. No new timed Fed speech or BTC-specific regulatory event established. Real yields, current DXY, synchronized macro prices, BTC-specific liquidations, basis, primary options data, government transfers, network and security incidents not independently verified; no claim of absence. Bias invalidation: sustained H1 reclaim 45666 with spot participation and improving macro neutralizes; sustained demand above 45917 supports bullish revision; break/retest below 44952 strengthens bearish case. ARC M5 closed rejection/retest only with M15/H1 agreement; avoid fading impulsive recovery, wait multiple closes around PCE or squeeze, avoid wide spreads/holiday thin liquidity. BTC 24/7; US ETF regular session 14:30–21:00 GMT weekdays, flows lag. Not a financial advisor; no MT4 chart access. Public raw inaccessible to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1797980340|1798037940|BULLISH|MEDIUM|CPI_VERIFIED|1798066740|1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
+  "summary": "2026-12-22 22:59 GMT REVISED BEARISH to BULLISH MEDIUM effective intraday, underlying macro still restrictive. Binance BTCUSDT spot 22:58:03 48760.23 +8.025% rolling 24h, volume 31102.99668 BTC, range 44640.09–49588. Coinbase BTCUSD 48373.74 retrieved this run without venue timestamp; independent Bitcoin Magazine Coinbase observation 48336.82 at 22:05 GMT and Reuters 47580.80 earlier corroborate rally, not synchronized. Completed M15 22:44:59 48415.92 vs 22:29:59 48638.85 (-0.46%), 21:44:59 47743.90 (+1.41%), 18:44:59 45298.93 (+6.88%); ticker +7.72% vs prior 19:03 baseline. Multiple rising closes and spot volume acceleration (1710 BTC in one M15 vs 144 pre-breakout) invalidate prior bearish thresholds despite pullback from 49588. OI 115336.944 BTC at 22:57:57 vs 114053.878 at 19:00, settled funding +0.008303% at 16:00. Rising OI and reported short liquidations suggest mixed new leverage and covering, not proof of composition; latest BTC-specific liquidation totals unavailable. CoinDesk published 22:04 updated 22:08 reports Anthropic Claude research notes on proposed Bitcoin transaction-output upgrade; primary repository inspected, proposal not deployed or proof of quantum safety. Reuters independently confirms 6% rally; timing association not definitive causation. Zcash also rallied over 20% per CoinDesk. Reuters reports S&P/Nasdaq lower on chip export curbs; BTC rally despite equities weakness is material divergence. Reuters dollar report: softer dollar against euro, PCE consensus headline 3.7% annual/core 3.4%, two Fed hikes priced next year with possible third; earlier yield above 5% not synchronized, current DXY/real yields unavailable. Farside Dec21 -216.6m confirmed; Dec22 all entries blank, displayed zero not final. Prior weekly -902.4m and Strategy reported 1500 BTC purchase remain background not fresh. Earlier consumer confidence 92.2 vs 102 consensus per prior briefing, no verified immediate reaction. SEC/CFTC pages checked, no newly established timed BTC-specific event; no verified current government transfers, miner changes, stablecoin depeg, exchange outage, basis or security incident data. BLS CPI and December calendars checked: no CPI next 24h, next Jan13 13:30 GMT. BEA confirms Dec23 13:30 GDP and PCE; NY Fed tentative durable goods same time and new home sales 15:00, forecasts not verified. Hot PCE/rising yields threatens rally; cooler PCE supportive if demand persists. Christmas Deribit expiry reported Dec25 08:00 GMT roughly $9.9bn, outside horizon, primary not verified. BTC 24/7, US cash ETFs closed until 14:30 GMT Wednesday, flows lag; holiday liquidity elevated risk. Invalidation: sustained H1 loss of 47700–48000 with weak spot participation neutralizes bullish tilt; sustained break below 46600 with failed retest and renewed selling supports bearish revision. Sustained reclaim 49588 with spot volume supports continuation. ARC M5 prefer confirmed trend-aligned retest with M15/H1 agreement; do not chase squeeze or fade upper zone solely on location; wait multiple closed candles and normal spreads around PCE. No live MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -125,6 +125,36 @@
     {
       "title": "Barrons yields",
       "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A",
+      "published_utc": null
+    },
+    {
+      "title": "Anthropic primary research notes",
+      "url": "https://github.com/anthropics/crypto-notes/",
+      "published_utc": null
+    },
+    {
+      "title": "CoinDesk late rally",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "published_utc": "2026-12-22T22:04:00Z"
+    },
+    {
+      "title": "Reuters BTC rally",
+      "url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
+      "published_utc": null
+    },
+    {
+      "title": "Bitcoin Magazine Coinbase observation",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters equities close",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar and PCE",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/",
       "published_utc": null
     }
   ],
