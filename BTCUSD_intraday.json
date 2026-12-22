@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797904995|1797962595|BEARISH|LOW|CPI_VERIFIED|1797991395|1797922800,WATCH,HIGH: UK GDP;1797951600,WATCH,HIGH: US consumer confidence|ELEVATED",
-  "summary": "2026-12-22 02:03:15 GMT REVALIDATED BEARISH LOW. Fresh Binance BTCUSDT ticker 02:03:10 GMT 45118.16, -2.070% rolling 24h, 20857.32106 BTC spot volume, low 44468. Completed M15 01:59:59 45085.88 vs 01:44:59 44844.78 (+0.54%), 00:59:59 45025.52 (+0.13%), 21:59:59 44924.29 (+0.36%), midnight 45047.52 (+0.09%); virtually unchanged from prior 23:02 ticker 45074.07. Repeated failed holds above 45000 but latest rebound on 263 BTC volume; no sustained reversal. Coinbase BTCUSD 44797.30 retrieved this run without venue timestamp, discrepancy 0.71%, not exact corroboration; Reuters Dec22 reports BTC 45031, observation time unspecified, corroborates broad region. Funding midnight flipped to -0.000905% from +0.004443% at 16:00; OI 02:00 116785.884 BTC vs 01:00 116977.116 and 23:00 116726.849. Short squeeze risk, not proof of short covering. Material new Farside Dec21 partial net outflow $91.1m, Fidelity -100.8m, IBIT and two other funds still missing; not final. Prior weekly -902.4m independently corroborated by Cointelegraph Dec21. Reuters Dec22 Asian risk appetite weakened after US House approved chip export restrictions, Asia ex Japan -0.8%, Nasdaq futures -0.1%, DXY 106.15, 2y 4.8582%, 10y 5.0196%; exact observation times unspecified. Dollar easing is counterevidence, rising yields and renewed tech weakness support bearish tilt. Wintermute Dec21 reports core PPI +0.4% vs +0.2% expected and January hike odds near 85%, historical not live. Bloomberg Dec21 US session BTC low region 44630 despite tech rebound. No verified fresh liquidation total, real yields, government transfers, security breach, stablecoin depeg, hash rate or on-chain flow; do not infer absence. SEC Dec21 fraud release not BTC-specific; no new BTC-specific CFTC action verified. BLS CPI and December calendar rechecked: next CPI Jan13 13:30 GMT, no hard lock in next 24h. ONS UK GDP 07:00; NY Fed calendar Philly nonmanufacturing 13:30, US confidence and Richmond manufacturing 15:00; forecasts not freshly verified. Strong US surprise may lift yields, weak surprise may ease rates or raise growth fears. BEA Dec23 13:30 GDP and PCE outside horizon; Christmas options expiry reported by QCP via crypto.news Dec21 11:04 UTC, 08:00 GMT Dec25, notional estimates vary and primary confirmation incomplete. BTC trades 24/7; US ETF regular session 14:30–21:00 GMT, flows reported later; holiday thin liquidity. Bias remains low confidence: sustained H1 reclaim 45480 with spot demand and improving flows/yields invalidates bearish tilt; break below 44468 with volume reinforces. ARC M5 wait for closed rejection/retest aligned M15/H1, avoid chasing shorts into rebound or countertrend buys in confirmed downtrend; multiple closed candles after leverage spikes, avoid wide spreads. No live MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1797908438|1797966038|NEUTRAL|LOW|CPI_VERIFIED|1797994838|1797922800,WATCH,HIGH: UK GDP;1797951600,WATCH,HIGH: US consumer confidence|ELEVATED",
+  "summary": "2026-12-22 03:00:38 GMT REVISED NEUTRAL LOW effective intraday; fundamental tilt bearish. Binance BTCUSDT ticker 03:00:32 GMT 45465.49, -0.301% rolling 24h, volume 21016.2665 BTC, low 44468. Completed M15 02:59:59 45475.12 vs 02:44:59 45554.90 (-0.18%), 01:59:59 45085.88 (+0.86%), 22:59:59 45009.99 (+1.03%), midnight 45047.52 (+0.95%); +0.77% vs prior ticker 45118.16. Two consecutive strong advancing candles on 384 and 498 BTC volume followed by modest pullback on 283 BTC; H1 close near prior invalidation threshold 45480 and intrahour high 45611.57. Sustained repricing materially offsets bearish news, not sufficient for bullish reversal. Coinbase BTCUSD 45518.39 retrieved this run, venue timestamp absent, broad corroboration within 0.12%. Funding midnight -0.000905% unchanged from prior; OI latest available 02:00 116785.884 BTC vs 01:00 116977.116; no fresh 03:00 OI yet, no verified liquidation attribution. Farside Dec21 partial outflow worsened to $114.6m from $91.1m, Fidelity -100.8m, Ark -23.5m, IBIT and Valkyrie missing; not final. Prior weekly -902.4m corroborated by Cointelegraph Dec21. Reuters Dec22 Asian tech weakness following House chip export restrictions, Asia ex Japan -0.8%, Nasdaq futures -0.1%, DXY 106.15, 2y 4.8582%, 10y 5.0196%; observation times unspecified, same report as previous not new. Bloomberg Dec21 US session BTC fell despite tech rebound; CoinShares Dec18 attributes weakness to liquidity rather than immediate network threat, analyst view. Coinbase institutional Dec17 reported miner and long-term holder selling, historical not current. No fresh verified real yields, liquidation totals, basis, options IV, stablecoin depeg, government transfers, exchange incident or hash rate; absence not established. SEC/CFTC press lists rechecked; no new BTC-specific action verified. BLS CPI and December calendar confirm no CPI in next 24h, next Jan13 13:30 GMT. ONS UK GDP 07:00; NY Fed calendar Philly nonmanufacturing 13:30, confidence and Richmond manufacturing 15:00; consensus not verified. Fed money stock 18:00 lower priority. BEA GDP and PCE Dec23 13:30 outside horizon. Strong US surprise could lift yields; weak data could ease rates or raise growth concerns. US ETF regular hours 14:30-21:00 GMT, later reporting; BTC 24/7, holiday thin liquidity and reported Christmas options expiry (primary timing not reverified). ARC M5: no directional preference until closed M15/H1 confirmation; bullish if sustained H1 hold above 45612 with spot demand and easing yields/flows; bearish if failure below 45000 and renewed selling, especially 44468 break. Avoid chasing squeeze, wait multiple closed candles and retest, avoid wide spreads; no live MT4 access. Not a financial advisor. Public raw inaccessible to research tool, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot",
@@ -88,19 +88,19 @@
       "published_utc": null
     },
     {
-      "title": "Wintermute Dec21",
-      "url": "https://www.wintermute.com/insights/market-color/market-update/market-update-21-december-2026",
-      "published_utc": null
-    },
-    {
       "title": "Bloomberg Dec21",
       "url": "https://theedgemalaysia.com/node/830623",
       "published_utc": null
     },
     {
-      "title": "QCP expiry reporting",
-      "url": "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/",
-      "published_utc": "2026-12-21T11:04:00Z"
+      "title": "CoinShares liquidity analysis Dec18",
+      "url": "https://coinshares.com/insights/research-data/market-update-18-12-2026/",
+      "published_utc": null
+    },
+    {
+      "title": "Coinbase institutional Dec17",
+      "url": "https://www.coinbase.com/institutional/research-insights/research/weekly-market-commentary/weekly-2026-12-17",
+      "published_utc": null
     }
   ],
   "events": [
