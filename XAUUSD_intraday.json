@@ -1,26 +1,21 @@
 {
-  "wire": "TMI2D|XAUUSD|1797868934|1797926534|BEARISH|MEDIUM|CPI_VERIFIED|1797955334|1797951600,WATCH,HIGH: US consumer confidence|ELEVATED",
-  "summary": "21 Dec 2026 16:02 GMT REVALIDATED direction unchanged; expired baseline recovered on fresh evidence. BEARISH MEDIUM ELEVATED. Reuters spot 3622.15 at 14:16 GMT down 1%, February futures 3639.30 down 1.1%; independent FXEmpire spot 3625.39 at 14:30 down 0.89%. Earlier Reuters 3673.54 at 01:54 and 3655.64 at 04:06: sustained session reversal, not single candle. Exact 15m/1h/4h returns unavailable; no live quote asserted. Dow Jones 09:30 publication 2y 4.814%, 10y 4.986%; Reuters later 10y above 5%, global wrap 5.02%, dollar easing and equities rising. Nominal yield pressure dominates despite softer USD; current real yields not verified, no inferred real yield change. Reuters reports CME January hike pricing 85%, March 60%, direct CME not independently verified. Friday Williams tightening comments remain relevant, not new speech. Fed raised to 4-4.25% Dec 9 per Reuters. Oil rises on Saudi energy and tanker disruptions per Reuters global wrap; haven support competes with inflation and tighter policy; observed gold decline suggests latter dominant, not proof of causation. US chip export-control vote timing unconfirmed. China LPR unchanged 3%/3.5% at scheduled 01:00 GMT, all 26 Reuters respondents expected unchanged; no isolated gold reaction verified. NY Fed labor survey scheduled 16:00 today, actual not yet verified. No major remaining high-impact release identified today. Tomorrow 13:30 Philadelphia Fed nonmanufacturing, 15:00 consumer confidence and Richmond manufacturing per NY Fed; consensus/prior not verified, stronger demand may lift yields and weigh on gold, weaker may reverse. Wednesday 13:30 PCE GDP durable goods beyond 24h; PCE consensus conflicting 3.3-3.4% annual core, not CPI lock. Official BLS monthly and CPI-specific calendars independently inspected: next CPI Jan 13 13:30 GMT, no CPI in horizon. Fed Board no scheduled major speech identified today/tomorrow. Historical WGC October buying and November ETF outflows are structural opposing forces, no fresh verified ETF/CFTC figures or banking shock. Holiday liquidity elevated. ARC M5 conditional trend-aligned upper-zone rejection or break/retest with closed candle and M15/H1 agreement; avoid automatic lower-zone countertrend buys or chasing selloff; wait for spread normalisation around releases. Sustained recovery with falling yields or material haven repricing invalidates bias. No chart access. Not a financial advisor. Public raw URL unavailable to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|XAUUSD|1797900965|1797958565|BEARISH|MEDIUM|CPI_VERIFIED|1797987365|1797951600,WATCH,HIGH: US consumer confidence|ELEVATED",
+  "summary": "2026-12-22T00:56:05.000Z GMT REVALIDATED unchanged. BEARISH MEDIUM ELEVATED. Fresh Bloomberg report published 00:30 GMT: spot 3621.07 at 23:45 GMT Dec 21, flat in early Asia after Monday loss; Bloomberg dollar spot index steady after prior 0.3% decline (not DXY). Reuters Monday 19:10 GMT spot 3619.62 down 1%, session low 3612.89, February futures settlement 3635.90 down 1.1%. Compared with prior baseline 3622.15 at 14:16, gold remains depressed; no sustained bullish reversal, not a fresh selloff in Asia. Exact 15m/1h/4h returns unavailable. Reuters global wrap 10y 5.02%, DXY 106.2 down 0.22%, equities up; separate Reuters FX 106.18 down 0.24%. Yonhap 13:41 GMT Monday 2y 4.839% and 10y 5.009%, both higher than Friday. No current real yield numbers: Treasury table did not expose values. Nominal yield pressure despite softer USD supports bearish tilt, not proof of real yield change. Reuters reports CME 85% January hike and 60% March hike, not direct CME verification. Friday Williams hawkish remarks remain relevant, not new speech. Oil supply disruptions in Middle East and four-session Brent rally raise inflation risk; competing haven demand has not overcome yield pressure in observed session. Equity gains reduce haven demand. StoneX late Monday analysis reports rising speculative net longs and easing options downside protection, a meaningful counterweight but not yet confirmed price reversal; primary CFTC figures not independently verified. Historical WGC October buying and November ETF outflows not fresh flows. No verified new banking shock. Monday NY Fed survey Reuters headline indicates record reservation wage; no verified consensus or isolated market reaction. No US high-impact release yet Tuesday. NY Fed calendar Tuesday 13:30 GMT Philadelphia nonmanufacturing; 15:00 consumer confidence and Richmond manufacturing, consensus/prior not verified; stronger demand could lift yields and pressure gold, weaker could support it. Fed Board calendar no major speech today. Wednesday 13:30 GMT PCE GDP durable goods outside 24h; Reuters core PCE forecast 0.2% monthly and 3.4% annual vs Dow Jones 3.3% annual forecast, conflicting consensus. PCE not CPI lock. BLS monthly and CPI calendars inspected independently: no CPI in next 24h, next Jan 13 13:30 GMT. Unscheduled headlines have no confirmed time. Holiday thin liquidity and slippage elevated. ARC M5 conditional upper-zone rejection or break/retest closed candle only with M15/H1 trend agreement; avoid chasing lows or automatic countertrend buys, stand aside if spreads widen or trend conflicts. Sustained gold recovery alongside falling yields or strong haven repricing invalidates bearish tilt; watch consumer confidence and oil. No live chart access. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed outage.",
   "sources": [
     {
-      "title": "Reuters US session spot observation 14:16 GMT",
+      "title": "Reuters US session spot observation 21 Dec 19:10 GMT",
       "url": "https://www.reuters.com/world/india/gold-rises-softer-dollar-ahead-key-us-inflation-data-2026-12-21/",
       "published_utc": null
     },
     {
-      "title": "FXEmpire updated 14:20 GMT quote 14:30",
-      "url": "https://www.fxempire.com/forecasts/article/gold-news-gold-slips-despite-softer-dollar-as-fed-rate-hike-bets-hold-firm-1653961",
-      "published_utc": 1797862800
+      "title": "Bloomberg via Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
+      "published_utc": 1797899400
     },
     {
-      "title": "Reuters Asian session",
-      "url": "https://uk.marketscreener.com/news/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data-ce7850d2de8ff72d",
-      "published_utc": 1797819480
-    },
-    {
-      "title": "Dow Jones European yields",
-      "url": "https://www.marketscreener.com/news/u-s-treasury-european-bond-yields-little-changed-ahead-of-year-end-key-data-update-ce7850d2d08ff622",
-      "published_utc": 1797845400
+      "title": "StoneX positioning analysis 21 Dec 23:01 displayed",
+      "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-bears-may-be-running-out-of-road-ahead-of-us-pce-2026-12-21/",
+      "published_utc": null
     },
     {
       "title": "Reuters global markets",
@@ -28,8 +23,23 @@
       "published_utc": null
     },
     {
-      "title": "Reuters China LPR",
-      "url": "https://www.reuters.com/markets/asia/china-holds-lending-benchmarks-december-19th-successive-month-2026-12-21/",
+      "title": "Reuters FX",
+      "url": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/",
+      "published_utc": null
+    },
+    {
+      "title": "Yonhap nominal yields",
+      "url": "https://en.infomaxai.com/news/articleView.html?idxno=154091",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters NY Fed labor survey",
+      "url": "https://www.reuters.com/markets/wealth/ny-fed-survey-finds-wage-needed-accept-new-job-record-high-2026-12-21/",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury real yields table unavailable",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
       "published_utc": null
     },
     {
