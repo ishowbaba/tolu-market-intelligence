@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1797947948|1798005548|BEARISH|MEDIUM|CPI_VERIFIED|1798034348|1797951600,WATCH,HIGH: US consumer confidence;1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
-  "summary": "2026-12-22T13:59:08.000Z REVISED from NEUTRAL to BEARISH MEDIUM. Binance BTCUSDT spot 13:58:49 GMT 45118.43, -0.008% rolling 24h, volume 24066.257 BTC, range 44468-45917.13. Coinbase BTCUSD 45123.10 retrieved this run without venue timestamp, corroborates region not synchronized. Completed M15 13:44:59 45194.64 vs 13:29:59 45243.05 (-0.11%), 12:44:59 45326.26 (-0.29%), 09:44:59 45408.47 (-0.47%); ticker down 1.06% from prior 10:56 snapshot 45601.88. Multiple lower closes since morning recovery, current incomplete bar selling on 330 BTC volume not treated as closed. OI 13:00 114321.939 BTC vs 11:00 115401.266, consistent with deleveraging not proof of long liquidation; funding 08:00 +0.003265%. Reuters Dec22 updated snapshot DXY 106.1, 10y 5.0216%, 2y 4.8606%, Nasdaq100 futures -1.4%, STOXX600 +0.4%, BTC +1.3% at 45459.2 and ETH -0.5%; snapshot not synchronized. US chip export restrictions and Chinese retaliation risk, yields higher than previous briefing. Farside Dec21 -216.6m confirmed, IBIT -102m FBTC -100.8m, corroborated by SoSoValue reporting -216.71m; Dec22 blank before US session 14:30-21:00, not zero flow. Prior week -902.4m historical. CoinDesk Dec22 05:21 GMT reports Christmas options expiry around 9.9bn, size differs across reports and primary confirmation unavailable; holiday liquidity risk. Wintermute Dec21 core PPI +0.4% vs +0.2% expected historical, not new. Alpha Bank Dec18 survey consumer confidence 101.5 vs 103.3 prior, Richmond 4 vs 3; Dec23 core PCE YoY 3.3% vs 3.3%, GDP annualized 4.3% vs 4.3%; survey not official actual. NY Fed confirms Philly nonmanufacturing 13:30 today, actual not verified; consumer confidence and Richmond 15:00 today; BEA confirms GDP/PCE tomorrow 13:30, durable goods also NY Fed calendar. Hot inflation or stronger demand lifting yields bearish, softer inflation with stable risk appetite supportive; weak growth may instead hurt risk. BLS December schedule confirms no CPI next 24h, no hard lock. Fed SEC CFTC pages checked no new material BTC-specific release identified. Current aggregate liquidations, real yields, Fed odds, basis, on-chain transfers, stablecoin depeg and security incidents not independently verified; no assertion of absence. Counterevidence: BTC remains above 24h low and Reuters earlier positive snapshot despite tech weakness; declining OI may reduce leverage risk. Sustained recovery above 45612 with spot demand and easing yields invalidates immediate bearish tilt toward neutral; reclaim 45917 with H1 confirmation and supportive flows favors bullish; sustained loss of 45000 and failed retest reinforces bearish. ARC M5 prefer confirmed trend-aligned rejection/retest with M15/H1 agreement, avoid lower-zone countertrend buys during selloff, wait multiple closes around releases or squeezes, avoid wide spreads. BTC 24/7, macro and ETF venues weekday hours. No chart access. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1797955011|1798012611|NEUTRAL|MEDIUM|CPI_VERIFIED|1798041411|1798032600,WATCH,HIGH: US GDP and PCE inflation|ELEVATED",
+  "summary": "2026-12-22T15:56:51.000Z REVISED BEARISH to NEUTRAL MEDIUM: fundamental headwinds remain but sustained intraday recovery contradicts earlier bearish momentum. Binance BTCUSDT spot 2026-12-22T15:56:28.004Z 45512.49 +0.763% 24h, volume 22282.69 BTC, range 44468-45917.13; Coinbase BTCUSD 45524.29 retrieved this run without venue timestamp, corroborates price region. Completed M15 15:44:59 45593.24 vs 15:29:59 45436.18 (+0.35%), 14:44:59 45370.81 (+0.49%), 11:44:59 45397.12 (+0.43%); ticker +0.87% vs prior 45118.43 at 13:58:49. Current unfinished candle excluded from close analysis. OI 15:00 114053.059 BTC vs 13:00 114321.939, recovery with falling OI compatible with short covering but not proof; settled funding 08:00 +0.003265%. Reuters Dec22 consumer confidence 92.2 vs 102.0 consensus and revised 102.4 prior (original 103.3), released 15:00 GMT per Conference Board schedule; BTC 14:59 close 45486.19, 15:14 close 45483.15, 15:44 close 45593.24: no immediate directional reaction, later recovery not proven caused by release. Weak demand may ease rate pressure or worsen risk appetite. Reuters early US trading Nasdaq -1.06%, SP500 -0.53%, Dow -0.04%, STOXX600 +0.48%, 10y 5.0216%, 2y 4.8606%, Brent 92.87 +2.49%, WTI 83.88 +2.71%; exact observation time not supplied, not synchronized. Chip export controls and reported Middle East energy disruption remain inflation and risk headwinds. Farside Dec21 -216.6m, IBIT -102m FBTC -100.8m; Dec22 all blank, displayed zero is not final flow. CoinDesk Dec22 05:21 GMT reports Christmas options expiry roughly 9.9bn notional, primary confirmation unavailable, outside next 24h. BLS CPI schedule Dec10 last and Jan13 2027 13:30 GMT next; no CPI lock in next 24h. BEA updated Dec22 confirms Dec23 13:30 GDP and PCE, NY Fed also durable goods same time and new home sales 15:00; GDP consensus 4.3% prior 4.3%, core PCE monthly 0.2% vs 0.3%, annual 3.3% vs 3.3%, durable goods -0.5% vs +0.2% (US Bank Dec18 survey). Hot PCE with higher yields bearish, cooler PCE with stable equities supportive; weak GDP can hurt risk. Richmond and Philly actuals not verified. Current DXY, real yields, Fed odds, liquidation totals, basis, on-chain transfers, stablecoin and security developments not independently verified; no assertion of absence. Fed SEC CFTC calendars/pages retrieved; no confirmed new timed BTC-specific catalyst established. Bullish shift requires sustained H1 reclaim of 45917 with spot demand and improving macro/flows; bearish shift if recovery fails and sustained break/retest below 45000, particularly with higher yields or ETF selling. ARC M5 wait for closed rejection/retest and M15/H1 agreement, avoid fading strong momentum, multiple closes around releases and leverage squeezes, avoid wide spreads and thin holiday liquidity. BTC 24/7; US ETFs regular 14:30-21:00 GMT weekdays, today's flows pending. Not a financial advisor; no MT4 chart access. Public raw endpoint inaccessible to research tool alone, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot",
@@ -73,16 +73,6 @@
       "published_utc": null
     },
     {
-      "title": "Wintermute market update Dec21",
-      "url": "https://www.wintermute.com/insights/market-color/market-update/market-update-21-december-2026",
-      "published_utc": null
-    },
-    {
-      "title": "Stocktwits Dec22 ETF and network report",
-      "url": "https://www.tradingview.com/news/stocktwits%3A327ec0ba2094b%3A0-bitcoin-faces-holiday-liquidity-squeeze-as-network-fees-sink-to-2020-lows-etf-outflows-top-900m/",
-      "published_utc": null
-    },
-    {
       "title": "CoinDesk Dec22 05:21 GMT",
       "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
       "published_utc": "2026-12-22T05:21:00Z"
@@ -91,14 +81,24 @@
       "title": "Alpha Bank survey Dec18",
       "url": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Agores/Global-Markets-Mineswipper/2026/december/GMW_21-25_12_2026.pdf",
       "published_utc": null
+    },
+    {
+      "title": "Reuters consumer confidence Dec22",
+      "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/",
+      "published_utc": null
+    },
+    {
+      "title": "Conference Board release schedule",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "published_utc": null
+    },
+    {
+      "title": "US Bank Dec18 forecasts",
+      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf",
+      "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: US consumer confidence",
-      "time_utc": "2026-12-22T15:00:00Z",
-      "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
-    },
     {
       "title": "HIGH: US GDP and PCE inflation",
       "time_utc": "2026-12-23T13:30:00Z",
