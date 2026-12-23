@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798016737|1798074337|NEUTRAL|MEDIUM|CPI_VERIFIED|1798103137|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
-  "summary": "2026-12-23T09:05:37.000Z REVALIDATED unchanged NEUTRAL/MEDIUM, bearish fundamental tilt versus positive rolling daily return and mixed session. Binance BTCUSDT 09:04:48 GMT 47339.63, +3.857% rolling 24h, volume 32809.3993 BTC, high 49588 low 44952.53. Coinbase BTCUSD 47201.62 retrieved this run, no venue timestamp; approximate corroboration only. Completed M15 08:59:59 close 47290.10 versus 08:44:59 47253.12 (+0.08%), 07:59:59 47437.90 (-0.31%), 04:59:59 47310.63 (-0.04%), midnight 48033.77 (-1.55%). Ticker down 0.06% versus prior 47366.82; morning recovery stalled but no sustained breakdown. Binance OI 115925.143 BTC at 09:04:41 versus prior 115777.104; settled 08:00 funding +0.01%, unchanged from midnight. New 08:33 GMT crypto.news report Coinbase CEO sees no immediate quantum threat and accelerates security upgrades; The Block 07:31 GMT reports US lawmakers pressing financial and crypto firms on quantum readiness. These are security planning developments not a deployed Bitcoin upgrade or confirmed exploit. Anthropic primary notes rechecked; Reuters Dec22 reported BTC +6% to 47580.80, Bloomberg reported above 49000 then retreat to 47200 early Asia; Bitcoin Magazine reported OKX short liquidations $22.3m during Tuesday rally versus $324855 longs; crypto.news 05:42 today reported CoinGlass $362m BTC shorts over 12h, secondary and not a current rolling figure. Timing consistent with squeeze, not proof of causation. Farside rechecked Dec22 -77.3m and Dec21 -216.6m, fully populated rows; SoSoValue reported -77.38m Dec22. No Dec23 ETF flows yet, regular session 14:30–21:00 GMT. Reuters Wednesday DXY 106.29 +0.2%, 10y near two-week high; WSJ reports 10y 5.016% and January hike odds 85%, observation time not specified; Tuesday CNBC 21:02 GMT 2y 4.848%, 10y 5.011%, not live. Reuters Tuesday consumer confidence actual 92.2, consensus not freshly verified, oil up about 3% on Middle East disruptions; US stocks weaker on chip restrictions while BTC rallied. Reuters PCE annual consensus headline 3.7%, core 3.4%; WSJ reports core 3.3% forecast, so consensus differs. Prior headline 3.8%, core 3.3%. GDP and durable goods forecasts not verified. Official BEA and NY Fed confirm today 13:30 GMT GDP/PCE/durable goods, 15:00 home sales and corporate bond distress lower priority. NY Fed Dec24 claims 13:30 outside next 24h; WSJ suggests claims today but official NY Fed calendar differs, timing not independently resolved; monitor release notices. BLS CPI and December schedules confirm no CPI through horizon, next Jan13 13:30 GMT; PCE advisory only. Fed calendar no major speaker identified; Dec24 federal office closure delays Fed statistical releases to Dec28. SEC/CFTC release lists checked; no direct fresh BTC rule confirmed; Gate reports CFTC perpetual futures initiative, primary confirmation unavailable. Christmas Deribit expiry reported near $10bn at 08:00 GMT Dec25, outside horizon; CME Dec24 settlement reported but primary timing not verified. No verified fresh miner/hashrate, on-chain ownership or flows, real yields, basis, depeg or security outage; no assertion of absence. BTC spot 24/7, holiday liquidity elevated. Hot PCE plus rising yields and sustained break below 46600/failed retest bearish; softer PCE plus sustained H1 reclaim 48000 with spot participation bullish; otherwise neutral. ARC M5 wait multiple closed candles after macro or squeeze, M15/H1 alignment and normal spreads; avoid countertrend fades during repricing, bias not entry, no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798020300|1798077900|NEUTRAL|MEDIUM|CPI_VERIFIED|1798106700|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
+  "summary": "23 Dec 2026 10:05 GMT REVALIDATED unchanged NEUTRAL/MEDIUM; bearish fundamental tilt, positive rolling daily return but weak session. Binance BTCUSDT ticker 10:04:41 GMT 47226.01 +3.963% rolling 24h, volume 32221.52566 BTC, high 49588 low 44952.53. Coinbase BTCUSD 47127.19 retrieved this run, no venue timestamp, approximate corroboration only. Completed M15 09:59:59 close 47169.53 versus 09:44:59 47191.96 (-0.05%), 08:59:59 47290.10 (-0.25%), 05:59:59 47061.56 (+0.23%), midnight 48033.77 (-1.80%). Ticker down 0.24% since prior 47339.63. OI 116315.656 BTC at 10:04:38 versus 115925.143 prior, funding +0.01% at 08:00 unchanged; rising leverage while price softens raises liquidation risk, not proof of long positioning. Reuters update published 09:20 GMT DXY 106.3 +0.2%, January hike odds 82.7%, headline PCE forecast 3.7% vs 3.8%, core 3.4% vs 3.3%; Alpha Bank survey core 3.3%, GDP 4.3% vs 4.3%, durable goods -0.5% vs +0.2%, forecast differences noted. Reuters Asian shares down on chip restrictions, Brent 93.36 amid energy infrastructure attacks; US Nasdaq/S&P futures mostly flat at 08:01 GMT per Investing. Tuesday Treasury yields near 5% 10y, not live; real yields unavailable. Tuesday consumer confidence 92.2 per Reuters, Alpha Bank earlier survey 101.5 vs 103.3 prior (survey not necessarily same consensus). BTC rallied despite equity weakness, Reuters Dec22 +6% to 47580.80, Anthropic quantum research notes rechecked, not a deployed upgrade; earlier reported short squeeze not a verified current liquidation total. Newly checked Paribu security incident Dec22: Cointelegraph and CoinInsider report hot wallet incident, deposits restored 02:17 GMT Dec23, withdrawals still suspended at report time, loss amount unknown; no verified systemic contagion. Farside rechecked Dec22 -77.3m and Dec21 -216.6m fully populated, no Dec23 flows before US session 14:30-21:00 GMT; reporting lag. BEA and NY Fed confirm 13:30 GMT GDP/PCE/durable goods, 15:00 home sales and bond distress index lower priority; Dec24 claims 13:30 outside 24h. BLS CPI and December calendar inspected, next CPI Jan13 13:30 GMT, no CPI through horizon, PCE advisory only. Fed SEC CFTC calendars/releases retrieved; no additional verified high-impact scheduled event identified. Christmas options expiry reported near $10bn Dec25 08:00 GMT outside horizon, primary timing not freshly verified. No verified fresh on-chain transfers, miner changes, real yields, basis, current liquidation totals, stablecoin depeg or institutional treasury trades; not assertion of absence. BTC spot 24/7, holiday liquidity risk elevated. Hot PCE plus rising yields and sustained break below 46600 with failed retest bearish; softer PCE plus sustained H1 reclaim 48000 with spot participation bullish; otherwise neutral. ARC M5 wait multiple closed candles after macro/squeeze, M15/H1 alignment and normal spreads, avoid countertrend fades during repricing; bias not entry, no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -153,14 +153,34 @@
       "published_utc": null
     },
     {
-      "title": "WSJ Treasury yields",
-      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
+      "title": "Reuters updated dollar report",
+      "url": "https://sa.marketscreener.com/news/dollar-holds-near-21-month-high-ahead-of-final-us-inflation-reading-of-the-year-ce7959dadd8dfe26",
+      "published_utc": "2026-12-23T09:20:00Z"
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
       "published_utc": null
     },
     {
-      "title": "CNBC syndicated yields",
-      "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjIvdXMtdHJlYXN1cnkteWllbGRzLWludmVzdG9ycy1rZXktaW5mbGF0aW9uLWdhdWdlLmh0bWwi%3A1xg7fu%3Ac9GgNfTlOcmQORgendvp3cxXhwlSyYeM2Ke5oKXARy4/",
-      "published_utc": "2026-12-22T21:02:00Z"
+      "title": "Paribu incident Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+      "published_utc": null
+    },
+    {
+      "title": "Paribu deposit reopening",
+      "url": "https://www.coininsider.org/news/paribu-hot-wallet-incident-withdrawals-deposits/",
+      "published_utc": null
+    },
+    {
+      "title": "Investing US futures",
+      "url": "https://www.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5102045",
+      "published_utc": null
+    },
+    {
+      "title": "Alpha Bank economic forecasts",
+      "url": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Agores/Global-Markets-Mineswipper/2026/december/GMW_21-25_12_2026.pdf#page=3",
+      "published_utc": null
     }
   ],
   "events": [
