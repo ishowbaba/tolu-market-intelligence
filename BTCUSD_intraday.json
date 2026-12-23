@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798026965|1798084565|NEUTRAL|MEDIUM|CPI_VERIFIED|1798113365|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
-  "summary": "23 Dec 2026 11:56 GMT REVALIDATED unchanged NEUTRAL/MEDIUM. Fresh Binance BTCUSDT ticker 47237.41 at 11:56:05 GMT, +4.103% rolling 24h, 31729.51112 BTC volume, high 49588 low 44952.53. Coinbase BTCUSD 47060.51 retrieved this run, venue timestamp absent and 0.37% lower; approximate corroboration only, not simultaneous. Completed M15 11:44:59 47196.50 vs 11:29:59 47164.63 (+0.07%), 10:44:59 47273.29 (-0.16%), 07:44:59 47437.30 (-0.51%), midnight prior verified 48033.77 (-1.74%). Ticker +0.06% versus previous run. OI 116649.056 BTC at 11:55:58, up from 116368.965; settled funding +0.01% at 08:00 unchanged. Positive rolling daily return but fading session momentum and rising leverage; no sustained directional breakout. Reuters Dec22 confirmed 6% rally; Anthropic primary research notes rechecked, not deployed quantum protection. Crypto.news 05:42 GMT reported $362m short liquidations over preceding 12h, not live total; varying windows explain potentially different reports. Farside rechecked Dec22 -77.3m and Dec21 -216.6m, no Dec23 final flows before US session 14:30-21:00. Reuters 09:20 GMT DXY 106.3 +0.2%, January hike odds 82.7%, PCE consensus headline 3.7% core 3.4% YoY; Reuters 10:51 GMT US futures steady ahead of inflation, AI concerns persist. Tuesday equities weaker and oil higher despite BTC rally, causation not established. Fresh 10:55 GMT Kriptofoni reports gradual Paribu withdrawal resumption and loss coverage, corroborating earlier partial restoration report, no verified systemic contagion. Coinbase quantum wallet precautions reported today, no verified cryptographic theft. Christmas options expiry reported near $10bn Deribit Dec25 08:00 GMT outside horizon, not cash settlement or directional forecast. BLS CPI schedule rechecked next Jan13 13:30 GMT, no CPI within 24h; BEA confirms GDP and PCE today 13:30 GMT; durable goods retained from verified NY Fed calendar. Reuters mentions claims today but official exact timing not independently confirmed this run; no invented event. Fed SEC CFTC pages rechecked, no additional confirmed high-impact event identified. Live yields, real yields, basis, current liquidation totals, government transfers, miner changes, stablecoin depegs and new treasury filings not verified; not assertion of absence. BTC trades 24/7, holiday liquidity risk elevated. Hot PCE with rising yields and sustained break below 46600 with failed retest bearish; softer PCE with sustained H1 reclaim 48000 and spot participation bullish; otherwise neutral. ARC M5 wait multiple closed candles after release or squeeze, M15/H1 alignment and normal spreads; avoid countertrend fades during repricing. Bias not entry; no MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798031065|1798088665|NEUTRAL|MEDIUM|CPI_VERIFIED|1798117465|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods;1798032600,WATCH,HIGH: US initial jobless claims|ELEVATED",
+  "summary": "23 Dec 2026 13:04 GMT REVALIDATED unchanged NEUTRAL/MEDIUM; underlying macro tilt bearish, effective intraday mixed. Binance BTCUSDT 47303.77 at 2026-12-23T13:04:33.005Z, +4.707% rolling 24h, 31302.82898 BTC spot volume, range 44952.53–49588. Coinbase BTCUSD 47237.83 retrieved this run without venue timestamp; Fortune independently observed USD 47189.33 at 12:00 GMT, +4.06% versus yesterday morning, published 12:15. Latest completed M15 12:59:59 47246.10 vs 12:44:59 47383.80 (-0.29%), 11:59:59 47233.43 (+0.03%), 08:59:59 47178.22 (+0.14%); versus midnight 48033.77 -1.64%; ticker +0.14% vs prior baseline. OI 116751.465 BTC at 2026-12-23T13:04:30.002Z vs 116649.056 prior; settled funding +0.01% 08:00 unchanged. No sustained breakout, positive rolling return contrasts with session losses and increasing leverage. WSJ today confirms partial retracement of Anthropic research rally; research not deployed security upgrade. Reuters Dec22 reported 6% rally; earlier reported $362m short liquidations over 12h remains historical not live. Farside Dec22 -77.3m and Dec21 -216.6m, Dec23 blank before US open, not zero final flows. Strategy Dec21 8-K confirms 1500 BTC bought Dec14–20 for $68.3m, supportive counterevidence not new purchase today. Reuters 12:21 GMT reiterates January hike odds 82.7%, PCE consensus headline 3.7% core 3.4% YoY; DXY earlier 106.3 +0.2%. CNBC syndicated 10:06 GMT nominal 2y 4.845%, 10y 5.017%, flat then, not live. Consumer confidence 92.2 vs 103.3 forecast and 102.4 prior per same report; no isolated BTC reaction established. Reuters global markets reports European shares higher, US futures steady, Brent down 2% on easing immediate Iran military concerns; AI/chip restrictions remain risk. BLS CPI calendar independently rechecked next Jan13 13:30 GMT; no CPI in next 24h. BEA GDP/PCE today 13:30 GMT; durable goods retained from NY Fed calendar; NEW verification DOL confirms holiday-shifted initial claims today 13:30 GMT, previous 181k and secondary consensus 190k. All simultaneous releases complicate attribution. PCE is WATCH not CPI hard lock. US regular ETF session 14:30–21:00; holiday liquidity elevated, BTC 24/7. Fed calendar shows federal offices closed Dec24; SEC/CFTC pages checked, no new scheduled material BTC event identified. Prior Paribu partial restoration and quantum readiness reports remain relevant but no fresh systemic contagion verified. Christmas options expiry reported near $10bn outside horizon, not directional forecast. Current real yields, basis, live liquidation totals, miner changes, government transfers and stablecoin depegs not independently verified; no assertion of absence. Hot PCE plus rising yields and sustained break below 46600 with failed retest bearish; softer PCE plus sustained H1 reclaim 48000 with spot participation bullish; otherwise neutral. M5 ARC wait multiple closed candles after release or squeeze, M15/H1 alignment and normal spreads; avoid countertrend fades during repricing. Bias not entry; no MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -206,6 +206,36 @@
       "title": "Paribu withdrawal update",
       "url": "https://www.kriptofoni.com/en/paribu-resumes-withdrawals-13-6-million-loss/",
       "published_utc": "2026-12-23T10:55:00Z"
+    },
+    {
+      "title": "Reuters updated dollar",
+      "url": "https://www.marketscreener.com/news/dollar-sits-near-21-month-high-before-last-us-inflation-data-of-the-year-ce7959dadc8ef222",
+      "published_utc": "2026-12-23T12:21:00Z"
+    },
+    {
+      "title": "Fortune BTC observation",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
+      "published_utc": "2026-12-23T12:15:00Z"
+    },
+    {
+      "title": "WSJ rally follow-up",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/bitcoin-steadies-after-anthropic-sparks-brief-rally-auv8K4O86O6PqZvPyEWK",
+      "published_utc": null
+    },
+    {
+      "title": "DOL claims schedule",
+      "url": "https://oui.doleta.gov/unemploy/claims_arch.asp/laws.asp",
+      "published_utc": null
+    },
+    {
+      "title": "Strategy 8-K",
+      "url": "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/bltfb84e68484b25c96/6b28bb59fd6e8ea177296f02/form-8-k_12-21-2026.pdf#page=2",
+      "published_utc": null
+    },
+    {
+      "title": "CNBC yields syndicated",
+      "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjMvdHJlYXN1cnkteWllbGRzLWJvbmRzLWZlZC5odG1sIg%3A1xgJxH%3ABPili_zqflHIV9c3wElp18smiLiQkj-iFeIsU2jxkWw/",
+      "published_utc": "2026-12-23T10:06:00Z"
     }
   ],
   "events": [
@@ -218,6 +248,11 @@
       "title": "HIGH: US durable goods",
       "time_utc": "2026-12-23T13:30:00Z",
       "source": "https://www.newyorkfed.org/research/calendars/i-dec26"
+    },
+    {
+      "title": "HIGH: US initial jobless claims",
+      "time_utc": "2026-12-23T13:30:00Z",
+      "source": "https://oui.doleta.gov/unemploy/claims_arch.asp/laws.asp"
     }
   ]
 }
