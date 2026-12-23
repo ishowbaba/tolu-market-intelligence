@@ -1,55 +1,50 @@
 {
-  "wire": "TMI2D|XAUUSD|1797962384|1798019984|BEARISH|MEDIUM|CPI_VERIFIED|1798048784|1798032600,WATCH,HIGH: US PCE inflation;1798032600,WATCH,HIGH: US GDP third estimate;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
-  "summary": "2026-12-22T17:59:44.000Z REVALIDATED unchanged BEARISH MEDIUM. Reuters spot at 16:48 GMT 3593.57 (-0.7% session), February futures 3610.20 (-0.7%); earlier spot low 3567.71, rebound 0.72% from low, +0.02% versus 14:15 and +0.11% versus prior baseline 10:34, but -0.84% versus 00:15. Exact 15m/1h/4h unavailable. Kitco independently corroborates morning weakness below 3600. Oil up over 3% on Gulf shipping disruption, corroborated by Guardian; inflation and rate expectations currently outweigh haven demand. Reuters 10y near two-week high; earlier Barrons 2y 4.858% and 10y 5.017% not live; current real yields unverified. Reuters DXY 106.06 down 0.07%, observation minute unknown; weaker dollar counterevidence. Reuters reports CME January hike 85% and March another hike roughly 62%, not direct CME verification; Dec 9 Fed hike to 4-4.25%. US confidence released 15:00 GMT, 92.2 versus Reuters consensus 102.0 and revised prior 102.4 (original 103.3), about three hours ago. Weak confidence normally supports gold via lower rate expectations, but latest gold remains down on day; isolated release reaction not verified. Richmond and Philly actuals and 20y auction result not verified. US chip export legislation weighs on tech equities, dollar may attract haven flows; no verified new systemic banking shock. UK GDP revised 0.7 to 0.6%, borrowing 8.7bn per Guardian; isolated gold reaction unknown. Historical WGC November ETF outflows and central-bank buying counterweight; StoneX positioning rebound risk, no verified new daily ETF/CFTC figures. BLS CPI-specific and monthly calendar checked; next CPI Jan 13 13:30 GMT, none next 24h. Fed Board no scheduled major speech identified today or tomorrow. BEA confirms Dec 23 13:30 GMT GDP and PCE; NY Fed confirms durable goods same time and new home sales 15:00 GMT. Prior survey GDP 4.3% unchanged, core PCE 0.2% monthly vs 0.3%, annual 3.3% unchanged; durable goods and home sales consensus unverified. Stronger inflation/growth may lift yields and weigh on gold, weaker may reverse; PCE advisory not CPI lock. Claims timing not confirmed; NY Fed lists Dec 24 13:30 GMT outside horizon. No further confirmed high-impact scheduled release tonight; geopolitical announcements unscheduled. Holiday liquidity elevated. ARC M5 conditional upper-zone rejection/retest with closed candle and M15/H1 bearish agreement; avoid chasing lows, countertrend reversals and release slippage; sustained recovery alongside falling yields/USD or haven repricing invalidates bearish bias. No live chart access; not a financial advisor. Public raw retrieval unavailable through research tool, not proof of endpoint failure.",
+  "wire": "TMI2D|XAUUSD|1797998389|1798055989|BEARISH|MEDIUM|CPI_VERIFIED|1798084789|1798032600,WATCH,HIGH: US PCE inflation;1798032600,WATCH,HIGH: US GDP third estimate;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
+  "summary": "2026-12-23T03:59:49.000Z REVALIDATED unchanged BEARISH MEDIUM; effective Asian session consolidation with bearish fundamental tilt, not a fresh sell signal. Reuters spot 3602.99 at 01:51 GMT broadly flat, February futures 3617.20 +0.3%; WSJ independently reported 3602 at 00:36 GMT. Spot +0.26% versus prior baseline 3593.57 at 16:48 yesterday, +0.99% from yesterday's 3567.71 low, +0.03% between the two Asian observations; exact 15m/1h/4h and current tick unavailable. Three consecutive declining sessions and elevated rate expectations outweigh modest bounce so far. Reuters dollar report published 01:42 GMT DXY 106.11 near 21-month high, observation minute unknown; January hike pricing 82.7% per reported futures, not direct CME verification. Yesterday Reuters bonds report 19:42 GMT: 2y 4.839%, down 1.3bp, 2s10s spread 16.8bp implying roughly 5.007% 10y, 10y breakeven 2.159% implying approximate 2.85% real yield, not direct TIPS quote or live observation. Treasury official numeric real yield table unavailable. Oil rose around 3% amid Gulf shipping and energy infrastructure disruptions; inflation expectations and tightening pressure gold, but equity weakness supported bonds and weaker consumer confidence could temper hikes. Yesterday 15:00 GMT confidence 92.2 vs prior revised 102.4 and prior reported consensus 102.0; gold still fell on day, isolated reaction unverified. 20y auction 5.440%, modest tail but strong bid-to-cover 2.8. WGC Dec 21 weekly monitor reported ETF inflows and rising COMEX/SHFE net longs despite weekly price decline; structural demand and positioning increase rebound risk, no fresh daily CFTC/official buying figures. No verified new banking shock or tariff announcement. No confirmed major US release yet today. BEA and NY Fed confirm 13:30 GMT PCE/income/spending, Q3 GDP third estimate and durable goods; Reuters headline PCE consensus 3.7% annual, core 3.4%, MUFG core 3.3% (survey disagreement); prior baseline core 3.3%, monthly forecast 0.2 vs 0.3 prior, GDP 4.3% unchanged forecast from prior survey; durable goods consensus unavailable. 15:00 GMT new home sales and NY Fed corporate bond distress index, lower impact; consensus unavailable. Dec 24 claims 13:30 GMT listed tentatively, outside 24h horizon and federal closure complicates timing; time not confirmed independently. Fed Board calendar no major scheduled speaker today; BLS monthly and CPI calendars confirm no CPI within next 24h, next Jan 13 13:30 GMT. PCE advisory only, no CPI lock. Hot PCE/strong GDP could lift yields/USD and pressure gold; soft data or sustained falling yields/USD with gold recovery invalidates bearish bias. Holiday-thin liquidity and simultaneous releases raise slippage risk. ARC M5: conditional upper-zone rejection or retest only with closed candle and M15/H1 alignment; avoid chasing lows or countertrend box reversals in trending regime, wait for spreads and candles to settle after 13:30. No live ARC/MT4 access; not a financial advisor. Public raw retrieval unavailable through research tool, not confirmed endpoint outage.",
   "sources": [
     {
-      "title": "Reuters gold Dec 22 observation 16:48 GMT",
+      "title": "Reuters gold Dec 23; spot observation 01:51 GMT",
+      "url": "https://www.marketscreener.com/news/gold-holds-ground-as-markets-await-us-inflation-data-ce7959dadb8ef625",
+      "published_utc": 1797992100
+    },
+    {
+      "title": "WSJ gold 00:36 GMT",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar Dec 23",
+      "url": "https://in.marketscreener.com/news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms-ce7959dadb8ff220",
+      "published_utc": 1797990120
+    },
+    {
+      "title": "Reuters bonds Dec 22",
+      "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+      "published_utc": 1797968520
+    },
+    {
+      "title": "Reuters prior gold session",
       "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
       "published_utc": null
     },
     {
-      "title": "Reuters gold 14:15 GMT observation; published 14:36 GMT",
-      "url": "https://ae.marketscreener.com/news/gold-hits-more-than-three-week-low-as-oil-driven-inflation-fears-lift-yields-ce7850d3d081f422",
-      "published_utc": 1797950160
-    },
-    {
-      "title": "Reuters dollar Dec 22",
-      "url": "https://www.reuters.com/world/africa/dollar-holds-ground-ahead-key-us-inflation-reading-2026-12-22/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters consumer confidence Dec 22",
-      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579",
-      "published_utc": null
-    },
-    {
-      "title": "Kitco AM report Dec 22",
-      "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
-      "published_utc": null
-    },
-    {
-      "title": "Guardian oil and UK data Dec 22",
-      "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-      "published_utc": null
-    },
-    {
-      "title": "Dow Jones survey 21 Dec 19:15 GMT",
-      "url": "https://www.marketscreener.com/news/gdp-revision-and-pce-prices-on-tap-data-week-ahead-update-ce7850d3da8ff226",
-      "published_utc": 1797880500
-    },
-    {
-      "title": "WGC weekly monitor Bloomberg consensus",
+      "title": "WGC weekly monitor Dec 21",
       "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
       "published_utc": null
     },
     {
-      "title": "BLS monthly calendar",
+      "title": "BLS CPI",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "BLS CPI calendar",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
     },
     {
@@ -58,33 +53,18 @@
       "published_utc": null
     },
     {
-      "title": "Fed Board calendar",
+      "title": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "BEA schedule updated Dec 22",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury real yields numeric table unavailable",
+      "title": "Treasury real yield table unavailable",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
       "published_utc": null
     },
     {
-      "title": "WGC November ETF flows historical",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": null
-    },
-    {
-      "title": "StoneX positioning analysis Dec 21",
-      "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-bears-may-be-running-out-of-road-ahead-of-us-pce-2026-12-21/",
-      "published_utc": null
-    },
-    {
-      "title": "Barrons Treasury yields Dec 22",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A",
+      "title": "MUFG Asia FX Dec 23",
+      "url": "https://www.mufgresearch.com/fx/asia-fx-talk-23-december-2026/",
       "published_utc": null
     }
   ],
