@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798012539|1798070139|NEUTRAL|MEDIUM|CPI_VERIFIED|1798098939|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
-  "summary": "2026-12-23 07:55 GMT REVALIDATED NEUTRAL/MEDIUM; bearish macro tilt versus recovering but mixed intraday momentum. Binance BTCUSDT at 07:55:16 UTC 47366.82, +5.426% rolling 24h, spot volume 32857.63972 BTC, high 49588 low 44836.09. Coinbase BTCUSD 47358.76 retrieved this run, no venue timestamp, regional corroboration only. Completed M15 07:44:59 47437.30 versus 07:29:59 47402.87 (+0.07%), 06:44:59 47169.34 (+0.57%), 03:44:59 47044.99 (+0.83%), midnight 48033.77 (-1.24%). Ticker +0.24% versus previous baseline 47255.64. OI 115777.104 BTC at 07:55:11, higher than prior 115514.881; midnight settled funding +0.01%. Recovery has not cleared 47525 or 48000, and 46600 remains intact; no directional flip. Reuters Dec22 reported +6% to 47580.80; Anthropic primary research repository and CoinDesk reporting support quantum-security discussion, not deployed upgrade or proven cause. Crypto.news 05:42 UTC Dec23 reported CoinGlass $362m BTC short liquidations over 12h and $659.77m all-crypto liquidations over 24h; secondary data, not independently reconciled with Gate earlier $318m shorts over different window. Farside Dec22 -77.3m fully populated, Dec21 -216.6m, corroborated by SoSoValue reported -77.38m; ETF withdrawals despite rally undermine institutional-demand narrative. No Dec23 flows yet. Reuters Wednesday DXY 106.29 (+0.2%), up from earlier reported 106.11, 10y near two-week high; Tuesday Reuters January hike odds 82.7%, consumer confidence 92.2 versus prior briefing consensus 102 (consensus not freshly verified), oil rose about 3% amid Middle East disruptions. Tuesday US equities weakened on chip export restrictions while BTC rallied; divergence not proof of causation. Reuters PCE consensus headline 3.7%, core 3.4% annual; prior 3.8% and 3.3% respectively from previous baseline. GDP prior 4.3% from previous baseline, current consensus and durable goods forecast not freshly verified. Official BEA and NY Fed confirm GDP/PCE/durable goods 13:30 GMT today, home sales and bond distress 15:00 lower priority; Dec24 claims 13:30 and NY Fed core trend 15:00 outside next 24h. BLS monthly and CPI schedules confirm no CPI through horizon; next Jan13 13:30 GMT. PCE advisory only. Fed calendar no major speaker identified. SEC/CFTC releases checked; no fresh direct BTC rule confirmed; CFTC Dec22 event-contract litigation not direct BTC catalyst. Holiday Dec25 Deribit expiry reported around $10bn at 08:00 GMT, secondary only, outside horizon; CME Dec24 settlement reported, primary timing not verified. No verified fresh miner/on-chain transfers, custody incident, stablecoin depeg, basis, real yields or exact current nominal yields; no assertion of absence. US ETF regular session 14:30–21:00 GMT, BTC spot 24/7; holiday liquidity and leverage elevated. Hot PCE with rising yields and sustained break below 46600/failed retest bearish; softer PCE with sustained H1 reclaim 48000 and spot participation bullish; otherwise retain neutral. ARC M5 require multiple closed candles after squeeze or macro release, M15/H1 alignment and normal spreads; avoid chasing or countertrend range fades during repricing. Bias not entry; no MT4 access. Not a financial advisor. Raw endpoint retrieval unavailable to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798016737|1798074337|NEUTRAL|MEDIUM|CPI_VERIFIED|1798103137|1798032600,WATCH,HIGH: US GDP and PCE inflation;1798032600,WATCH,HIGH: US durable goods|ELEVATED",
+  "summary": "2026-12-23T09:05:37.000Z REVALIDATED unchanged NEUTRAL/MEDIUM, bearish fundamental tilt versus positive rolling daily return and mixed session. Binance BTCUSDT 09:04:48 GMT 47339.63, +3.857% rolling 24h, volume 32809.3993 BTC, high 49588 low 44952.53. Coinbase BTCUSD 47201.62 retrieved this run, no venue timestamp; approximate corroboration only. Completed M15 08:59:59 close 47290.10 versus 08:44:59 47253.12 (+0.08%), 07:59:59 47437.90 (-0.31%), 04:59:59 47310.63 (-0.04%), midnight 48033.77 (-1.55%). Ticker down 0.06% versus prior 47366.82; morning recovery stalled but no sustained breakdown. Binance OI 115925.143 BTC at 09:04:41 versus prior 115777.104; settled 08:00 funding +0.01%, unchanged from midnight. New 08:33 GMT crypto.news report Coinbase CEO sees no immediate quantum threat and accelerates security upgrades; The Block 07:31 GMT reports US lawmakers pressing financial and crypto firms on quantum readiness. These are security planning developments not a deployed Bitcoin upgrade or confirmed exploit. Anthropic primary notes rechecked; Reuters Dec22 reported BTC +6% to 47580.80, Bloomberg reported above 49000 then retreat to 47200 early Asia; Bitcoin Magazine reported OKX short liquidations $22.3m during Tuesday rally versus $324855 longs; crypto.news 05:42 today reported CoinGlass $362m BTC shorts over 12h, secondary and not a current rolling figure. Timing consistent with squeeze, not proof of causation. Farside rechecked Dec22 -77.3m and Dec21 -216.6m, fully populated rows; SoSoValue reported -77.38m Dec22. No Dec23 ETF flows yet, regular session 14:30–21:00 GMT. Reuters Wednesday DXY 106.29 +0.2%, 10y near two-week high; WSJ reports 10y 5.016% and January hike odds 85%, observation time not specified; Tuesday CNBC 21:02 GMT 2y 4.848%, 10y 5.011%, not live. Reuters Tuesday consumer confidence actual 92.2, consensus not freshly verified, oil up about 3% on Middle East disruptions; US stocks weaker on chip restrictions while BTC rallied. Reuters PCE annual consensus headline 3.7%, core 3.4%; WSJ reports core 3.3% forecast, so consensus differs. Prior headline 3.8%, core 3.3%. GDP and durable goods forecasts not verified. Official BEA and NY Fed confirm today 13:30 GMT GDP/PCE/durable goods, 15:00 home sales and corporate bond distress lower priority. NY Fed Dec24 claims 13:30 outside next 24h; WSJ suggests claims today but official NY Fed calendar differs, timing not independently resolved; monitor release notices. BLS CPI and December schedules confirm no CPI through horizon, next Jan13 13:30 GMT; PCE advisory only. Fed calendar no major speaker identified; Dec24 federal office closure delays Fed statistical releases to Dec28. SEC/CFTC release lists checked; no direct fresh BTC rule confirmed; Gate reports CFTC perpetual futures initiative, primary confirmation unavailable. Christmas Deribit expiry reported near $10bn at 08:00 GMT Dec25, outside horizon; CME Dec24 settlement reported but primary timing not verified. No verified fresh miner/hashrate, on-chain ownership or flows, real yields, basis, depeg or security outage; no assertion of absence. BTC spot 24/7, holiday liquidity elevated. Hot PCE plus rising yields and sustained break below 46600/failed retest bearish; softer PCE plus sustained H1 reclaim 48000 with spot participation bullish; otherwise neutral. ARC M5 wait multiple closed candles after macro or squeeze, M15/H1 alignment and normal spreads; avoid countertrend fades during repricing, bias not entry, no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -131,6 +131,36 @@
       "title": "Holiday options expiry report",
       "url": "https://m.economictimes.com/world/business/about-10-billion-in-bitcoin-btc-usd-bets-expire-on-christmas-day-when-us-stock-markets-are-closed-why-the-holiday-could-bring-big-price-swings/articleshow/136955991.cms",
       "published_utc": null
+    },
+    {
+      "title": "Coinbase security report",
+      "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades/",
+      "published_utc": "2026-12-23T08:33:00Z"
+    },
+    {
+      "title": "The Block lawmakers quantum readiness",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "published_utc": "2026-12-23T07:31:00Z"
+    },
+    {
+      "title": "Bloomberg syndicated market report",
+      "url": "https://www.ndtvprofit.com/markets/bitcoin-rallies-after-anthropic-research-on-quantum-threat-12502064",
+      "published_utc": "2026-12-23T03:46:00Z"
+    },
+    {
+      "title": "Bitcoin Magazine Coinbase and OKX reaction",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ Treasury yields",
+      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
+      "published_utc": null
+    },
+    {
+      "title": "CNBC syndicated yields",
+      "url": "https://www.tradeprepared.com/news/rss/Imh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjYvMTIvMjIvdXMtdHJlYXN1cnkteWllbGRzLWludmVzdG9ycy1rZXktaW5mbGF0aW9uLWdhdWdlLmh0bWwi%3A1xg7fu%3Ac9GgNfTlOcmQORgendvp3cxXhwlSyYeM2Ke5oKXARy4/",
+      "published_utc": "2026-12-22T21:02:00Z"
     }
   ],
   "events": [
