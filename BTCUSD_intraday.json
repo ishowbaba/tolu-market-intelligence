@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798038117|1798095717|BEARISH|MEDIUM|CPI_VERIFIED|1798120816|1798048800,WATCH,HIGH: US 5-year TIPS auction|ELEVATED",
-  "summary": "23 Dec 2026 15:01 GMT REVALIDATED BEARISH/MEDIUM; effective intraday bearish despite positive rolling 24h. Binance BTCUSDT ticker 46927.36 at 15:01:57 GMT +3.276% 24h, volume 33108.79147 BTC, range 44952.53–49588. Completed M15 14:59 close 46595.70 vs 14:44 46616.31 (-0.04%), 13:59 46889.57 (-0.63%), 10:59 47211.62 (-1.30%), midnight 48033.77 (-2.99%). US open selloff low 46259.01, 14:30 and 14:45 candles volume 783.62 and 747.44 BTC, both below pre-release range; subsequent rebound to 46927.36 is counterevidence but incomplete candle, not sustained reversal. OI 116839.453 BTC at 15:01:55, marginally above prior 116820.611; funding +0.01% at 08:00. Coinbase BTCUSD 46463.66 retrieved without venue timestamp, corroborates broad region but not synchronized; no exact live USD quote asserted. Reuters 13:39 GMT confirms headline PCE 3.8% vs 3.7% expected, monthly 0.1% as expected, core 3.4% as expected, GDP 4.3% as expected, claims 181k vs 190k expected; futures pared gains, Nasdaq futures -0.07% at 13:33. No verified current cash equity or yield print; earlier Reuters 09:20 dollar near 21-month high, January hike probability 82.7% historical. Farside rechecked Dec22 -77.3m and Dec21 -216.6m, Dec23 all funds unreported, not zero final. New research: Cointelegraph and Yahoo 12:23 GMT report China NDRC Dec22 draft extending mining ban to hardware manufacture and pools, consultation until Jan21, not enacted; primary text not independently retrieved. Reuters reports possible rare-earth retaliation, not final policy. Yesterday 6% BTC rally Reuters and WSJ quantum research retracement remain counterevidence, not new events. SEC/CFTC listings rechecked no new BTC-specific release identified. Current liquidation totals, basis, real yields, on-chain flows, stablecoin and hash-rate changes unverified. CPI calendar pages retrieved; retain prior verified horizon rather than extend without confirming exact next release. No active CPI lock; PCE advisory only. Prior verified 18:00 GMT TIPS auction remains WATCH, weak demand/higher real yields bearish, opposite supportive. Prior calendar also lists 15:00 new home sales and 16:30 FRN auction lower priority; actual new home sales not verified. US ETF session underway until 21:00, Dec24 early close 18:00, Christmas closed; BTC spot 24/7, holiday thin liquidity and reported Christmas options expiry outside 24h. Bias invalidation sustained reclaim 47310–47415 with spot participation and easing rates; bullish only sustained H1 reclaim 48000 with corroboration. Renewed downside below 46259 after failed retest confirms weakness. M5 ARC wait multiple closed candles after US open volatility, trend-aligned upper-zone rejection only with M15/H1 confirmation, avoid chasing or countertrend lower-zone buys in sustained decline; stand aside abnormal spreads. Bias not entry; no MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798059533|1798117133|BEARISH|LOW|CPI_VERIFIED|1798145933|1798128000,WATCH,HIGH: CME December BTC expiry;1798135200,WATCH,HIGH: US equity ETF early close|ELEVATED",
+  "summary": "23 Dec 2026 20:58 GMT REVALIDATED BEARISH, confidence reduced to LOW: fundamental headwinds persist but sustained evening recovery challenges earlier intraday weakness. Binance BTCUSDT 47156.35 at 20:58:53 GMT, +0.474% rolling 24h, volume 30142.15 BTC, range 46132.61–49588. Completed M15 20:44 close 47293.96 vs 20:29 47177.65 (+0.25%), 19:44 47104.27 (+0.40%), 16:44 46807.38 (+1.04%), midnight 48033.77 (-1.54%). Prior 15:01 ticker 46927.36; recovery +0.49% to latest ticker, but still below prior invalidation 47310–47415 and 48000 H1 threshold. Evening spot volumes generally below US opening selloff volumes; do not chase shorts into recovery. Coinbase BTCUSD 47239.70 retrieved without venue timestamp, corroborates broad region only. Binance perpetual OI 116726.806 BTC at 20:58:52 vs prior 116839.453; funding +0.01% at 16:00, positive leverage exposure. Farside Dec21 -216.6m, Dec22 -77.3m, Dec23 unreported not zero. WSJ today reports post-PCE 10y yield 5.024%, DXY around 106.37, January hike odds around 85%; these are reported observations not live synchronized quotes. Headline PCE 3.8% vs 3.7% expected; core 3.4%, consensus differs Reuters 3.4% vs WSJ 3.3%; GDP 4.3% in line, claims 181k. Crypto.news 18:16 GMT confirms retreat from 49588 to 46132.61 and subsequent recovery near 46870; reported liquidation heatmap estimates near 48150–48200 and 44300–44400/43550–43600 are conditional not actual liquidations. Reuters Dec22 6% rally and WSJ quantum relief fade; Anthropic research is not implemented protocol upgrade. Reuters today reports UAE-linked divestment in World Liberty Financial, not direct BTC selling. CoinDesk today reports $10.6bn options expiry and downside hedges; notional not cash flows. SEC/CFTC listings checked; no verified new BTC-specific catalyst established. Current real yields, TIPS auction result, cash equities, basis, exact liquidation totals, on-chain flows, security incidents and hash rate not verified; no invented values. BLS CPI schedule explicitly Dec10 then Jan13 13:30 GMT; December calendar cross-check, no CPI lock next 24h. PCE advisory only. Dec24 CME December contract fixing 16:00 GMT per corroborated contract reporting, NYSE regular close 18:00 GMT confirmed official; CME holiday daily settlement 18:00 GMT distinct from final fixing. Deribit expiry Dec25 08:00 GMT outside 24h, holiday liquidity elevated. No other high-impact event confirmed; claims already released today, do not duplicate tomorrow. BTC spot 24/7; ETF regular session closes 21:00 today and 18:00 tomorrow, Christmas closed. Bias neutralize on sustained reclaim 47310–47415 with spot participation; bullish on sustained H1 reclaim 48000 and corroborating easing macro/flows; failed retest below 46259 then 46132 strengthens bearish. M5 ARC wait multiple closed candles, M15/H1 alignment, upper-zone rejection only if recovery fails; avoid countertrend lower-zone buys in renewed decline, avoid chasing or abnormal spreads. Bias not entry, no chart access. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -111,13 +111,53 @@
       "title": "Reuters rare earths",
       "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
       "published_utc": null
+    },
+    {
+      "title": "WSJ yields",
+      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ dollar",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
+      "published_utc": null
+    },
+    {
+      "title": "Evening BTC report",
+      "url": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/",
+      "published_utc": "2026-12-23T18:16:00Z"
+    },
+    {
+      "title": "CME expiry reporting",
+      "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+      "published_utc": null
+    },
+    {
+      "title": "CME holiday settlement",
+      "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "CoinDesk expiry",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters UAE",
+      "url": "https://www.reuters.com/world/middle-east/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-trump-backed-crypto-venture-2026-12-23/",
+      "published_utc": null
     }
   ],
   "events": [
     {
-      "title": "HIGH: US 5-year TIPS auction",
-      "time_utc": "2026-12-23T18:00:00Z",
-      "source": "https://www.treas.gov/system/files/221/Tentative-Auction-Schedule.pdf#page=1"
+      "title": "HIGH: CME December BTC expiry",
+      "time_utc": "2026-12-24T16:00:00Z",
+      "source": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/"
+    },
+    {
+      "title": "HIGH: US equity ETF early close",
+      "time_utc": "2026-12-24T18:00:00Z",
+      "source": "https://www.nyse.com/trade/hours-calendars"
     }
   ]
 }
