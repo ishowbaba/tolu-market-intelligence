@@ -1,25 +1,40 @@
 {
-  "wire": "TMI2D|XAUUSD|1798081440|1798139040|BEARISH|LOW|CPI_VERIFIED|1798167840|-|ELEVATED",
-  "summary": "24 Dec 2026 03:04 GMT REVALIDATED BEARISH LOW, unchanged. Fresh Reuters spot observation 02:07 GMT 3622.24, little changed, February futures 3637.10 +0.5%; independent WSJ 02:17 GMT spot 3621.99 -0.1%, corroborates subdued Christmas Eve trade. Compared with Reuters yesterday 19:32 spot 3607.30, recovery about 0.41%, counterevidence to bearish fundamental tilt; no synchronized 15m/1h/4h returns. Reuters reports January hike pricing 86% vs 83% pre-data, not directly verified CME. Sticky annual PCE and strong claims support yields and USD, but monthly inflation eased and recovery despite tightening limits confidence. WSJ reports yesterday 10y briefly 5.032%, then 5.020%; current 2y, DXY and real yields not verified. Reuters global markets today reports Asian equities firmer after six-month US-China tariff truce extension, reducing haven demand; possible rare-earth restrictions remain counterrisk. Middle East energy inflation remains a two-sided risk. No fresh verified ETF, central bank or CFTC figures; prior WGC evidence is not new. No new verified fiscal/banking shock. Yesterday PCE headline 3.8% vs 3.7% forecast, core 3.4% vs 3.3% in WSJ survey, GDP 4.3%, claims 181k; not today's releases. BLS CPI calendar next Jan 13 13:30 GMT, no CPI lock next 24h. Fed federal closure today and tomorrow, statistical releases deferred Dec 28; BEA schedule points to 2027. Claims already reported yesterday, no confirmed major US macro or Fed speaker today. LBMA morning auction 10:30 GMT only, CME gold settlement 17:30 GMT, not spot close; broker hours unverified. Holiday thin liquidity and slippage elevate caution. Bearish tilt invalidated by sustained recovery with falling dollar/yields or dovish repricing; avoid chasing, require M5 closed rejection/retest and M15/H1 alignment, stand aside on conflicting regime or wide spreads. No live ARC access. Not a financial advisor. Raw retrieval unavailable through research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|XAUUSD|1798092054|1798149654|NEUTRAL|MEDIUM|CPI_VERIFIED|1798178454|-|ELEVATED",
+  "summary": "24 Dec 2026 2026-12-24T06:00:54.000Z REVISED from BEARISH LOW to NEUTRAL MEDIUM effective intraday, underlying fundamental tilt still bearish. Reuters spot 3638.03 at 04:43 GMT +0.4%, versus 3622.24 at 02:07 (+0.44%); independent spot series 3643.69 at 05:35 +0.74% versus its own prior close, and 3631.71 at 03:27 (+0.33% over 128 minutes). FXStreet 03:22 reports dollar retreat and holiday position unwinding, spot 3628.33. Sustained recovery across sources, not one candle; no synchronized 15m/1h/4h returns. Reuters February futures 3653.60 +1%, separate from spot; Edge 03:56 futures 3649.50 and DXY 106.24 at 04:06 down 0.09%, consistent with Reuters softer dollar. Reuters reported January hike pricing 85% versus 83% before data, not directly checked CME. Prior session nominal 2y 4.859%, 10y 5.024% reported by Economic Times; not live. Treasury real yield table retrieved without numerical values; no current verified real yield. Yesterday headline PCE 3.8% vs 3.7% expected, core 3.4% vs 3.3% survey, GDP 4.3%, claims 181k vs 190k; initial gold weakness then recovery despite tightening. Lower oil after Iran de-escalation may reduce inflation premium, while US-China truce and stronger equities reduce haven demand; rare earth restrictions remain risk. WGC Dec 21 weekly report ETF inflows and increased COMEX/SHFE net longs are older context, not fresh flows; no new verified physical buying, CFTC or fiscal/banking shock. Competing actual recovery and persistent policy pressure justify neutral, not missing data alone. Bullish reassessment if sustained gains with softer USD and falling yields or dovish repricing; bearish if recovery fails and dollar/yields rebound. No verified major US macro or Fed speaker today; federal offices closed Dec 24 and 25, Fed statistical releases deferred Dec 28, BEA next releases 2027; claims already released yesterday. BLS CPI next Jan 13 13:30 GMT, no lock within next 24h. LBMA 10:30 GMT morning auction only; CME gold settlement 17:30 GMT not spot close; Christmas Friday closure and broker-specific hours risk. No verified new major data today. Holiday spreads and slippage elevated; M5 ARC avoid countertrend fades during sustained momentum, require closed rejection/retest and M15/H1 alignment, stand aside on disagreement or wide spreads. No live ARC access. Not a financial advisor. Public raw retrieval unavailable through research tool, not confirmed endpoint outage.",
   "sources": [
     {
-      "title": "Reuters gold Dec 24 observation 02:07 GMT",
+      "title": "Reuters Dec 24 updated spot observation 04:43 GMT",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
       "published_utc": null
     },
     {
-      "title": "WSJ gold 02:17 GMT",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
+      "title": "Independent spot observation 05:35 GMT",
+      "url": "https://goldspotprice.org/gold-price-today/",
+      "published_utc": null
+    },
+    {
+      "title": "FXStreet 03:22:16 GMT",
+      "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-holds-3-600-amid-thin-trading-on-christmas-eve-202612240322",
+      "published_utc": 1798082536
+    },
+    {
+      "title": "Edge futures and DXY observations 03:56 and 04:06 GMT",
+      "url": "https://edgeconsultancykw.com/gold-update-24-december-2026/",
+      "published_utc": 1798085520
+    },
+    {
+      "title": "Reuters earlier spot observation 02:07 GMT",
+      "url": "https://uk.marketscreener.com/news/gold-lacklustre-as-sticky-inflation-reinforces-fed-rate-hike-bets-ce7959dad08ff324",
+      "published_utc": 1798080000
+    },
+    {
+      "title": "Treasury yield reporting, prior session",
+      "url": "https://m.economictimes.com/world/business/us-bond-market-today-why-are-10-year-30-year-2-year-treasury-yield-notes-up-ahead-of-christmas-holiday/articleshow/136998474.cms",
       "published_utc": null
     },
     {
       "title": "Reuters Asia markets Dec 24",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ Treasury yields and PCE",
-      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
       "published_utc": null
     },
     {
@@ -58,28 +73,8 @@
       "published_utc": 1798044060
     },
     {
-      "title": "WSJ gold 00:36 GMT",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets Dec 23",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "AP US closing markets Dec 23",
-      "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
-      "published_utc": null
-    },
-    {
       "title": "CME Christmas settlement schedule",
       "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "SIFMA holiday close recommendation Dec 11",
-      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026",
       "published_utc": null
     },
     {
@@ -93,139 +88,14 @@
       "published_utc": 1798032600
     },
     {
-      "title": "Admirals post PCE observed quotes 13:28 and 13:40 GMT",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ post PCE dollar and yields",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters pre-release spot observation 12:29 GMT",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
-      "published_utc": null
-    },
-    {
-      "title": "US Bank consensus survey Dec 18",
-      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-18-26.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "Newsquawk 10:54 GMT",
-      "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---23rd-december-2026",
-      "published_utc": 1798023240
-    },
-    {
-      "title": "Reuters gold Dec 23; spot observation 01:51 GMT",
-      "url": "https://www.marketscreener.com/news/gold-holds-ground-as-markets-await-us-inflation-data-ce7959dadb8ef625",
-      "published_utc": 1797992100
-    },
-    {
-      "title": "Reuters dollar Dec 23",
-      "url": "https://in.marketscreener.com/news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms-ce7959dadb8ff220",
-      "published_utc": 1797990120
-    },
-    {
-      "title": "Reuters bonds Dec 22",
-      "url": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
-      "published_utc": 1797968520
-    },
-    {
-      "title": "Reuters prior gold session",
-      "url": "https://www.reuters.com/world/india/gold-steadies-markets-await-us-inflation-data-rate-clues-2026-12-22/",
-      "published_utc": null
-    },
-    {
       "title": "WGC weekly monitor Dec 21",
       "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "NY Fed calendar",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "published_utc": null
-    },
-    {
-      "title": "MUFG Asia FX Dec 23",
-      "url": "https://www.mufgresearch.com/fx/asia-fx-talk-23-december-2026/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters updated gold spot observation 09:15 GMT Dec 23",
-      "url": "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "Independent spot series observation 06:33 GMT",
-      "url": "https://goldspotprice.org/gold-price-today/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters oil 01:54 GMT publication; observation 01:50",
-      "url": "https://ae.marketscreener.com/news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-ce7959dadb8fff25",
-      "published_utc": 1797990840
-    },
-    {
-      "title": "Reuters holiday schedule Dec 18",
-      "url": "https://energynews.oedigital.com/energy-markets/2026/12/18/christmas-week-federal-holiday-shifts-us-data-treasury-and-energy-releases",
-      "published_utc": null
-    },
-    {
-      "title": "Investing calendar corroboration Dec 22",
-      "url": "https://www.investing.com/news/stock-market-news/gdp-jobless-claims-and-pce-among-key-data-due-wednesday-93CH-5100847",
-      "published_utc": null
-    },
-    {
-      "title": "DOL previous claims Dec 17 13:30 GMT",
-      "url": "https://www.dol.gov/ui/data.pdf?os=0#page=1",
-      "published_utc": 1797514200
-    },
-    {
-      "title": "EIA official schedule",
-      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters chip curbs Dec 22",
-      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
       "published_utc": null
     },
     {
       "title": "Treasury real yield table numeric values unavailable",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
       "published_utc": null
-    },
-    {
-      "title": "FXStreet gold analysis 07:13:08 GMT",
-      "url": "https://www.fxstreet.com/analysis/gold-under-pressure-as-markets-await-pce-and-gdp-data-202612230713",
-      "published_utc": 1798009988
-    },
-    {
-      "title": "Forexuro spot observation and update 07:05 GMT",
-      "url": "https://forexuro.com/xauusd-today",
-      "published_utc": 1798009500
-    },
-    {
-      "title": "Reuters China rare earth restrictions 08:40 GMT",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "published_utc": 1798015200
-    },
-    {
-      "title": "FXStreet early session counterevidence 03:48:13 GMT",
-      "url": "https://www.fxstreet.com/news/gold-holds-steady-around-3-600-as-traders-look-to-us-inflation-data-for-fed-rate-cues-202612230348",
-      "published_utc": 1797997693
-    },
-    {
-      "title": "FXNX independent hourly series Dec 23",
-      "url": "https://fxnx.com/en/analysis/xauusd-2026-12-23",
-      "published_utc": null
-    },
-    {
-      "title": "Investing independent gold and dollar observation 01:56 GMT",
-      "url": "https://uk.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5050310",
-      "published_utc": 1797992160
     }
   ],
   "events": []
