@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798135175|1798192775|BULLISH|MEDIUM|CPI_VERIFIED|1798221575|1798135200,WATCH,HIGH: US equity ETF early close;1798135200,WATCH,HIGH: CME holiday crypto settlement;1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
-  "summary": "24 Dec 2026 17:59 GMT REVALIDATED unchanged BULLISH MEDIUM ELEVATED. Binance BTCUSDT 49524.32 at 17:59:28 GMT, +5.561% rolling 24h, volume 25928.15646 BTC, range 46833.90–49964.84. Last completed M15 17:45 49771.28 vs 17:30 49700.91 (+0.14%), 16:45 49739.40 (+0.06%), 13:45 48679.97 (+2.24%), midnight 47067.71 (+5.74%). Current quote below completed close and prior 17:04 quote 49603.39; unfinished candle excluded. Completed hour through 17:45 volume 1588.25 BTC vs 2038.49 preceding hour, weaker participation. OI 116821.587 BTC at 17:59:17 vs 116748.046 prior run, settled funding +0.01% at 16:00. Coinbase BTCUSD 49700.61 retrieved this run, no venue timestamp, corroborates region not exact simultaneous price. AP late morning S&P +0.8%, Nasdaq +0.9%, Dow +0.9%, 10y 5.02%, Brent 88.15; Reuters confirms trade truce and firm dollar, yields around 5.03%; Bloomberg 11:13 GMT attributes rally to oil retreat and tech recovery, interpretation not proven causality. CoinMarketCap today reports BTC near 50k and ETH +5.4% at unspecified observation time. Farside Dec23 +19.8m, Dec21–23 -274.1m; Dec24 issuer cells unreported, not zero. BLS CPI next Jan13 13:30 GMT, December calendar rechecked, no CPI next 24h. Fed calendar confirms holiday deferrals to Dec28, BEA schedule now 2027; SEC/CFTC latest releases no new direct BTC catalyst identified. NYSE early close 18:00 and closed Christmas; CME holiday settlement 18:00 retained from verified prior calendar; Deribit official quarterly expiry 08:00 GMT Dec25, reported $9–10bn estimate not live notional. No other confirmed high-impact catalyst. No fresh verified liquidation totals, exact DXY, 2y/real yields, basis, IV, government transfers, depeg or network shock. Prior 15:42 liquidation snapshot is historical. Maintain bullish while H1 holds 48000; sustained loss and failed retest neutral, below 47415 with selling confirmation bearish; sustained break 50000 with spot participation strengthens, failure below 49000 warns squeeze fading. M5 ARC wait multiple closed candles and M15/H1 alignment, avoid automatic countertrend shorts and chasing squeeze, avoid abnormal spreads around expiry. BTC spot 24/7, CFD hours may differ. Bias not entry, no MT4 access, not a financial advisor. Raw URL inaccessible to research tool, not confirmed outage. Prior verified context: 24 Dec 2026 2026-12-24T17:04:51.000Z REVALIDATED unchanged BULLISH MEDIUM ELEVATED. Fresh Binance BTCUSDT spot ticker 49603.39000000, rolling 24h 5.951%, volume 25402.54068000 BTC, high 49964.84000000, low 46760.94000000; timestamp 2026-12-24T17:04:51.007Z. Completed M15 close 17:00 49793.51 vs 16:45 49739.40 (+0.11%), 16:00 49370.35 (+0.86%), 13:00 48505.62 (+2.65%), midnight 47067.71 (+5.79%). Last hour volume 1981.11 BTC vs 3759.48 previous hour; price approaching 50000 with weaker participation. Binance OI 116748.046 BTC at 17:04:28 vs 115716.262 at 16:00, funding +0.01% at 16:00; rebuilding leverage raises reversal risk. CoinDesk Christmas live coverage and video quote around 49805 corroborate price region but exact venue timestamp unavailable; no verified live USD venue quote this run. Reuters updated Christmas Eve equities around +0.7%, dollar near 21-month high, 10y around 5.03%; Dow Jones 13:38 GMT reports Tradeweb 5.028% and LSEG 85% January hike odds, not live. Bloomberg 11:13 GMT reports oil retreat and tech recovery alongside BTC rally, not proof of causation. Farside rechecked Dec23 +19.8m, week -274.1m, Dec24 issuer cells unreported. Hot PCE and ETF deficit counter bullish momentum. BLS CPI schedule rechecked next Jan13 13:30 GMT, no CPI in next 24h; Fed holiday closure and deferred releases confirmed. NYSE early close 18:00 today and closed tomorrow; Deribit official expiry policy 08:00 GMT tomorrow, reported roughly $9–10bn exposure, not live notional. CME settlement retained from verified prior calendar. No new confirmed high-impact event. No fresh verified liquidation totals, real yields, exact DXY, basis, stablecoin depeg, government transfers or network shock; earlier liquidation snapshot and regulatory/security findings are historical context, not fresh. Maintain bullish while H1 holds 48000, neutral on sustained loss and failed retest, bearish below 47415 with selling confirmation; sustained break above 50000 with spot participation strengthens case, failure below 49000 warns squeeze fading. M5 ARC wait multiple closed candles with M15/H1 alignment, avoid automatic countertrend shorts and chasing squeeze; abnormal spreads and holiday expiry warrant caution. Spot trades 24/7, broker CFD hours may differ. Bias not entry; no MT4 access; not a financial advisor. Public raw retrieval inaccessible to research tool, not confirmed outage. ",
+  "wire": "TMI2D|BTCUSD|1798138916|1798196516|BULLISH|LOW|CPI_VERIFIED|1798225316|1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
+  "summary": "2026-12-24T19:01:56.000Z REVALIDATED direction BULLISH, confidence reduced LOW, ELEVATED. Material reversal after US close: Binance BTCUSDT 48577.90 at 19:01:36 GMT, +3.426% rolling 24h, volume 27729.15125 BTC, range 46833.90–49964.84. Coinbase BTCUSD 48627.23 retrieved this run, venue timestamp unavailable, corroborates region. Completed M15 at 19:00 48693.46 vs 18:45 48655.43 (+0.08%), 18:00 49602.81 (-1.83%), 15:00 49049.29 (-0.73%), midnight 47067.71 (+3.45%, prior verified reference). Four consecutive completed intervals after 18:00 show substantial repricing, last small bounce not reversal; last hour volume 2143.48 BTC vs 1521.99 preceding hour. OI 117333.313 BTC at 19:01:33 vs 116821.587 at 17:59, funding +0.01% at 16:00. Falling price with rising OI indicates new leverage exposure, not proof of short positioning or liquidations. Prior bullish threshold 48000 remains intact but 49000 lost, warning squeeze fading; retain low-confidence bullish session tilt while above 48000, neutral on sustained H1 loss and failed retest, bearish below 47415 with selling confirmation; reclaim 49000 then 50000 on spot participation strengthens. Reuters/AP final US close S&P +0.71%, Nasdaq +0.63%, Dow +0.86%; BTC post-close decline diverges from positive equity session. Reuters dollar softer vs euro but firm annual backdrop and January hike expectations; exact current DXY and yields not verified, prior 10y around 5.02–5.03% historical. Dec23 PCE 3.8% vs 3.7% consensus, core 3.4%, claims 181k vs 190k per Goodman Macro today, historical not new; prior official BEA/DOL sources retained. Farside Dec23 +19.8m, Dec21–23 -274.1m, Dec24 all issuer cells unreported not zero. Smarter Web 11.41 BTC purchase reported today, not new since previous run. BLS CPI and December calendar checked: next Jan13 13:30 GMT, no CPI next 24h. Fed holiday releases deferred Dec28, BEA schedule now 2027, SEC/CFTC pages checked. Deribit quarterly expiry Dec25 08:00 GMT official policy; notional estimates vary, no live verified value. US equity/ETF early close and CME holiday settlement now past; Christmas US equity/ETF closed, BTC spot 24/7, broker CFD hours may differ. No fresh verified liquidation totals, exact real yields, basis, IV, network shock, depeg or government transfer. M5 ARC avoid chasing either direction during holiday repricing; wait multiple closed candles and M15/H1 alignment, avoid automatic countertrend shorts or buying falling price, avoid abnormal spreads around expiry. Bias not entry; no MT4 access; not a financial advisor. Public raw inaccessible to research tool, not confirmed endpoint failure. Prior context: 24 Dec 2026 17:59 GMT REVALIDATED unchanged BULLISH MEDIUM ELEVATED. Binance BTCUSDT 49524.32 at 17:59:28 GMT, +5.561% rolling 24h, volume 25928.15646 BTC, range 46833.90–49964.84. Last completed M15 17:45 49771.28 vs 17:30 49700.91 (+0.14%), 16:45 49739.40 (+0.06%), 13:45 48679.97 (+2.24%), midnight 47067.71 (+5.74%). Current quote below completed close and prior 17:04 quote 49603.39; unfinished candle excluded. Completed hour through 17:45 volume 1588.25 BTC vs 2038.49 preceding hour, weaker participation. OI 116821.587 BTC at 17:59:17 vs 116748.046 prior run, settled funding +0.01% at 16:00. Coinbase BTCUSD 49700.61 retrieved this run, no venue timestamp, corroborates region not exact simultaneous price. AP late morning S&P +0.8%, Nasdaq +0.9%, Dow +0.9%, 10y 5.02%, Brent 88.15; Reuters confirms trade truce and firm dollar, yields around 5.03%; Bloomberg 11:13 GMT attributes rally to oil retreat and tech recovery, interpretation not proven causality. CoinMarketCap today reports BTC near 50k and ETH +5.4% at unspecified observation time. Farside Dec23 +19.8m, Dec21–23 -274.1m; Dec24 issuer cells unreported, not zero. BLS CPI next Jan13 13:30 GMT, December calendar rechecked, no CPI next 24h. Fed calendar confirms holiday deferrals to Dec28, BEA schedule now 2027; SEC/CFTC latest releases no new direct BTC catalyst identified. NYSE early close 18:00 and closed Christmas; CME holiday settlement 18:00 retained from verified prior calendar; Deribit official quarterly expiry 08:00 GMT Dec25, reported $9–10bn estimate not live notional. No other confirmed high-impact catalyst. No fresh verified liquidation totals, exact DXY, 2y/real yields, basis, IV, government transfers, depeg or network shock. Prior 15:42 liquidation snapshot is historical. Maintain bullish while H1 holds 48000; sustained loss and failed retest neutral, below 47415 with selling confirmation bearish; sustained break 50000 with spot participation strengthens, failure below 49000 warns squeeze fading. M5 ARC wait multiple closed candles and M15/H1 alignment, avoid automatic countertrend shorts and chasing squeeze, avoid abnormal spreads around expiry. BTC spot 24/7, CFD hours may differ. Bias not entry, no MT4 access, not a financial advisor. Raw URL inaccessible to research tool, not confirmed outage. ",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -303,11 +303,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Christmas Eve markets",
-      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-      "published_utc": null
-    },
-    {
       "title": "Newsquawk 11:07 GMT",
       "url": "https://www.newsquawk.com/daily/5922-us-market-open-us-futures-a-touch-firmer-after-us-china-truce-extension-crude-pares-losses-early-closes-for-christmas-eve",
       "published_utc": "2026-12-24T11:07:00Z"
@@ -333,11 +328,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters US equity session",
-      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-      "published_utc": null
-    },
-    {
       "title": "Paribu official restoration",
       "url": "https://www.paribu.com/destek/duyurular/24-aralik-2026-guvenlik-hadisesine-iliskin-guncelleme-tum-cekme-islemleri-yeniden-acildi",
       "published_utc": null
@@ -351,11 +341,6 @@
       "title": "Dow Jones holiday rally",
       "url": "https://uk.marketscreener.com/news/bitcoin-rises-above-48-000-in-thin-holiday-trading-update-ce7959dbd88ef021",
       "published_utc": "2026-12-24T13:35:00Z"
-    },
-    {
-      "title": "Bloomberg expiry and volatility",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-      "published_utc": null
     },
     {
       "title": "Bloomberg oil and BTC recovery",
@@ -373,27 +358,22 @@
       "published_utc": null
     },
     {
-      "title": "AP Christmas Eve updated markets",
-      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+      "title": "CoinMarketCap Christmas Eve crypto news",
+      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
       "published_utc": null
     },
     {
-      "title": "CoinMarketCap Christmas Eve crypto news",
-      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
+      "title": "AP final equity close",
+      "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "published_utc": null
+    },
+    {
+      "title": "Goodman Macro historical reaction",
+      "url": "https://www.goodman-macro.com/en/articles/20261224-crypto-watch/",
       "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: US equity ETF early close",
-      "time_utc": "2026-12-24T18:00:00Z",
-      "source": "https://www.nyse.com/trade/hours-calendars"
-    },
-    {
-      "title": "HIGH: CME holiday crypto settlement",
-      "time_utc": "2026-12-24T18:00:00Z",
-      "source": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf"
-    },
     {
       "title": "HIGH: Deribit quarterly BTC expiry",
       "time_utc": "2026-12-25T08:00:00Z",
