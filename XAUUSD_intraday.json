@@ -1,7 +1,52 @@
 {
-  "wire": "TMI2D|XAUUSD|1798070634|1798128234|BEARISH|LOW|CPI_VERIFIED|1798157034|-|ELEVATED",
-  "summary": "2026-12-24 00:03 GMT REVALIDATED direction unchanged, confidence reduced to LOW. Christmas Eve session preview, not live quote. New since prior baseline: Reuters spot fell to 3577.59 at 16:13 GMT Dec 23 then recovered to 3607.30 at 19:32 (+0.83% over 3h19m), February futures 3622.40. Independent WSJ 18:53 GMT reports December futures settlement 3602.60 +0.38%, corroborating recovery despite firmer dollar and yields. AP closing report 10y 5.02%, equities S&P +0.8%, oil down 3.2%; Reuters reports dollar near March 2025 highs and January hike pricing 85% vs 83% earlier, not independently verified CME. Persistent rate pressure and near-month lows support retaining bearish tilt, but late rebound despite rates is material counterevidence, no confirmed current Asian quote or synchronized 15m/1h/4h, 2y or real yields. No confirmed spot close; futures settlement is not spot close. PCE and claims released yesterday, not new today: headline 3.8% annual, core 3.4%, claims 181k vs Reuters 190k; weak durable orders and home sales counterweight. Oil easing on reduced immediate Iran strike risk reduces inflation pressure but also haven demand. AP reports US-China truce extension, risk appetite improved; no isolated gold causation established. Prior WGC ETF inflows/net longs supportive, no fresh daily positioning or central bank figures. BLS CPI schedule rechecked next Jan 13 13:30 GMT, no CPI lock in next 24h. Fed official closure Dec 24, statistics deferred Dec 28; BEA schedule now points to 2027, no confirmed major US release or Fed speech today. CME official gold settlement 17:30 GMT today, not spot close; SIFMA bond early close recommendation 19:00 GMT, equities early close 18:00 GMT reported; broker spot hours unverified. Thin liquidity, wider spreads and unscheduled headlines elevate risk. Avoid chasing downside; require closed M5 rejection/retest and M15/H1 alignment; sustained recovery with weaker USD/yields or continued gold resilience invalidates bearish tilt. No live ARC access. Not a financial advisor. Raw endpoint unavailable through research tool, not confirmed outage. Prior baseline context: 2026-12-23T15:05:38.000Z REVALIDATED unchanged BEARISH MEDIUM ELEVATED. Material new evidence: official BEA 13:30 GMT November headline PCE 3.8% y/y vs 3.7% consensus and 3.8% prior, core 3.4% vs 3.3% US Bank consensus (other surveys 3.4%) and 3.3% prior; monthly headline 0.1%, core 0.2% in line with US Bank core forecast. Income 0.3% and spending 0.4% vs US Bank 0.3%/0.3% forecasts. GDP 4.3% annualized unchanged as expected; private domestic final sales revised down to 5.5% from 5.8%, counterevidence. Reuters reports claims 181k unchanged vs 188-190k forecasts; durable goods actual not verified. Observed independent Admirals TradingView snapshots spot 3601.47 at 13:28 to 3592.02 at 13:40 (-0.26%); DXY 106.34 to 106.36 and 10y unchanged 5.024%, so modest immediate response rather than dramatic yield spike. Reuters 12:29 spot 3602.53, February futures 3616.60; WSJ post-release gold 3591.70 and DXY around 106.37, observation time unspecified. Reuters updated search summary reports spot 3586.80 and January hike odds 85% vs 83%, but opened article still pre-release so exact updated quote/time not independently verified and not treated as live. No synchronized 15m/1h/4h bars or current 2y/real yields; no invented returns. Morning recovery faded after data; sticky annual core inflation and resilient demand reinforce rate pressure, but monthly disinflation, already priced hikes and muted immediate dollar/yield reaction limit confidence. Newsquawk 10:30 snapshot oil down over 3%, equities firmer; Iran military action not immediately planned per Trump, ongoing shipping risk and possible China rare earth restrictions are two-sided inflation/haven catalysts. Prior WGC ETF inflows and futures net longs remain counterweight, no fresh daily CFTC or central-bank data. No verified new fiscal/banking shock. Remaining calendar: EIA official 15:30 GMT crude stocks, prior Reuters poll -0.8m vs -2.074m, indirect inflation risk; 17:00 gas storage previously reported holiday schedule, not newly verified; 15:00 home sales actual not verified. No remaining confirmed direct high-impact US macro release or Fed speaker in next 24h; Fed official Dec 24 federal closure and statistical deferrals to Dec 28. BLS CPI schedule and December calendar rechecked, next CPI Jan 13 13:30 GMT; no CPI lock, PCE advisory only. Holiday liquidity and oil headlines elevate risk; unscheduled timing unknowable. Invalidate bearish tilt on sustained gold recovery with falling USD/yields or material dovish repricing; avoid chasing lows, favour conditional closed M5 upper-zone rejection/retest only with M15/H1 bearish alignment, stand aside if spreads wide or regime conflicts. No live ARC access. Public raw tool retrieval unavailable, not confirmed endpoint outage. Not a financial advisor.\n",
+  "wire": "TMI2D|XAUUSD|1798081440|1798139040|BEARISH|LOW|CPI_VERIFIED|1798167840|-|ELEVATED",
+  "summary": "24 Dec 2026 03:04 GMT REVALIDATED BEARISH LOW, unchanged. Fresh Reuters spot observation 02:07 GMT 3622.24, little changed, February futures 3637.10 +0.5%; independent WSJ 02:17 GMT spot 3621.99 -0.1%, corroborates subdued Christmas Eve trade. Compared with Reuters yesterday 19:32 spot 3607.30, recovery about 0.41%, counterevidence to bearish fundamental tilt; no synchronized 15m/1h/4h returns. Reuters reports January hike pricing 86% vs 83% pre-data, not directly verified CME. Sticky annual PCE and strong claims support yields and USD, but monthly inflation eased and recovery despite tightening limits confidence. WSJ reports yesterday 10y briefly 5.032%, then 5.020%; current 2y, DXY and real yields not verified. Reuters global markets today reports Asian equities firmer after six-month US-China tariff truce extension, reducing haven demand; possible rare-earth restrictions remain counterrisk. Middle East energy inflation remains a two-sided risk. No fresh verified ETF, central bank or CFTC figures; prior WGC evidence is not new. No new verified fiscal/banking shock. Yesterday PCE headline 3.8% vs 3.7% forecast, core 3.4% vs 3.3% in WSJ survey, GDP 4.3%, claims 181k; not today's releases. BLS CPI calendar next Jan 13 13:30 GMT, no CPI lock next 24h. Fed federal closure today and tomorrow, statistical releases deferred Dec 28; BEA schedule points to 2027. Claims already reported yesterday, no confirmed major US macro or Fed speaker today. LBMA morning auction 10:30 GMT only, CME gold settlement 17:30 GMT, not spot close; broker hours unverified. Holiday thin liquidity and slippage elevate caution. Bearish tilt invalidated by sustained recovery with falling dollar/yields or dovish repricing; avoid chasing, require M5 closed rejection/retest and M15/H1 alignment, stand aside on conflicting regime or wide spreads. No live ARC access. Not a financial advisor. Raw retrieval unavailable through research tool, not confirmed endpoint outage.",
   "sources": [
+    {
+      "title": "Reuters gold Dec 24 observation 02:07 GMT",
+      "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ gold 02:17 GMT",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Asia markets Dec 24",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ Treasury yields and PCE",
+      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
+      "published_utc": null
+    },
+    {
+      "title": "ICE LBMA holiday calendar",
+      "url": "https://www.ice.com/publicdocs/Gold_Holiday_Calendar_2026.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "Federal Reserve calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BLS December calendar",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
+    },
     {
       "title": "Reuters late US spot observation 19:32 GMT Dec 23",
       "url": "https://sa.marketscreener.com/news/gold-near-one-month-low-as-us-rate-hike-bets-persist-despite-soft-inflation-data-ce7959dad188f121",
@@ -98,28 +143,8 @@
       "published_utc": null
     },
     {
-      "title": "BLS CPI",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS December",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
       "title": "NY Fed calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
-      "published_utc": null
-    },
-    {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
