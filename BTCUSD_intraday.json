@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798138916|1798196516|BULLISH|LOW|CPI_VERIFIED|1798225316|1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
-  "summary": "2026-12-24T19:01:56.000Z REVALIDATED direction BULLISH, confidence reduced LOW, ELEVATED. Material reversal after US close: Binance BTCUSDT 48577.90 at 19:01:36 GMT, +3.426% rolling 24h, volume 27729.15125 BTC, range 46833.90–49964.84. Coinbase BTCUSD 48627.23 retrieved this run, venue timestamp unavailable, corroborates region. Completed M15 at 19:00 48693.46 vs 18:45 48655.43 (+0.08%), 18:00 49602.81 (-1.83%), 15:00 49049.29 (-0.73%), midnight 47067.71 (+3.45%, prior verified reference). Four consecutive completed intervals after 18:00 show substantial repricing, last small bounce not reversal; last hour volume 2143.48 BTC vs 1521.99 preceding hour. OI 117333.313 BTC at 19:01:33 vs 116821.587 at 17:59, funding +0.01% at 16:00. Falling price with rising OI indicates new leverage exposure, not proof of short positioning or liquidations. Prior bullish threshold 48000 remains intact but 49000 lost, warning squeeze fading; retain low-confidence bullish session tilt while above 48000, neutral on sustained H1 loss and failed retest, bearish below 47415 with selling confirmation; reclaim 49000 then 50000 on spot participation strengthens. Reuters/AP final US close S&P +0.71%, Nasdaq +0.63%, Dow +0.86%; BTC post-close decline diverges from positive equity session. Reuters dollar softer vs euro but firm annual backdrop and January hike expectations; exact current DXY and yields not verified, prior 10y around 5.02–5.03% historical. Dec23 PCE 3.8% vs 3.7% consensus, core 3.4%, claims 181k vs 190k per Goodman Macro today, historical not new; prior official BEA/DOL sources retained. Farside Dec23 +19.8m, Dec21–23 -274.1m, Dec24 all issuer cells unreported not zero. Smarter Web 11.41 BTC purchase reported today, not new since previous run. BLS CPI and December calendar checked: next Jan13 13:30 GMT, no CPI next 24h. Fed holiday releases deferred Dec28, BEA schedule now 2027, SEC/CFTC pages checked. Deribit quarterly expiry Dec25 08:00 GMT official policy; notional estimates vary, no live verified value. US equity/ETF early close and CME holiday settlement now past; Christmas US equity/ETF closed, BTC spot 24/7, broker CFD hours may differ. No fresh verified liquidation totals, exact real yields, basis, IV, network shock, depeg or government transfer. M5 ARC avoid chasing either direction during holiday repricing; wait multiple closed candles and M15/H1 alignment, avoid automatic countertrend shorts or buying falling price, avoid abnormal spreads around expiry. Bias not entry; no MT4 access; not a financial advisor. Public raw inaccessible to research tool, not confirmed endpoint failure. Prior context: 24 Dec 2026 17:59 GMT REVALIDATED unchanged BULLISH MEDIUM ELEVATED. Binance BTCUSDT 49524.32 at 17:59:28 GMT, +5.561% rolling 24h, volume 25928.15646 BTC, range 46833.90–49964.84. Last completed M15 17:45 49771.28 vs 17:30 49700.91 (+0.14%), 16:45 49739.40 (+0.06%), 13:45 48679.97 (+2.24%), midnight 47067.71 (+5.74%). Current quote below completed close and prior 17:04 quote 49603.39; unfinished candle excluded. Completed hour through 17:45 volume 1588.25 BTC vs 2038.49 preceding hour, weaker participation. OI 116821.587 BTC at 17:59:17 vs 116748.046 prior run, settled funding +0.01% at 16:00. Coinbase BTCUSD 49700.61 retrieved this run, no venue timestamp, corroborates region not exact simultaneous price. AP late morning S&P +0.8%, Nasdaq +0.9%, Dow +0.9%, 10y 5.02%, Brent 88.15; Reuters confirms trade truce and firm dollar, yields around 5.03%; Bloomberg 11:13 GMT attributes rally to oil retreat and tech recovery, interpretation not proven causality. CoinMarketCap today reports BTC near 50k and ETH +5.4% at unspecified observation time. Farside Dec23 +19.8m, Dec21–23 -274.1m; Dec24 issuer cells unreported, not zero. BLS CPI next Jan13 13:30 GMT, December calendar rechecked, no CPI next 24h. Fed calendar confirms holiday deferrals to Dec28, BEA schedule now 2027; SEC/CFTC latest releases no new direct BTC catalyst identified. NYSE early close 18:00 and closed Christmas; CME holiday settlement 18:00 retained from verified prior calendar; Deribit official quarterly expiry 08:00 GMT Dec25, reported $9–10bn estimate not live notional. No other confirmed high-impact catalyst. No fresh verified liquidation totals, exact DXY, 2y/real yields, basis, IV, government transfers, depeg or network shock. Prior 15:42 liquidation snapshot is historical. Maintain bullish while H1 holds 48000; sustained loss and failed retest neutral, below 47415 with selling confirmation bearish; sustained break 50000 with spot participation strengthens, failure below 49000 warns squeeze fading. M5 ARC wait multiple closed candles and M15/H1 alignment, avoid automatic countertrend shorts and chasing squeeze, avoid abnormal spreads around expiry. BTC spot 24/7, CFD hours may differ. Bias not entry, no MT4 access, not a financial advisor. Raw URL inaccessible to research tool, not confirmed outage. ",
+  "wire": "TMI2D|BTCUSD|1798157105|1798214705|BULLISH|LOW|CPI_VERIFIED|1798243505|1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
+  "summary": "2026-12-25 00:05:05 GMT REVALIDATED BULLISH LOW ELEVATED. Binance BTCUSDT at 00:04:54 49192.13, +4.399% rolling 24h, volume 30289.75231 BTC, range 46889.68–49964.84. Coinbase BTCUSD 49177.27 retrieved this run, venue timestamp absent, corroborates region. Completed M15 midnight 49212.94 vs 23:45 49320.91 (-0.22%), 23:00 49055.10 (+0.32%), 20:00 48363.15 (+1.76%); prior 19:01 quote 48577.90 (+1.26%). Dec24 close vs prior midnight 47067.71 +4.56%. New recovery above 49000 after earlier decline, but last candle eased and last hour volume 1062.62 BTC vs preceding 1479.73 BTC. OI 114163.447 BTC at 00:04:53 vs 117333.313 at prior 19:01; settled funding +0.005841% at midnight vs +0.01% at 16:00. Rising price with falling OI consistent with deleveraging/short covering but not proof; no fresh verified liquidation totals. Reuters 24 Dec 19:41 GMT confirms final equity gains S&P +0.71%, Nasdaq +0.63%, Dow +0.86%, DXY 106.07 down 0.26%, 10y 5.03% (historical holiday close, not live), trade truce extension supportive but chip restrictions retaliation risk. Dec23 PCE 3.8% vs 3.7% consensus, core 3.4%, GDP 4.3% annualized, Reuters reports January hike expectations; Dow Jones Dec24 13:38 GMT cites LSEG 85% hike odds, historical not live. Farside Dec23 +19.8m, Dec21–23 -274.1m; Dec24 partial reporting four zero entries, remaining missing, displayed zero not final. Cointelegraph Dec24 reported 49756 at 15:12 UTC and warned weak ETF demand; Nasdaq/Motley Fool Dec24 22:41 UTC corroborates broad crypto rally. FOCSAL 22:00 UTC snapshot estimates 9.83bn options expiry, OI delayed eight hours; QCP estimate ~10bn, not live or directional. Official Deribit expiry 08:00 GMT today, advisory HIGH, not CPI lock. BLS CPI and December calendar independently checked no CPI next 24h, next Jan13 13:30 GMT; Fed holiday releases deferred Dec28, BEA schedule now 2027, SEC/CFTC latest pages no new direct catalyst identified. US equity/ETF and Treasury holiday closed, BTC spot 24/7, broker CFD hours may differ. No other confirmed high-impact scheduled event in next 24h; no verified current 2y/real yields, basis, live IV, government transfers, network shock or depeg. Maintain low-confidence bullish effective tilt while H1 holds 48000; sustained loss and failed retest neutral, below 47415 with selling confirmation bearish; sustained 50000 break with spot participation strengthens. M5 ARC wait multiple closed candles and M15/H1 alignment, avoid chasing squeeze or automatic countertrend shorts, avoid abnormal spreads especially around expiry and weekend. Bias not entry; no MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -43,11 +43,6 @@
       "published_utc": null
     },
     {
-      "title": "NY Fed",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
-      "published_utc": null
-    },
-    {
       "title": "SEC",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "published_utc": null
@@ -55,21 +50,6 @@
     {
       "title": "CFTC",
       "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters BTC",
-      "url": "https://www.reuters.com/technology/bitcoin-rises-6-47580-2026-12-22/",
-      "published_utc": null
-    },
-    {
-      "title": "Holiday options expiry report",
-      "url": "https://m.economictimes.com/world/business/about-10-billion-in-bitcoin-btc-usd-bets-expire-on-christmas-day-when-us-stock-markets-are-closed-why-the-holiday-could-bring-big-price-swings/articleshow/136955991.cms",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ rally follow-up",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026/card/bitcoin-steadies-after-anthropic-sparks-brief-rally-auv8K4O86O6PqZvPyEWK",
       "published_utc": null
     },
     {
@@ -83,138 +63,8 @@
       "published_utc": null
     },
     {
-      "title": "Treasury auction schedule",
-      "url": "https://www.treas.gov/system/files/221/Tentative-Auction-Schedule.pdf#page=1",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters post-PCE",
-      "url": "https://uk.marketscreener.com/news/us-stock-futures-pare-gains-after-economic-data-ce7959dadf8dfe22",
-      "published_utc": "2026-12-23T13:39:00Z"
-    },
-    {
-      "title": "Reuters dollar",
-      "url": "https://uk.marketscreener.com/news/dollar-holds-near-21-month-high-ahead-of-final-us-inflation-reading-of-the-year-ce7959dadd8dfe26",
-      "published_utc": "2026-12-23T09:20:00Z"
-    },
-    {
-      "title": "China draft Cointelegraph",
-      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
-      "published_utc": null
-    },
-    {
-      "title": "China draft Yahoo",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/china-drafts-rule-extending-crypto-122317418.html",
-      "published_utc": "2026-12-23T12:23:00Z"
-    },
-    {
-      "title": "Reuters rare earths",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ yields",
-      "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ dollar",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
-      "published_utc": null
-    },
-    {
-      "title": "Evening BTC report",
-      "url": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/",
-      "published_utc": "2026-12-23T18:16:00Z"
-    },
-    {
-      "title": "CME expiry reporting",
-      "url": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
-      "published_utc": null
-    },
-    {
-      "title": "CME holiday settlement",
-      "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk expiry",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters UAE",
-      "url": "https://www.reuters.com/world/middle-east/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-trump-backed-crypto-venture-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets Dec23",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "StoneX macro commentary",
-      "url": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-december-23-2026-12-23/",
-      "published_utc": "2026-12-23T14:32:00Z"
-    },
-    {
-      "title": "Dow Jones inflation reaction",
-      "url": "https://ca.marketscreener.com/news/bitcoin-falls-below-47-000-after-stronger-than-expected-u-s-inflation-data-update-ce7959dadf80f322",
-      "published_utc": "2026-12-23T14:49:00Z"
-    },
-    {
       "title": "Reuters post-release inflation",
       "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar and rates",
-      "url": "https://www.reuters.com/world/africa/dollar-steadies-near-21-month-high-us-inflation-test-looms-2026-12-23/",
-      "published_utc": null
-    },
-    {
-      "title": "DOL claims",
-      "url": "https://www.dol.gov/ui/data.pdf",
-      "published_utc": "2026-12-23T13:30:00Z"
-    },
-    {
-      "title": "OPM closure",
-      "url": "https://www.opm.gov/chcoc/latest-memos/closing-of-federal-government-executive-departments-and-agencies-on-thursday-december-24-2026.pdf",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Christmas Eve trade truce",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ yields",
-      "url": "https://www.wsj.com/finance/jgbs-fall-weighed-by-higher-crude-oil-prices-a5b6d1ef",
-      "published_utc": null
-    },
-    {
-      "title": "Binance wallet maintenance",
-      "url": "https://www.binance.com/en/support/announcement/detail/41356c29028545c2ae9d14d1a806e608",
-      "published_utc": "2026-12-24T01:00:00Z"
-    },
-    {
-      "title": "Reuters trade truce syndicated",
-      "url": "https://www.devdiscourse.com/article/international/4025393-global-markets-us-china-trade-truce-lends-christmas-lift-to-stocks",
-      "published_utc": "2026-12-24T01:53:00Z"
-    },
-    {
-      "title": "Reuters yields syndicated",
-      "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html",
-      "published_utc": "2026-12-23T19:36:00Z"
-    },
-    {
-      "title": "Bloomberg Christmas expiry updated estimate",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
-      "published_utc": "2026-12-24T01:19:37Z"
-    },
-    {
-      "title": "AP Wednesday equity close",
-      "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
       "published_utc": null
     },
     {
@@ -223,29 +73,9 @@
       "published_utc": null
     },
     {
-      "title": "Independent Binance candle reconstruction",
-      "url": "https://cryptonakta.com/crypto-news-20261224/",
-      "published_utc": null
-    },
-    {
       "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
-    },
-    {
-      "title": "Reuters updated trade truce",
-      "url": "https://malaysia.news.yahoo.com/us-china-trade-truce-lends-044137650.html",
-      "published_utc": "2026-12-24T04:41:00Z"
-    },
-    {
-      "title": "KuCoin daily report",
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026",
-      "published_utc": null
-    },
-    {
-      "title": "USDT bridge report",
-      "url": "https://cryptobriefing.com/utexo-launches-bridged-usdt-bitcoin-rgb/",
-      "published_utc": "2026-12-24T05:27:00Z"
     },
     {
       "title": "BEA schedule",
@@ -253,99 +83,9 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Christmas Eve market update",
-      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk triangle analysis",
-      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "published_utc": "2026-12-24T07:41:00Z"
-    },
-    {
       "title": "FOCSAL options dashboard",
       "url": "https://charts.focsal.com/options/btc",
       "published_utc": null
-    },
-    {
-      "title": "Smarter Web RNS",
-      "url": "https://www.lse.co.uk/rns/MORE/bitcoin-purchase-and-atm-update-ozdgtvk86kp82xn.html",
-      "published_utc": "2026-12-24T07:00:00Z"
-    },
-    {
-      "title": "Reuters European equities",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric liquidation snapshot",
-      "url": "https://blockmetric.io/coins/BTC/liquidations",
-      "published_utc": null
-    },
-    {
-      "title": "CoinAlko three-venue liquidation snapshot",
-      "url": "https://coinalko.com/liquidations/btc",
-      "published_utc": null
-    },
-    {
-      "title": "Sberbank report",
-      "url": "https://crypto.news/sberbank-bitcoin-ethereum-trading-russia/",
-      "published_utc": "2026-12-24T08:54:00Z"
-    },
-    {
-      "title": "Dow Jones morning market report",
-      "url": "https://www.marketscreener.com/news/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-ce7959dbd981f624",
-      "published_utc": "2026-12-24T09:48:00Z"
-    },
-    {
-      "title": "AP trade truce corroboration",
-      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
-      "published_utc": null
-    },
-    {
-      "title": "Newsquawk 11:07 GMT",
-      "url": "https://www.newsquawk.com/daily/5922-us-market-open-us-futures-a-touch-firmer-after-us-china-truce-extension-crude-pares-losses-early-closes-for-christmas-eve",
-      "published_utc": "2026-12-24T11:07:00Z"
-    },
-    {
-      "title": "Reuters US futures",
-      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "Dow Jones BTC and independent quote",
-      "url": "https://uk.marketscreener.com/news/bitcoin-rises-above-47-000-ahead-of-holiday-trading-ce7959dbd988f120",
-      "published_utc": "2026-12-24T06:35:00Z"
-    },
-    {
-      "title": "Admirals expiry and spot snapshot",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-24-december-2026",
-      "published_utc": null
-    },
-    {
-      "title": "Smarter Web purchase report",
-      "url": "https://www.share-talk.com/smarter-web-company-buys-11-41-bitcoin-as-holdings-reach-2120-72-btc/",
-      "published_utc": null
-    },
-    {
-      "title": "Paribu official restoration",
-      "url": "https://www.paribu.com/destek/duyurular/24-aralik-2026-guvenlik-hadisesine-iliskin-guncelleme-tum-cekme-islemleri-yeniden-acildi",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury stablecoin final rule",
-      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9?reqfrom=share%2F",
-      "published_utc": "2026-12-23T18:27:00Z"
-    },
-    {
-      "title": "Dow Jones holiday rally",
-      "url": "https://uk.marketscreener.com/news/bitcoin-rises-above-48-000-in-thin-holiday-trading-update-ce7959dbd88ef021",
-      "published_utc": "2026-12-24T13:35:00Z"
-    },
-    {
-      "title": "Bloomberg oil and BTC recovery",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-48-000-111344547.html",
-      "published_utc": "2026-12-24T11:13:00Z"
     },
     {
       "title": "Dow Jones yields and LSEG rate odds",
@@ -353,24 +93,24 @@
       "published_utc": "2026-12-24T13:38:00Z"
     },
     {
-      "title": "CoinDesk Christmas live coverage",
-      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "title": "Reuters final holiday markets",
+      "url": "https://uk.marketscreener.com/news/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-ce7959dbdb8ff627",
+      "published_utc": "2026-12-24T19:41:00Z"
+    },
+    {
+      "title": "Cointelegraph holiday rally",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
       "published_utc": null
     },
     {
-      "title": "CoinMarketCap Christmas Eve crypto news",
-      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-24-2026",
-      "published_utc": null
+      "title": "Nasdaq syndicated crypto report",
+      "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-wall-streets-holiday-optimism",
+      "published_utc": "2026-12-24T22:41:00Z"
     },
     {
-      "title": "AP final equity close",
-      "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
-      "published_utc": null
-    },
-    {
-      "title": "Goodman Macro historical reaction",
-      "url": "https://www.goodman-macro.com/en/articles/20261224-crypto-watch/",
-      "published_utc": null
+      "title": "QCP expiry estimate reported",
+      "url": "https://crypto.news/bitcoin-42000-christmas-options-expiry/",
+      "published_utc": "2026-12-24T17:30:00Z"
     }
   ],
   "events": [
