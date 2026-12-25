@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798218180|1798275780|BEARISH|MEDIUM|CPI_VERIFIED|1798304580|-|ELEVATED",
-  "summary": "2026-12-25 17:03 GMT REVALIDATED BEARISH MEDIUM effective intraday, with modest recovery counterevidence. Binance BTCUSDT 17:02:49 UTC 49529.87, 24h -0.170%, volume 29216.73702 BTC, range 48201.01–50704.68. Coinbase BTCUSD 49353.06 retrieved this run, venue timestamp absent; Yahoo BTCUSD 49235.38 at 15:30:54 UTC independently confirms earlier sub-50k region. Completed M15 close 17:00 49538.29 vs 16:45 49372.14 (+0.34%), 16:00 49463.01 (+0.15%), 13:00 49669.36 (-0.26%); since midnight 49212.94 +0.66% using prior verified baseline. Bounce from 49126 low remains below 49887 and 50000, not enough to invalidate prior bearish bias; confidence tempered by positive latest hour and falling leverage. Binance OI 116826.203 BTC at 17:02:47 vs prior 117412.707 (-0.50%), settled 16:00 funding +0.01%, unchanged from 08:00. Falling OI during modest bounce consistent with deleveraging, not proof of short covering. Morning NewsBTC 08:52 UTC reported 375.49m crypto liquidations through 08:39, BTC shorts 132.5m; no verified fresh afternoon liquidation total. CoinDesk 06:12 published, updated 11:15 UTC, reported morning rally above 50k alongside oil retreat, tech gains and quantum-defense review; afternoon reversal despite these supportive narratives is observed, causation unproven. Farside rechecked Dec24 +281.7m (IBIT 135.7m FBTC 140.8m), Dec21–24 +7.6m; no US ETF session today, reporting lag applies. NYSE Christmas closure confirmed; next regular session Dec28 14:30 GMT; BTC spot 24/7, broker hours may differ. Historical Dec24 Reuters figures from prior baseline DXY 106.07, 10y 5.03%, S&P +0.71%, Nasdaq +0.63%, Brent 90.59, not live; Dec23 PCE annual headline/core 3.8/3.4%, monthly 0.1/0.2 vs prior 0.3/0.3; consensus not reverified. No fresh rate odds, real yields or 2y verified. China mining hardware draft reported today, not enacted; Treasury GENIUS final rule rechecked, no new SEC/CFTC material BTC announcement on press lists. No verified fresh government/treasury transfer, hash shock, stablecoin depeg, basis or major exchange outage; no wallet attribution. Deribit quarterly expiry 08:00 elapsed, notional not spot sales; next daily expiry Dec26 08:00 per official policy, size not verified high impact. BLS CPI and December calendar rechecked: next Jan13 13:30 GMT, no CPI next 24h; Fed holiday releases deferred Dec28, BEA no imminent release listed, no confirmed high-impact scheduled event within horizon; industry coverage not exhaustive. Bearish invalidation: sustained H1 reclaim 49887 then 50000 with successful retest and spot volume; below 49126 with failed retest strengthens bearish, 48201 next observed rolling low. M5 ARC upper sell zone rejection only with closed candle and M15/H1 alignment; avoid countertrend lower-zone buys during confirmed decline, wait multiple closes after spikes and avoid abnormal spreads/holiday liquidity. Bias not entry, no MT4 access; not a financial advisor. Raw endpoint inaccessible to research tool only, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798225188|1798282788|BEARISH|LOW|CPI_VERIFIED|1798311588|-|ELEVATED",
+  "summary": "2026-12-25 18:59:48 GMT REVALIDATED BEARISH, confidence reduced to LOW: effective intraday bias remains below failed 50k breakout, but late consolidation and positive rolling return oppose continuation. Binance BTCUSDT ticker 2026-12-25T18:59:32.001Z 49491.67, rolling +1.695%, volume 26336.55388 BTC, range 48201.01–50704.68. Coinbase BTCUSD 49459.24 retrieved this run, venue timestamp absent; corroborates price region, not synchronized return. Completed M15 at 18:45 49474.55 vs 18:30 49472.11 (+0.005%), 17:45 49361.76 (+0.23%), 14:45 49533.82 (-0.12%); versus prior 17:02 ticker 49529.87 -0.08%; since midnight prior verified 49212.94 +0.57%. Latest incomplete candle excluded from momentum comparison. OI 2026-12-25T18:59:24.524Z 116166.443 BTC vs prior 116826.203 (-0.56%); settled funding 16:00 +0.01%, unchanged from 08:00. Deleveraging and modest bounce do not establish renewed demand or short covering causation. Cointelegraph Dec25 reports 260m USD crypto shorts liquidated in 24h as of 09:00 GMT; historical morning snapshot, not current BTC-only total. CoinDesk published 06:12 updated 11:21 GMT reports morning rally above 50k, easing Iran tensions, oil retreat, tech gains and quantum-defense review; subsequent retreat below 50k is observed despite supportive news, not proof of cause. No newer material directional headline verified. Farside rechecked Dec24 +281.7m (IBIT 135.7m FBTC 140.8m), Dec21–24 +7.6m; no Christmas ETF session, next regular Dec28 14:30 GMT; reporting lag applies. NYSE holiday closure verified, BTC spot 24/7, broker hours may differ. Reuters Dec24 19:41 GMT DXY 106.07 (-0.26%), 10y 5.03%, S&P +0.71%, Nasdaq +0.63%, Brent 90.59; historical not live. Dow Jones Dec24 13:38 GMT LSEG January hike odds 85%, not current; 2y and real yields not independently timestamped. BEA Dec23 13:30 GMT November PCE annual headline/core 3.8/3.4%, monthly 0.1/0.2 vs prior 0.3/0.3; consensus not numerically verified, Dow Jones described data as hotter than expected. Persistent restrictive rate outlook offsets easing geopolitical risk. SEC/CFTC press lists rechecked; no fresh material BTC action verified. No verified new government/treasury transfer, hash shock, stablecoin depeg, basis, major exchange outage or fresh liquidation total; China mining draft from prior report not independently refreshed, not treated as new. Deribit quarterly expiry 08:00 elapsed, notional not spot sales; Dec26 08:00 daily expiry per official policy, size not verified high impact. BLS CPI and December calendar confirm next Jan13 13:30 GMT, no CPI next 24h; Fed holiday releases deferred Dec28, BEA schedule updated Dec25 points to 2027 releases; no confirmed high-impact scheduled event next 24h, industry coverage not exhaustive. Watch holiday order-book depth, leverage rebuilding and geopolitical headlines. Sustained H1 reclaim 49887 then 50000 with successful retest and stronger spot turnover invalidates bearish tilt; break below 49277 then 49126 with failed retest strengthens it, 48201 rolling low. M5 ARC upper-zone rejection only after closed candle and M15/H1 alignment; avoid lower-zone countertrend buys during confirmed decline, wait multiple closes after liquidation spikes, avoid abnormal spreads and thin liquidity. Bias not entry, no MT4 access; not a financial advisor. Raw endpoint unavailable to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -63,11 +63,6 @@
       "published_utc": null
     },
     {
-      "title": "Reuters post-release inflation",
-      "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
-      "published_utc": null
-    },
-    {
       "title": "Deribit expiry policy",
       "url": "https://support.deribit.com/hc/en-us/articles/25944688876957-Contract-Introduction-Policy",
       "published_utc": null
@@ -83,11 +78,6 @@
       "published_utc": null
     },
     {
-      "title": "FOCSAL options dashboard",
-      "url": "https://charts.focsal.com/options/btc",
-      "published_utc": null
-    },
-    {
       "title": "Dow Jones yields and LSEG rate odds",
       "url": "https://www.marketscreener.com/news/treasury-yields-steady-in-pre-christmas-trade-update-ce7959dbd88eff23",
       "published_utc": "2026-12-24T13:38:00Z"
@@ -98,128 +88,18 @@
       "published_utc": "2026-12-24T19:41:00Z"
     },
     {
-      "title": "Cointelegraph holiday rally",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-      "published_utc": null
-    },
-    {
-      "title": "Nasdaq syndicated crypto report",
-      "url": "https://www.nasdaq.com/articles/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-wall-streets-holiday-optimism",
-      "published_utc": "2026-12-24T22:41:00Z"
-    },
-    {
-      "title": "QCP expiry estimate reported",
-      "url": "https://crypto.news/bitcoin-42000-christmas-options-expiry/",
-      "published_utc": "2026-12-24T17:30:00Z"
-    },
-    {
-      "title": "Economic Times liquidation and expiry report",
-      "url": "https://economictimes.indiatimes.com/world/business/why-are-crypto-prices-rising-today-bitcoin-btc-usd-nears-50000-xrp-ethereum-eth-usd-and-zcash-surges-amid-300-million-in-crypto-liquidations-ahead-of-christmas-10-billion-options-expiry/articleshow/137023320.cms",
-      "published_utc": "2026-12-24T18:44:36Z"
-    },
-    {
-      "title": "Treasury GENIUS final rule Dec 23",
-      "url": "https://home.treasury.gov/news/press-releases/sb0721/",
-      "published_utc": null
-    },
-    {
-      "title": "Dow Jones holiday rally",
-      "url": "https://www.marketscreener.com/news/bitcoin-rises-above-48-000-in-thin-holiday-trading-update-ce7959dbd88ef021",
-      "published_utc": "2026-12-24T13:35:00Z"
-    },
-    {
-      "title": "Paribu incident secondary report Dec 23",
-      "url": "https://www.odaily.com.cn/zh-CN/newsflash/550345",
-      "published_utc": "2026-12-23T10:48:00Z"
-    },
-    {
       "title": "CoinDesk updated Christmas rally",
       "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "published_utc": "2026-12-25T06:12:00Z"
     },
     {
-      "title": "CoinDesk China mining draft",
-      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "published_utc": "2026-12-25T06:45:00Z"
-    },
-    {
-      "title": "Reuters Christmas Eve close",
-      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "TokenPost pre-expiry snapshot",
-      "url": "https://www.tokenpost.com/news/investing/82160",
-      "published_utc": "2026-12-25T03:48:00Z"
-    },
-    {
-      "title": "NewsBTC liquidation snapshot via TradingView",
-      "url": "https://www.tradingview.com/news/newsbtc:a51b3e1b6094b:0-crypto-liquidations-hit-375-million-bitcoin-loses-50-000-in-minutes/",
-      "published_utc": null
-    },
-    {
-      "title": "Crypto.news liquidation and trade truce",
-      "url": "https://crypto.news/why-is-bitcoin-price-up-today/",
-      "published_utc": "2026-12-25T06:17:00Z"
-    },
-    {
-      "title": "TradingView Christmas breakout",
-      "url": "https://www.tradingview.com/news/tradingview%3Aa14116421094b%3A0-btcusd-bitcoin-hits-50-000-just-in-time-for-christmas-but-a-10-billion-test-is-here/",
-      "published_utc": null
-    },
-    {
-      "title": "NewsBTC positioning report",
-      "url": "https://www.tradingview.com/news/newsbtc:db1ea013e094b:0-bitcoin-price-breaks-50-000-why-48-440-is-the-bigger-test/",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric BTC liquidations",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "Faro options snapshot",
-      "url": "https://faro.io/data/btc",
-      "published_utc": null
-    },
-    {
-      "title": "Japan tax proposal",
-      "url": "https://crypto.news/japan-crypto-derivatives-margin-interest-tax-exemption/",
-      "published_utc": "2026-12-25T09:13:00Z"
-    },
-    {
-      "title": "Cointelegraph trade truce and rate odds",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
-      "published_utc": null
-    },
-    {
-      "title": "Cointelegraph Christmas breakout",
+      "title": "Cointelegraph Christmas rally and liquidation snapshot",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
       "published_utc": null
     },
     {
-      "title": "NewsBTC morning liquidation report",
-      "url": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/",
-      "published_utc": "2026-12-25T08:52:00Z"
-    },
-    {
-      "title": "Cointelegraph Christmas rally",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-      "published_utc": null
-    },
-    {
-      "title": "Pluang syndicated morning liquidation report",
-      "url": "https://pluang.com/en/news-feed/bitcoin-gagal-bertahan-di-50000-usai-likuidasi-kripto-375-juta",
-      "published_utc": "2026-12-25T08:52:00Z"
-    },
-    {
-      "title": "Yahoo BTCUSD timestamped snapshot",
-      "url": "https://ca.finance.yahoo.com/quote/BTC-USD/history/",
-      "published_utc": null
-    },
-    {
-      "title": "Admirals China mining draft",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/china-bitcoin-mining-machine-ban-draft-december-2026",
+      "title": "Cointelegraph geopolitical and holiday risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
       "published_utc": null
     }
   ],
