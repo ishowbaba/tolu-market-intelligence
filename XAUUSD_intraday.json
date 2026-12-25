@@ -1,7 +1,47 @@
 {
-  "wire": "TMI2D|XAUUSD|1798164164|1798221764|NEUTRAL|MEDIUM|CPI_VERIFIED|1798250564|-|ELEVATED",
-  "summary": "2026-12-25 02:02 GMT REVALIDATED unchanged NEUTRAL MEDIUM, closed-market outlook only. Fresh review of Christmas Eve final Reuters update: spot reported 3636.52 +0.4% at 19:41 GMT, weekly -0.6%; quote is not a universal close and falls after Exness standard XAU close at 18:45, so venue timing cannot be reconciled and it is not an executable broker quote. Earlier Reuters 06:48 3657.77 and 13:17 3641.19 show fading relief. Independent BullionVault reports last London auction around 3643 at 10:30 GMT; WSJ front-month futures settled 3631.10 +0.8% daily and -0.77% weekly, separate from spot. CME gold settlement 17:30 GMT Dec 24, no settlement Dec 25. Exness standard XAU reopens Dec 27 23:05 GMT (close-only 23:01:30); user's broker unknown. No live 15m/1h/4h returns. Reuters global markets reports DXY 106.07 down 0.26%, 10y 5.03%, equities higher on tariff truce but new US AI chip restrictions and possible Chinese rare-earth retaliation complicate risk outlook. Earlier 2y 4.868% from FXEmpire, real yields not verified. Reuters oil settlement Brent 90.80, WTI 80.93, immediate Iran action fears eased but shipping and energy infrastructure threats persist; renewed oil shock could raise inflation and yields while also supporting haven demand. Prior Dec 23 core PCE 3.4% annual and claims 181k vs 190k expected reinforce tightening; Reuters reported January hike pricing 85% vs 83% before data, not independently verified on CME. WGC Dec 21 ETF inflows and rising futures net longs counter bearish monetary backdrop; no verified fresh physical central-bank or CFTC update or material fiscal/banking shock. No confirmed high-impact US release or Fed speech today or next 24h: BLS December schedule lists Christmas holiday and no CPI through horizon; Fed releases deferred to Dec 28, BEA schedule points to 2027. No CPI lock. Unscheduled geopolitical news time not confirmed. Underlying monetary tilt bearish but softer dollar, oil and relief rally counterbalance; retain neutral reopening outlook, not live direction. Bullish revision requires sustained recovery with softer USD/yields; bearish revision if relief unwinds alongside firm USD/yields. ARC M5 wait for normal spreads and closed rejection/retest aligned with M15/H1; avoid countertrend fades and opening gaps. No live chart access. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
+  "wire": "TMI2D|XAUUSD|1798171166|1798228766|NEUTRAL|MEDIUM|CPI_VERIFIED|1798257566|-|ELEVATED",
+  "summary": "2026-12-25T03:59:26.000Z REVALIDATED unchanged NEUTRAL MEDIUM; Christmas closure, next-session outlook only. New independently corroborated evidence: Tokyo core CPI released Dec 24 23:30 GMT (Dec 25 08:30 JST), 3.1% vs 3.2% consensus, revised prior 2.8% (Reuters early report 2.9%); ex food and energy 2.6% vs 2.5%. Supports continued BOJ tightening but modest downside surprise; potential yen support versus USD conflicts with global yield pressure. No verified gold reaction during closure. Japan labour data also scheduled 23:30 GMT and trade revisions 00:30 GMT; actuals not verified; housing starts 05:00 GMT lower impact. No confirmed high-impact US release or Fed speech through next 24h; official BLS December and CPI calendars checked, no US CPI lock. BEA schedule now points to 2027. New spot daily close source Investing reports Dec 24 3636.99 +0.37%, high 3662.80 low 3606.67, corroborates Reuters 19:41 GMT observation 3636.52 +0.4%, not universal broker close. Earlier 06:48 3657.77 and 13:17 3641.19 indicate fading relief. WSJ front-month futures settlement 3631.10 +0.8%, weekly -0.77%, separate instrument. CME gold settlement 17:30 GMT Dec 24, no settlement Dec 25. Exness updated 03:19 GMT today confirms standard XAU closed Dec 24 18:45, reopening Dec 27 23:05 GMT, close-only 23:01:30; user's broker unknown. No live 15m/1h/4h returns. Reuters prior session DXY 106.07 down 0.26%, 10y 5.03%, earlier 2y 4.868% FXEmpire; real yields official table again lacks numeric values. US-China tariff truce extension supports risk appetite, chip restrictions and possible rare-earth retaliation counteract. Reuters oil settlement Brent 90.80 WTI 80.93; immediate Iran escalation fears eased but infrastructure threats remain. Renewed oil shock could raise inflation and yields while increasing haven demand. Dec 23 core PCE 3.4% annual, claims 181k vs 190k expected; Reuters reported January hike pricing 85% vs 83% before data, not independently verified on CME. WGC Dec 21 ETF inflows and rising futures net longs counter bearish monetary backdrop; no verified new physical buying, CFTC, fiscal or banking shock. Underlying monetary tilt bearish but softer dollar, oil and relief rally balance it; Tokyo data not enough to revise. Bullish revision requires sustained recovery with softer USD/yields; bearish if relief unwinds with firm USD/yields. Unscheduled news time not confirmed. ARC M5 wait for reopening, normal spreads and closed rejection/retest aligned with M15/H1; avoid opening gaps and countertrend fades. No live chart access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
+    {
+      "title": "Japan official Tokyo CPI release schedule 08:30 JST",
+      "url": "https://www.e-stat.go.jp/release-calendar/detail/00200573/202612250830",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Tokyo CPI Dec 25, updated Dec 24 23:42 GMT",
+      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+      "published_utc": 1798155660
+    },
+    {
+      "title": "Bloomberg Tokyo CPI revised prior",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/",
+      "published_utc": null
+    },
+    {
+      "title": "Investing spot historical daily close Dec 24",
+      "url": "https://www.investing.com/currencies/xau-usd-historical-data?trk=article-ssr-frontend-pulse_little-text-block",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters final Christmas Eve report updated 20:33 GMT",
+      "url": "https://ca.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721",
+      "published_utc": 1798120080
+    },
+    {
+      "title": "Exness holiday hours updated Dec 25 03:19 GMT",
+      "url": "https://get.exness.help/hc/en-us/articles/17923046759836-Holiday-trading-hours",
+      "published_utc": 1798168740
+    },
+    {
+      "title": "SIFMA holiday bond market closure Dec 11",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026",
+      "published_utc": null
+    },
+    {
+      "title": "Japan official release calendar",
+      "url": "https://www.e-stat.go.jp/release-calendar?date=2026-12-25",
+      "published_utc": null
+    },
     {
       "title": "Reuters Dec 24 updated 16:33 GMT",
       "url": "https://uk.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721",
@@ -30,11 +70,6 @@
     {
       "title": "WSJ futures settlement report 13:32 ET",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b",
-      "published_utc": null
-    },
-    {
-      "title": "Exness holiday hours updated Dec 21",
-      "url": "https://get.exness.help/hc/en-us/articles/17923046759836-Holiday-trading-hours",
       "published_utc": null
     },
     {
