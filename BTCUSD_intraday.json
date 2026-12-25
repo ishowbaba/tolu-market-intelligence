@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798225188|1798282788|BEARISH|LOW|CPI_VERIFIED|1798311588|-|ELEVATED",
-  "summary": "2026-12-25 18:59:48 GMT REVALIDATED BEARISH, confidence reduced to LOW: effective intraday bias remains below failed 50k breakout, but late consolidation and positive rolling return oppose continuation. Binance BTCUSDT ticker 2026-12-25T18:59:32.001Z 49491.67, rolling +1.695%, volume 26336.55388 BTC, range 48201.01–50704.68. Coinbase BTCUSD 49459.24 retrieved this run, venue timestamp absent; corroborates price region, not synchronized return. Completed M15 at 18:45 49474.55 vs 18:30 49472.11 (+0.005%), 17:45 49361.76 (+0.23%), 14:45 49533.82 (-0.12%); versus prior 17:02 ticker 49529.87 -0.08%; since midnight prior verified 49212.94 +0.57%. Latest incomplete candle excluded from momentum comparison. OI 2026-12-25T18:59:24.524Z 116166.443 BTC vs prior 116826.203 (-0.56%); settled funding 16:00 +0.01%, unchanged from 08:00. Deleveraging and modest bounce do not establish renewed demand or short covering causation. Cointelegraph Dec25 reports 260m USD crypto shorts liquidated in 24h as of 09:00 GMT; historical morning snapshot, not current BTC-only total. CoinDesk published 06:12 updated 11:21 GMT reports morning rally above 50k, easing Iran tensions, oil retreat, tech gains and quantum-defense review; subsequent retreat below 50k is observed despite supportive news, not proof of cause. No newer material directional headline verified. Farside rechecked Dec24 +281.7m (IBIT 135.7m FBTC 140.8m), Dec21–24 +7.6m; no Christmas ETF session, next regular Dec28 14:30 GMT; reporting lag applies. NYSE holiday closure verified, BTC spot 24/7, broker hours may differ. Reuters Dec24 19:41 GMT DXY 106.07 (-0.26%), 10y 5.03%, S&P +0.71%, Nasdaq +0.63%, Brent 90.59; historical not live. Dow Jones Dec24 13:38 GMT LSEG January hike odds 85%, not current; 2y and real yields not independently timestamped. BEA Dec23 13:30 GMT November PCE annual headline/core 3.8/3.4%, monthly 0.1/0.2 vs prior 0.3/0.3; consensus not numerically verified, Dow Jones described data as hotter than expected. Persistent restrictive rate outlook offsets easing geopolitical risk. SEC/CFTC press lists rechecked; no fresh material BTC action verified. No verified new government/treasury transfer, hash shock, stablecoin depeg, basis, major exchange outage or fresh liquidation total; China mining draft from prior report not independently refreshed, not treated as new. Deribit quarterly expiry 08:00 elapsed, notional not spot sales; Dec26 08:00 daily expiry per official policy, size not verified high impact. BLS CPI and December calendar confirm next Jan13 13:30 GMT, no CPI next 24h; Fed holiday releases deferred Dec28, BEA schedule updated Dec25 points to 2027 releases; no confirmed high-impact scheduled event next 24h, industry coverage not exhaustive. Watch holiday order-book depth, leverage rebuilding and geopolitical headlines. Sustained H1 reclaim 49887 then 50000 with successful retest and stronger spot turnover invalidates bearish tilt; break below 49277 then 49126 with failed retest strengthens it, 48201 rolling low. M5 ARC upper-zone rejection only after closed candle and M15/H1 alignment; avoid lower-zone countertrend buys during confirmed decline, wait multiple closes after liquidation spikes, avoid abnormal spreads and thin liquidity. Bias not entry, no MT4 access; not a financial advisor. Raw endpoint unavailable to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798228794|1798286394|BEARISH|LOW|CPI_VERIFIED|1798315194|-|ELEVATED",
+  "summary": "2026-12-25 19:59 GMT REVALIDATED BEARISH LOW, ELEVATED: new material security risk, but no confirmed selloff attributable to it. Coinbase corporate-funds deposit bug reported by Cointelegraph and CryptoSlate (19:00 GMT); company statements quoted say patched, customer assets and operations unaffected; estimated $80–85.6m flagged withdrawals not confirmed loss or ownership by Coinbase. Official status page shows BTC and API operational, unrelated SEIEVM transfer issue. Watch further company disclosures, stablecoin peg and liquidity; do not infer contagion. Binance BTCUSDT rolling ticker 2026-12-25T19:59:03.002Z 49462.01, +2.233% 24h, 25595.07196 BTC volume, range 48201.01–50704.68. Coinbase BTCUSD 49425.42 retrieved this run, no venue timestamp, corroborates region only. Completed M15 close 19:45 49459.82 versus 19:30 49410.40 (+0.10%), 18:45 49474.55 (-0.03%), 15:45 49463.01 (-0.01%); prior ticker 49491.67 (-0.06%); since midnight 49212.94 (+0.50%). Incomplete 19:45–20:00 candle excluded. OI 2026-12-25T19:59:00.892Z 115847.557 BTC vs 116166.443 (-0.27%); funding 16:00 +0.01%, unchanged. Consolidation and declining leverage oppose strong bearish continuation; failed 50k breakout and security risk retain low-confidence downside tilt, not a short signal. Farside rechecked Dec24 +281.7m, week +7.6m; no Christmas ETF session, next Monday 14:30 GMT, reporting lag. CoinDesk 06:12 updated 11:21 GMT morning rally amid easing Iran tensions, oil retreat and tech gains; subsequent failure to hold 50k despite supportive news is observed, causation unproven. Morning reported crypto shorts liquidated $260m not BTC-only or current. PYMNTS Dec24 reports Treasury Dec23 stablecoin state-regime final rule and transitional relief, primary document not independently obtained, not new today. Prior verified Reuters Dec24 19:41 GMT DXY 106.07, 10y 5.03%, S&P +0.71%, Nasdaq +0.63%, Brent 90.59; historical closed-market context, not live. Prior Dow Jones Dec24 13:38 GMT LSEG January hike odds 85%, not current. BEA Dec23 PCE annual headline/core 3.8/3.4%, monthly 0.1/0.2 vs 0.3/0.3; numeric consensus unverified. No fresh verified 2y/real yields, basis, BTC-only liquidations, government/treasury flows, hash shock or depeg. SEC/CFTC lists rechecked, no new material BTC action verified. NYSE Christmas closure confirmed; BTC spot 24/7, broker hours may differ. Deribit quarterly expiry 08:00 elapsed; Dec26 08:00 daily expiry policy confirmed, size not verified high impact. BLS CPI and December calendar checked, next Jan13 13:30 GMT, no CPI next 24h; Fed holiday releases deferred Dec28, BEA schedule points to 2027; no confirmed high-impact scheduled event next 24h, industry coverage not exhaustive. Watch holiday spreads, security developments and leverage. Sustained H1 reclaim 49887 then 50000 with successful retest and stronger spot turnover invalidates bearish tilt; break below 49277 then 49126 with failed retest strengthens it. ARC M5 upper-zone rejection only after closed candle and M15/H1 alignment; avoid countertrend lower-zone buys during confirmed decline, wait multiple closes after spikes, avoid abnormal spreads. Bias not entry; no MT4 access; not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -100,6 +100,31 @@
     {
       "title": "Cointelegraph geopolitical and holiday risks",
       "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "published_utc": null
+    },
+    {
+      "title": "Cointelegraph Coinbase exploit",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "published_utc": null
+    },
+    {
+      "title": "CryptoSlate exploit report",
+      "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+      "published_utc": "2026-12-25T19:00:00Z"
+    },
+    {
+      "title": "Coinbase operational status",
+      "url": "https://status.coinbase.com/",
+      "published_utc": null
+    },
+    {
+      "title": "Cointelegraph ETF corroboration",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+      "published_utc": null
+    },
+    {
+      "title": "PYMNTS stablecoin rule",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/treasury-establishes-principles-state-stablecoin-rules-under-genius-act/",
       "published_utc": null
     }
   ],
