@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798167718|1798225318|BULLISH|LOW|CPI_VERIFIED|1798254118|1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
-  "summary": "2026-12-25T03:01:58.000Z REVALIDATED BULLISH LOW ELEVATED. Binance BTCUSDT 03:01:33 GMT 49268.54 +4.418% 24h, 31161.97275 BTC spot volume, range 47000.47–49964.84. Coinbase BTCUSD 49276.45 retrieved this run without venue timestamp, corroborates region. Completed M15 03:00 close 49372.12 vs 02:45 49488.74 (-0.24%), 02:00 49554.56 (-0.37%), midnight 49212.94 (+0.32%); vs prior published 01:04 ticker 49388.46 (-0.24%). Four-hour close not available in retrieved window. Last hour volume 727.74 BTC vs previous 901.63 BTC. OI 114691.287 BTC at 03:01:30 essentially flat vs 01:04 114697.416; midnight settled funding +0.005841%. Recovery has stalled below 50k but no sustained breakdown; material positive counterweight is Farside Dec24 partial +146m (Fidelity +140.8m, Bitwise +5.2m, IBIT and BRRR missing), supersedes +5.2m partial; Dec23 +19.8m, Dec21–23 -274.1m; week partial -128.1m. No new ETF session Christmas. Dow Jones Dec24 13:35 GMT reported BTC 48421 +2.7% amid trade truce extension; Cointelegraph Dec24 reported 49756 at 15:12 GMT and easing Iran tensions. Not new events or proven causal. Historical Dec24 aggregate crypto liquidation report ~300m incl 90m shorts in one hour, not live BTC-only data. Treasury official Dec23 final GENIUS rule clarifies state regimes and transitional safe harbor up to 12 months; modest structural support, no verified immediate price reaction. Paribu Dec23 secondary report of $13.6m wallet incident, operator says it will cover losses; no verified systemic BTC impact. No independently verified current government transfers, network shock, stablecoin depeg, BTC-only liquidation totals or basis. Macro retained from previous Dec24 close (not live): S&P +0.71%, Nasdaq +0.63%, DXY 106.07, 10y 5.03%; Dec23 PCE 3.8% vs 3.7% consensus, core 3.4%, GDP 4.3% annualized; restrictive backdrop; no new rate odds, 2y or real yield observations. NYSE closed Christmas; BTC spot 24/7, CFD broker hours may differ. Official Deribit expiry 08:00 GMT; F1ow 02:03 snapshot estimates $10.02bn BTC options, positioning may lag; not equivalent to spot sales or directional prediction. BLS CPI and December schedule independently inspected, no CPI next 24h, next Jan13 13:30 GMT. Fed releases deferred to Dec28, BEA schedule points to 2027; SEC/CFTC pages checked, no additional confirmed high-impact event within next 24h. Effective bullish recovery tilt retained despite short-term cooling and restrictive macro; low confidence due to holiday liquidity, expiry and weaker volume. Sustained H1 loss of 48000 with failed retest neutralizes, below 47415 with confirmed selling bearish; sustained 50000 break with spot participation strengthens bullish. M5 ARC bias not entry; wait multiple closed candles and M15/H1 alignment, avoid automatic upper-zone shorts against trend, chasing squeezes, abnormal spreads and expiry volatility. No MT4 access; not a financial advisor. Raw URL inaccessible to research tool, not confirmed endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1798185700|1798243300|BULLISH|LOW|CPI_VERIFIED|1798272100|1798185600,WATCH,HIGH: Deribit quarterly BTC expiry|ELEVATED",
+  "summary": "2026-12-25T08:01:40.000Z REVALIDATED BULLISH LOW ELEVATED. Binance BTCUSDT spot 08:01:13 GMT 49752.08 +3.965% rolling 24h, 32915.60928 BTC volume, range 47851.62–50261.71. Coinbase BTCUSD 49522.05 retrieved this run, no venue timestamp, broadly corroborates region but not synchronous. Completed 08:00 M15 close 49836.98 vs 07:45 49527.55 (+0.62%), 07:00 49780.05 (+0.11%), 04:00 49372.75 (+0.94%), midnight 49212.94 (+1.27%); vs prior published 03:01 ticker 49268.54 current ticker +0.98%. Last M15 volume 1227.35 BTC, spike above 50k rejected before close; 08:01 ticker below close, not a confirmed breakout. Binance USDT perpetual OI 115362.804 BTC at 08:01:09 vs prior 114691.287, settled 08:00 funding +0.0100% vs midnight +0.005841%; rising leverage raises reversal risk. Material new confirmation: Farside Dec24 complete populated row +281.7m (IBIT +135.7m FBTC +140.8m BITB +5.2m), supersedes partial +146m; Dec21–24 net +7.6m, not proof of live Christmas buying or settlement timing. CoinDesk 06:12 GMT Dec25 reports BTC near 49700 and broad crypto rally, easing oil and tech rebound; Reuters Dec24 19:40 GMT corroborates prior session S&P +0.71%, Nasdaq +0.63%, DXY 106.07, 10y nominal 5.03%, Brent 90.59; these are not live holiday quotes. Trade truce extended to July10 but chip export restrictions and potential Chinese retaliation remain risks. CoinDesk 06:45 GMT reports China Dec22 draft to extend mining restrictions to equipment manufacturing and pools; not enacted or verified hash-rate shock. BEA Dec23 13:30 GMT PCE headline 3.8% annual, core 3.4%, monthly 0.1/0.2%; restrictive backdrop, BTC recovery despite it; no fresh consensus, rate odds, 2y or real yields verified. Treasury Dec23 GENIUS state regime rule structural context, not new today. Reported prior aggregate crypto liquidations ~300m, not current BTC-only; no verified fresh government transfers, custody shock, depeg, basis or network data. Deribit official quarterly expiry 08:00 GMT just elapsed; TokenPost Dec25 03:48 GMT reports pre-expiry BTC notional 9.61bn, not spot sales; actual settlement and post-expiry direction unverified. NYSE Christmas closed, no new US ETF session, weekend spot 24/7 but broker hours may differ. BLS CPI and December schedule checked: no CPI next 24h, next Jan13 13:30 GMT. Fed calendar defers releases to Dec28; BEA upcoming schedule 2027; SEC/CFTC press pages no additional confirmed high-impact event; other industry events not exhaustively verified. Retain bullish recovery tilt on multi-hour appreciation and completed ETF inflows, low confidence due to failed 50k hold, leverage and holiday liquidity. Sustained H1 loss of 48000 with failed retest neutralizes, below 47415 with confirmed selling bearish; sustained 50262 break/retest with spot participation strengthens. M5 ARC: wait multiple closed candles after expiry, M15/H1 alignment, avoid automatic upper-zone shorts against trend and chasing squeezes or abnormal spreads. Bias not entry; no live MT4 access; not a financial advisor. Raw URL inaccessible to research tool, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -128,14 +128,29 @@
       "published_utc": "2026-12-24T13:35:00Z"
     },
     {
-      "title": "F1ow options snapshot 02:03 UTC",
-      "url": "https://www.f1ow.com/options/btc",
-      "published_utc": null
-    },
-    {
       "title": "Paribu incident secondary report Dec 23",
       "url": "https://www.odaily.com.cn/zh-CN/newsflash/550345",
       "published_utc": "2026-12-23T10:48:00Z"
+    },
+    {
+      "title": "CoinDesk Christmas rally",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "published_utc": "2026-12-25T06:12:00Z"
+    },
+    {
+      "title": "CoinDesk China mining draft",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "published_utc": "2026-12-25T06:45:00Z"
+    },
+    {
+      "title": "Reuters Christmas Eve close",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "TokenPost pre-expiry snapshot",
+      "url": "https://www.tokenpost.com/news/investing/82160",
+      "published_utc": "2026-12-25T03:48:00Z"
     }
   ],
   "events": [
