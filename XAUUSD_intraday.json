@@ -1,16 +1,31 @@
 {
-  "wire": "TMI2D|XAUUSD|1798149695|1798207295|NEUTRAL|MEDIUM|CPI_VERIFIED|1798236095|-|ELEVATED",
-  "summary": "2026-12-24T22:01:35.000Z UK GMT REVALIDATED unchanged NEUTRAL MEDIUM; Christmas closure outlook, not live intraday direction. New since 15:01 baseline: Reuters updated 16:33 reported spot 3633.64 +0.3% at 16:05 GMT, down 0.66% from 06:48 and 0.21% from 13:17. Kitco evening report updated 20:53 gives last spot 3635.80 +0.30%, exact spot observation time unclear; not a verified universal spot close. WSJ reports front-month December futures settlement 3631.10 +0.8% daily, -0.77% weekly, separate from February futures and spot. CME gold settlement 17:30 GMT; published broker schedules Exness and FBS close standard XAU at 18:45 GMT, Christmas Day closed; actual user's broker unknown. Next normal session Sunday night/Monday, exact broker reopening not confirmed. No synchronized 15m/1h/4h returns. Kitco late report DXY around 106.10 and 10y nominal around 5.03%; earlier FXEmpire 2y 4.868% and DXY 106.226, 10y 5.032%; real yields unavailable from official Treasury table. Underlying bearish monetary tilt remains: November core PCE 3.4% annual, strong GDP and claims yesterday, January hike pricing 85% reported by Reuters/FXEmpire/LSEG not directly verified CME. Softer dollar and oil support relief rally but weekly decline and fading gains oppose bullish reversal. Reuters US equities ended higher on China trade truce extension, reducing haven demand; Kitco reports ongoing Middle East shipping and Saudi energy risks despite easing oil, potential inflation versus haven channels. WGC Dec 21 ETF inflows and futures net longs historical; no verified new official buying or CFTC figures, no confirmed material fiscal/banking shock. BLS monthly and CPI calendars inspected again: Christmas holiday Dec 25, next CPI Jan 13 13:30 GMT; no CPI lock or confirmed high-impact macro/Fed speech next 24h. Fed statistical releases deferred to Dec 28; BEA schedule points to 2027. Unscheduled news time not confirmed. Elevated caution for reopening gaps, thin liquidity and spreads; bullish revision requires sustained spot recovery with softer USD/yields, bearish if relief unwinds with firm USD/yields. ARC M5 wait for normal liquidity, closed rejection/retest and M15/H1 alignment, avoid countertrend fades, no live chart access. Not a financial advisor. Public raw URL inaccessible through research tool, not confirmed endpoint outage. Prior source observations retained for context.",
+  "wire": "TMI2D|XAUUSD|1798164164|1798221764|NEUTRAL|MEDIUM|CPI_VERIFIED|1798250564|-|ELEVATED",
+  "summary": "2026-12-25 02:02 GMT REVALIDATED unchanged NEUTRAL MEDIUM, closed-market outlook only. Fresh review of Christmas Eve final Reuters update: spot reported 3636.52 +0.4% at 19:41 GMT, weekly -0.6%; quote is not a universal close and falls after Exness standard XAU close at 18:45, so venue timing cannot be reconciled and it is not an executable broker quote. Earlier Reuters 06:48 3657.77 and 13:17 3641.19 show fading relief. Independent BullionVault reports last London auction around 3643 at 10:30 GMT; WSJ front-month futures settled 3631.10 +0.8% daily and -0.77% weekly, separate from spot. CME gold settlement 17:30 GMT Dec 24, no settlement Dec 25. Exness standard XAU reopens Dec 27 23:05 GMT (close-only 23:01:30); user's broker unknown. No live 15m/1h/4h returns. Reuters global markets reports DXY 106.07 down 0.26%, 10y 5.03%, equities higher on tariff truce but new US AI chip restrictions and possible Chinese rare-earth retaliation complicate risk outlook. Earlier 2y 4.868% from FXEmpire, real yields not verified. Reuters oil settlement Brent 90.80, WTI 80.93, immediate Iran action fears eased but shipping and energy infrastructure threats persist; renewed oil shock could raise inflation and yields while also supporting haven demand. Prior Dec 23 core PCE 3.4% annual and claims 181k vs 190k expected reinforce tightening; Reuters reported January hike pricing 85% vs 83% before data, not independently verified on CME. WGC Dec 21 ETF inflows and rising futures net longs counter bearish monetary backdrop; no verified fresh physical central-bank or CFTC update or material fiscal/banking shock. No confirmed high-impact US release or Fed speech today or next 24h: BLS December schedule lists Christmas holiday and no CPI through horizon; Fed releases deferred to Dec 28, BEA schedule points to 2027. No CPI lock. Unscheduled geopolitical news time not confirmed. Underlying monetary tilt bearish but softer dollar, oil and relief rally counterbalance; retain neutral reopening outlook, not live direction. Bullish revision requires sustained recovery with softer USD/yields; bearish revision if relief unwinds alongside firm USD/yields. ARC M5 wait for normal spreads and closed rejection/retest aligned with M15/H1; avoid countertrend fades and opening gaps. No live chart access. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
   "sources": [
-    {
-      "title": "Kitco PM report Dec 24 updated 20:53; late spot observation",
-      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
-      "published_utc": 1798144620
-    },
     {
       "title": "Reuters Dec 24 updated 16:33 GMT",
       "url": "https://uk.marketscreener.com/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns-ce7959dbd881f721",
       "published_utc": 1798120080
+    },
+    {
+      "title": "Reuters global markets Christmas Eve chip restrictions and trade truce",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters oil settlement and supply risks Dec 24",
+      "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "BullionVault London final benchmark Dec 24 13:02 GMT",
+      "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261",
+      "published_utc": 1798117320
+    },
+    {
+      "title": "Kitco PM report Dec 24 updated 20:53; late spot observation",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+      "published_utc": 1798144620
     },
     {
       "title": "WSJ futures settlement report 13:32 ET",
@@ -48,7 +63,7 @@
       "published_utc": null
     },
     {
-      "title": "Reuters spot observation 10:10 GMT Dec 24",
+      "title": "Reuters Dec 24 updated spot observation 04:43 GMT",
       "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
       "published_utc": null
     },
@@ -65,11 +80,6 @@
     {
       "title": "TradingView spot corroboration 10:08 GMT via FinanceFeeds",
       "url": "https://financefeeds.com/gold-price-today-3650-christmas-eve-core-pce/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Dec 24 updated spot observation 04:43 GMT",
-      "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
       "published_utc": null
     },
     {
