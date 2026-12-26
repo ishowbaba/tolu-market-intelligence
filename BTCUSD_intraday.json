@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798261400|1798319000|BEARISH|MEDIUM|CPI_VERIFIED|1798347800|-|ELEVATED",
-  "summary": "2026-12-26 05:03:20 GMT REVISED BEARISH MEDIUM ELEVATED. Fresh Binance BTCUSDT 05:03:15 49071.70, -0.558% rolling 24h, 25423.681 BTC volume, range 48741.45–50704.68. Coinbase BTCUSD 48919.48 retrieved this run without venue timestamp; independent Blockmetric 04:48 $48912 corroborates region and decline. Completed M15 closes 05:00 49087.78, 04:45 48932.21, 04:00 49024.12, 01:00 49914.87: +0.32% 15m, +0.13% 1h, -1.66% 4h; ticker -1.72% versus previous published 49928.50. Multiple closes below 49400 and 49277 invalidate prior neutral; 03:45–04:00 sell candle 900 BTC volume, taker buys 305 BTC. Bounce from 48741 is counterevidence, not sustained reversal. Binance OI 117008.056 BTC at 05:03:04 versus prior 115152.659, settled funding 00:00 +0.001982%. Blockmetric 04:48 reports $23.59m BTC liquidations since midnight, 96.3% longs, Hyperliquid coverage only to 03:00; aggregate tracked OI down 1.2% to $11.52bn and taker CVD -$360m. Different venue scopes explain divergent OI; no inference of position ownership. Funding sign and payment description conflict on Blockmetric so omit its funding. Fresh repricing and actual long liquidations support bearish intraday despite Christmas rally and ETF inflows. Farside rechecked Dec24 +$281.7m, week +$7.6m; no new ETF session until Monday. CoinDesk Dec25 06:12 GMT updated 11:21 reports easing Iran risk and tech gains, historical not new; Economic Times Dec25 20:05:59 GMT reports earlier short liquidations $105.4m and BTC options expiry $9.49bn, not current totals. No verified causation from expiry. Historical macro Dec24 Reuters DXY 106.07, 10y 5.03%, S&P +0.71%, Nasdaq +0.63% from prior verified baseline, not live; BEA Dec23 PCE annual headline/core 3.8/3.4%, monthly 0.1/0.2%, consensus and immediate reaction unverified this run. Current real/2y yields, rate probabilities, basis, miner or government transfers, stablecoin depeg, options volatility not verified. SEC/CFTC releases rechecked no fresh material BTC action; Coinbase status shows SEIEVM sends/receives issue since Dec25 01:01 GMT, not BTC outage; no verified new BTC security shock. Weekend BTC trades 24/7, ETF and macro cash venues closed, broker hours may differ. BLS CPI and December calendars rechecked next CPI Jan13 13:30 GMT, no CPI next 24h; Fed and BEA calendars no confirmed high-impact scheduled release in horizon. Routine daily options expiry 08:00 GMT per previously verified Deribit policy, not high-impact confirmed; monitor post-expiry flows, geopolitics and thin depth. Bearish invalidation: sustained H1 reclaim 49400 then 50000 with spot participation and successful retest; continuation below 48741 after failed retest. ARC M5 favour trend-aligned rejection only with M15/H1 agreement; avoid countertrend buys during sustained selloff, wait multiple closed candles after liquidation spikes, avoid abnormal spreads. Bias not entry; no MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798268493|1798326093|BEARISH|MEDIUM|CPI_VERIFIED|1798354893|-|ELEVATED",
+  "summary": "2026-12-26 07:01 GMT REVALIDATED unchanged BEARISH MEDIUM, ELEVATED weekend caution. Binance BTCUSDT ticker 07:01:21 48990.59, -1.492% rolling 24h, 24624.82339 BTC spot volume, range 48741.45–50704.68. Coinbase BTCUSD retrieved 48923.25 without venue timestamp; independent Crypto Watch Desk reports Kraken 48994 and Coinbase 49007 at 04:57, Blockmetric 48970 at 06:42 and CoinLab 49000 at 05:45, corroborating region. Completed Binance M15 closes 07:00 48976.05, 06:45 48966.43, 06:00 49002.79, 03:00 49359.88: +0.02% 15m, -0.03% 1h, -0.78% 4h; ticker -0.17% versus 05:03 baseline 49071.70. Consolidation after selloff, no sustained reclaim 49400. Latest 15m taker buys 174.83 of 236.21 BTC counterevidence; no fresh downside breakout. Binance perpetual OI 117542.601 BTC at 07:01:16, up from 117008.056 at 05:03; settled funding 00:00 +0.001982%. Blockmetric 06:42 reports $26.012m BTC liquidations since midnight (95.9% longs; Hyperliquid coverage through 05:00), up from $23.59m prior snapshot, tracked OI down 0.5% to $11.596bn and CVD -$326m versus earlier -$360m; selling pressure easing but not reversed. Different venue scopes, no ownership inference. CoinLab 05:47 describes sideways alternative; credible countercase, no new trigger established. Farside rechecked Dec24 +$281.7m, week +$7.6m, no weekend ETF flows; reporting lag distinct from trading. Christmas rally on easing geopolitical and quantum fears reported CoinDesk Dec25 06:12 and Investing.com 07:36, not fresh catalysts; proposed security upgrades not deployed. Earlier $105.4m short liquidations and $9.49bn BTC options expiry reported Economic Times Dec25 20:05:59 GMT; no proven causal link. Historical macro retained from prior verified report: Dec24 Reuters DXY 106.07, 10y 5.03%, S&P +0.71%, Nasdaq +0.63%; BEA Dec23 PCE headline/core annual 3.8/3.4%, monthly 0.1/0.2%, consensus and immediate response unverified. No live weekend macro cash quotes; current real yields, rate probabilities, basis, stablecoin depegs, miner/hashrate, government or whale transfers not independently verified. SEC/CFTC press releases checked no new material BTC action; Coinbase status SEIEVM sends/receives issue since Dec25 01:01 GMT not BTC outage. No confirmed new high-impact scheduled events through next 24h; BLS CPI and December calendar checked next CPI Jan13 13:30 GMT; Fed calendar and BEA schedule checked. Routine Deribit daily expiry 08:00 GMT per prior verified policy, not confirmed high-impact; monitor liquidity and post-expiry flows. BTC trades 24/7, US ETFs and traditional cash markets closed weekend; broker hours may differ. Invalidate bearish on sustained H1 reclaim 49400 then 50000 with spot participation and successful retest; continuation below 48741 after failed retest. ARC M5 trend-aligned rejection only with M15/H1 agreement; avoid countertrend entries during liquidation cascades, wait multiple closed candles and normal spreads, no chase near support. Bias not signal, no MT4 access, not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -133,11 +133,6 @@
       "published_utc": null
     },
     {
-      "title": "Blockmetric BTC liquidation and price snapshot",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
       "title": "Bitcoin.com exploit corroboration",
       "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
       "published_utc": "2026-12-25T21:00:00Z"
@@ -173,9 +168,24 @@
       "published_utc": null
     },
     {
-      "title": "Blockmetric 04:48 UTC liquidation snapshot",
+      "title": "Blockmetric 06:42 snapshot",
       "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": "2026-12-26T04:48:00Z"
+      "published_utc": "2026-12-26T06:42:00Z"
+    },
+    {
+      "title": "Crypto Watch Desk Boxing Day cross-venue observations",
+      "url": "https://cryptowatchdesk.com/news/first-print-26-dec-bitcoin-slips-below-49000-boxing-day-51340-spike-fades-fear-greed-15",
+      "published_utc": null
+    },
+    {
+      "title": "CoinLab overnight brief",
+      "url": "https://coinlab.info/en/",
+      "published_utc": "2026-12-26T05:47:00Z"
+    },
+    {
+      "title": "Investing.com Christmas rebound",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5052224",
+      "published_utc": "2026-12-25T07:36:00Z"
     }
   ],
   "events": []
