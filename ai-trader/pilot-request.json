@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request_id": "GITHUB-PILOT-7M2Q",
+  "mode": "DEMO_TRANSPORT_ONLY",
+  "symbols": [
+    "BTCUSD",
+    "XAUUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "synthetic": true,
+  "decision": "WAIT"
+}
