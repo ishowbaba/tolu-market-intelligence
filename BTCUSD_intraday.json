@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798304360|1798361960|BEARISH|LOW|CPI_VERIFIED|1798390760|-|ELEVATED",
-  "summary": "2026-12-26 16:59:20 GMT REVALIDATED BEARISH LOW, underlying restrictive macro and failed Christmas rally; effective intraday consolidation with mild downside tilt, not an entry signal. Binance BTCUSDT spot 16:59:07 49367.48, rolling 24h -0.385%, 15532.75 BTC volume, 48688–50299 range. Completed M15 16:45 49335.55 vs 16:30 49322.33 (+0.027%), 15:45 49379.53 (-0.089%), 12:45 49405.23 (-0.141%); essentially flat since prior 11:02 ticker 49355.36. Repeated afternoon failure to sustain 49400–49555; no confirmed bullish reclaim or fresh breakdown. Coinbase BTCUSD retrieved this run 49314.29 without exchange timestamp, broad corroboration only; Blockmetric 15:37 $49332, -1.1% UTC day. Binance OI 117200.896 BTC 16:59:01 versus prior 116811.378; 16:00 settled funding +0.0019% vs 08:00 +0.008923%, cooling leverage premium. Blockmetric 15:37 reports $34.56m BTC liquidations since midnight, 80.9% longs, Hyperliquid coverage through 15:00; CVD +$14.6m vs prior negative $241m, counterevidence to persistent selling. CryptoSlate 13:06 reports Glassnode Christmas long-term holder realized losses $212m, short-term gains $45m; on-chain transfers not proof of exchange sales. Farside Dec24 +$281.7m, week +$7.6m; no weekend ETF trading, next regular session Monday. Christmas options expiry and oil/tech relief historical, not new; Coinbase exploit reported Friday before later rally, no established causal link to Saturday fall. Investing.com 08:30 observation $49162 -1.93%, ETH also weaker; not current. Fed December hike to 4–4.25% reported, historical Dec24 DXY 106.07 and 10y 5.03% from prior Reuters report, no live weekend cash macro quotes; prior Dec23 PCE headline/core annual 3.8/3.4%, consensus/reaction unverified. No fresh verified government/treasury purchases, stablecoin depeg, basis, real yields, miner sales or regulatory catalyst; SEC/CFTC pages checked. BLS CPI schedule next Jan13 13:30 GMT, December calendar and Fed/BEA checked, no confirmed high-impact event next 24h; ordinary Deribit daily expiry Dec27 08:00 GMT per policy, impact unconfirmed; Fed minutes Dec30 19:00 GMT outside horizon. Holiday spreads and thin liquidity elevated. Sustained H1 reclaim 49555 with spot participation and retest invalidates bearish tilt; 50000 reclaim strengthens upside; failure and sustained break below 48688 reinforces downside. ARC research filter only: avoid countertrend fades during confirmed directional regime, wait multiple closed candles after liquidation spikes, require M15/H1 alignment and normal spreads; no live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798358534|1798416134|NEUTRAL|MEDIUM|CPI_VERIFIED|1798444934|-|ELEVATED",
+  "summary": "2026-12-27 08:02:14 GMT REVISED from BEARISH LOW to NEUTRAL MEDIUM: effective intraday evidence balanced, underlying macro restrictive. Binance BTCUSDT spot 08:01:43 49570.64, +0.687% rolling 24h, 9929.22528 BTC volume, range 48688–49733.96. Completed 07:59 close 49610.60 vs 07:44 49638.12 (-0.055%), 06:59 49334.52 (+0.56%), 03:59 49364.50 (+0.50%); +0.41% versus previous published ticker 49367.48. Three completed M15 candles around/above 49555 with higher turnover than earlier overnight; latest H1 close above prior invalidation level, but retest not yet established and 50000 remains unclaimed. Coinbase BTCUSD retrieved 49515.84, venue timestamp absent; independent Blockmetric 07:27 USD 49513, +0.4% UTC day, corroborates recovery. Binance OI 117584.710 BTC at 08:01:38 vs 117200.896 prior; funding 08:00 +0.005067% vs midnight +0.006566% and yesterday 16:00 +0.0019%. Blockmetric 07:27 reports Hyperliquid liquidation coverage through 07:00 $3.115m, 83.3% shorts, CVD +$156.9m, OI +0.6%; recovery includes forced covering, not proof of sustained spot demand. Farside Dec24 +$281.7m, week +$7.6m, no new weekend ETF session; next regular session Monday 14:30 GMT outside 24h horizon. Fed official Dec9 19:00 GMT hike to 4–4.25% unanimous, inflation elevated; historical macro not new, no live weekend DXY/yields/equity cash prices. Reuters Dec26 confirms Christmas Coinbase corporate cash exploit patched, customer funds reportedly unaffected, exact loss undisclosed; no established causal link to price. Coinbase status reports Solana transfer delays Dec26 23:18 GMT, not BTC outage. Crypto Briefing Dec27 07:34 GMT reports analyst estimate of 9.2% annual mining difficulty decline; primary network confirmation unavailable, not proof of miner selling. Reported Metaplanet wallet transfers unverified ownership/intent, no confirmed purchase. SEC/CFTC press releases checked, no fresh material BTC action identified. No verified new stablecoin depeg, government sale, real yields, basis or consensus surprise. BLS CPI and December calendar confirm no CPI in next 24h, next Jan13 13:30 GMT; Fed/BEA calendars checked, no confirmed high-impact event in horizon; Fed delayed routine statistical releases Monday, exact timing not verified; Sunday weekly close convention 00:00 GMT Monday and daily expiry 08:00 GMT per Deribit policy, not confirmed high-impact. Holiday liquidity elevated; sustained reclaim of 50000 with spot participation and retest would support bullish reassessment; sustained loss of 49183 then 48688 would strengthen bearish evidence. ARC research only: distinguish bias from entry, wait multiple closed candles after squeeze, require M15/H1 regime confirmation and normal spreads; no live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,11 +53,6 @@
       "published_utc": null
     },
     {
-      "title": "BEA November PCE official release",
-      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1",
-      "published_utc": "2026-12-23T13:30:00Z"
-    },
-    {
       "title": "NYSE holiday hours",
       "url": "https://www.nyse.com/markets/hours-calendars",
       "published_utc": null
@@ -78,39 +73,34 @@
       "published_utc": null
     },
     {
-      "title": "Reuters final holiday markets",
-      "url": "https://uk.marketscreener.com/news/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-ce7959dbdb8ff627",
-      "published_utc": "2026-12-24T19:41:00Z"
-    },
-    {
-      "title": "CoinDesk updated Christmas rally",
-      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "published_utc": "2026-12-25T06:12:00Z"
-    },
-    {
       "title": "Coinbase operational status",
       "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
-      "title": "CryptoSlate holder realized losses",
-      "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
-      "published_utc": "2026-12-26T13:06:00Z"
+      "title": "Federal Reserve FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Investing.com Saturday pullback",
-      "url": "https://in.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5773151",
+      "title": "Reuters Coinbase incident",
+      "url": "https://www.reuters.com/legal/government/coinbase-says-hackers-exploited-bug-steal-corporate-cash-2026-12-26/",
       "published_utc": null
     },
     {
-      "title": "Blockmetric intraday liquidation snapshot",
+      "title": "Blockmetric 07:27 observation",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "FinanceFeeds Coinbase price and exploit chronology",
-      "url": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50k-fades-bull-51000-bear-46100/",
-      "published_utc": null
+      "title": "Crypto Briefing mining estimate",
+      "url": "https://cryptobriefing.com/bitcoin-mining-difficulty-2026-first-annual-decline/",
+      "published_utc": "2026-12-27T07:34:00Z"
+    },
+    {
+      "title": "Kriptofoni unconfirmed wallet attribution",
+      "url": "https://www.kriptofoni.com/en/metaplanet-bitcoin-112-million-transfer/",
+      "published_utc": "2026-12-27T05:56:00Z"
     }
   ],
   "events": []
