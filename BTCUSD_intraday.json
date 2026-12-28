@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798437844|1798495444|BEARISH|MEDIUM|CPI_VERIFIED|1798524244|-|ELEVATED",
-  "summary": "28 Dec 2026 06:04:04 GMT REVALIDATED unchanged BEARISH MEDIUM. Binance BTCUSDT 06:03:48 UTC 48407.53, -1.754% rolling 24h, spot volume 18390.13 BTC, range 48234–50419.29. Completed 05:59 M15 close 48414.09 versus 48424.98 15m earlier (-0.02%), 48344.67 one hour earlier (+0.14%), 48812.09 four hours earlier (-0.82%), midnight open 49282.20 (-1.76%); prior published ticker 48825.73 (-0.86%). Sustained decline below earlier 48600–48915 support, but modest rebound from 48234 and declining recent candle volume indicate possible stabilization, not a fresh breakout. Coinbase BTCUSD 48312.78 retrieved this run without venue timestamp; Yahoo BTCUSD 48453.67 at 03:35:44 UTC and Blockmetric 48296 at 05:16 independently corroborate price region and direction, not simultaneous quotes. Binance settled funding midnight +0.002823%, OI 06:03:44 117069.83 BTC versus prior 01:00 117628.11, down 0.47%; historical OI endpoint 403, current endpoint succeeded. Blockmetric 05:16 reports $28.48m BTC liquidations since midnight, 96.5% longs, negative taker CVD $178.55m, Hyperliquid coverage complete only through 03:00; 05:11 rolling 24h $91.03m, independently CoinAlko 04:50 reports $48.42m across narrower venues, 61% longs. Different coverage, not additive. Reported large 24051.76 BTC transfer 04:27 not independently verified on chain, no ownership or intent inferred. Fresh CoinDesk 04:04 UTC and Reuters Monday reporting corroborate tech risk aversion after Trump indicated China AI chip restrictions would become law without signature; Nasdaq futures -0.6%, S&P futures -0.3% per CoinDesk, Treasuries rallied despite BTC decline, so simple falling-yield bullish interpretation fails; Reuters reports dollar +0.1% and market-implied January hike odds 85%, exact observation clock unavailable. No causal proof. Fed Dec9 19:00 UTC raised 25bp to 4–4.25%; minutes Dec30 19:00 GMT outside horizon. Farside independently rechecked Dec24 +281.7m USD, holiday week +7.6m; no weekend ETF session, next US regular session today 14:30–21:00 GMT, reporting lag. Positive flows and prior weekly recovery counter bearish case. Coinbase Christmas exploit confirmed by Reuters Dec26, company says corporate cash and customer funds unaffected; amount disputed, no new verified material outage. Mining difficulty decline 5.9% reported Dec27 21:20 UTC is background, not evidence of miner selling. SEC/CFTC press releases rechecked, no new material BTC action identified. No verified current nominal/real yield levels, basis, fresh institutional treasury trades, government movements, stablecoin depeg or complete on-chain flows. BLS CPI calendar next Jan13 13:30 GMT; December schedule checked, no CPI next 24h, no hard lock. UK substitute bank holiday, crypto 24/7, holiday liquidity elevated. Census advance trade/inventories 13:30 GMT confirmed; stronger activity may support yields and pressure BTC, softer activity may ease yields but growth fears can offset; consensus unverified. Dallas Fed timing unconfirmed. No verified high-impact scheduled event in horizon; other calendar coverage not exhaustive. Watch US session reopening and tech risk, ETF flows after reporting, security developments. Research bias invalidation: sustained recovery above 48600–48915 then 49200–49450 with spot participation and improving risk appetite; sustained acceptance above 50000 supports bullish reassessment; renewed break below 48234 reinforces weakness, not an entry signal. ARC research only: M15/H1 regime and closed candle confirmation, avoid countertrend range fades during repricing, wait multiple closes during liquidation volatility, avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1798462538|1798520138|BEARISH|MEDIUM|CPI_VERIFIED|1798548938|-|ELEVATED",
+  "summary": "28 Dec 2026 12:55:38 GMT REVALIDATED unchanged BEARISH MEDIUM; fundamental risk-off tilt persists, intraday rebound from lower low is counterevidence. Binance BTCUSDT spot 12:55:21 UTC 48340.46, rolling 24h -2.950%, volume 19828.30 BTC, range 47676.34–50419.29. Completed 12:44 M15 close 48321.58 versus 48178.38 prior 15m (+0.30%), 48301.79 one hour earlier (+0.04%), 48222.83 four hours earlier (+0.20%); versus midnight open 49282.20 from prior verified baseline -1.95%, versus prior 06:03 ticker 48407.53 -0.14%. Coinbase BTCUSD 48273.43 retrieved this run without venue timestamp; Blockmetric 11:39 UTC 48274 corroborates region. Binance OI 12:55:16 118305.386 BTC, up from prior 117069.83; settled 08:00 funding +0.002459%, midnight +0.002823%. Blockmetric 11:41 rolling 24h liquidations $131.4m, $104.7m longs; 11:39 UTC day $80.9m, 91.7% longs, aggregate OI down 2.1%, coverage Hyperliquid complete through 11:00; differing venue scope explains possible divergence with Binance OI. Recent rebound and reduced liquidation intensity argue against chasing downside. Reuters 10:00 GMT reports DXY 106.37 +0.2%, S&P futures -0.5%, Nasdaq futures -1%, US Cuba strikes and China chip restrictions weighing on risk; Reuters 12:02 GMT reiterates futures weakness. No causal proof. New corroboration of 34358 BTC transfers at 04:27 and 04:36 UTC from wallets attributed by Arkham to Mt Gox, The Block 07:01 GMT, CoinDesk 08:35 GMT and Unchained 11:50 GMT; destination ownership and sale unconfirmed, not evidence of exchange inflow. Farside Dec24 +281.7m, week +7.6m, counterweight; no new ETF session yet, US regular session 14:30–21:00 GMT, flows lag. Fed Dec9 hike 25bp to 4–4.25% remains background; minutes Dec30 19:00 GMT outside horizon. No fresh verified nominal/real yield levels, current rate probabilities, basis, stablecoin depeg, government or treasury sales; SEC/CFTC pages retrieved but no independently confirmed new material action. Coinbase exploit and mining difficulty decline remain prior background, not new events. UK substitute holiday, BTC 24/7, thin year-end liquidity. BLS CPI schedule next Jan13 13:30 GMT, December calendar checked, no CPI next 24h; no hard lock. Census advance goods trade and inventories today 13:30 GMT, US Bank Dec23 consensus trade -145.6bn vs -149.7bn, wholesale +0.6% vs +1.0%, retail +0.5% vs +0.8%; stronger activity may support yields, weaker may ease rates or worsen growth fears. Dallas manufacturing 15:30 and Treasury auctions 18:00 reported by secondary calendar, primary timing not confirmed; watch yields. No verified high-impact event within horizon; calendar not exhaustive. Watch US open, tech repricing, wallet follow-up and ETF reports. Sustained recovery above 48600–48915 then 49200–49450 with spot participation and improving cross-market risk would weaken bearish tilt; sustained acceptance above 50000 supports bullish reassessment; renewed sustained break below 47676 reinforces weakness. ARC research only: closed candles and M15/H1 regime, avoid countertrend fades during repricing, wait multiple closes during liquidation volatility and abnormal spreads. No live MT4 access. Not a financial advisor. Public raw retrieval failed in research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -175,6 +175,36 @@
     {
       "title": "Yahoo timestamped BTCUSD",
       "url": "https://finance.yahoo.com/quote/BTC-USD/history/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters 10 GMT macro",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar-7opzuw5xojlrk5r.html",
+      "published_utc": "2026-12-28T10:00:00Z"
+    },
+    {
+      "title": "Reuters 12:02 GMT",
+      "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23",
+      "published_utc": "2026-12-28T12:02:00Z"
+    },
+    {
+      "title": "The Block wallet report",
+      "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "published_utc": "2026-12-28T07:01:00Z"
+    },
+    {
+      "title": "CoinDesk wallet report",
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "published_utc": "2026-12-28T08:35:00Z"
+    },
+    {
+      "title": "Unchained wallet report",
+      "url": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/",
+      "published_utc": "2026-12-28T11:50:00Z"
+    },
+    {
+      "title": "Secondary event calendar",
+      "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/",
       "published_utc": null
     }
   ],
