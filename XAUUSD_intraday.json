@@ -1,75 +1,105 @@
 {
-  "wire": "TMI2D|XAUUSD|1798427098|1798484698|BEARISH|MEDIUM|CPI_VERIFIED|1798513498|-|ELEVATED",
-  "summary": "2026-12-28T03:04:58.000Z REVISED from expired NEUTRAL MEDIUM weekend outlook to BEARISH MEDIUM live Asian session. Independent observations confirm sustained reopening weakness: Reuters spot 3621.48 at 00:15 GMT (-0.5%), Investing 3620.74 at 01:22, Reuters 3602.04 at 02:33 (-1%), Dow Jones 3608.59 at 02:48 (-0.7%), DXY 106.23 +0.2%. Approximate observed 15-minute rebound 0.18%, 86-minute decline 0.34% between 01:22 and 02:48, not exact candle returns; versus prior reported Dec 24 daily close 3636.99 down about 0.78%. No exact 1h/4h series. February futures 3614.90 at 02:33 separate from spot. Fresh reporting attributes weakness to sticky underlying inflation, firm dollar and thin-market profit taking. Reuters reports CME January hike probability 85%, unchanged from preholiday reporting, not independently verified directly; Fed policy range 4.00-4.25% per Reuters. No verified fresh nominal 2y/10y or real yield figures; do not infer actual yield movement from rate expectations. Indian retail buying on dips and longer-term central bank demand are counterweights; Chinese holiday trading subdued. Prior WGC Dec 14 China report showed central bank +20t in November but ETF outflows and lower futures longs; not new today. No verified fresh CFTC or ETF data. Weekend geopolitical risks remain two-sided: haven demand versus energy inflation and rate pressure. No verified new banking shock. UK Boxing Day substitute holiday implies thin London liquidity, not a global spot closure. BLS monthly and CPI schedules explicitly confirm no CPI through next 24h; next CPI Jan 13 13:30 GMT. Fed calendar no confirmed speaker today; BEA schedule no release. No confirmed tier-one macro release today; advisory calendar 13:30 GMT Census advance goods trade and inventories (consensus -145.6bn vs -149.7bn, wholesale +0.6% vs +1.0%, retail +0.5% vs +0.8% per US Bank); stronger growth may lift yields/USD and pressure gold, weaker may reverse. 15:30 Dallas Fed manufacturing survey official release process begins, consensus not verified. Wrightson reports 16:30 2y auction and 18:00 5y auction, official specific auction times not independently confirmed; watch weak demand lifting yields versus strong demand lowering yields. These are advisory, not CPI locks or verified high-impact wire events. No verified US release actuals yet today. Fed minutes Wednesday Dec 30 19:00 GMT outside horizon. Unscheduled headline timing unknown. ARC M5 research filter: bearish trend alignment on M15/H1 and closed-candle rejection/retest, not a standalone entry; avoid countertrend lower-box fades in sustained decline and thin spreads/slippage, wait for post-data stabilisation. Invalidate bearish bias on sustained spot recovery accompanied by softer dollar/yields or material dovish repricing; isolated rebound insufficient. No live ARC access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage. Prior baseline expired Dec 26; fresh evidence supports recovery.",
+  "wire": "TMI2D|XAUUSD|1798487869|1798545469|BEARISH|MEDIUM|CPI_VERIFIED|1798574269|-|ELEVATED",
+  "summary": "2026-12-28T19:57:49.000Z UK GMT. REVALIDATED unchanged BEARISH MEDIUM; prior early Asia baseline expired, fresh US-session evidence restores validity. Fundamental and effective session tilt bearish. Reuters spot 3592.88 at 14:02 GMT (-1.3%), versus 3602.04 at 02:33 and 3596.64 at 11:56; approximately -0.25% since early Asia and -0.10% over 126 minutes, not exact candle returns. Reuters later snippet 3590.04 lacks confirmed observation time so not used as live quote. Independent Dow Jones 19:17 GMT note confirms front-month futures settlement 3588.20 (-1.2%), not spot. Exact 15m/1h/4h and current spot unavailable. FXEmpire 13:32 independently reports real-yield headwinds; official current real-yield row unavailable, no invented number. Dow Jones reports nominal 2y near 4.85%, 10y near 5.02%, observation minute unavailable. Reuters DXY +0.3% at US-session report; safe-haven USD demand following reported US strike on Cuba and chip export restrictions outweighed bullion haven demand. Fed December tightening and persistent inflation support higher opportunity cost; Reuters reports CME January hike 85%, March 61% at 14:02 report, direct CME verification unavailable; no claim of live probability. Oil/inflation escalation could reinforce tightening, but geopolitical haven flows can reverse gold. Thin UK holiday/year-end liquidity increases slippage and reversal risk. Census 13:30 GMT goods deficit $162.7bn vs $145.6bn expected and $149.7bn prior; wholesale inventories +0.2% vs +0.6%, retail -0.1% vs +0.5% expected. Weaker net exports potentially drag GDP; gold remained lower at 14:02, no verified immediate causal reaction. Dallas Fed 15:30 GMT general activity -1.9 vs +5 expected and +6.8 prior; production 20.2 vs 4.4, input prices 45.8 vs 41.7, employment 8 vs 11.6. Mixed growth/inflation evidence, no isolated reaction verified; futures settlement later still negative. WGC Dec 8 November ETF outflows $1.6bn, holdings down 21t; Q3 official purchases 321t reported Nov 3 structural counterweight, not new today. CFTC official schedule next Dec 30 20:30 GMT, contradicts third-party Dec 28 listing; no fresh positioning verified. No verified systemic banking shock or auction results. Calendar: BLS monthly and CPI schedules confirm no CPI through next 24h; next Jan 13 13:30 GMT. No confirmed major Fed speech or tier-one release remaining today or tomorrow. Today 21:15 GMT Fed H.15/H.8/H.10 and 21:30 H.4.1 routine releases, watch unusual funding stress. Tomorrow Dec 29 14:00 GMT FHFA HPI (official date and time), US Bank consensus +0.1% MoM vs 0.0%; Case-Shiller also 14:00 per US Bank +0.1% vs +0.1%, publisher time not independently confirmed. 15:30 GMT Dallas retail survey per NY Fed, consensus unavailable. Stronger housing/activity may support yields/USD, weaker may ease them. 7y auction reported 18:00 GMT, official time not confirmed; weak demand may lift yields, strong demand reverse. Consumer confidence listing conflicts with NY Fed Dec 22 schedule, not treated as confirmed. FOMC minutes Dec 30 19:00 GMT official, outside 24h horizon. Unscheduled news has no known time. ARC M5 research filter: directional context only, M15/H1 regime alignment and closed candle rejection/retest; avoid countertrend lower-box reversals during sustained decline, stand aside if spreads widen or trend conflicts. Invalidate on sustained spot recovery with softer dollar/yields or dovish repricing, not one candle. No live chart access. Not a financial advisor. Public raw retrieval unavailable via research tool, not confirmed endpoint failure.",
   "sources": [
     {
-      "title": "Reuters early Asia Dec 28 00:39 GMT",
-      "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal/amp-11798418388173.html",
-      "published_utc": 1798418340
-    },
-    {
-      "title": "Reuters updated spot observation 02:33 GMT; publication minute unavailable",
+      "title": "Reuters gold update, observation 14:02 GMT; later snippet timestamp unverified",
       "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
       "published_utc": null
     },
     {
-      "title": "Investing.com independent Asia report 01:42 GMT",
-      "url": "https://in.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5773220",
-      "published_utc": 1798422120
+      "title": "Reuters syndicated update 14:37 GMT",
+      "url": "https://uk.marketscreener.com/news/firm-dollar-and-fed-rate-hike-bets-pressure-gold-ce7959dbde8ef020",
+      "published_utc": 1798468620
     },
     {
-      "title": "Dow Jones market note 02:48 GMT",
+      "title": "Dow Jones futures settlement note 19:17 GMT",
       "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c",
-      "published_utc": 1798426080
+      "published_utc": 1798485420
     },
     {
-      "title": "BLS monthly calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
       "published_utc": null
     },
     {
-      "title": "BLS CPI calendar",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "title": "Dow Jones Treasury market report",
+      "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
       "published_utc": null
     },
     {
-      "title": "Fed December calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "title": "Census advance indicators official release",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+      "published_utc": 1798464600
+    },
+    {
+      "title": "Dallas Fed December survey",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
       "published_utc": null
     },
     {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
+      "title": "InvestingLive Dallas consensus 15:37 GMT",
+      "url": "https://images.investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
+      "published_utc": 1798472220
     },
     {
-      "title": "Census advance indicators",
-      "url": "https://www.census.gov/econ/indicators/release_schedule.html",
-      "published_utc": null
-    },
-    {
-      "title": "Dallas Fed release schedule",
-      "url": "https://www.dallasfed.org/research/surveys/tmos/",
-      "published_utc": null
-    },
-    {
-      "title": "US Bank consensus Dec 23",
+      "title": "US Bank consensus",
       "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf",
       "published_utc": null
     },
     {
-      "title": "Wrightson auction schedule",
-      "url": "https://www.wrightson.com/commentary/treasury-commentary-for-monday-december-28-2026",
+      "title": "BLS December schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
       "published_utc": null
+    },
+    {
+      "title": "BLS CPI schedule",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "published_utc": null
+    },
+    {
+      "title": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_utc": null
+    },
+    {
+      "title": "FHFA dates",
+      "url": "https://www.fhfa.gov/data/hpi",
+      "published_utc": null
+    },
+    {
+      "title": "FHFA release time",
+      "url": "https://www.fhfa.gov/faqs/hpi",
+      "published_utc": null
+    },
+    {
+      "title": "NY Fed calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html?print=1",
+      "published_utc": null
+    },
+    {
+      "title": "CFTC schedule",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
+      "published_utc": null
+    },
+    {
+      "title": "WGC November ETF flows, Dec 8",
+      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "published_utc": null
+    },
+    {
+      "title": "WGC Q3 demand, Nov 3",
+      "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3",
+      "published_utc": null
+    },
+    {
+      "title": "FXEmpire independent analysis 13:32 GMT",
+      "url": "https://www.fxempire.com/forecasts/article/gold-falls-as-real-yields-weigh-ahead-of-fed-minutes-1655698",
+      "published_utc": 1798464720
     },
     {
       "title": "Treasury real yield table",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
-      "published_utc": null
-    },
-    {
-      "title": "FT longer-term outlook Dec 25",
-      "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d",
       "published_utc": null
     }
   ],
