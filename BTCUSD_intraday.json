@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798423222|1798480822|BEARISH|MEDIUM|CPI_VERIFIED|1798509622|-|ELEVATED",
-  "summary": "28 Dec 2026 02:00:22 GMT REVISED from NEUTRAL to BEARISH MEDIUM. Binance BTCUSDT rolling ticker 02:00:05 UTC 48825.73, -0.926% 24h, 16712.60 BTC volume, range 48750–50419.29. Completed 01:59 M15 close 48812.09 versus 48949.47 15m earlier (-0.28%), 49212.70 one hour earlier (-0.81%), 49845.21 four hours earlier (-2.07%); session open 49282.20 (-0.95%), prior published ticker 49254.70 (-0.87%). Three consecutive declining closes with final candle volume 565.64 BTC versus 316.20 and 203.05, and break of prior 48915 support; not a single-candle reversal. Coinbase BTCUSD 48737.75 retrieved this run, venue timestamp unavailable, corroborates region not exact simultaneous price. Earlier independent CoinMarketCap observation 49159 at 23:40 UTC Dec27 (Chosunbiz), consistent with subsequent weakness. Binance settled funding 00:00 +0.002823%; OI 01:00 117628.110 BTC versus 117723.537 at midnight; declining OI may reflect deleveraging, not proof of liquidations. Blockmetric 00:46 UTC observed $386501 liquidations, 50.6% longs, incomplete Hyperliquid coverage, predates latest decline. Fresh Reuters Dec28 reports Nasdaq futures -0.56%, S&P futures -0.3%, KOSPI down over 1%, DXY 106.11–106.13 and CME-implied January hike odds 85%; exact observation/publication clock not shown, delayed quotes, not synchronized with BTC. Sunday Trump indicated China AI chip restrictions would become law without signature; Bloomberg corroborates, potential retaliation and tech risk aversion, not proven BTC causation. Official Fed Dec9 19:00 UTC raised 25bp to 4–4.25%; minutes Dec30 19:00 GMT outside horizon. Farside Dec24 +281.7m USD, week +7.6m; no weekend ETF session, regular US session today 14:30–21:00 GMT, reporting lag. Counterevidence: positive weekly ETF flows and prior weekly BTC recovery, potential support near 48700 and weekend Coinbase low near 48600; bearish assessment invalidated by sustained recovery above 49200–49450 with spot participation and improving risk appetite, bullish reassessment requires sustained acceptance above 50000. Coinbase Christmas corporate cash exploit confirmed by Reuters, amount unverified, company says customer funds unaffected; status page BTC/API operational. Mining difficulty down 5.9% reported The Block Dec27 21:20 UTC, not proof of miner selling. SEC/CFTC releases checked, no new material BTC action identified. No verified current nominal/real yields, basis, fresh treasury purchases, government transfers, stablecoin depeg or complete liquidation totals; no fabricated values. BLS CPI schedule next Jan13 13:30 GMT; December calendar checked, no CPI in next 24h. Today UK substitute holiday, BTC 24/7, holiday liquidity risk. 13:30 GMT Census advance trade/inventories confirmed; Dallas Fed manufacturing timing not independently reconfirmed this run. Fed routine commercial paper 18:00, H.10/H.8/H.15 21:15, H.4.1 21:30 GMT; no verified high-impact scheduled release in horizon, no CPI lock. Stronger activity or rising yields may pressure BTC; softer data may ease yields but growth fears can offset. ARC research only, not entry signal: assess M15/H1 regime and closed candles; avoid countertrend range fades during sustained repricing, wait multiple closes during leverage volatility, avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1798437844|1798495444|BEARISH|MEDIUM|CPI_VERIFIED|1798524244|-|ELEVATED",
+  "summary": "28 Dec 2026 06:04:04 GMT REVALIDATED unchanged BEARISH MEDIUM. Binance BTCUSDT 06:03:48 UTC 48407.53, -1.754% rolling 24h, spot volume 18390.13 BTC, range 48234–50419.29. Completed 05:59 M15 close 48414.09 versus 48424.98 15m earlier (-0.02%), 48344.67 one hour earlier (+0.14%), 48812.09 four hours earlier (-0.82%), midnight open 49282.20 (-1.76%); prior published ticker 48825.73 (-0.86%). Sustained decline below earlier 48600–48915 support, but modest rebound from 48234 and declining recent candle volume indicate possible stabilization, not a fresh breakout. Coinbase BTCUSD 48312.78 retrieved this run without venue timestamp; Yahoo BTCUSD 48453.67 at 03:35:44 UTC and Blockmetric 48296 at 05:16 independently corroborate price region and direction, not simultaneous quotes. Binance settled funding midnight +0.002823%, OI 06:03:44 117069.83 BTC versus prior 01:00 117628.11, down 0.47%; historical OI endpoint 403, current endpoint succeeded. Blockmetric 05:16 reports $28.48m BTC liquidations since midnight, 96.5% longs, negative taker CVD $178.55m, Hyperliquid coverage complete only through 03:00; 05:11 rolling 24h $91.03m, independently CoinAlko 04:50 reports $48.42m across narrower venues, 61% longs. Different coverage, not additive. Reported large 24051.76 BTC transfer 04:27 not independently verified on chain, no ownership or intent inferred. Fresh CoinDesk 04:04 UTC and Reuters Monday reporting corroborate tech risk aversion after Trump indicated China AI chip restrictions would become law without signature; Nasdaq futures -0.6%, S&P futures -0.3% per CoinDesk, Treasuries rallied despite BTC decline, so simple falling-yield bullish interpretation fails; Reuters reports dollar +0.1% and market-implied January hike odds 85%, exact observation clock unavailable. No causal proof. Fed Dec9 19:00 UTC raised 25bp to 4–4.25%; minutes Dec30 19:00 GMT outside horizon. Farside independently rechecked Dec24 +281.7m USD, holiday week +7.6m; no weekend ETF session, next US regular session today 14:30–21:00 GMT, reporting lag. Positive flows and prior weekly recovery counter bearish case. Coinbase Christmas exploit confirmed by Reuters Dec26, company says corporate cash and customer funds unaffected; amount disputed, no new verified material outage. Mining difficulty decline 5.9% reported Dec27 21:20 UTC is background, not evidence of miner selling. SEC/CFTC press releases rechecked, no new material BTC action identified. No verified current nominal/real yield levels, basis, fresh institutional treasury trades, government movements, stablecoin depeg or complete on-chain flows. BLS CPI calendar next Jan13 13:30 GMT; December schedule checked, no CPI next 24h, no hard lock. UK substitute bank holiday, crypto 24/7, holiday liquidity elevated. Census advance trade/inventories 13:30 GMT confirmed; stronger activity may support yields and pressure BTC, softer activity may ease yields but growth fears can offset; consensus unverified. Dallas Fed timing unconfirmed. No verified high-impact scheduled event in horizon; other calendar coverage not exhaustive. Watch US session reopening and tech risk, ETF flows after reporting, security developments. Research bias invalidation: sustained recovery above 48600–48915 then 49200–49450 with spot participation and improving risk appetite; sustained acceptance above 50000 supports bullish reassessment; renewed break below 48234 reinforces weakness, not an entry signal. ARC research only: M15/H1 regime and closed candle confirmation, avoid countertrend range fades during repricing, wait multiple closes during liquidation volatility, avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -108,11 +108,6 @@
       "published_utc": null
     },
     {
-      "title": "Yahoo BTCUSD 00:27 UTC",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?filter=history",
-      "published_utc": null
-    },
-    {
       "title": "Reuters Christmas Eve markets",
       "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
       "published_utc": null
@@ -133,24 +128,9 @@
       "published_utc": "2026-12-27T15:31:30Z"
     },
     {
-      "title": "Reuters Monday global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Monday currencies",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
-      "published_utc": null
-    },
-    {
       "title": "Bloomberg Sunday chip restrictions",
       "url": "https://sg.finance.yahoo.com/news/asian-stocks-set-cautious-start-151310369.html",
       "published_utc": "2026-12-27T15:13:00Z"
-    },
-    {
-      "title": "Blockmetric observed liquidations",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
     },
     {
       "title": "Investing.com weekend ETF and security report",
@@ -161,6 +141,41 @@
       "title": "Chosunbiz CoinMarketCap observation",
       "url": "https://biz.chosun.com/en/en-finance/2026/12/28/FKIVB6WOQNADTNI5RH6QNA6VJU/",
       "published_utc": "2026-12-27T23:46:00Z"
+    },
+    {
+      "title": "CoinDesk Asian risk selloff",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "published_utc": "2026-12-28T04:04:00Z"
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters currencies",
+      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric 05:16 UTC observation",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric 24h liquidations",
+      "url": "https://blockmetric.io/coins/BTC/liquidations",
+      "published_utc": null
+    },
+    {
+      "title": "CoinAlko independent liquidation coverage",
+      "url": "https://coinalko.com/liquidations/btc",
+      "published_utc": null
+    },
+    {
+      "title": "Yahoo timestamped BTCUSD",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/history/",
+      "published_utc": null
     }
   ],
   "events": []
