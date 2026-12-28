@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798391031|1798448631|NEUTRAL|MEDIUM|CPI_VERIFIED|1798477431|-|ELEVATED",
-  "summary": "2026-12-27 17:03:51 GMT REVALIDATED NEUTRAL MEDIUM. Weekend rebound remains opposed by repeated rejection of 50000 and restrictive macro backdrop. Binance BTCUSDT spot 49912.83 at 2026-12-27T17:03:39.011Z, +1.035% rolling 24h, volume 12089.20909 BTC, range 48966.67–50228.04. Completed M15 close 49893.84 vs 49924.78 previous (-0.062%), 49939.69 four candles earlier (-0.092%), 49849.70 sixteen candles earlier (+0.089%); +0.69% vs prior published 49570.64. High-volume dip to 49258.09 recovered but latest close below 50000 after brief close above it. Independent Yahoo BTCUSD 49957.41 at 16:11:06 UTC, +1.30% displayed; CoinGlass 49966.7 at 16:07 +1.15% rolling; Coinbase spot 49870.41 retrieved without venue timestamp. Binance OI 119883.208 BTC at 2026-12-27T17:03:36.103Z vs prior 117584.710; settled funding 16:00 -0.001436% vs 08:00 +0.005067%. Blockmetric 16:55 UTC reports BTC 49887, +1.1% UTC day, Hyperliquid liquidations $31.37m through 15:00, 28.6% longs, OI +2.5%, funding +10.95% APR; venue divergence and short covering caution, not proof of durable spot demand. Farside latest Dec24 +281.7m USD, week +7.6m, no weekend ETF flows; Monday regular session 14:30 GMT, reporting later with lag. Fed Dec9 19:00 GMT raised 25bp to 4–4.25% unanimous; no new weekend policy decision. No live weekday DXY/yields/equities or verified fresh consensus surprises; omit. Reuters Coinbase Christmas corporate cash exploit patched per company, exact loss undisclosed, customer funds reportedly unaffected; no proven price causation. SEC/CFTC pages checked; no verified fresh material regulatory action, government sale, miner or stablecoin shock, basis or wallet attribution. BLS CPI schedule and December calendar checked: next Jan13 13:30 GMT, no CPI in next 24h. Monday 13:30 GMT Census advance trade/inventories (US Bank consensus goods balance -145.6bn vs -149.7bn, wholesale +0.6% vs +1.0%, retail +0.5% vs +0.8%); 15:30 Dallas Fed manufacturing survey per NY Fed, consensus unverified. These are secondary releases, not hard locks or confirmed high-impact events. Stronger activity/inflation signals could reinforce rate pressure; weaker readings could ease it or signal growth risk. No confirmed high-impact scheduled release in horizon; Fed routine delayed statistics Monday timing not confirmed. Weekly crypto close convention midnight GMT, weekend liquidity and leverage risk elevated. Sustained acceptance above 50228 with spot participation and retest would strengthen bullish evidence; sustained loss of 49258 then 48966 strengthens bearish evidence. ARC research only: bias not entry, require closed-candle confirmation and M15/H1 regime alignment; avoid countertrend fades in sustained repricing and abnormal spreads. No live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798419836|1798477436|NEUTRAL|MEDIUM|CPI_VERIFIED|1798506236|-|ELEVATED",
+  "summary": "2026-12-28 01:03:56 GMT REVALIDATED NEUTRAL MEDIUM, downside pressure increased but not yet sustained below weekend support. Binance BTCUSDT 49254.70 at 01:03:40 UTC, rolling 24h -0.004%, volume 15712.20 BTC, range 48915.44–50419.29. Completed 00:59 M15 close 49212.70 vs 49080.45 (+0.27%) 15m earlier, 49282.20 (-0.14%) 1h earlier, 49767.18 (-1.11%) 4h earlier; -1.32% vs prior published ticker 49912.83. Session open 49282.20, current near flat. Repeated rejection above 50000 and lower highs since Sunday, but recovery from 48915 and no sustained break of that low; mixed evidence supports retaining neutral rather than chasing a single move. Coinbase BTCUSD 49145.88 retrieved without venue timestamp, Yahoo BTCUSD 49195.15 at 00:27:18 UTC, independent corroboration of price region. Binance perpetual OI 117670.480 BTC at 01:03:32 UTC, down from prior 119883.208; settled funding 00:00 +0.002823% vs prior 16:00 -0.001436%. Blockmetric 00:35 UTC reports BTC 49106, -0.3% UTC day, incomplete Hyperliquid liquidation coverage $359895, 46.9% longs; funding +10.95% APR, OI -0.1%; no proof of liquidation-driven price causation. Farside Dec24 +281.7m USD, shortened week +7.6m, no weekend flows; Monday regular US ETF session 14:30–21:00 GMT, reporting lag. Fed Dec9 19:00 GMT raised 25bp to 4–4.25%; Reuters Dec24 reported DXY 106.07, US10y 5.03%, S&P +0.71%, Nasdaq +0.63% in holiday session; historical not live. Core PCE 3.4% reported by Reuters, no fresh consensus comparison verified. Fed minutes Dec30 19:00 GMT outside horizon. Coinbase corporate cash exploit reported Dec25–26, company says patched and customer funds unaffected; no confirmed loss amount or causal price link. The Block Dec27 21:20 UTC reports mining difficulty down 5.94% to 126.67T, corroborated by other network reporting; miner stress but easier mining for remaining operators, not evidence of forced selling. SEC/CFTC announcements checked; no fresh material BTC action identified. No verified current real yields, DXY, equity futures, rate probabilities, basis, stablecoin shock, government transfers or wallet intent; omitted. BLS CPI schedule independently checked next Jan13 13:30 GMT; no CPI in next 24h. Today UK Boxing Day substitute holiday, thin London liquidity; BTC trades 24/7. 13:30 GMT Census advance trade/inventories, 15:30 Dallas Fed manufacturing survey; secondary releases, no verified fresh consensus, stronger activity may support yields and weaker activity may ease them or signal growth risk. No confirmed high-impact scheduled release within horizon; Fed delayed routine statistics timing unconfirmed. Sustained acceptance above 50000 then 50419 with spot participation would strengthen bullish case; sustained loss of 48915 then weekend 48700 would strengthen bearish case. ARC research only: bias not entry; closed-candle confirmation, M15/H1 regime alignment, avoid countertrend fades during repricing, wait multiple closes during leverage shocks and avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -88,21 +88,6 @@
       "published_utc": null
     },
     {
-      "title": "Blockmetric 16:55 UTC",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "Yahoo BTCUSD 16:11 UTC",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinGlass 16:07 UTC",
-      "url": "https://www.coinglass.com/currencies/BTC",
-      "published_utc": null
-    },
-    {
       "title": "Census calendar",
       "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
       "published_utc": null
@@ -121,6 +106,31 @@
       "title": "Dallas Fed survey",
       "url": "https://www.dallasfed.org/research/surveys/tmos",
       "published_utc": null
+    },
+    {
+      "title": "Yahoo BTCUSD 00:27 UTC",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?filter=history",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Christmas Eve markets",
+      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+      "published_utc": null
+    },
+    {
+      "title": "The Block mining adjustment",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "published_utc": "2026-12-27T21:20:00Z"
+    },
+    {
+      "title": "UK bank holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "published_utc": null
+    },
+    {
+      "title": "Economic Times weekend price and exploit",
+      "url": "https://economictimes.indiatimes.com/world/business/bitcoin-price-btc-usd-needs-to-close-above-87509-on-new-years-eve-to-finish-2026-higher-heres-your-year-end-scorecard-and-what-it-means-for-holders/articleshow/137083507.cms",
+      "published_utc": "2026-12-27T15:31:30Z"
     }
   ],
   "events": []
