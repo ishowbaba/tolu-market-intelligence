@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798534673|1798592273|NEUTRAL|MEDIUM|CPI_VERIFIED|1798621073|-|ELEVATED",
-  "summary": "29 Dec 2026 08:57 GMT REVALIDATED NEUTRAL MEDIUM: mixed effective intraday assessment; bearish macro and sustained morning selling offset by newly confirmed ETF inflows and positive rolling 24h performance. Binance BTCUSDT spot 08:57:39 GMT 48668.81 +0.952% rolling 24h, 18860.60 BTC volume, range 48095.82–49299.99. Completed M15 08:44:59 close 48831.47 vs 48634.87 15m earlier (+0.40%), 48873.28 one hour earlier (-0.09%), 49218.83 four hours earlier (-0.79%); vs previous published spot 49027.39 -0.73% using current ticker. Multiple morning declines with elevated turnover, then partial bounce; not sustained bullish repricing. Independent Blockmetric 08:50 BTCUSD region 48762, -0.5% UTC day, Yahoo BTCUSD 08:06:06 48411.64, +0.49% reported change (different venue/time). KuCoin midnight 49023.2. Binance OI 08:00 118630.972 BTC vs 07:00 119397.729 and 04:00 118504.111; funding 08:00 +0.003271% vs midnight +0.005821%. Blockmetric 08:50 day liquidations $23.76m, 69.6% longs, aggregate OI -0.5%, Hyperliquid coverage through 07:00; funding +8.8% APR venue-specific. NEW Farside Dec28 all issuer rows reported +$147.8m vs prior partial +$2.1m; SoSoValue via Cointelegraph +$147.9m and three-session +$449.4m, minor provider rounding difference. Farside three sessions +$449.3m. Annual outflows reported ~$7.4bn, not independently reconciled. Tuesday ETF flows not yet available. Reuters Dec29 DXY 106.43 +0.05%, January hike pricing 81.5% reported, BTC +0.74% at article snapshot despite firm dollar; not a live probability. Monday close S&P -0.16%, Nasdaq -0.38%; WSJ nominal 10y 5.035%, 2y 4.854% at Monday close, not current yields. Fed Dec9 hike 4–4.25% background. Cuba and China chip curbs remain risks, not new attacks inferred. Prior Census deficit $162.7bn vs $145.6bn consensus, Dallas manufacturing -1.9 vs 6.8 prior; no new comparable release verified. Mt Gox attributed 34358 BTC transfer yesterday, no confirmed sale; Coinbase corporate funds exploit earlier, not new. SEC/CFTC press lists checked, no new material action identified; current real yields, basis, stablecoin depegs, government transfers, miner changes, fresh options positioning and security incidents not independently verified. BLS CPI and December schedule confirm no CPI in next 24h, next Jan13 13:30 GMT. Today 14:00 FHFA and Case-Shiller housing indices (prior briefing consensus +0.1% each, prior 0.0% and +0.1%, not newly verified); 14:30 US cash/ETF open; 15:30 Dallas retail survey official NY Fed; 16:30 six-week bill auction; 18:00 $44bn seven-year auction per Wrightson and auction listing, official Treasury confirms date; 21:00 US close, ETF reporting time not confirmed; 21:30 API crude secondary calendar. No confirmed top-tier scheduled release in next 24h; Dec30 14:45 Chicago PMI and 19:00 official Fed minutes outside horizon. Strong housing/weak auction demand may pressure yields upward; weaker data/strong demand may ease yields, subject to growth fears. BTC 24/7, weekday ETF/macro venues, thin year-end liquidity. Sustained recovery above 49000 then 49300 with spot participation and easing macro pressure supports bullish reassessment; repeated failure below 48293 then 48095 with continued sell pressure supports bearish reassessment. ARC research only: M15/H1 regime, closed M5 confirmation, avoid fading sustained repricing, wait multiple closes in liquidation volatility and avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw inaccessible via research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798545760|1798603360|BEARISH|MEDIUM|CPI_VERIFIED|1798632160|-|ELEVATED",
+  "summary": "29 Dec 2026 12:02 GMT REVISED from repository NEUTRAL MEDIUM at 08:57 to BEARISH MEDIUM: sustained multi-hour selling and higher yields outweigh supportive lagged ETF flows. Binance BTCUSDT spot at 12:02:40 48232.47, +0.177% rolling 24h, 19537.76 BTC volume, range 48116.20–49299.99. Completed M15 11:59 close 48287.06 vs 48441.14 15m earlier (-0.32%), 48327.25 one hour earlier (-0.08%), 48538.44 four hours earlier (-0.52%); vs prior repository spot 48668.81 -0.90%; vs midnight ~49023 -1.61%. Repeated lower closes, heavier selling around 10:30–11:00 and failed bounce; not a single-candle flip. Independent WSJ BTCUSD $48252 (-0.8%, article snapshot exact observation time unavailable); Alpha Finance 11:14 $48258, independent corroboration of price region, not simultaneous quote. Binance perpetual OI 119447.575 BTC at 12:02:31 vs 118630.972 at 08:00, funding settled 08:00 +0.003271% vs midnight +0.005821%; rising venue OI while spot falls implies leverage risk, not proof of short positioning. Blockmetric 10:27 UTC $25.1m day BTC liquidations 70.8% longs, aggregate OI -0.8%, Hyperliquid coverage lag through 09:00; 10:40 rolling 24h $57.2m, distinct window. Godric 10:33 wider venue coverage $73m rolling 24h, $33m longs/$40m shorts; totals not directly comparable. Alpha Finance 11:14 modelled clusters 48145 and 48781, not actual orders or guaranteed targets. Farside Dec28 +$147.8m all rows, three sessions +$449.3m; Godric/SoSoValue +$147.87m corroborates; no Tuesday flows yet. Reuters Dec29 reports 83% January hike pricing, DXY -0.1% at article snapshot; Fed Dec9 hike to 4–4.25% background. NEW WSJ 10y nominal 5.093%, +5.7bp, Nasdaq futures -0.3%, S&P -0.1%, Brent $90.46; Reuters independently reports 10y above 5% and chip restrictions weighing on futures. Asian equities rose and Cuba has not retaliated per Reuters, counterevidence to uniform risk-off. CoinDesk 11:15 reports USDT dominance above 9% for 27 days and shrinking supply; risk aversion interpretation, not depeg or direct evidence of BTC sales. WSJ today reports estimated $86m Coinbase corporate funds exploit on Christmas, company confirms bug/customer funds unaffected, exact loss unconfirmed; not a new attack. Previously reported Mt Gox attributed transfers 34358 BTC, no confirmed sale. SEC/CFTC lists checked, no fresh material action identified. Prior Census deficit $162.7bn vs $145.6bn consensus, Dallas manufacturing -1.9 vs 6.8 prior, carried background not new release. Current real yields, exact DXY level, basis, miner changes, fresh government transfers, primary on-chain confirmation, options positioning and stablecoin peg not verified. BLS CPI schedule and December calendar independently checked: no CPI next 24h, next Jan13 13:30 GMT. Today 14:00 housing indices (prior calendar, forecasts not freshly verified), 14:30 US cash/ETF open, 15:30 Dallas retail official NY Fed, 16:30 six-week bill and 18:00 seven-year auction per prior calendar and Treasury/Wrightson date reconfirmed, 21:00 US close, ETF reporting time not confirmed, 21:30 API crude prior secondary calendar. No confirmed top-tier release next 24h; Dec30 14:45 Chicago PMI prior calendar and 19:00 Fed minutes official outside horizon. Strong housing/weak auction demand may raise yields; converse may ease them, subject to growth fears. BTC 24/7, weekday macro/ETF venues and thin holiday liquidity. Research-only invalidation: sustained recovery through 48650–48800 with spot participation and easing yields would undermine bearish assessment; recovery above 49000/49300 strengthens bullish case; repeated weakness below 48170/48116 supports bearish case. ARC conceptual filters only: distinguish bias from entry, use closed M5 confirmation and M15/H1 regime, avoid fading sustained repricing, wait multiple closes during liquidation volatility and avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw research retrieval inaccessible, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -156,6 +156,41 @@
       "title": "BEA schedule",
       "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
+    },
+    {
+      "title": "WSJ Tuesday futures and yields",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "Reuters US futures",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "CoinDesk stablecoin dominance",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "published_utc": "2026-12-29T11:15:00Z"
+    },
+    {
+      "title": "Godric ETF and liquidation corroboration",
+      "url": "https://godric.io/market-brief-2026-12-29-p3",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "Alpha Finance 11:14 snapshot",
+      "url": "https://alphafinance.io/liquidation-heatmap/bitcoin/",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric rolling liquidations",
+      "url": "https://blockmetric.io/coins/BTC/liquidations?range=90d",
+      "published_utc": null
+    },
+    {
+      "title": "WSJ Coinbase corporate loss",
+      "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
+      "published_utc": "2026-12-29"
     }
   ],
   "events": []
