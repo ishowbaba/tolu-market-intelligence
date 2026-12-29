@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798502390|1798559990|NEUTRAL|MEDIUM|CPI_VERIFIED|1798588790|-|ELEVATED",
-  "summary": "28 Dec 2026 23:59 GMT REVISED NEUTRAL MEDIUM: underlying macro/security tilt bearish but sustained late-session recovery and moderated equity losses balance effective intraday news bias. Binance BTCUSDT spot 23:58:41 GMT 49027.39, -0.472% rolling 24h, volume 19989.12 BTC, low 47676.34 high 49442.39. Coinbase BTCUSD 49002.78 retrieved this run, venue timestamp unavailable; Blockmetric 23:23 UTC 48794 corroborates region. Completed M15 23:44:59 close 49054.63 vs 48850.85 15m earlier (+0.42%), 48703.16 one hour earlier (+0.72%), 48670.90 four hours earlier (+0.79%); vs prior published 48624.25 +0.83%; midnight reference 49282.20 -0.46%. Latest completed candles reclaimed prior 48957 threshold with elevated spot volume, not yet sustained above 49282 or 50000. Binance perpetual OI 23:00 117930.417 BTC vs 19:00 117899.976 and prior 118245.474; settled funding 16:00 +0.003993%, next settlement not yet verified. Blockmetric 23:23 day liquidations $105.2m 78.1% longs, aggregate OI -1.6%, Hyperliquid coverage through 23:00, positive annualized funding 10.95% venue-specific. Recovery with lower OI does not establish fresh institutional buying. NEW Farside Dec28 partial +$2.1m, most issuers unreported, not final or zero; Dec24 +281.7m, prior week +7.6m. Reuters and AP US close 21:00 GMT S&P -0.16%, Nasdaq -0.38%, Dow -0.11%; semiconductor shares recovered, losses narrowed vs prior report. WSJ closing nominal 10y 5.035%, 2y 4.854%, mixed; dollar stronger per Reuters/InvestingLive 21:29 report, no verified exact DXY, real yields or current rate probabilities. Earlier Cuba strike and China chip restrictions remain risks, not new events; BTC recovery despite stronger dollar and weak equities is counterevidence, causation unproven. Earlier Census goods deficit $162.7bn vs $145.6bn consensus and $149.7bn prior; Dallas manufacturing activity -1.9 vs 6.8 prior, production 20.2 vs 4.4, input prices 45.8 vs 41.7; no new release since prior baseline. Fed Dec9 hike 4–4.25% background. Mt Gox attributed 34358 BTC transfers reported 07:01 GMT, no confirmed sale or recipient ownership; Coinbase Christmas corporate funds exploit estimated $86m, company says customer funds unaffected; no verified fresh regulatory action, stablecoin depeg, government sale, basis or mining change. BLS CPI and December schedule independently checked, next CPI Jan13 13:30 GMT, no lock within next 24h. Dec29 GMT 14:00 FHFA and Case-Shiller home prices consensus +0.1% each, prior 0.0% and +0.1% (US Bank calendar); 14:30 US cash/ETF open; 15:30 Dallas retail survey NY Fed calendar; 7y Treasury auction time not confirmed; 21:00 US close, ETF reporting time not confirmed; API crude inventory 21:30 secondary calendar. No confirmed high-impact event within horizon; Fed minutes Dec30 19:00 official outside horizon; Dec31 claims 13:30 forecast 188k vs 181k. Strong data/auction weakness may raise yields; weak data may ease rates or worsen growth fears. BTC 24/7, year-end liquidity thin, macro/ETF venues weekday hours. Sustained acceptance above 49282 then 50000 with spot participation and improving risk supports bullish reassessment; failure below 48957 then 48480 with renewed selling and below 47676 strengthens bearish case. ARC research only: M15/H1 regime and closed M5 confirmation, avoid fading sustained repricing, wait multiple closes during liquidations, abnormal spreads or uncertain data. No live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool only; not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798534673|1798592273|NEUTRAL|MEDIUM|CPI_VERIFIED|1798621073|-|ELEVATED",
+  "summary": "29 Dec 2026 08:57 GMT REVALIDATED NEUTRAL MEDIUM: mixed effective intraday assessment; bearish macro and sustained morning selling offset by newly confirmed ETF inflows and positive rolling 24h performance. Binance BTCUSDT spot 08:57:39 GMT 48668.81 +0.952% rolling 24h, 18860.60 BTC volume, range 48095.82–49299.99. Completed M15 08:44:59 close 48831.47 vs 48634.87 15m earlier (+0.40%), 48873.28 one hour earlier (-0.09%), 49218.83 four hours earlier (-0.79%); vs previous published spot 49027.39 -0.73% using current ticker. Multiple morning declines with elevated turnover, then partial bounce; not sustained bullish repricing. Independent Blockmetric 08:50 BTCUSD region 48762, -0.5% UTC day, Yahoo BTCUSD 08:06:06 48411.64, +0.49% reported change (different venue/time). KuCoin midnight 49023.2. Binance OI 08:00 118630.972 BTC vs 07:00 119397.729 and 04:00 118504.111; funding 08:00 +0.003271% vs midnight +0.005821%. Blockmetric 08:50 day liquidations $23.76m, 69.6% longs, aggregate OI -0.5%, Hyperliquid coverage through 07:00; funding +8.8% APR venue-specific. NEW Farside Dec28 all issuer rows reported +$147.8m vs prior partial +$2.1m; SoSoValue via Cointelegraph +$147.9m and three-session +$449.4m, minor provider rounding difference. Farside three sessions +$449.3m. Annual outflows reported ~$7.4bn, not independently reconciled. Tuesday ETF flows not yet available. Reuters Dec29 DXY 106.43 +0.05%, January hike pricing 81.5% reported, BTC +0.74% at article snapshot despite firm dollar; not a live probability. Monday close S&P -0.16%, Nasdaq -0.38%; WSJ nominal 10y 5.035%, 2y 4.854% at Monday close, not current yields. Fed Dec9 hike 4–4.25% background. Cuba and China chip curbs remain risks, not new attacks inferred. Prior Census deficit $162.7bn vs $145.6bn consensus, Dallas manufacturing -1.9 vs 6.8 prior; no new comparable release verified. Mt Gox attributed 34358 BTC transfer yesterday, no confirmed sale; Coinbase corporate funds exploit earlier, not new. SEC/CFTC press lists checked, no new material action identified; current real yields, basis, stablecoin depegs, government transfers, miner changes, fresh options positioning and security incidents not independently verified. BLS CPI and December schedule confirm no CPI in next 24h, next Jan13 13:30 GMT. Today 14:00 FHFA and Case-Shiller housing indices (prior briefing consensus +0.1% each, prior 0.0% and +0.1%, not newly verified); 14:30 US cash/ETF open; 15:30 Dallas retail survey official NY Fed; 16:30 six-week bill auction; 18:00 $44bn seven-year auction per Wrightson and auction listing, official Treasury confirms date; 21:00 US close, ETF reporting time not confirmed; 21:30 API crude secondary calendar. No confirmed top-tier scheduled release in next 24h; Dec30 14:45 Chicago PMI and 19:00 official Fed minutes outside horizon. Strong housing/weak auction demand may pressure yields upward; weaker data/strong demand may ease yields, subject to growth fears. BTC 24/7, weekday ETF/macro venues, thin year-end liquidity. Sustained recovery above 49000 then 49300 with spot participation and easing macro pressure supports bullish reassessment; repeated failure below 48293 then 48095 with continued sell pressure supports bearish reassessment. ARC research only: M15/H1 regime, closed M5 confirmation, avoid fading sustained repricing, wait multiple closes in liquidation volatility and avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw inaccessible via research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -20,16 +20,6 @@
     {
       "title": "Binance OI",
       "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase spot",
-      "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-      "published_utc": null
-    },
-    {
-      "title": "Farside",
-      "url": "https://farside.co.uk/btc/",
       "published_utc": null
     },
     {
@@ -58,23 +48,8 @@
       "published_utc": null
     },
     {
-      "title": "Deribit expiry policy",
-      "url": "https://support.deribit.com/hc/en-us/articles/25944688876957-Contract-Introduction-Policy",
-      "published_utc": null
-    },
-    {
       "title": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Coinbase operational status",
-      "url": "https://status.coinbase.com/",
       "published_utc": null
     },
     {
@@ -88,11 +63,6 @@
       "published_utc": null
     },
     {
-      "title": "Census calendar",
-      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-      "published_utc": null
-    },
-    {
       "title": "NY Fed calendar",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
       "published_utc": null
@@ -101,91 +71,6 @@
       "title": "US Bank calendar",
       "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf",
       "published_utc": null
-    },
-    {
-      "title": "Dallas Fed survey",
-      "url": "https://www.dallasfed.org/research/surveys/tmos",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Christmas Eve markets",
-      "url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-      "published_utc": null
-    },
-    {
-      "title": "The Block mining adjustment",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-      "published_utc": "2026-12-27T21:20:00Z"
-    },
-    {
-      "title": "UK bank holidays",
-      "url": "https://www.gov.uk/bank-holidays",
-      "published_utc": null
-    },
-    {
-      "title": "Economic Times weekend price and exploit",
-      "url": "https://economictimes.indiatimes.com/world/business/bitcoin-price-btc-usd-needs-to-close-above-87509-on-new-years-eve-to-finish-2026-higher-heres-your-year-end-scorecard-and-what-it-means-for-holders/articleshow/137083507.cms",
-      "published_utc": "2026-12-27T15:31:30Z"
-    },
-    {
-      "title": "Bloomberg Sunday chip restrictions",
-      "url": "https://sg.finance.yahoo.com/news/asian-stocks-set-cautious-start-151310369.html",
-      "published_utc": "2026-12-27T15:13:00Z"
-    },
-    {
-      "title": "Investing.com weekend ETF and security report",
-      "url": "https://in.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5773194",
-      "published_utc": null
-    },
-    {
-      "title": "Chosunbiz CoinMarketCap observation",
-      "url": "https://biz.chosun.com/en/en-finance/2026/12/28/FKIVB6WOQNADTNI5RH6QNA6VJU/",
-      "published_utc": "2026-12-27T23:46:00Z"
-    },
-    {
-      "title": "CoinDesk Asian risk selloff",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "published_utc": "2026-12-28T04:04:00Z"
-    },
-    {
-      "title": "Reuters global markets",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters currencies",
-      "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric 05:16 UTC observation",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric 24h liquidations",
-      "url": "https://blockmetric.io/coins/BTC/liquidations",
-      "published_utc": null
-    },
-    {
-      "title": "CoinAlko independent liquidation coverage",
-      "url": "https://coinalko.com/liquidations/btc",
-      "published_utc": null
-    },
-    {
-      "title": "Yahoo timestamped BTCUSD",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters 10 GMT macro",
-      "url": "https://www.lse.co.uk/news/global-markets-stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar-7opzuw5xojlrk5r.html",
-      "published_utc": "2026-12-28T10:00:00Z"
-    },
-    {
-      "title": "Reuters 12:02 GMT",
-      "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23",
-      "published_utc": "2026-12-28T12:02:00Z"
     },
     {
       "title": "The Block wallet report",
@@ -203,21 +88,6 @@
       "published_utc": "2026-12-28T11:50:00Z"
     },
     {
-      "title": "Secondary event calendar",
-      "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters US close",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "published_utc": null
-    },
-    {
-      "title": "AP cross market",
-      "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
-      "published_utc": null
-    },
-    {
       "title": "Census actual release",
       "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
       "published_utc": "2026-12-28T13:30:00Z"
@@ -228,39 +98,64 @@
       "published_utc": "2026-12-28T15:30:00Z"
     },
     {
+      "title": "Reuters Dec29 currency and risk",
+      "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "Farside completed issuer rows",
+      "url": "https://farside.co.uk/btc/",
+      "published_utc": null
+    },
+    {
+      "title": "Cointelegraph SoSoValue corroboration",
+      "url": "https://www.tradingview.com/news/cointelegraph:adf2fe2ac094b:0-bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows/",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "Blockmetric 08:50 observation",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Yahoo BTCUSD 08:06 observation",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/history/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters US close",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "published_utc": null
+    },
+    {
       "title": "WSJ yields",
       "url": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180",
       "published_utc": null
     },
     {
-      "title": "WSJ Coinbase",
-      "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
-      "published_utc": null
-    },
-    {
-      "title": "Treasury auction calendar",
-      "url": "https://www.treasurydirect.gov/auctions/auction-announcements/",
-      "published_utc": null
-    },
-    {
-      "title": "FHFA",
-      "url": "https://www.fhfa.gov/data/hpi",
+      "title": "Treasury schedule",
+      "url": "https://www.treas.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
       "published_utc": null
     },
     {
       "title": "Wrightson calendar",
-      "url": "https://www.wrightson.com/commentary/treasury-commentary-for-monday-december-28-2026",
-      "published_utc": "2026-12-28"
+      "url": "https://www.wrightson.com/commentary/treasury-commentary-for-tuesday-december-29-2026",
+      "published_utc": "2026-12-29"
     },
     {
-      "title": "AP US close",
-      "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be",
+      "title": "Auction details",
+      "url": "https://tbilldesk.com/auctions/2026-12-29-7-year-note-91282cse2/",
       "published_utc": null
     },
     {
-      "title": "InvestingLive close",
-      "url": "https://images.investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
-      "published_utc": "2026-12-28T21:29:00Z"
+      "title": "KuCoin midnight snapshot",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+      "published_utc": "2026-12-29"
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule",
+      "published_utc": null
     }
   ],
   "events": []
