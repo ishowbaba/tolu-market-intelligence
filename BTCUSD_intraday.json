@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798657290|1798714890|BEARISH|MEDIUM|CPI_VERIFIED|1798743690|1798657200,WATCH,HIGH: FOMC minutes;1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
-  "summary": "2026-12-30 19:01 GMT REVISED from NEUTRAL to BEARISH MEDIUM intraday, not a long-term forecast. Binance BTCUSDT spot 19:01:29 GMT 48346.39 +0.797% rolling 24h, 19290.62585 BTC volume, range 47703.30–49249.99; down 0.83% from prior 48748.62. Completed M15 18:59:59 48335.29 vs 18:44 48466.50 (-0.27%), 17:59 48415.24 (-0.17%), 14:59 49120.73 (-1.60%); sustained retreat from afternoon high, 18:00 candle low 48198.09 on 504.84 BTC volume. Exclude forming candle. OI 117018.904 BTC at 19:01:23, down 1.02% vs prior; 16:00 settled funding +0.009691%, positive. Blockmetric independent USD reference 18:48 $48423 +0.8% UTC day, $55.8m liquidations since midnight (41.3% longs; Hyperliquid counted to 18:00), OI $11.535bn down 0.2%, funding +10.95% APR. Not synchronized spot quote; corroborates region. Deleveraging plausible, not proven cause. Reuters Dec30 afternoon: S&P -0.15%, Nasdaq -0.10%, Dow -0.25%, 10y 5.064%, dollar steady near recent highs; oil down >2% after unexpected inventory increase. WSJ Dec30 reports 2y 4.870%, 10y 5.070% in broader trading, Chicago PMI slowing and yields briefly easing; exact actual/consensus unavailable. Reuters pre-release Fed preview reports January hike priced, two further hikes expected, November core PCE 3.4%; December policy rate 4–4.25%. Minutes scheduled 19:00 GMT, actual text not accessible after retry, no verified post-release reaction yet; do not attribute preceding decline to minutes. Farside Dec29 -12.7m, Dec28 +147.8m, Dec24 +281.7m; Dec30 all issuer rows unreported, not zero. FT Dec30 quantum concerns remain structural risk, not evidence of current compromise. No verified fresh BTC-specific regulatory action, government transfer, miner change, depeg, real yield or basis/expiry positioning in this run; omit. Calendar: FOMC minutes 19:00 today advisory risk, US cash close 21:00, Dec31 claims 13:30 GMT verified FRED; softer claims may ease rates unless growth fears dominate, stronger jobs may reinforce hikes. BLS CPI schedule and December calendar rechecked, next CPI Jan13 13:30 GMT, no CPI lock next 24h. ETF reporting time unconfirmed. BTC trades 24/7, macro/ETF weekday sessions and holiday liquidity differ. Counterevidence: positive daily move, recent ETF inflows, lower oil and easing yields; bearish effective intraday bias justified by multiple completed candles, failed recovery and weaker risk appetite, not one candle. Reassess on sustained recovery above 48700–48900 with spot participation and macro confirmation; stronger bullish evidence above 49250; further weakness below 48198 then 47703. ARC conceptual only: trend alignment M15/H1 and closed M5 confirmation, avoid countertrend fades during sustained repricing, wait multiple closes after minutes/liquidation volatility, avoid abnormal spreads. No live MT4 access; bias not entry. Not a financial advisor. Public raw retrieval failed in research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798664700|1798722300|BEARISH|MEDIUM|CPI_VERIFIED|1798751100|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
+  "summary": "2026-12-30 21:05 GMT REVALIDATED unchanged BEARISH MEDIUM. Fresh post-minutes evidence: Reuters 19:02 GMT reports broad Fed support for further 2027 tightening after December hike to 4–4.25%; some officials open to larger increments if inflation persists. Primary minutes URL inaccessible; Reuters direct quotations and separate market reports corroborate, not a new rate decision. Reuters 20:02 dollar report DXY 106.92 +0.13%, January hike probability 85% reported, not independently recalculated. Reuters 19:42 equities Dow -1.01%, S&P -1.04%, Nasdaq -1.18%; ten-year yield slightly lower after minutes, contrary to simplistic hawkish-yields response; oil down >2% on inventory surprise. Exact current nominal/real yields unavailable. Binance BTCUSDT spot 21:03:48 GMT 48243.45 +0.498% rolling 24h, 18884.43629 BTC volume, high 49249.99 low 47703.30. Completed M15 20:59:59 48279.81 vs 20:44 48339.72 (-0.12%), 19:59 48417.16 (-0.28%), 16:59 48689.03 (-0.84%); vs prior 19:01 quote 48346.39 down 0.21%. Post-minutes initially flat then brief recovery followed by renewed weakness; no causal claim. OI 117376.603 BTC at 21:03:44, up 0.31% vs prior 117018.904; 16:00 settled funding +0.009691%. Blockmetric independent USD reference 20:47 $48270 +0.4% UTC day, $56.8m BTC liquidations since midnight (42% longs, Hyperliquid coverage through 19:00), OI $11.549bn down 0.1%, Hyperliquid funding +10.95% APR; corroborates price region, not synchronized BTCUSD venue quote. Coinbase timestamped endpoint inaccessible. Positive daily return, short liquidations exceeding longs and lower yields counter bearish thesis, but repeated failed recovery and risk-off equities plus hawkish minutes support retention. Farside Dec29 -12.7m, Dec28 +147.8m, Dec24 +281.7m; Dec30 all rows unreported, not zero. Reported Dec28 Mt Gox-linked 34358 BTC transfer does not establish sale or recipient ownership; no fresh verified exchange deposit. FT Dec30 quantum risk structural, not evidence of compromise. SEC/CFTC official release lists checked; no new BTC-specific release identified, reported stock-perpetual litigation not independently verified. No verified fresh miner, government sale, stablecoin depeg, basis or expiry cluster data. Calendar: Dec31 13:30 GMT claims verified FRED, US Bank consensus 188k vs 181k previous (other surveys differ); stronger labour could reinforce tightening, softer could ease rates unless growth fears dominate. BLS CPI schedule and December calendar verified next CPI Jan13 13:30 GMT, no lock next 24h. US regular equity/ETF session 14:30–21:00 GMT Dec31, Jan1 holiday closure, BTC 24/7; ETF reporting time unconfirmed. Year-end thin liquidity elevated. No other confirmed high-impact event in checked calendars; unscheduled news possible. Bias invalidation: sustained recovery above 48700–48900 with spot participation and easing dollar/risk stress, stronger evidence above 49250; downside continuation below 48198 then 47703. ARC conceptual only: M15/H1 regime alignment, closed M5 confirmation, avoid countertrend fades during sustained repricing, multiple closes after volatility, avoid abnormal spreads. No live chart access; bias not entry; not a financial advisor. Raw URL inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -43,11 +43,6 @@
       "published_utc": null
     },
     {
-      "title": "Federal Reserve FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
       "title": "Farside completed issuer rows",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
@@ -58,42 +53,57 @@
       "published_utc": null
     },
     {
-      "title": "Reuters Dec30 equities and yields",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Fed preview Dec30",
-      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar Dec30",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-      "published_utc": null
-    },
-    {
       "title": "Blockmetric 18:48 UTC",
       "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ yields and Chicago PMI Dec30",
-      "url": "https://www.wsj.com/finance/jgb-yields-fall-as-chip-stocks-drop-072c0b98",
       "published_utc": null
     },
     {
       "title": "FT quantum risk Dec30",
       "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
       "published_utc": null
+    },
+    {
+      "title": "Reuters minutes 19:02 GMT",
+      "url": "https://www.marketscreener.com/news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-ce7959d8d08cf422",
+      "published_utc": "2026-12-30T19:02:00Z"
+    },
+    {
+      "title": "Reuters dollar 20:02 GMT",
+      "url": "https://ca.marketscreener.com/news/dollar-holds-gains-after-fed-meeting-minutes-ce7959d8d08ff12c",
+      "published_utc": "2026-12-30T20:02:00Z"
+    },
+    {
+      "title": "Reuters equities 19:42 GMT",
+      "url": "https://www.lse.co.uk/news/global-markets-world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-amlrb9t4t4od5ha.html",
+      "published_utc": "2026-12-30T19:42:00Z"
+    },
+    {
+      "title": "Fed minutes primary URL inaccessible",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "published_utc": null
+    },
+    {
+      "title": "US Bank calendar",
+      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf",
+      "published_utc": null
+    },
+    {
+      "title": "SEC releases",
+      "url": "https://www.sec.gov/newsroom/press-releases",
+      "published_utc": null
+    },
+    {
+      "title": "CFTC releases",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases",
+      "published_utc": null
+    },
+    {
+      "title": "Mt Gox transfer report",
+      "url": "https://m.economictimes.com/world/business/mt-gox-just-moved-1-66-billion-in-bitcoin-could-34358-btc-put-pressure-on-the-price-of-your-crypto-holdings/articleshow/137173731.cms",
+      "published_utc": null
     }
   ],
   "events": [
-    {
-      "title": "HIGH: FOMC minutes",
-      "time_utc": 1798657200,
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
     {
       "title": "HIGH: US jobless claims",
       "time_utc": 1798723800,
