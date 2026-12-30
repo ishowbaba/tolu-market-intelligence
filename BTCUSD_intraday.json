@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798639159|1798696759|NEUTRAL|MEDIUM|CPI_VERIFIED|1798725559|1798657200,WATCH,HIGH: FOMC minutes;1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
-  "summary": "2026-12-30T13:59:19.000Z UK GMT REVALIDATED NEUTRAL MEDIUM unchanged. Fresh Binance BTCUSDT spot 13:58:44 GMT 48748.62 +0.912% rolling 24h, 18705.17046 BTC volume, range 47703.30–48995.00; +0.11% versus prior report. Last completed M15 13:44:59 close 48704.57 vs 13:29 48597.26 (+0.22%), 12:44 48718.51 (-0.03%), 09:44 48654.95 (+0.10%); intrahour dip to 48547 recovered, no sustained breakout. Exclude forming candle. Binance OI 118223.966 BTC at 13:58:36, down 0.34% from previous report; settled funding +0.01% at 08:00, +0.006086% midnight. Independent Blockmetric 13:45 USD 48703 +1.3% UTC day corroborates price region, not synchronized exchange quote; $28.06m liquidations since midnight, 25.1% longs, Hyperliquid coverage through 13:00, OI $11.586bn +0.2% day, funding +10.95% APR. Short covering plausible, not proven; falling Binance OI during rebound limits conviction. Reuters Dec30 updated 13:06 GMT via syndication: S&P futures +0.2%, Nasdaq100 +0.5%, Brent -2.4% to 87.21, dollar near 22-month high, at least two further hikes priced for 2027; AP reports 10y 5.085%, tech futures rebound, not synchronized live quotes. Earlier Reuters DXY 106.78; restrictive Fed backdrop persists despite BTC resilience. Fed Dec9 raised 25bp to 4–4.25% (prior verified context). Farside rechecked Dec29 -12.7m, Dec28 +147.8m, Dec24 +281.7m USD; Dec30 unreported not zero, ETF regular session 14:30–21:00 GMT, reporting time unconfirmed. AFP Dec30 06:49 (timezone unspecified) and Al Jazeera report Korean intelligence annual crypto theft estimate $7bn, retrospective not a new exchange outage; FT Dec30 quantum risk concerns not evidence of current compromise. SEC/CFTC releases rechecked no new BTC-specific announcement identified; prior Dec29 stock perpetual ruling not BTC ban. WSJ reports Cuba strike liquidity concerns, analyst interpretation not proven causation. No verified fresh treasury/government transfers, miner/hashrate change, depeg, real yields, 2y, basis or expiry positioning; omit. Calendar GMT Dec30 14:30 cash open, 14:45 Chicago PMI (prior verified calendar consensus 56–56.6 vs 57.4), 15:00 BLS metro employment lower relevance, 15:30 EIA crude stocks (prior calendar, consensus -2.1m vs +0.828m), 19:00 FOMC minutes official, 21:00 cash close; Dec31 13:30 claims official FRED calendar, prior consensus 185–188k vs 181k. Hawkish minutes or stronger activity/low claims may lift yields and weigh on BTC; softer data may support BTC unless recession fears dominate. No CPI through next 24h verified BLS monthly and CPI schedule; next Jan13 13:30 GMT. No fresh high-impact actual-consensus release verified before publication. BTC 24/7 unlike weekday macro/ETF markets, holiday liquidity risk. Neutral retained: recovery and equity futures offset restrictive rates and modest ETF outflow; no sustained repricing. Bullish reassessment on sustained spot-led acceptance above 48995–49000 with macro easing or resilience; bearish on sustained below 48540 then 47900–47703 with persistent selling. ARC conceptual only: closed M5 confirmation and M15/H1 regime alignment; avoid countertrend fades in sustained moves, wait multiple closes after liquidation bursts, avoid abnormal spreads. Bias not entry, no live MT4 access. Not a financial advisor. Public raw retrieval inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798657290|1798714890|BEARISH|MEDIUM|CPI_VERIFIED|1798743690|1798657200,WATCH,HIGH: FOMC minutes;1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
+  "summary": "2026-12-30 19:01 GMT REVISED from NEUTRAL to BEARISH MEDIUM intraday, not a long-term forecast. Binance BTCUSDT spot 19:01:29 GMT 48346.39 +0.797% rolling 24h, 19290.62585 BTC volume, range 47703.30–49249.99; down 0.83% from prior 48748.62. Completed M15 18:59:59 48335.29 vs 18:44 48466.50 (-0.27%), 17:59 48415.24 (-0.17%), 14:59 49120.73 (-1.60%); sustained retreat from afternoon high, 18:00 candle low 48198.09 on 504.84 BTC volume. Exclude forming candle. OI 117018.904 BTC at 19:01:23, down 1.02% vs prior; 16:00 settled funding +0.009691%, positive. Blockmetric independent USD reference 18:48 $48423 +0.8% UTC day, $55.8m liquidations since midnight (41.3% longs; Hyperliquid counted to 18:00), OI $11.535bn down 0.2%, funding +10.95% APR. Not synchronized spot quote; corroborates region. Deleveraging plausible, not proven cause. Reuters Dec30 afternoon: S&P -0.15%, Nasdaq -0.10%, Dow -0.25%, 10y 5.064%, dollar steady near recent highs; oil down >2% after unexpected inventory increase. WSJ Dec30 reports 2y 4.870%, 10y 5.070% in broader trading, Chicago PMI slowing and yields briefly easing; exact actual/consensus unavailable. Reuters pre-release Fed preview reports January hike priced, two further hikes expected, November core PCE 3.4%; December policy rate 4–4.25%. Minutes scheduled 19:00 GMT, actual text not accessible after retry, no verified post-release reaction yet; do not attribute preceding decline to minutes. Farside Dec29 -12.7m, Dec28 +147.8m, Dec24 +281.7m; Dec30 all issuer rows unreported, not zero. FT Dec30 quantum concerns remain structural risk, not evidence of current compromise. No verified fresh BTC-specific regulatory action, government transfer, miner change, depeg, real yield or basis/expiry positioning in this run; omit. Calendar: FOMC minutes 19:00 today advisory risk, US cash close 21:00, Dec31 claims 13:30 GMT verified FRED; softer claims may ease rates unless growth fears dominate, stronger jobs may reinforce hikes. BLS CPI schedule and December calendar rechecked, next CPI Jan13 13:30 GMT, no CPI lock next 24h. ETF reporting time unconfirmed. BTC trades 24/7, macro/ETF weekday sessions and holiday liquidity differ. Counterevidence: positive daily move, recent ETF inflows, lower oil and easing yields; bearish effective intraday bias justified by multiple completed candles, failed recovery and weaker risk appetite, not one candle. Reassess on sustained recovery above 48700–48900 with spot participation and macro confirmation; stronger bullish evidence above 49250; further weakness below 48198 then 47703. ARC conceptual only: trend alignment M15/H1 and closed M5 confirmation, avoid countertrend fades during sustained repricing, wait multiple closes after minutes/liquidation volatility, avoid abnormal spreads. No live MT4 access; bias not entry. Not a financial advisor. Public raw retrieval failed in research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -33,16 +33,6 @@
       "published_utc": null
     },
     {
-      "title": "SEC",
-      "url": "https://www.sec.gov/newsroom/press-releases",
-      "published_utc": null
-    },
-    {
-      "title": "CFTC",
-      "url": "https://www.cftc.gov/PressRoom/PressReleases",
-      "published_utc": null
-    },
-    {
       "title": "NYSE holiday hours",
       "url": "https://www.nyse.com/markets/hours-calendars",
       "published_utc": null
@@ -63,83 +53,38 @@
       "published_utc": null
     },
     {
-      "title": "Dow Jones morning recovery",
-      "url": "https://uk.marketscreener.com/news/bitcoin-rises-ahead-of-fed-minutes-ce7959d8df89f126",
-      "published_utc": "2026-12-30T06:46:00Z"
-    },
-    {
-      "title": "BEA calendar",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters dollar and yields Dec30",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters global markets Dec30",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters stock perpetual ruling Dec29",
-      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
-      "published_utc": null
-    },
-    {
-      "title": "US Bank calendar Dec23",
-      "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf#page=8",
-      "published_utc": null
-    },
-    {
       "title": "FRED claims calendar",
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=week&vs=2026-12-01",
       "published_utc": null
     },
     {
-      "title": "FXStreet calendar",
-      "url": "https://www.fxstreet.com/economic-calendar/united-states",
+      "title": "Reuters Dec30 equities and yields",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
       "published_utc": null
     },
     {
-      "title": "FT quantum concerns Dec30 headline paywalled",
-      "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
+      "title": "Reuters Fed preview Dec30",
+      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
       "published_utc": null
     },
     {
-      "title": "Blockmetric 12:39 UTC observation",
+      "title": "Reuters dollar Dec30",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric 18:48 UTC",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "Reuters morning dollar yields",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-fed-minutes/articleshow/137155878.cms",
-      "published_utc": "2026-12-30T02:09:55Z"
-    },
-    {
-      "title": "Al Jazeera Korean intelligence annual theft report",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+      "title": "WSJ yields and Chicago PMI Dec30",
+      "url": "https://www.wsj.com/finance/jgb-yields-fall-as-chip-stocks-drop-072c0b98",
       "published_utc": null
     },
     {
-      "title": "Reuters updated global markets Dec30",
-      "url": "https://ca.marketscreener.com/news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-ce7959d8dc8bf12d",
-      "published_utc": "2026-12-30T01:30:00Z"
-    },
-    {
-      "title": "AP premarket yields and equities Dec30",
-      "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
-      "published_utc": null
-    },
-    {
-      "title": "AFP annual crypto theft report Dec30",
-      "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ liquidity commentary Dec30",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0",
+      "title": "FT quantum risk Dec30",
+      "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
       "published_utc": null
     }
   ],
