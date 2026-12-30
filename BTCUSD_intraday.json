@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798581790|1798639390|BEARISH|LOW|CPI_VERIFIED|1798668190|1798657200,WATCH,HIGH: FOMC minutes|ELEVATED",
-  "summary": "29 Dec 2026 22:03 GMT REVALIDATED bearish, confidence reduced to LOW from MEDIUM: meaningful countertrend recovery, not yet broad reversal. Binance BTCUSDT spot 22:02:13 GMT 48121.07, rolling 24h -1.081%, volume 19958.856 BTC, range 47735.60–49299.99. Completed 21:59 close 48133.33 versus 48024.10 15m earlier (+0.23%), 47955.55 one hour earlier (+0.37%), 47966.56 four hours earlier (+0.35%); +0.59% vs prior 20:02 ticker 47837.43, still below midnight ~49023. Independent Blockmetric 21:18 $48030, -2% UTC day, corroborates region not simultaneous; exact current fiat BTCUSD unavailable. Binance OI 119840.501 BTC 22:02:08 vs 119988.959 at 20:02; settled 16:00 funding +0.008108% unchanged. Recovery alongside falling OI compatible with covering but not proof. Blockmetric 21:18 reports $56.93m BTC liquidations since midnight, 77.8% longs, aggregate covered OI -0.1%, taker CVD -$277m; 21:00 partial hour positive taker flow $26.4m, Hyperliquid coverage to 21:00. NEW Reuters closing report Dow -0.05%, S&P -0.34%, Nasdaq -0.61%, 10y reached 5.105%; US equity volume 14.06bn vs 18.3bn 20-day average. Earlier Reuters DXY 106.76 +0.36%, Fed December quarter-point hike and further tightening expectations, Cuba tensions and AI concerns; no single causal attribution. NEW Reuters 20:13 court blocks single-stock perpetual approvals; separate BTC perpetual lawsuit pending, not a BTC ban. Kazakhstan locally mined reserve additions reported by CoinDesk, size and primary confirmation unavailable. Farside Dec28 +147.8m, three sessions +449.3m; Dec29 all issuer rows unreported, displayed zero not actual zero. Earlier Mt Gox transfers not proven sales, Coinbase corporate exploit not new. Real yields, live rate probabilities, basis, options expiry positioning, stablecoin peg and miner metrics not independently verified. BLS CPI and December calendars confirm no CPI through next 24h, next Jan13 13:30 GMT. Dec30 15:00 regional employment lower impact, 19:00 FOMC minutes official WATCH only; 14:30 US cash open, 21:00 close, ETF reporting time not confirmed. No other confirmed high-impact event; industry calendar incomplete. Hawkish minutes may reinforce USD/yields, softer tone may ease pressure; not new rate decision. BTC trades 24/7, year-end liquidity thin, macro and ETF venues weekday sessions. Research-only invalidation: sustained recovery above 48200–48360 with spot participation and easing yields weakens bearish case; broader recovery through 48650–49000 strengthens reversal evidence; renewed sustained weakness below 47735 strengthens bearish evidence. ARC conceptual filters: bias not entry, closed M5 and M15/H1 regime confirmation, avoid fading sustained repricing, multiple closes during liquidation volatility, avoid abnormal spreads. No live MT4 access. Not a financial advisor. Public raw retrieval unavailable via research tool, not confirmed endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1798599730|1798657330|BEARISH|LOW|CPI_VERIFIED|1798686130|1798657200,WATCH,HIGH: FOMC minutes|ELEVATED",
+  "summary": "30 Dec 2026 03:02 GMT REVALIDATED BEARISH LOW: underlying macro pressure persists but effective intraday direction weakly bearish, with modest recovery and two-sided volatility. Binance BTCUSDT spot 03:02:09 48241.60, 24h -1.518%, volume 18016.61 BTC, range 47735.60–49299.99. Completed 02:59 close 48230.90 vs 48134.10 15m earlier (+0.20%), 48180.91 one hour earlier (+0.10%), 48121.77 four hours earlier (+0.23%); +0.25% versus prior 22:02 ticker. Since midnight +0.32%; 02:15–02:45 candles show sharp rise and retracement, not sustained breakout. Blockmetric independent USD-region quote 48136 at 02:44, +0.2% UTC day, not simultaneous fiat exchange quote. Binance OI 119404.897 BTC 03:02:08 down from 119840.501 at prior baseline; settled midnight funding +0.006086% vs +0.008108% at 16:00. Blockmetric 02:44 covered BTC liquidations $2.38m since midnight, 62.1% longs, Hyperliquid coverage through 01:00; aggregate OI -0.2%, perpetual taker CVD +$22.7m, counterevidence to immediate bearish continuation. NEW Reuters Dec30 DXY 106.78 roughly flat, 10y near 5.06%, January hike probability reported 83.8%, December policy range 4–4.25%; strong dollar and restrictive rates remain headwinds but easing from prior intraday yield peak is counterevidence. Exact publication clock not available; observations not simultaneous. Prior US cash session tech weakness and Cuba tensions remain context, not new. NEW Farside Dec29 partial +$1.4m with IBIT and BRRR missing; DefiLlama earlier -$12.1m snapshot inconsistent due to reporting lag, no final total claimed. Dec28 +147.8m confirmed. CoinGlass Dec29 completed daily -1.90%, aggregate reported volume $19.07bn not exchange spot-only. SEC/CFTC press lists inspected, no new BTC-specific release identified; prior stock perpetual court ruling not BTC ban. Brazil exchange incident reported by secondary outlet, loss estimate and primary confirmation unavailable; not used to set bias. No verified new treasury purchases, government transfers, miner change, stablecoin depeg, real yields, 2y yield, options positioning or basis; no invented values. Official Fed calendar confirms 19:00 GMT FOMC minutes WATCH, not CPI or new rate decision; hawkish surprise may lift USD/yields, softer surprise may support risk assets. BLS Dec30 15:00 regional employment lower impact; CPI schedule confirms next Jan13 13:30 GMT, no CPI in next 24h. US cash/ETF regular session 14:30–21:00, ETF reporting time unconfirmed; no other confirmed high-impact catalyst within horizon, industry calendar incomplete. BTC 24/7, holiday liquidity elevated risk. Sustained acceptance above 48450 then 48650–49000 with spot participation and easing yields would weaken/invalidate bearish tilt; renewed sustained weakness below 47735 supports it. ARC research-only conceptual filters: bias not entry, M5 closed rejection and M15/H1 regime confirmation, avoid fading sustained repricing, multiple closes during liquidation volatility, avoid abnormal spreads. No live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool only.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -58,29 +58,9 @@
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
-      "title": "Reuters Dec29 currency and risk",
-      "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/",
-      "published_utc": null
-    },
-    {
       "title": "Farside completed issuer rows",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
-    },
-    {
-      "title": "Cointelegraph SoSoValue corroboration",
-      "url": "https://www.tradingview.com/news/cointelegraph:adf2fe2ac094b:0-bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows/",
-      "published_utc": null
-    },
-    {
-      "title": "BEA schedule",
-      "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "CoinDesk stablecoin dominance",
-      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-      "published_utc": "2026-12-29T11:15:00Z"
     },
     {
       "title": "Reuters equities and yields",
@@ -88,28 +68,33 @@
       "published_utc": null
     },
     {
-      "title": "WSJ auction result",
-      "url": "https://www.wsj.com/finance/jgbs-decline-amid-mild-risk-on-sentiment-3a9e0f32",
-      "published_utc": "2026-12-29T18:27:00Z"
+      "title": "Reuters Dec30 dollar and yields",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "published_utc": null
     },
     {
-      "title": "Blockmetric 19:45 observation",
+      "title": "Blockmetric 02:44 observation",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "Reuters stock perpetual ruling",
-      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
-      "published_utc": "2026-12-29T20:13:00Z"
-    },
-    {
-      "title": "Blockmetric 21:18 observation",
-      "url": "https://blockmetric.io/bitcoin-today",
+      "title": "DefiLlama provisional ETF snapshot",
+      "url": "https://defillama.com/etfs?asset=bitcoin&groupBy=cumulative",
       "published_utc": null
     },
     {
-      "title": "CoinDesk Kazakhstan reserve",
-      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "title": "CoinGlass daily history",
+      "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Dec29 currency and geopolitical context",
+      "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/",
+      "published_utc": null
+    },
+    {
+      "title": "Reported Brazil exchange incident unconfirmed",
+      "url": "https://shattered.io/brasil-bitcoin-suspends-access-19-days-after-proof-of-reserves-6-7m-dec-30/",
       "published_utc": null
     }
   ],
