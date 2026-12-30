@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798628682|1798686282|NEUTRAL|MEDIUM|CPI_VERIFIED|1798715082|1798657200,WATCH,HIGH: FOMC minutes|ELEVATED",
-  "summary": "30 Dec 2026 2026-12-30T11:04:42.000Z REVALIDATED NEUTRAL MEDIUM, unchanged from 08:59 baseline. Binance BTCUSDT spot 11:03:57 UTC 48784.50, +1.030% rolling 24h, 19016.96808 BTC spot volume, range 47703.30–48995.00. Last completed M15 close 10:59:59 48835.11, +0.199% vs 10:44 close 48737.93, +0.370% vs 09:59 close 48654.95, +0.363% vs 06:59 close 48658.67; live ticker -0.074% vs prior 48820.76. Repeated failure to sustain above 48995 and modest recovery within range, not decisive trend. Independent Blockmetric 10:47 USD-region 48698 +1.3% UTC day; Yahoo BTCUSD 09:52:48 48612.05, not synchronized; Coinbase timestamped endpoint inaccessible. Binance OI 118662.003 BTC at 11:03:55 down from 119040.190; settled 08:00 funding +0.01% unchanged, midnight +0.006086%. Blockmetric cumulative liquidations $26.40m through 10:47, 24.8% longs, Hyperliquid coverage through 10:00; OI +0.3% to $11.594bn and Hyperliquid funding +10.95% APR. Short covering plausible, not established cause. Reuters Dec30 updated DXY 106.89 and 10y 5.079%, January hike probability reported 83.8%; Fed Dec9 official +25bp to 4–4.25% remains context. Reuters global markets Dec30 reports S&P futures +0.1%, Nasdaq100 futures +0.4%, Brent -2% to 87.54; modest risk recovery offsets higher yields and dollar. Farside Dec29 completed row -$12.7m unchanged, Dec28 +147.8m, Dec24 +281.7m; Dec30 not yet reported, regular US ETF session 14:30–21:00 GMT. Reuters Dec29 stock perpetual approvals blocked by court, CFTC appeal planned, separate BTC perpetual litigation pending; not a BTC ban. WSJ Dec29 reports Coinbase Christmas deposit bug, estimated $86m corporate loss, company says customer funds unaffected; not a new incident today. AFP Dec30 annual North Korea theft estimate is retrospective. FT Dec30 quantum concern headline paywalled; no verified cryptographic compromise. No verified fresh treasury purchases, government transfers, depegs, miner/hashrate change, basis, options expiry positioning, 2y or real yields; no invented figures. SEC/CFTC lists checked; no confirmed new BTC-specific decision time. Calendar GMT: today 14:30 US cash open, 14:45 Chicago PMI consensus 56.0–56.6 vs 57.4 prior (US Bank/FXStreet), 15:30 EIA crude stocks consensus -2.1m vs +0.828m per FXStreet, 19:00 official Fed minutes high-impact WATCH, 21:00 cash close; tomorrow 13:30 claims outside next 24h but next-session watch, consensus 185–188k vs 181k prior, FRED confirms date/time. Strong PMI or hawkish minutes may raise yields and pressure BTC, softer data or divided Fed may support risk assets unless growth fears dominate. Oil inventory surprise may affect inflation expectations. No verified CPI in next 24h per official BLS December and CPI schedules; next Jan13 13:30 GMT. Other events advisory, only FOMC classified high impact in wire. No fresh actual-v-consensus release verified this morning; ETF reporting time unconfirmed. BTC trades 24/7 while macro and ETFs do not; thin year-end liquidity elevates spread and liquidation risks. Bullish reassessment requires sustained spot-led acceptance above 48995–49000 with macro easing or resilience; bearish if repeated failure below 48540 then 47900–47703 with persistent selling. ARC conceptual filters only: closed M5 confirmation and M15/H1 alignment, avoid countertrend fades during sustained repricing, wait multiple closes after liquidation bursts, avoid abnormal spreads. Bias not entry. No live MT4 access; not a financial advisor. Public raw retrieval failed in research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798635563|1798693163|NEUTRAL|MEDIUM|CPI_VERIFIED|1798721963|1798657200,WATCH,HIGH: FOMC minutes|ELEVATED",
+  "summary": "30 Dec 2026 2026-12-30T12:59:23.000Z REVALIDATED NEUTRAL MEDIUM unchanged from 11:04 baseline. Fresh Binance BTCUSDT spot 12:58:50 UTC 48695.07, +0.676% rolling 24h, 18762.66546 BTC volume, range 47703.30–48995.00. Last completed M15 12:44:59 close 48718.51 versus 12:29 48702.87 (+0.032%), 11:44 48861.35 (-0.292%), 08:44 48710.60 (+0.016%); ticker -0.183% since prior report. Rejection near 48961 followed by consolidation, no sustained directional breakout. Independent Blockmetric 12:39 UTC USD 48685 +1.3% UTC day, corroborates region, not synchronized exchange quote; cumulative BTC liquidations $27.895m since midnight, 24.9% longs, Hyperliquid coverage to 12:00, OI $11.563bn roughly flat on day, funding +10.95% APR on Hyperliquid. Binance perpetual OI 118628.963 BTC at 12:58:48 versus 118662.003 prior, settled 08:00 funding +0.01%, midnight +0.006086%. Short covering plausible but not proven. Reuters Dec30 reports dollar near 22-month high, morning DXY 106.78 and 10y near 5.06%, 83.8% January hike probability (reported not live); global equities modestly higher, S&P futures +0.1%, Nasdaq100 +0.4%, Brent -2% to 87.54. Fed official Dec9 raised 25bp to 4–4.25%; restrictive backdrop counterbalanced by intraday resilience and modest equity recovery. Farside rechecked Dec29 -$12.7m, Dec28 +147.8m, Dec24 +281.7m; Dec30 unreported not zero, regular ETF session 14:30–21:00 GMT. Reuters Dec29 court blocked stock perpetual approvals, CFTC plans appeal; separate BTC perpetual litigation pending, not a BTC ban. Dec30 Korean intelligence annual crypto theft report retrospective, FT quantum risk concerns not evidence of compromise. SEC/CFTC releases inspected, no new confirmed BTC-specific announcement time. No verified fresh government transfers, treasury buys, depeg, miner/hashrate change, real yields, current 2y, basis or expiry positioning; omit rather than infer. Calendar GMT today 14:30 US cash open, 14:45 Chicago PMI consensus 56.0–56.6 vs 57.4 prior, 15:00 BLS regional employment lower relevance, 15:30 EIA crude stocks consensus -2.1m vs +0.828m, 19:00 Fed minutes official high-impact WATCH, 21:00 cash close; Dec31 13:30 claims consensus 185–188k vs 181k prior just beyond 24h horizon. Strong PMI/hawkish minutes may lift yields and weigh on BTC; softer prints or divided Fed may support BTC unless growth fears dominate; oil surprises may affect inflation expectations. No CPI in next 24h independently verified official BLS monthly and CPI calendars; next Jan13 13:30 GMT. No fresh actual-versus-consensus high-impact release verified before this run; ETF reporting time unconfirmed. BTC 24/7 unlike weekday ETF and macro markets; holiday liquidity thin. Neutral retained because spot recovery has stalled without sustained breakdown, macro headwinds balanced by resilience. Bullish reassessment requires sustained spot-led acceptance above 48995–49000 and macro easing or resilience; bearish if sustained below 48540 then 47900–47703 with persistent selling. ARC conceptual only: closed M5 confirmation, M15/H1 alignment, avoid countertrend fades during sustained repricing, wait multiple closes after liquidation bursts, avoid abnormal spreads. Bias not entry, no live MT4 access. Not a financial advisor. Public raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -68,28 +68,8 @@
       "published_utc": "2026-12-30T06:46:00Z"
     },
     {
-      "title": "AFP security report",
-      "url": "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters corroboration of Korean intelligence report",
-      "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/",
-      "published_utc": null
-    },
-    {
-      "title": "Investing.com BTC USD observation 06:25 GMT",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
-      "published_utc": null
-    },
-    {
       "title": "BEA calendar",
       "url": "https://www.bea.gov/news/schedule",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric 10:47 UTC observation",
-      "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
@@ -105,16 +85,6 @@
     {
       "title": "Reuters stock perpetual ruling Dec29",
       "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/",
-      "published_utc": null
-    },
-    {
-      "title": "WSJ Coinbase incident Dec29",
-      "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
-      "published_utc": null
-    },
-    {
-      "title": "Yahoo BTCUSD observation 09:52:48",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?filter=history",
       "published_utc": null
     },
     {
@@ -135,6 +105,21 @@
     {
       "title": "FT quantum concerns Dec30 headline paywalled",
       "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric 12:39 UTC observation",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters morning dollar yields",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-fed-minutes/articleshow/137155878.cms",
+      "published_utc": "2026-12-30T02:09:55Z"
+    },
+    {
+      "title": "Al Jazeera Korean intelligence annual theft report",
+      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
       "published_utc": null
     }
   ],
