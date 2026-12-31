@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798704180|1798761780|NEUTRAL|MEDIUM|CPI_VERIFIED|1798790580|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
-  "summary": "31 Dec 2026 08:03 GMT REVALIDATED NEUTRAL MEDIUM. Binance BTCUSDT spot 08:02:43 GMT 51247.99 +5.387% rolling 24h, 26160.53 BTC volume, high 51691.63 low 48198.09. Completed M15 07:59:59 close 51264.68 vs 07:44 51315.76 (-0.10%), 06:59 50986.17 (+0.55%), 03:59 51128.10 (+0.27%), midnight 49999.98 (+2.53%); essentially flat versus prior baseline 51287.66. Recovered from 50862.22 intrahour low; last completed turnover 376.60 BTC vs 1376.91 at 00:15. OI 123719.64 BTC at 08:02:41, +1.53% vs prior 121857.82; settled 08:00 funding +0.01% vs midnight +0.006369%. Independent Blockmetric 07:38 USD reference $51252 +2.5% UTC day, $251.4m BTC liquidations since midnight ($246.25m shorts), OI +4.7% to $12.59bn, Hyperliquid coverage through 07:00; funding +10.95% APR at 07:35. Anadolu 05:32 USD $51106 +5.13% rolling day. Crypto.news 05:40 reports $343m BTC short liquidations rolling 24h; overlapping windows not additive. BTCUSDT distinct from USD. Farside Dec30 now all issuer rows populated +$53.2m (previously partial), Dec29 -$12.7m, Dec28 +$147.8m. No current-session ETF flow yet. Bloomberg Dec31 04:45 reports developer compromise on Waystone security proposal, not activated; rally and short squeeze coincide, causation unproven. Fed Dec30 minutes confirm restrictive outlook and expected further hikes; Reuters Dec31 DXY high 107.07, Brent $87.30, Asia shares -0.1%, Nasdaq futures flat, S&P futures -0.2%, January hike odds 85% attributed to CME, exact observation times unavailable. BTC resilience contradicts simple macro expectation. Current nominal/real yields, basis, expiry clusters, miner metrics, stablecoin depeg, government or treasury sales and wallet intent not independently verified. SEC/CFTC releases checked, no new BTC-specific action identified. Dec30 European exchange tax restrictions previously reported, not confirmed systemic outage. BLS CPI calendar next Jan13 13:30 GMT, no CPI within next 24h; FRED claims today 13:30 GMT, earlier forecast 188k vs 181k not refreshed. Lower claims may reinforce tightening, higher may soften rates unless growth fears dominate. US regular equity/ETF session 14:30–21:00 GMT; reporting time unconfirmed. Midnight UTC year-end close; Jan1 NYSE holiday and weekend, BTC trades 24/7 but liquidity risk elevated. Other high-impact events not confirmed, crypto expiry coverage incomplete. Neutral retained: positive session repricing and spot recovery balanced by rising leverage/funding, failure to clear overnight high and restrictive macro. Bullish reassessment on sustained acceptance above 51692 with renewed spot participation; bearish on sustained loss of 50000 then 49250 with selling participation and macro stress. ARC research filters: M15/H1 regime and multiple closed M5 confirmations; avoid countertrend fades during squeeze, abnormal spreads and thin holiday liquidity. No live MT4 access or entry signal. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798736520|1798794120|BEARISH|MEDIUM|CPI_VERIFIED|1798822920|-|ELEVATED",
+  "summary": "31 Dec 2026 17:02 GMT REVISED from NEUTRAL to BEARISH MEDIUM intraday research assessment. Binance BTCUSDT spot 17:01:49 49123.49, +1.031% rolling 24h, 30409.99 BTC volume, high 51691.63 low 48198.09. Completed 16:59:59 close 49166.69 vs 16:44 49204.68 (-0.08%), 15:59 49647.44 (-0.97%), 12:59 51007.55 (-3.61%), midnight 49999.98 (-1.67%), prior baseline 51247.99 (-4.06%). Sustained afternoon repricing below 50000 and 49250, 15:30 candle volume 1064 BTC vs 134 BTC at 13:15; 16:45 candle low 48874.01. OI 117786.667 BTC at 17:01:42 vs morning 123719.64, settled funding 16:00 +0.01%, consistent with deleveraging but not proof of cause. Independent USD Yahoo 16:27:01 $49347.26 +1.47% reported; Blockmetric 16:17 $49442 -1.1% UTC day, $304.8m BTC liquidations since midnight 17.9% longs, Hyperliquid coverage to 15:00; funding +10.95% APR at 16:15. EconoTimes 15:39 reports $8.22m long liquidations across three exchanges hour ending 15:31; overlapping windows not additive. Fortune 13:45 observation $50823.20 +4.5% vs yesterday morning; not current. BTCUSDT distinct from USD. Farside Dec30 +$53.2m completed rows, Dec29 -$12.7m, Dec28 +$147.8m; Dec31 all issuer rows blank, not zero final. Fed Dec30 minutes indicate further tightening expectations. DOL 13:30 claims 188k vs Reuters consensus 190k and revised 182k, continuing 1.637m vs 1.638m; Reuters warns state cyberattacks distort claims. BTC 13:29 close 50899.25 vs 13:44 50880.84, later larger decline after US open; no causal attribution. Reuters 15:56 GMT reports equities lower, Brent above $89 on reported possible Iran strikes (not confirmed decision), 10y yield 5.174%; opening S&P/Nasdaq lower. Quantum Waystone proposal optimism reported today, not activated, earlier rally now largely reversed. Positive ETF flows and positive rolling day are counterevidence. Current DXY, 2y and real yields, current rate probabilities, basis, expiry clusters, miner metrics, stablecoin depegs, government/treasury movements and wallet intent not verified; SEC/CFTC pages retrieved but no specific new action established. BLS CPI schedule and January calendar confirm next CPI Jan13 13:30 GMT; no CPI within 24h. Claims released and removed from upcoming events. US regular equity/ETF close 21:00 GMT, reporting time unconfirmed; Jan1 NYSE holiday then weekend, BTC 24/7 with elevated liquidity/spread risk. No other confirmed high-impact scheduled release in verified calendars; crypto expiry coverage incomplete. Research invalidation: sustained recovery above 50000 with spot participation and easing cross-market stress would weaken bearish assessment; acceptance above afternoon 51235 would materially challenge it. ARC M15/H1 regime and multiple closed M5 confirmations are separate from external assessment; avoid interpreting squeeze or thin holiday spread as reliable signal. No live MT4 access, no entry signal. Not a financial advisor. Raw URL inaccessible to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -43,11 +43,6 @@
       "published_utc": null
     },
     {
-      "title": "FRED claims calendar",
-      "url": "https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=week&vs=2026-12-01",
-      "published_utc": null
-    },
-    {
       "title": "SEC releases",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "published_utc": null
@@ -68,66 +63,50 @@
       "published_utc": "2026-12-30T19:00:00Z"
     },
     {
-      "title": "Reuters global markets Dec31",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
+      "title": "DOL claims",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "published_utc": "2026-12-31T13:30:00Z"
+    },
+    {
+      "title": "Reuters claims",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
       "published_utc": null
     },
     {
-      "title": "Cointelegraph liquidation report Dec31",
-      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+      "title": "Reuters equities oil yields",
+      "url": "https://www.marketscreener.com/news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-hurt-ce7959d9da8df726",
+      "published_utc": "2026-12-31T15:56:00Z"
+    },
+    {
+      "title": "Yahoo USD reference",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?p=BTC-USD",
       "published_utc": null
     },
     {
-      "title": "CoinDesk European restrictions Dec30",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "published_utc": null
-    },
-    {
-      "title": "Trading Economics 02:43",
-      "url": "https://tradingeconomics.com/btcusd%3Acur/news/613796",
-      "published_utc": "2026-12-31T02:43:00Z"
-    },
-    {
-      "title": "Blockmetric 05:32 observation",
+      "title": "Blockmetric liquidation data",
       "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     },
     {
-      "title": "Bloomberg security compromise Dec31",
-      "url": "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security-14114297.html",
-      "published_utc": "2026-12-31T04:45:00Z"
+      "title": "Fortune morning price",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/",
+      "published_utc": "2026-12-31T14:00:00Z"
     },
     {
-      "title": "BlackRock IBIT issuer NAV",
-      "url": "https://www.blackrock.com/us/individual/products/333011/ishares-bitcoin-trust",
+      "title": "WSJ quantum proposal",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
       "published_utc": null
     },
     {
-      "title": "Treasury nominal rates",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-      "published_utc": null
+      "title": "EconoTimes liquidation window",
+      "url": "https://econotimes.com/Bitcoin-Drops-to-50-361-in-One-Hour-as-Long-Liquidations-Reach-8-22-Million-1791176",
+      "published_utc": "2026-12-31T15:39:00Z"
     },
     {
-      "title": "Treasury real rates",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+      "title": "BEA calendar",
+      "url": "https://www.bea.gov/news/schedule",
       "published_utc": null
-    },
-    {
-      "title": "Anadolu timestamped BTC reference",
-      "url": "https://m.aa.com.tr/en/economy/bitcoin-reclaims-51-000-as-cryptocurrency-market-stages-year-end-rebound/4176422",
-      "published_utc": null
-    },
-    {
-      "title": "Crypto.news 05:40 report",
-      "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
-      "published_utc": "2026-12-31T05:40:00Z"
     }
   ],
-  "events": [
-    {
-      "title": "HIGH: US jobless claims",
-      "time_utc": 1798723800,
-      "source": "https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=week&vs=2026-12-01"
-    }
-  ]
+  "events": []
 }
