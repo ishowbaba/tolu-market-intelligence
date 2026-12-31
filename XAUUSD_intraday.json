@@ -1,87 +1,77 @@
 {
-  "wire": "TMI2D|XAUUSD|1798606993|1798664593|BEARISH|MEDIUM|CPI_VERIFIED|1798693393|1798657200,WATCH,HIGH: FOMC minutes|ELEVATED",
-  "summary": "2026-12-30T05:03:13.000Z UK GMT. REVALIDATED unchanged direction; recovery from expired baseline using fresh evidence. Fundamental and effective intraday tilt bearish, medium confidence, with Asian stabilization rather than fresh acceleration. Reuters spot 3541.93 at 00:03, 3553.71 at 01:51, 3549.53 at 03:49 after low 3530.70; independent FXEmpire XAU 3548.30 at 04:38 (+0.20% provider basis). Approx -0.035% over latest 49 minutes across providers, +0.18% since 00:03, not exact candle returns; exact 15m/4h unavailable. February futures 3559.70 at Reuters 03:49 report, distinct from spot. Prior Dec 28 late spot 3589.35, about 1.1% above current observation. Tuesday selloff despite earlier bargain buying reinforces bearish regime, but stabilization is counterevidence. Reuters dollar near 22-month high DXY 106.78, observation minute unspecified; 10y near 5.06%; Treasury official Dec 29 10y real 2.89% vs 2.87% Dec 28, daily not live. Current 2y and real intraday ticks unavailable. Reuters reports January hike pricing 85% in gold report and 83.8% in dollar report, different snapshots, direct CME not verified. December Fed target 4–4.25%; tightening and higher real returns weigh on nonyielding gold. Reuters reports lukewarm seven-year auction demand and equity weakness, supporting yield pressure; no verified auction statistics. Cuba strike has not generated material gold haven bid per WSJ; chip export restrictions and Gulf tanker tensions may support USD or oil inflation, but escalation could also support gold. No new systemic banking shock verified. FHFA October house prices released yesterday 14:00 GMT -0.6% vs prior 0.0% revised +0.1%, prior US Bank forecast +0.1%; weaker housing counterweight to tightening, no isolated market reaction verified. No verified major data already released today. Historical WGC November ETF outflows and Q3 central-bank purchases remain opposing structural forces, not fresh flows; no new CFTC positioning verified. Calendar: BLS monthly and CPI-specific schedules confirm no CPI in next 24h, next Jan 13 13:30 GMT. Today 15:00 GMT BLS metro employment (lower impact, no consensus verified); 19:00 GMT official FOMC minutes, key high-impact WATCH not CPI lock; hawkish discussion could support USD/yields and weigh on gold, dovish growth concerns could reverse. No major Fed speech listed. Dec 31 jobless claims reported by secondary calendar, official timing not confirmed in this run and outside 24h horizon. Unscheduled headlines have no known time. Year-end thin liquidity, elevated slippage and reversal risk. Invalidation: sustained gold recovery with easing dollar/real yields or dovish repricing, not one candle. ARC research context only: M15/H1 regime and closed M5 confirmation, avoid treating lower magenta box as automatic reversal in downtrend; wait for post-minutes spreads and price to settle. No live chart access, no orders. Not a financial advisor. Public raw endpoint unavailable through research tool, not confirmed outage.",
+  "wire": "TMI2D|XAUUSD|1798697040|1798754640|NEUTRAL|MEDIUM|CPI_VERIFIED|1798783440|1798723800,WATCH,HIGH: US initial jobless claims|ELEVATED",
+  "summary": "2026-12-31T06:04:00.000Z UK GMT. REVISED from expired bearish baseline: fundamental bearish but effective intraday NEUTRAL, medium confidence in conflicting forces, not missing-data neutrality. Reuters spot 3518.75 at 00:13 GMT, 3570.99 at 03:28 and 3571.76 at 05:17 (+1.3% session, +1.51% since early observation, near flat between latter snapshots). February futures 3583.90 distinct from spot. Independent FXStreet 04:44 confirms sustained recovery and attributes it to dollar pause and short covering; attribution not proven. FXNX broker snapshots 3567.77 at 03:06 and 3575.80 at 04:06 (+0.23% hourly), corroborating multi-hour recovery; exact 15m and 4h returns unavailable. Latest Reuters spot observation 46 minutes before scheduled check. Fed minutes released yesterday 19:00 GMT reinforce further tightening amid resilient demand and sticky inflation; policy target 4–4.25%. Reuters reports January hike pricing 85%, direct CME not verified. DXY reached 107.07 today per Reuters, observation minute unspecified; 10y above 5%, exact current 2y and real yields unavailable; Treasury table did not expose numeric rows. Higher real rates and USD weigh on gold, but strong rebound despite hawkish minutes invalidates unqualified bearish intraday filter. Reuters reports Brent above 87 after reports of possible renewed Iran strikes; oil inflation can reinforce tightening while escalation may support haven demand. Refined copper tariff announcement and AI funding concerns add inflation and risk uncertainty; Asian equities slightly weaker. No fresh verified banking shock or gold ETF/central-bank/CFTC flow data; prior structural demand evidence not a current flow signal. China official PMI 01:30 GMT 49.5 vs 49.5 expected and 49.4 prior; nonmanufacturing 50 vs 49.7, composite 50.4 vs 50.0; no isolated causal gold reaction established. Today 13:30 GMT US weekly claims confirmed by St Louis Fed calendar; consensus/prior not verified. Higher claims could ease rate pressure and support gold; lower claims could reinforce USD/yields. No CPI in next 24h per official CPI schedule, next Jan 13 13:30 GMT; no major Fed speech confirmed. New Year holiday tomorrow, thin liquidity today, broker-specific closure time unverified. Unscheduled news has no known time. ARC research filter: mixed external regime, avoid automatic upper-box sells or lower-box buys; require closed M5 rejection and M15/H1 alignment, wait after claims until spreads and price settle. Bullish reassessment requires sustained recovery with dollar/yield easing; bearish reassessment requires failed recovery and renewed dollar/yield pressure. No live ARC access, no orders. Not a financial advisor. Public raw retrieval unavailable through research tool, not confirmed outage.",
   "sources": [
     {
-      "title": "Reuters gold Dec 30 observation 03:49 GMT",
-      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
+      "title": "Reuters gold latest observation 05:17 GMT",
+      "url": "https://www.reuters.com/world/india/gold-heads-biggest-annual-drop-since-2013-hawkish-fed-outlook-2026-12-31/",
       "published_utc": null
     },
     {
-      "title": "Reuters syndicated publication 04:37 GMT",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-hovers-near-more-one-month-low-ahead-fed-minutes",
-      "published_utc": 1798605420
+      "title": "Reuters early gold 00:13 observation",
+      "url": "https://uk.marketscreener.com/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook-ce7959d9d98dfe27",
+      "published_utc": 1798677240
     },
     {
-      "title": "FXEmpire independent 04:37 GMT",
-      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-slide-ahead-of-fed-minutes-1656246",
-      "published_utc": 1798605420
+      "title": "FXStreet independent rebound",
+      "url": "https://www.fxstreet.com/news//gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444",
+      "published_utc": 1798692258
     },
     {
-      "title": "Reuters dollar Dec 30",
-      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "title": "FXNX independent hourly feed",
+      "url": "https://fxnx.com/en/analysis/xauusd-2026-12-31",
+      "published_utc": 1798689960
+    },
+    {
+      "title": "Fed minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "published_utc": 1798657200
+    },
+    {
+      "title": "Reuters global markets",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
       "published_utc": null
     },
     {
-      "title": "Treasury real yields Dec 29 daily observations",
-      "url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
+      "title": "Reuters China PMI",
+      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
       "published_utc": null
     },
     {
-      "title": "Reuters global markets Dec 29",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+      "title": "China PMI consensus",
+      "url": "https://images.investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
       "published_utc": null
     },
     {
-      "title": "FHFA Dec 29 release",
-      "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0-6-percent-in-october-up-1-5-percent-from-last-year",
+      "title": "FRED claims calendar",
+      "url": "https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=week&vs=2026-12-01",
       "published_utc": null
     },
     {
-      "title": "Reuters auction report Dec 29",
-      "url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
-      "published_utc": 1798569180
-    },
-    {
-      "title": "Fed calendar",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "published_utc": null
-    },
-    {
-      "title": "BLS CPI schedule",
+      "title": "BLS CPI calendar",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "published_utc": null
     },
     {
-      "title": "BLS December calendar",
-      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "title": "BLS January calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
       "published_utc": null
     },
     {
-      "title": "WSJ independent haven reaction",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0",
+      "title": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "published_utc": null
     },
     {
-      "title": "Reuters early spot observation 00:03 GMT",
-      "url": "https://sa.marketscreener.com/news/gold-holds-steady-as-markets-await-fed-minutes-rate-clues-ce7959d8dc89f126",
-      "published_utc": 1798589760
-    },
-    {
-      "title": "WGC November ETF flows historical",
-      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "published_utc": null
-    },
-    {
-      "title": "WGC Q3 demand historical",
-      "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3",
+      "title": "Treasury real yields",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
       "published_utc": null
     }
   ],
   "events": [
     {
-      "title": "FOMC minutes",
-      "time_utc": 1798657200
+      "title": "US initial jobless claims",
+      "time_utc": 1798723800
     }
   ]
 }
