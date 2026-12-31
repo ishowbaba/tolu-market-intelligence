@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798664700|1798722300|BEARISH|MEDIUM|CPI_VERIFIED|1798751100|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
-  "summary": "2026-12-30 21:05 GMT REVALIDATED unchanged BEARISH MEDIUM. Fresh post-minutes evidence: Reuters 19:02 GMT reports broad Fed support for further 2027 tightening after December hike to 4–4.25%; some officials open to larger increments if inflation persists. Primary minutes URL inaccessible; Reuters direct quotations and separate market reports corroborate, not a new rate decision. Reuters 20:02 dollar report DXY 106.92 +0.13%, January hike probability 85% reported, not independently recalculated. Reuters 19:42 equities Dow -1.01%, S&P -1.04%, Nasdaq -1.18%; ten-year yield slightly lower after minutes, contrary to simplistic hawkish-yields response; oil down >2% on inventory surprise. Exact current nominal/real yields unavailable. Binance BTCUSDT spot 21:03:48 GMT 48243.45 +0.498% rolling 24h, 18884.43629 BTC volume, high 49249.99 low 47703.30. Completed M15 20:59:59 48279.81 vs 20:44 48339.72 (-0.12%), 19:59 48417.16 (-0.28%), 16:59 48689.03 (-0.84%); vs prior 19:01 quote 48346.39 down 0.21%. Post-minutes initially flat then brief recovery followed by renewed weakness; no causal claim. OI 117376.603 BTC at 21:03:44, up 0.31% vs prior 117018.904; 16:00 settled funding +0.009691%. Blockmetric independent USD reference 20:47 $48270 +0.4% UTC day, $56.8m BTC liquidations since midnight (42% longs, Hyperliquid coverage through 19:00), OI $11.549bn down 0.1%, Hyperliquid funding +10.95% APR; corroborates price region, not synchronized BTCUSD venue quote. Coinbase timestamped endpoint inaccessible. Positive daily return, short liquidations exceeding longs and lower yields counter bearish thesis, but repeated failed recovery and risk-off equities plus hawkish minutes support retention. Farside Dec29 -12.7m, Dec28 +147.8m, Dec24 +281.7m; Dec30 all rows unreported, not zero. Reported Dec28 Mt Gox-linked 34358 BTC transfer does not establish sale or recipient ownership; no fresh verified exchange deposit. FT Dec30 quantum risk structural, not evidence of compromise. SEC/CFTC official release lists checked; no new BTC-specific release identified, reported stock-perpetual litigation not independently verified. No verified fresh miner, government sale, stablecoin depeg, basis or expiry cluster data. Calendar: Dec31 13:30 GMT claims verified FRED, US Bank consensus 188k vs 181k previous (other surveys differ); stronger labour could reinforce tightening, softer could ease rates unless growth fears dominate. BLS CPI schedule and December calendar verified next CPI Jan13 13:30 GMT, no lock next 24h. US regular equity/ETF session 14:30–21:00 GMT Dec31, Jan1 holiday closure, BTC 24/7; ETF reporting time unconfirmed. Year-end thin liquidity elevated. No other confirmed high-impact event in checked calendars; unscheduled news possible. Bias invalidation: sustained recovery above 48700–48900 with spot participation and easing dollar/risk stress, stronger evidence above 49250; downside continuation below 48198 then 47703. ARC conceptual only: M15/H1 regime alignment, closed M5 confirmation, avoid countertrend fades during sustained repricing, multiple closes after volatility, avoid abnormal spreads. No live chart access; bias not entry; not a financial advisor. Raw URL inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798675408|1798733008|NEUTRAL|MEDIUM|CPI_VERIFIED|1798761808|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
+  "summary": "2026-12-31T00:03:28.000Z REVISED BEARISH to NEUTRAL MEDIUM: fundamental tilt bearish but effective intraday evidence genuinely conflicting. Binance BTCUSDT spot at 00:02:51 GMT 50050.20, +3.936% rolling 24h, volume 21605.29 BTC, high 50150 low 47703.30. Completed M15 23:59:59 49999.98 vs 23:44 49809.42 (+0.38%), 22:59 49646.72 (+0.71%), 19:59 48417.16 (+3.27%); +3.74% versus prior 21:03 quote 48243.45. Multiple closes above prior 49250 invalidation, with 1003 BTC spot turnover in 22:00–22:15 and 936 BTC 23:30–23:45. Independent Blockmetric USD reference 23:32 $49821 +3.7% UTC day, $100.31m BTC liquidations, $75.66m shorts, OI +2.8% to $11.886bn, Hyperliquid coverage through 22:00; Bitcoin Magazine Dec30 reports $49946.35 at 22:11 GMT and $32.3m short liquidations during rally, not additive to Blockmetric. Coinbase timestamped USD endpoint unavailable; USD references not synchronized with Binance USDT. Binance OI 119115.695 BTC at 00:02:47 (+1.48% vs prior), settled funding 00:00 +0.006369% vs 16:00 +0.009691%. Rising spot participation and sustained repricing invalidate bearish intraday bias; short covering and positive leverage plus macro headwinds prevent high-conviction bullish classification. Bitcoin Magazine reports developer Waystone compromise announced 20:41 GMT, preserving existing signatures while recommending stronger cryptography; no verified causal link to rally, no deployed upgrade or confirmed compromise. Reuters Dec30 DXY 106.92 +0.13%, January hike probability 85% unchanged after minutes; broad support for further tightening, December rate 4–4.25%; primary minutes inaccessible. US stocks fell Dec30 (IBD S&P -1.1%, Nasdaq -1.3%), yields edged lower post-minutes despite hawkish message; exact current yields and real yields unverified. Reuters geopolitical risks Iran/Cuba and thin liquidity. Reuters reports South Korea blocked Naver takeover of Upbit operator, regulatory headwind not confirmed BTC price driver. Farside Dec30 partial +$5.2m (only three issuer rows reported), Dec29 final reported -$12.7m, Dec28 +$147.8m; reporting lag, no final Dec30 inference. SEC/CFTC official lists checked, no new BTC-specific announcement identified. No verified fresh government sale, miner change, stablecoin depeg, exchange outage, on-chain transfer or expiry cluster; omit unsupported values. Calendar Dec31 13:30 GMT claims confirmed FRED; prior verified survey 188k vs 181k, not refreshed consensus; stronger labour may reinforce hikes, weaker may ease rate pressure unless growth fears dominate. BLS CPI schedule next Jan13 13:30 GMT, no CPI lock next 24h; December/January calendars checked. US regular equity/ETF session 14:30–21:00 GMT, Jan1 NYSE holiday, BTC trades 24/7; year-end UTC candle close at midnight, thin holiday/weekend liquidity; ETF reporting time unconfirmed. No other verified high-impact scheduled event identified in checked sources. Bullish reassessment requires sustained acceptance above 50150 with spot participation and less squeeze dependence; bearish reassessment if sustained failure below 49250 then 48800 with selling volume and renewed macro stress. ARC conceptual research filter only: test M15/H1 regime alignment, multiple closed M5 confirmations after liquidation volatility, avoid assuming range fades work during repricing; abnormal spreads invalidate execution assumptions. No live MT4 chart access, no entry signal, not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -53,11 +53,6 @@
       "published_utc": null
     },
     {
-      "title": "Blockmetric 18:48 UTC",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
       "title": "FT quantum risk Dec30",
       "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
       "published_utc": null
@@ -98,8 +93,33 @@
       "published_utc": null
     },
     {
-      "title": "Mt Gox transfer report",
-      "url": "https://m.economictimes.com/world/business/mt-gox-just-moved-1-66-billion-in-bitcoin-could-34358-btc-put-pressure-on-the-price-of-your-crypto-holdings/articleshow/137173731.cms",
+      "title": "Bitcoin Magazine late rally Dec30",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters dollar Dec30",
+      "url": "https://www.reuters.com/world/africa/dollar-perched-near-22-month-high-ahead-fed-minutes-2026-12-30/",
+      "published_utc": null
+    },
+    {
+      "title": "Reuters Korea regulatory action Dec30",
+      "url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/",
+      "published_utc": null
+    },
+    {
+      "title": "BLS January calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
+      "published_utc": null
+    },
+    {
+      "title": "IBD equities Dec30",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-amazon-meta-spacex/",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric 23:32 GMT",
+      "url": "https://blockmetric.io/bitcoin-today",
       "published_utc": null
     }
   ],
