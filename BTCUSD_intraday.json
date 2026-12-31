@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798693299|1798750899|NEUTRAL|MEDIUM|CPI_VERIFIED|1798779699|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
-  "summary": "31 Dec 2026 05:01 GMT REVALIDATED NEUTRAL MEDIUM, with stronger positive intraday momentum against bearish macro fundamentals. Binance BTCUSDT spot 05:01:25 GMT 51315.06 +6.829% rolling 24h, volume 26716.21 BTC, high 51691.63 low 48018.71. Completed M15 04:59:59 51358.48 versus 04:44 51230 (+0.25%), 03:59 51128.10 (+0.45%), 00:59 51037.86 (+0.63%), midnight 49999.98 (+2.72%). Spot turnover 1377 BTC at 00:15 and 1276 at 01:00 versus 224 at 04:45; rally sustained but participation faded. Binance OI 121168.177 BTC at 05:01:20 versus 119115.695 prior (+1.72%); settled funding midnight +0.006369%, unchanged since prior. Independent USD reference Blockmetric 03:13 $50832, +1.7% UTC day; $245.2m liquidations since midnight, $241.4m shorts, OI +2.6% to $12.329bn; Hyperliquid coverage through 02:00, funding +10.95% APR at 03:10. Cointelegraph Dec31 reports roughly $350m shorts liquidated over rolling 24h, not additive. Reuters Asian session BTC $50973.83, observation minute unknown. Coinbase timestamped endpoint inaccessible; USDT not USD, independent USD references earlier. Multiple closes above 50150 prior bullish threshold, but fading turnover and squeeze dominance leave balanced effective assessment rather than confirmed trend reversal. Fresh Waystone developer compromise reported, retaining existing signature standard; no deployed upgrade or demonstrated causal link. Fed primary minutes now accessible: almost all participants anticipated further tightening conditional on outlook, unanimous December hike to 4–4.25%. BTC rally despite hawkish minutes and weak risk assets contradicts simple macro expectation. Reuters Dec31 reports DXY 106.97, January hike odds 85% via CME, Asia shares -0.4%, Nasdaq futures -0.1%, Brent $86.34; exact observation times unavailable, not live quotes. Current nominal and real yields not independently verified. Farside Dec30 partial +$61.9m versus +$5.2m prior, IBIT and BRRR pending; Dec29 -$12.7m completed, Dec28 +$147.8m. No final Dec30 inference. CoinDesk Dec30 reports European exchange restrictions linked to tax reporting deadline; no confirmed systemic outage. SEC/CFTC release lists checked, no new BTC-specific action identified; no verified fresh government sale, treasury purchase, stablecoin depeg, miner or on-chain flow metric, basis or expiry cluster. Calendar: 13:30 GMT US claims verified FRED, earlier survey 188k vs 181k not refreshed; stronger jobs could reinforce hikes, weaker could ease rates unless growth fears dominate. 14:30–21:00 regular US ETF/equity session; reporting time unconfirmed. Midnight UTC year-end candle close; Jan1 NYSE holiday confirmed, BTC 24/7 with thin holiday/weekend liquidity. BLS December/January calendars confirm next CPI Jan13 13:30 GMT, no lock next 24h. No other confirmed high-impact scheduled event in checked sources; coverage of crypto-specific expiries incomplete. Bullish reassessment on sustained acceptance above 51692 with renewed spot volume and reduced squeeze dependence; bearish on sustained loss of 50000 then 49250 with selling participation and macro stress. ARC research filters: M15/H1 regime alignment and multiple closed M5 confirmations after squeeze, avoid countertrend range fades during repricing, abnormal spreads or thin liquidity undermine execution. No live MT4 access or entry signal; not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
+  "wire": "TMI2D|BTCUSD|1798696667|1798754267|NEUTRAL|MEDIUM|CPI_VERIFIED|1798783067|1798723800,WATCH,HIGH: US jobless claims|ELEVATED",
+  "summary": "31 Dec 2026 05:57 GMT REVALIDATED NEUTRAL MEDIUM. Positive session repricing but latest hour consolidation and adverse macro backdrop. Binance BTCUSDT spot 05:57:34 GMT 51287.66, +5.418% rolling 24h, 25434.06 BTC volume, high 51691.63 low 48198.09. Completed M15 05:44:59 51246.04 versus 05:29 51180 (+0.13%), 04:44 51230 (+0.03%), 01:44 50795.11 (+0.89%), midnight 49999.98 (+2.49%). Latest completed turnover 262.52 BTC versus 1376.91 at 00:15; no sustained breakout above overnight high. OI 121857.82 BTC at 05:57:30, +0.57% versus previous 121168.177; settled midnight funding +0.006369%. Independent Blockmetric USD reference 05:32 $51161, +2.3% UTC day, $249.4m liquidations since midnight ($245.1m shorts), OI +3.9% to $12.488bn, Hyperliquid coverage through 03:00; funding +10.95% APR. Cointelegraph rolling 24h approximately $350m BTC shorts liquidated, overlapping not additive. Coinbase timestamped endpoint unavailable; BTCUSDT distinct from USD. New Farside Dec30 partial +$53.2m versus prior +$61.9m after IBIT reported -$8.7m; BRRR pending. Dec29 final -$12.7m, Dec28 +$147.8m. BlackRock issuer Dec30 NAV $27.33, +0.89%, not flow. Bloomberg report Dec31 04:45 GMT describes developer compromise on security upgrade and crypto equity after-hours gains; no deployed upgrade or proven causation. Fed minutes Dec30 19:00 GMT confirm restrictive outlook and December 4–4.25% target. Reuters Dec31 updated Asian report DXY high 107.07 versus prior 106.97, Brent $87.30 versus $86.34 amid reported Iran escalation risk, Asia shares -0.1%, Nasdaq futures flat, S&P futures -0.2%, January hike odds 85% attributed to CME; exact observation times unavailable. BTC resilience despite stronger dollar and oil contradicts simple macro expectation. Treasury nominal/real tables did not expose numerical rows; no verified current yields. SEC/CFTC releases checked; no new BTC-specific action identified. European exchange tax-reporting restrictions reported Dec30, not systemic outage. No verified fresh government sale, treasury purchase, on-chain transfer intent, stablecoin depeg, miner metrics, basis or expiry cluster. Calendar verified BLS December/January and CPI schedule: next CPI Jan13 13:30 GMT, no lock in next 24h. FRED claims 13:30 GMT today; earlier survey 188k vs 181k not refreshed. Lower claims could reinforce tightening, higher could soften rates unless growth fears dominate. US regular ETF/equity session 14:30–21:00; ETF reporting time unconfirmed. Midnight UTC year-end candle close; Jan1 NYSE holiday and weekend, BTC 24/7 but liquidity risk elevated. No other confirmed high-impact event in checked calendars; crypto-specific expiry coverage incomplete. Neutral retained because positive repricing is sustained above 50000 but spot turnover has faded and OI rises while macro pressure persists. Bullish reassessment requires sustained acceptance above 51692 with renewed spot participation; bearish reassessment on sustained loss of 50000 then 49250 with selling participation and macro stress. ARC research filters: M15/H1 regime and multiple closed M5 confirmations, avoid countertrend fades during squeeze and abnormal spreads; no live MT4 chart or entry signal. Not a financial advisor. Raw endpoint unavailable to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -78,11 +78,6 @@
       "published_utc": null
     },
     {
-      "title": "Blockmetric 03:13 observation",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
       "title": "CoinDesk European restrictions Dec30",
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "published_utc": null
@@ -91,6 +86,31 @@
       "title": "Trading Economics 02:43",
       "url": "https://tradingeconomics.com/btcusd%3Acur/news/613796",
       "published_utc": "2026-12-31T02:43:00Z"
+    },
+    {
+      "title": "Blockmetric 05:32 observation",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "Bloomberg security compromise Dec31",
+      "url": "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security-14114297.html",
+      "published_utc": "2026-12-31T04:45:00Z"
+    },
+    {
+      "title": "BlackRock IBIT issuer NAV",
+      "url": "https://www.blackrock.com/us/individual/products/333011/ishares-bitcoin-trust",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury nominal rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "published_utc": null
+    },
+    {
+      "title": "Treasury real rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+      "published_utc": null
     }
   ],
   "events": [
