@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798819129|1798876729|BEARISH|MEDIUM|CPI_VERIFIED|1798905529|-|ELEVATED",
-  "summary": "2027-01-01T15:58:49.000Z GMT REVALIDATED BEARISH MEDIUM versus 02:57 baseline. Binance BTCUSDT spot 49098.84 at 15:58:33 GMT, -1.300% rolling 24h, 16077.71 BTC volume, low 48611 high 49804.64. Completed 15:44:59 close 49007.15 vs 15:29:59 48927.69 (+0.16%), 14:44 close not extracted; 14:59 48955.33 vs 13:59 49535 (-1.17%); 15:44 vs 11:59 49468.14 (-0.93% over approximately four hours), midnight 49382.95 (-0.76%), prior baseline 49311.06 (-0.43% at latest ticker). Yahoo BTCUSD 48956.06 at 15:15:22 corroborates price region, not synchronous; direct Coinbase/Kraken unavailable. Binance OI 118575.511 BTC at 15:00 vs 117755.189 at 14:00 and 114790.058 prior baseline; leverage increasing during afternoon weakness, not proof of short positioning. Settled funding 08:00 +0.000631% vs midnight -0.002534%, near flat. Fresh Farside Dec31 reported -32.4m (one dash, subject to revision), CoinPulse -32.3m updated 14:15, small discrepancy; reverses Dec30 +53.2m. No ETF session today or weekend, NYSE official closure. Crypto.news 05:51 reports BTC liquidations 102.5m through 05:06, longs 90.1m; secondary source not current total. WSJ corroborates failed year-end rally above 51000 linked to quantum-upgrade discussions, not deployed protection. Iran strike uncertainty and oil rise reported, no confirmed new strike in this research; Brent 90.33 and 10y near 5.21% are prior close reports, not live holiday prices. Fed Dec30 minutes show December meeting expectations of further hikes, elevated inflation and tech weakness; not current probabilities. No verified new macro surprise today, current real yields, DXY, equity quotes, basis, on-chain transfers, miner changes, treasury sales, stablecoin depeg or material new regulatory action. SEC/CFTC listings checked. BLS CPI and January calendars independently agree next CPI Jan13 13:30 GMT; no CPI lock in next 24h. Fed and BEA schedules no high-impact releases identified in horizon. Deribit Friday 08:00 expiry passed; daily expiry Saturday 08:00 per policy, not verified high-impact size, advisory only, omitted wire. Holiday/weekend crypto trades 24/7, broker hours may differ. Sustained recovery above 50000 with spot participation weakens bearish assessment; above prior rally high 51691 materially challenges it; sustained break below 48611 reinforces it. Near-term rebound and near-flat funding counter bearish tilt; no single candle reversal. ARC research filters: distinguish news bias from entries; closed M5 confirmation and M15/H1 regime, avoid countertrend range assumptions in directional repricing, multiple closes during liquidation volatility, spread/liquidity caution. No live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed endpoint failure.",
+  "wire": "TMI2D|BTCUSD|1798822549|1798880149|BEARISH|MEDIUM|CPI_VERIFIED|1798908949|-|ELEVATED",
+  "summary": "2027-01-01 16:55 GMT REVALIDATED BEARISH MEDIUM, unchanged versus 15:58 baseline. Fresh Binance BTCUSDT spot 49125.68 at 2027-01-01T16:55:37.005Z, rolling 24h +0.298%, 14373.68 BTC volume, range 48611–49728.99. Completed 16:44 close 49040.66 versus 16:29 49179.08 (-0.28%), 15:44 49007.15 (+0.07% over hour), 12:44 49448.26 (-0.82% over four hours), midnight 49382.95 from prior baseline (-0.69%); ticker +0.055% versus prior 49098.84. Rolling 24h sign changed as comparison window moved, not a reversal. Independent CoinGecko-derived USD snapshot 49028 at 16:28, -1.4% rolling 24h; Bitstamp near 49300 reported today without precise observation time; direct Coinbase endpoint unavailable. Binance OI 119173.161 BTC at 2027-01-01T16:55:33.523Z versus prior 118575.511 at 15:00, settled funding 16:00 +0.002312% versus 08:00 +0.000631%; rising leverage and modest positive funding, not proof of direction. Blockmetric 15:44 reports $30.24m liquidations since midnight, 86.7% longs, different coverage from crypto.news $102.5m rolling 24h through 05:06; not additive. Farside Dec31 -32.4m with one missing entry, corroborated by crypto.news 13:49, which reports +155.9m over final four sessions (counterevidence). Cointelegraph today reports annual -7.29bn, not new intraday selling. NYSE closed today and weekend, no new US ETF session. Bloomberg year-end report confirms failed rally above 51k amid quantum upgrade optimism and macro/geopolitical headwinds; upgrade not deployed. Fed Dec30 minutes indicate further hikes likely under baseline, not live rate probabilities. Iran strike uncertainty and prior oil/yield rise remain risks, no confirmed fresh strike in reviewed sources. No verified fresh DXY, nominal/real yields, equity prices, basis, stablecoin depeg, on-chain transfers, miner or treasury changes; SEC/CFTC listings reviewed, no material new action identified. No verified macro actual-versus-consensus release today. BLS CPI and January schedules agree next CPI Jan13 13:30 GMT; no CPI lock in next 24h. Fed/BEA schedules show no high-impact release in horizon. Deribit daily expiry Jan2 08:00 GMT per official policy; size unverified, advisory only, not high-impact wire event. Holiday/weekend liquidity risk elevated; BTC trades 24/7, broker hours may differ. Sustained spot-backed recovery above 50000 weakens bearish tilt; above prior rally high near 51600 challenges it; sustained break below 48611 reinforces it. Modest rebound and positive rolling Binance return are counterevidence but four-hour weakness persists. ARC research filters: news bias not entry signal; closed M5 confirmation and M15/H1 regime checks; avoid countertrend range assumptions in directional repricing; multiple closes during liquidation volatility; avoid abnormal spreads. No live MT4 access. Not a financial advisor. Raw endpoint inaccessible to research tool, not confirmed outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -23,29 +23,14 @@
       "published_utc": null
     },
     {
-      "title": "Yahoo USD observation",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?frequency=1mo",
-      "published_utc": null
-    },
-    {
       "title": "Farside",
       "url": "https://farside.co.uk/btc/",
-      "published_utc": null
-    },
-    {
-      "title": "CoinPulse ETF",
-      "url": "https://coinpulsehq.com/bitcoin-etf-flows",
       "published_utc": null
     },
     {
       "title": "Crypto.news",
       "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
       "published_utc": "2027-01-01T05:51:00Z"
-    },
-    {
-      "title": "WSJ year-end reversal",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
-      "published_utc": null
     },
     {
       "title": "Fed minutes",
@@ -90,6 +75,31 @@
     {
       "title": "Deribit",
       "url": "https://support.deribit.com/hc/en-us/articles/25944688876957-Contract-Introduction-Policy",
+      "published_utc": null
+    },
+    {
+      "title": "Bloomberg year-end reversal",
+      "url": "https://www.livemint.com/market/bitcoin-briefly-tops-50-000-on-quantum-security-plan-optimism-11798751906080.html",
+      "published_utc": "2026-12-31T21:18:00Z"
+    },
+    {
+      "title": "Crypto.news afternoon ETF report",
+      "url": "https://crypto.news/bitcoin-price-50000-etf-outflows/",
+      "published_utc": "2027-01-01T13:49:00Z"
+    },
+    {
+      "title": "Blockmetric intraday liquidations",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "CoinGecko-derived afternoon snapshot",
+      "url": "https://www.top100cex.com/crypto-market-today",
+      "published_utc": null
+    },
+    {
+      "title": "Cointelegraph annual ETF flows",
+      "url": "https://www.tradingview.com/news/cointelegraph%3Af64151c24094b%3A0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/",
       "published_utc": null
     }
   ],
