@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798736520|1798794120|BEARISH|MEDIUM|CPI_VERIFIED|1798822920|-|ELEVATED",
-  "summary": "31 Dec 2026 17:02 GMT REVISED from NEUTRAL to BEARISH MEDIUM intraday research assessment. Binance BTCUSDT spot 17:01:49 49123.49, +1.031% rolling 24h, 30409.99 BTC volume, high 51691.63 low 48198.09. Completed 16:59:59 close 49166.69 vs 16:44 49204.68 (-0.08%), 15:59 49647.44 (-0.97%), 12:59 51007.55 (-3.61%), midnight 49999.98 (-1.67%), prior baseline 51247.99 (-4.06%). Sustained afternoon repricing below 50000 and 49250, 15:30 candle volume 1064 BTC vs 134 BTC at 13:15; 16:45 candle low 48874.01. OI 117786.667 BTC at 17:01:42 vs morning 123719.64, settled funding 16:00 +0.01%, consistent with deleveraging but not proof of cause. Independent USD Yahoo 16:27:01 $49347.26 +1.47% reported; Blockmetric 16:17 $49442 -1.1% UTC day, $304.8m BTC liquidations since midnight 17.9% longs, Hyperliquid coverage to 15:00; funding +10.95% APR at 16:15. EconoTimes 15:39 reports $8.22m long liquidations across three exchanges hour ending 15:31; overlapping windows not additive. Fortune 13:45 observation $50823.20 +4.5% vs yesterday morning; not current. BTCUSDT distinct from USD. Farside Dec30 +$53.2m completed rows, Dec29 -$12.7m, Dec28 +$147.8m; Dec31 all issuer rows blank, not zero final. Fed Dec30 minutes indicate further tightening expectations. DOL 13:30 claims 188k vs Reuters consensus 190k and revised 182k, continuing 1.637m vs 1.638m; Reuters warns state cyberattacks distort claims. BTC 13:29 close 50899.25 vs 13:44 50880.84, later larger decline after US open; no causal attribution. Reuters 15:56 GMT reports equities lower, Brent above $89 on reported possible Iran strikes (not confirmed decision), 10y yield 5.174%; opening S&P/Nasdaq lower. Quantum Waystone proposal optimism reported today, not activated, earlier rally now largely reversed. Positive ETF flows and positive rolling day are counterevidence. Current DXY, 2y and real yields, current rate probabilities, basis, expiry clusters, miner metrics, stablecoin depegs, government/treasury movements and wallet intent not verified; SEC/CFTC pages retrieved but no specific new action established. BLS CPI schedule and January calendar confirm next CPI Jan13 13:30 GMT; no CPI within 24h. Claims released and removed from upcoming events. US regular equity/ETF close 21:00 GMT, reporting time unconfirmed; Jan1 NYSE holiday then weekend, BTC 24/7 with elevated liquidity/spread risk. No other confirmed high-impact scheduled release in verified calendars; crypto expiry coverage incomplete. Research invalidation: sustained recovery above 50000 with spot participation and easing cross-market stress would weaken bearish assessment; acceptance above afternoon 51235 would materially challenge it. ARC M15/H1 regime and multiple closed M5 confirmations are separate from external assessment; avoid interpreting squeeze or thin holiday spread as reliable signal. No live MT4 access, no entry signal. Not a financial advisor. Raw URL inaccessible to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798765028|1798822628|BEARISH|MEDIUM|CPI_VERIFIED|1798851428|1798790400,WATCH,HIGH: Deribit BTC weekly expiry|ELEVATED",
+  "summary": "1 Jan 2027 00:57 GMT REVALIDATED BEARISH MEDIUM, holiday liquidity caution. Binance BTCUSDT spot 00:56:54 49232.09, -3.521% rolling 24h, 24638.96 BTC volume, high 51691.63 low 48874.01. Completed 00:44:59 close 49231.76 vs 00:29 49455.55 (-0.45%), 23:44 49314.75 (-0.17%), 20:44 49253.57 (-0.04%), UTC midnight 49382.95 (-0.31%); vs previous baseline spot 49123.49 (+0.22%). Four-hour consolidation rather than accelerating decline; still below 50000 after failed year-end rally. Binance OI 115039.532 BTC at 00:56:45 vs prior 117786.667, funding at midnight -0.002534% vs +0.01% at 16:00 yesterday: deleveraging and increased squeeze risk, not proof of positioning intent. Bloomberg published Dec31 21:18 GMT reports earlier USD high 51636 and subsequent 48900, Dow Jones Dec31 18:56 reports 49109 and DXY 107.44 +0.4%; historical observations not live. TradingView reports roughly $600m crypto short liquidations in year-end rally, not BTC-only or current liquidation total. Quantum upgrade optimism around Waystone is proposal progress, not deployed protection; reversal alongside weaker equities, Treasuries and higher oil reported by Bloomberg, causation not established. Fed Dec30 minutes show market path at meeting implied three hikes through late 2027, not current probability. Farside Dec30 +53.2m, Dec29 -12.7m, Dec28 +147.8m USD; Dec31 incomplete issuer rows, displayed zero is not final. Positive recent flows, negative funding and stable four-hour price counter bearish tilt. Prior claims 188k vs 190k consensus and revised 182k from prior briefing, not new release. No current independently timestamped USD spot quote, live DXY/yields, basis, current liquidation total, miner/hashrate, stablecoin depeg, large transfers or treasury movements verified; no new specific SEC/CFTC action established on official pages. BLS CPI and monthly calendar confirm Jan13 13:30 GMT next CPI, no lock in next 24h. NYSE holiday Jan1 followed by weekend; BTC trades continuously, broker hours may differ. Jan1 08:00 GMT Deribit weekly BTC expiry confirmed by official policy and independent instrument report; reported snapshot 17,703 BTC notional contracts, not live or forced spot turnover. No other high-impact scheduled event established in checked calendars; complete industry coverage not guaranteed. Research invalidation: sustained acceptance above 50000 with spot participation and improving liquidity weakens bearish assessment; renewed acceptance above 51691 challenges it materially; downside continuation below 48874 would reinforce it. ARC range rejection and M15/H1 regime remain separate from news; holiday spreads and squeeze volatility warrant multiple closed-candle confirmations in research testing, no live chart or entry signal. Not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint failure.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -13,14 +13,34 @@
       "published_utc": null
     },
     {
+      "title": "Binance OI",
+      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
+      "published_utc": null
+    },
+    {
       "title": "Binance funding",
       "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT",
       "published_utc": null
     },
     {
-      "title": "Binance OI",
-      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT",
+      "title": "Bloomberg year-end reversal",
+      "url": "https://www.livemint.com/market/bitcoin-briefly-tops-50-000-on-quantum-security-plan-optimism-11798751906080.html",
+      "published_utc": "2026-12-31T21:18:00Z"
+    },
+    {
+      "title": "Dow Jones year-end reversal",
+      "url": "https://au.marketscreener.com/news/bitcoin-pares-gains-from-year-end-quantum-rally-2nd-update-ce7959d9da8ef623",
+      "published_utc": "2026-12-31T18:56:00Z"
+    },
+    {
+      "title": "Farside",
+      "url": "https://farside.co.uk/btc/",
       "published_utc": null
+    },
+    {
+      "title": "Fed minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "published_utc": "2026-12-30T19:00:00Z"
     },
     {
       "title": "BLS CPI",
@@ -28,18 +48,23 @@
       "published_utc": null
     },
     {
-      "title": "BLS December",
-      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "title": "BLS January",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
       "published_utc": null
     },
     {
-      "title": "NYSE holiday hours",
-      "url": "https://www.nyse.com/markets/hours-calendars",
+      "title": "NYSE holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
       "published_utc": null
     },
     {
-      "title": "Farside completed issuer rows",
-      "url": "https://farside.co.uk/btc/",
+      "title": "Fed January calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+      "published_utc": null
+    },
+    {
+      "title": "BEA schedule",
+      "url": "https://www.bea.gov/news/schedule/next-year",
       "published_utc": null
     },
     {
@@ -53,60 +78,25 @@
       "published_utc": null
     },
     {
-      "title": "BLS January calendar",
-      "url": "https://www.bls.gov/schedule/2027/01_sched.htm",
+      "title": "Deribit expiry policy",
+      "url": "https://support.deribit.com/hc/en-us/articles/25944688876957-Contract-Introduction-Policy",
       "published_utc": null
     },
     {
-      "title": "Fed minutes",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-      "published_utc": "2026-12-30T19:00:00Z"
-    },
-    {
-      "title": "DOL claims",
-      "url": "https://www.dol.gov/ui/data.pdf",
-      "published_utc": "2026-12-31T13:30:00Z"
-    },
-    {
-      "title": "Reuters claims",
-      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
+      "title": "Deribit expiry reported instrument snapshot",
+      "url": "https://www.dcforecasts.com/analysis/bitcoin-options-new-year-2027-puts-out-of-money/",
       "published_utc": null
     },
     {
-      "title": "Reuters equities oil yields",
-      "url": "https://www.marketscreener.com/news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-hurt-ce7959d9da8df726",
-      "published_utc": "2026-12-31T15:56:00Z"
-    },
-    {
-      "title": "Yahoo USD reference",
-      "url": "https://finance.yahoo.com/quote/BTC-USD/history/?p=BTC-USD",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric liquidation data",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "Fortune morning price",
-      "url": "https://fortune.com/article/price-of-bitcoin-12-31-2026/",
-      "published_utc": "2026-12-31T14:00:00Z"
-    },
-    {
-      "title": "WSJ quantum proposal",
-      "url": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993",
-      "published_utc": null
-    },
-    {
-      "title": "EconoTimes liquidation window",
-      "url": "https://econotimes.com/Bitcoin-Drops-to-50-361-in-One-Hour-as-Long-Liquidations-Reach-8-22-Million-1791176",
-      "published_utc": "2026-12-31T15:39:00Z"
-    },
-    {
-      "title": "BEA calendar",
-      "url": "https://www.bea.gov/news/schedule",
+      "title": "TradingView year-end squeeze",
+      "url": "https://www.tradingview.com/news/tradingview%3A4cb597b24094b%3A0-btcusd-bitcoin-surges-past-51-000-in-last-minute-year-end-push-is-2027-looking-brighter/",
       "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: Deribit BTC weekly expiry",
+      "time_utc": "2027-01-01T08:00:00Z"
+    }
+  ]
 }
