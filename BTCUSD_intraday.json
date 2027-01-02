@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798855067|1798912667|BEARISH|LOW|CPI_VERIFIED|1798941467|-|ELEVATED",
-  "summary": "2027-01-02 01:57:47 GMT REVALIDATED BEARISH, confidence reduced to LOW as recovery persists. Binance BTCUSDT ticker 47200 at 01:57:37 UTC, -4.073% rolling 24h, 18787.15705 BTC spot volume, 909.03m USDT quote turnover, high 49657.06 low 46411.19. Coinbase BTCUSD 47107.04 retrieved this run, exchange timestamp unavailable; corroborates region only. Completed M15 01:44 close 47223.58 vs 01:29 47135.75 (+0.19%), 00:44 46699.19 (+1.12%), 21:44 47520.52 (-0.62%), midnight 47381.01 (-0.33%). Ticker +0.70% vs prior 46872.97; three consecutive completed rising M15 candles but lower turnover than midnight selloff, still below midnight and pre-shock region. Binance OI 119785.695 BTC at 01:57:30 vs 119075.006 prior, settled midnight funding -0.006064%; rising OI with recovery and negative funding raises squeeze risk, not proof of trader intent. Blockmetric 01:01 snapshot reports $220.24m BTC liquidations over 24h, $210.85m longs; f1ow reports $222.5m BTC over similar window, coverage differs, not exact market-wide total; earlier Blockmetric 00:31 snapshot $33.43m since midnight, incomplete Hyperliquid coverage. Reuters and AP reconfirm ongoing Iran escalation; AP reports regional diplomacy uncertain and congressional opposition, no confirmed de-escalation. This is continuing news, not a new initial strike. MarketWatch 00:57 offshore oil perpetual rally is not live official crude settlement. Energy inflation/risk aversion plausible, not proven causal attribution. Farside Dec31 partial -$32.4m one fund missing, no new ETF session holiday/weekend. Fed Dec30 minutes background only; no fresh actual/consensus macro release or verified live DXY, 2y/10y nominal/real yields, equity or Fed probability; no fresh confirmed SEC/CFTC material announcement on checked listings. No verified new treasury/government transfer, stablecoin depeg, miner/hash change, basis or expiry size; prior wallet relay incident not verified resolved, not evidence of spot outage. BLS CPI and January calendars agree next CPI Jan13 13:30 GMT, no lock within next 24h. Fed/BEA calendars no scheduled high-impact macro release in horizon. Deribit daily expiry 08:00 GMT today, size unverified, routine not high-impact wire event; Sunday regional talks time not confirmed and occurrence uncertain. US cash equity/ETF and macro markets closed weekend, BTC 24/7, broker hours may differ. Bearish tilt retained on broader decline and geopolitical risk but sustained recovery above 47381 then 47800 and 48600–49000 with stronger spot demand or credible de-escalation would invalidate; renewed sustained break below 46411 reinforces downside. ARC paper filters: wait multiple closed M5 candles after liquidation bursts and M15/H1 alignment; avoid countertrend range fades during repricing, abnormal spreads or thin liquidity; bias not entry. No live MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798866178|1798923778|BEARISH|MEDIUM|CPI_VERIFIED|1798952578|1798898400,WATCH,HIGH: US Iran press conference|ELEVATED",
+  "summary": "2027-01-02 05:02:58 GMT REVALIDATED BEARISH, confidence raised from LOW to MEDIUM as recovery stalls. Binance BTCUSDT at 05:02:45 UTC 46962.72, -4.435% rolling 24h, 19007.15521 BTC volume, 914.22m USDT turnover, range 46411.19–49657.06. Coinbase BTCUSD 46975.43 retrieved this run, venue timestamp unavailable, corroborates region. Completed M15 04:59 close 46992.90 vs 04:44 47032.12 (-0.08%), 03:59 47291.41 (-0.63%), 00:59 46827.94 (+0.35%), midnight 47381.01 (-0.82%). Ticker -0.50% versus prior published 47200. OI 120691.073 BTC at 05:02:42 vs prior 119785.695, midnight settled funding -0.006064%; rising OI and negative funding imply squeeze risk, not proof of position intent. Blockmetric 04:48 snapshot $225.90m BTC liquidations, $214.65m longs, coverage through 03:00 with partial live coverage; last four hours $3.63m, mostly shorts, counterevidence to uninterrupted selling. Reuters fresh oil report describes weekend IG WTI indication up nearly 8%, not official futures settlement; regional escalation continues. CoinDesk published 02:25 UTC reports BTC selloff and partial recovery; observed correlation not proof of sole cause. New confirmed advisory catalyst 14:00 GMT today US presidential Iran press conference, corroborated AFP and White House announcement as reported; de-escalation could support BTC, escalation could pressure risk assets. Deribit routine daily expiry 08:00 GMT, size unverified. BLS CPI and January calendar agree Jan13 13:30 GMT, no CPI lock in next 24h; Fed and BEA calendars checked, no identified high-impact macro release in horizon. Farside Dec31 partial -$32.4m one fund missing, Dec30 +$53.2m; no new ETF session holiday/weekend. Fed Dec30 minutes describe expected tightening, historical not live probabilities. No verified live DXY, nominal/real yields, equities or rate probabilities during weekend closure; no new actual/consensus macro release. SEC/CFTC listings checked; no verified new material regulatory catalyst, treasury/government transfer, security resolution, stablecoin depeg, miner/hash change, basis or expiry size. BTC trades 24/7, broker hours may differ. Bearish bias invalidated by sustained recovery above 47381 then 47800 and 48600–49000 with stronger spot demand or credible de-escalation; sustained break below 46411 reinforces downside. ARC research filters: multiple closed M5 candles after liquidation bursts, M15/H1 regime alignment, avoid countertrend range fades during repricing and abnormal spreads; bias not entry. No live MT4 access. Not a financial advisor. Raw URL inaccessible to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -26,11 +26,6 @@
       "title": "Farside",
       "url": "https://farside.co.uk/btc/",
       "published_utc": null
-    },
-    {
-      "title": "Crypto.news",
-      "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
-      "published_utc": "2027-01-01T05:51:00Z"
     },
     {
       "title": "Fed minutes",
@@ -78,110 +73,45 @@
       "published_utc": null
     },
     {
-      "title": "Crypto.news afternoon ETF report",
-      "url": "https://crypto.news/bitcoin-price-50000-etf-outflows/",
-      "published_utc": "2027-01-01T13:49:00Z"
-    },
-    {
       "title": "Coinbase BTCUSD spot",
       "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
       "published_utc": null
     },
     {
-      "title": "Reuters oil and Iran",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "title": "Reuters oil escalation",
+      "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+      "published_utc": "2027-01-02T04:25:00Z"
+    },
+    {
+      "title": "CoinDesk market reaction",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "published_utc": "2027-01-02T02:25:00Z"
+    },
+    {
+      "title": "White House announcement reported",
+      "url": "https://www.iranintl.com/en/202701027003",
       "published_utc": null
     },
     {
-      "title": "Reuters syndicated timestamp",
-      "url": "https://uk.marketscreener.com/news/oil-prices-up-over-4-after-report-that-us-is-weighing-new-iran-strikes-ce7959d9d980ff20",
-      "published_utc": "2026-12-31T07:43:00Z"
-    },
-    {
-      "title": "WSJ quantum proposal",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/bitcoin-rises-on-signs-of-progress-to-bolster-security-fJIRE7NJM0UISxcLvdOa",
+      "title": "AFP briefing confirmation",
+      "url": "https://unitel.bo/noticias/agencias/trump-dice-que-dara-conferencia-de-prensa-sobre-iran-el-sabado-a-las-14h00-gmt-LJ25868300",
       "published_utc": null
     },
     {
-      "title": "Reuters Iran escalation citing Axios",
-      "url": "https://www.reuters.com/world/middle-east/us-israel-launch-fresh-strikes-iran-axios-reporter-says-2027-01-01/",
-      "published_utc": null
-    },
-    {
-      "title": "Reuters Binance Wallet relay incident",
-      "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/",
-      "published_utc": null
-    },
-    {
-      "title": "CryptoPotato liquidation report",
-      "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
-      "published_utc": null
-    },
-    {
-      "title": "Bitcoin Sistemi independent market report",
-      "url": "https://en.bitcoinsistemi.com/why-is-bitcoin-falling-allegations-that-trump-decided-to-attack-iran-are-making-headlines/",
-      "published_utc": "2027-01-01T22:07:00Z"
-    },
-    {
-      "title": "AP independent Iran escalation report",
-      "url": "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d",
-      "published_utc": null
-    },
-    {
-      "title": "Crypto Times Jan1 derivatives snapshot",
-      "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/",
-      "published_utc": null
-    },
-    {
-      "title": "Cointelegraph mining difficulty report",
-      "url": "https://www.tradingview.com/news/cointelegraph%3A68f529d92094b%3A0-bitcoin-mining-difficulty-posts-first-annual-decline-as-ai-reshapes-the-industry/",
-      "published_utc": null
-    },
-    {
-      "title": "MarketWatch oil and Bitcoin reaction",
-      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
-      "published_utc": "2027-01-02T00:57:00Z"
-    },
-    {
-      "title": "Reuters renewed strikes",
-      "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
-      "published_utc": null
-    },
-    {
-      "title": "AP independent confirmation",
-      "url": "https://apnews.com/article/3bc20ac4ffa4604c708d16c3c0dfce1a",
-      "published_utc": null
-    },
-    {
-      "title": "CryptoPotato earlier liquidation report",
-      "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
-      "published_utc": "2027-01-01T21:52:00Z"
-    },
-    {
-      "title": "Reuters renewed conflict",
-      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
-      "published_utc": null
-    },
-    {
-      "title": "AP regional and congressional developments",
-      "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
-      "published_utc": null
-    },
-    {
-      "title": "Blockmetric BTC liquidation snapshot 01:01 UTC",
+      "title": "Blockmetric liquidation snapshot",
       "url": "https://blockmetric.io/coins/BTC/liquidations",
       "published_utc": null
     },
     {
-      "title": "Blockmetric midnight liquidation snapshot 00:31 UTC",
-      "url": "https://blockmetric.io/bitcoin-today",
-      "published_utc": null
-    },
-    {
-      "title": "f1ow cross-venue liquidation snapshot",
-      "url": "https://www.f1ow.com/liquidations",
+      "title": "Reuters regional escalation",
+      "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/",
       "published_utc": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "HIGH: US Iran press conference",
+      "time_utc": "2027-01-02T14:00:00Z"
+    }
+  ]
 }
