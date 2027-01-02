@@ -1,6 +1,6 @@
 {
-  "wire": "TMI2D|BTCUSD|1798851719|1798909319|BEARISH|MEDIUM|CPI_VERIFIED|1798938119|-|ELEVATED",
-  "summary": "2027-01-02 01:01:59 GMT REVALIDATED BEARISH MEDIUM. Material change: renewed downside after midnight, Binance BTCUSDT rolling ticker 46872.97 at 01:01:50 UTC, -4.946% 24h, volume 18647.04544 BTC, high 49657.06 low 46411.19 versus prior low 47021.51; price down 0.94% versus prior ticker 47318.45. Coinbase BTCUSD 46794.13 retrieved this run, venue timestamp unavailable, corroborates region only. Completed M15 00:59 close 46827.94 versus 00:44 46699.19 (+0.28%), 23:59 47381.01 (-1.17%), 20:59 47847.46 (-2.13%); session down 1.17% at completed hour. First two M15 candles after midnight sold off on 872.86 and 830.65 BTC turnover, subsequent recovery on lower turnover. OI 119075.006 BTC at 01:01:46 vs prior 118943.904; midnight funding -0.006064% unchanged, negative funding and bounce from low are squeeze counterevidence, not proof of short positioning. Reuters and AP independently corroborate renewed Iran conflict, already reported last hour; MarketWatch newly published 00:57 UTC reports BTC decline and offshore oil perpetual rally while US exchanges closed, not official WTI cash/futures repricing. Energy inflation and risk aversion transmission plausible, causality not proven. CryptoPotato Jan1 21:52 UTC reported over $150m long liquidations across crypto, historical not new or BTC-only; no fresh actual liquidation total verified. Farside Dec31 partial -32.4m with one fund missing, Dec30 +53.2m; no new ETF session holiday/weekend. Fed restrictive minutes Dec30 background, no fresh actual/consensus macro release or live DXY, nominal/real yields, equity or rate probabilities verified. Reuters Jan1 Binance Wallet third-party Relay suspension remains unresolved, not evidence of spot exchange outage. SEC/CFTC listings checked, no new material action identified. Reported large transfer not independently verified on-chain; no confirmed treasury/government flows, stablecoin depeg, hash-rate change, basis or expiry size. BLS CPI and monthly schedules independently checked: next CPI Jan13 13:30 GMT, no CPI lock in next 24h. Fed and BEA calendars no scheduled high-impact macro release in horizon. Deribit routine daily expiry 08:00 GMT today, size unknown, not high-impact wire event; regional talks time not confirmed. US ETFs/equities closed Saturday, BTC trades 24/7, broker CFD hours may differ. Watch sustained downside below 46411 versus recovery above 47381 then 48600–49000 on sustained spot demand and de-escalation; reassess on verified reversal rather than single candle. ARC paper filters: M15/H1 regime and closed M5 confirmation, avoid countertrend range reversals during repricing, wait multiple closes after liquidation bursts, avoid abnormal spreads/thin liquidity; bias not entry. No live MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
+  "wire": "TMI2D|BTCUSD|1798855067|1798912667|BEARISH|LOW|CPI_VERIFIED|1798941467|-|ELEVATED",
+  "summary": "2027-01-02 01:57:47 GMT REVALIDATED BEARISH, confidence reduced to LOW as recovery persists. Binance BTCUSDT ticker 47200 at 01:57:37 UTC, -4.073% rolling 24h, 18787.15705 BTC spot volume, 909.03m USDT quote turnover, high 49657.06 low 46411.19. Coinbase BTCUSD 47107.04 retrieved this run, exchange timestamp unavailable; corroborates region only. Completed M15 01:44 close 47223.58 vs 01:29 47135.75 (+0.19%), 00:44 46699.19 (+1.12%), 21:44 47520.52 (-0.62%), midnight 47381.01 (-0.33%). Ticker +0.70% vs prior 46872.97; three consecutive completed rising M15 candles but lower turnover than midnight selloff, still below midnight and pre-shock region. Binance OI 119785.695 BTC at 01:57:30 vs 119075.006 prior, settled midnight funding -0.006064%; rising OI with recovery and negative funding raises squeeze risk, not proof of trader intent. Blockmetric 01:01 snapshot reports $220.24m BTC liquidations over 24h, $210.85m longs; f1ow reports $222.5m BTC over similar window, coverage differs, not exact market-wide total; earlier Blockmetric 00:31 snapshot $33.43m since midnight, incomplete Hyperliquid coverage. Reuters and AP reconfirm ongoing Iran escalation; AP reports regional diplomacy uncertain and congressional opposition, no confirmed de-escalation. This is continuing news, not a new initial strike. MarketWatch 00:57 offshore oil perpetual rally is not live official crude settlement. Energy inflation/risk aversion plausible, not proven causal attribution. Farside Dec31 partial -$32.4m one fund missing, no new ETF session holiday/weekend. Fed Dec30 minutes background only; no fresh actual/consensus macro release or verified live DXY, 2y/10y nominal/real yields, equity or Fed probability; no fresh confirmed SEC/CFTC material announcement on checked listings. No verified new treasury/government transfer, stablecoin depeg, miner/hash change, basis or expiry size; prior wallet relay incident not verified resolved, not evidence of spot outage. BLS CPI and January calendars agree next CPI Jan13 13:30 GMT, no lock within next 24h. Fed/BEA calendars no scheduled high-impact macro release in horizon. Deribit daily expiry 08:00 GMT today, size unverified, routine not high-impact wire event; Sunday regional talks time not confirmed and occurrence uncertain. US cash equity/ETF and macro markets closed weekend, BTC 24/7, broker hours may differ. Bearish tilt retained on broader decline and geopolitical risk but sustained recovery above 47381 then 47800 and 48600–49000 with stronger spot demand or credible de-escalation would invalidate; renewed sustained break below 46411 reinforces downside. ARC paper filters: wait multiple closed M5 candles after liquidation bursts and M15/H1 alignment; avoid countertrend range fades during repricing, abnormal spreads or thin liquidity; bias not entry. No live MT4 access; not a financial advisor. Public raw retrieval unavailable to research tool, not confirmed endpoint outage.",
   "sources": [
     {
       "title": "Binance spot ticker",
@@ -156,6 +156,31 @@
       "title": "CryptoPotato earlier liquidation report",
       "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
       "published_utc": "2027-01-01T21:52:00Z"
+    },
+    {
+      "title": "Reuters renewed conflict",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "published_utc": null
+    },
+    {
+      "title": "AP regional and congressional developments",
+      "url": "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric BTC liquidation snapshot 01:01 UTC",
+      "url": "https://blockmetric.io/coins/BTC/liquidations",
+      "published_utc": null
+    },
+    {
+      "title": "Blockmetric midnight liquidation snapshot 00:31 UTC",
+      "url": "https://blockmetric.io/bitcoin-today",
+      "published_utc": null
+    },
+    {
+      "title": "f1ow cross-venue liquidation snapshot",
+      "url": "https://www.f1ow.com/liquidations",
+      "published_utc": null
     }
   ],
   "events": []
